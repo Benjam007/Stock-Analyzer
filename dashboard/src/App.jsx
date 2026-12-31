@@ -37,7 +37,7 @@ export default function App() {
     setLoadingList(true);
     setErrorMsg('');
     try {
-      const response = await fetch('/data/summary.json');
+      const response = await fetch(`${import.meta.env.BASE_URL}data/summary.json`);
       if (!response.ok) {
         throw new Error('Summary data not found. Please run the pipeline script first to generate reports.');
       }
@@ -57,7 +57,7 @@ export default function App() {
   const fetchDetail = async (symbol) => {
     setLoadingDetail(true);
     try {
-      const response = await fetch(`/data/details/${symbol}.json`);
+      const response = await fetch(`${import.meta.env.BASE_URL}data/details/${symbol}.json`);
       if (!response.ok) {
         throw new Error(`Failed to load detail report for ${symbol}`);
       }
@@ -70,42 +70,46 @@ export default function App() {
     }
   };
 
+
+  const normalizeLabel = (rating) => {
+    if (!rating) return 'Insufficient data';
+    const r = String(rating).toLowerCase();
+    if (['watch','research deeper','entry zone','avoid','insufficient data'].includes(r)) {
+      return rating;
+    }
+    if (r.includes('strong buy') || r.includes('buy')) return 'Research deeper';
+    if (r.includes('strong sell') || r.includes('sell')) return 'Avoid';
+    if (r.includes('hold')) return 'Watch';
+    return 'Insufficient data';
+  };
+
   // Filter stocks
   const filteredStocks = stocks.filter(stock => {
     const matchesSearch = stock.symbol.toLowerCase().includes(searchQuery.toLowerCase()) || 
                           stock.name.toLowerCase().includes(searchQuery.toLowerCase());
     const matchesMarket = marketFilter === 'ALL' || stock.market === marketFilter;
     
-    let matchesRating = true;
-    if (ratingFilter !== 'ALL') {
-      if (ratingFilter === 'BUY') {
-        matchesRating = stock.recommendation.includes('Buy');
-      } else if (ratingFilter === 'SELL') {
-        matchesRating = stock.recommendation.includes('Sell');
-      } else if (ratingFilter === 'HOLD') {
-        matchesRating = stock.recommendation.includes('Hold');
-      }
-    }
+    const matchesRating = ratingFilter === 'ALL' || normalizeLabel(stock.recommendation) === ratingFilter;
     
     return matchesSearch && matchesMarket && matchesRating;
   });
 
   const getRatingBadge = (rating) => {
     if (!rating) return null;
-    const isBuy = rating.includes('Buy');
-    const isSell = rating.includes('Sell');
-    
-    if (isBuy) {
+    const label = normalizeLabel(rating);
+    const isResearch = label === 'Research deeper' || label === 'Entry zone';
+    const isAvoid = label === 'Avoid';
+    if (isResearch) {
       return (
         <span className="px-2.5 py-1 text-xs font-semibold rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-          {rating}
+          {label}
         </span>
       );
     }
-    if (isSell) {
+    if (isAvoid) {
       return (
         <span className="px-2.5 py-1 text-xs font-semibold rounded-full bg-rose-500/10 text-rose-400 border border-rose-500/20">
-          {rating}
+          {label}
         </span>
       );
     }
@@ -212,16 +216,18 @@ export default function App() {
                   </select>
                 </div>
                 <div className="flex flex-col gap-1">
-                  <label className="text-slate-400 font-medium">Rating</label>
+                  <label className="text-slate-400 font-medium">Research label</label>
                   <select 
                     value={ratingFilter}
                     onChange={(e) => setRatingFilter(e.target.value)}
                     className="w-full p-2 rounded-xl bg-bg-dark border border-border-dark outline-none focus:border-brand-purple text-slate-300"
                   >
-                    <option value="ALL">All Ratings</option>
-                    <option value="BUY">Buys Only</option>
-                    <option value="HOLD">Holds Only</option>
-                    <option value="SELL">Sells Only</option>
+                    <option value="ALL">All Labels</option>
+                    <option value="Research deeper">Research deeper</option>
+                    <option value="Entry zone">Entry zone</option>
+                    <option value="Watch">Watch</option>
+                    <option value="Avoid">Avoid</option>
+                    <option value="Insufficient data">Insufficient data</option>
                   </select>
                 </div>
               </div>
