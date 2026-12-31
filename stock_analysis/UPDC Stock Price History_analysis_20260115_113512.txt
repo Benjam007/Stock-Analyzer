@@ -1,0 +1,331 @@
+================================================================================
+5X PENNY STOCK ANALYSIS REPORT
+================================================================================
+
+Stock: UPDC Stock Price History
+Analysis Date: 2026-01-15
+Analysis Time: 2026-01-15 11:35:02
+Data Period: 2020-01-10 to 2026-01-09
+Trading Days: 1476
+Data Quality: EXCELLENT (Score: 100/100)
+Analysis Mode: full
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+RATING: HOLD
+COMPOSITE SCORE: 63.0 / 100
+
+Current Price: N5.00
+5X Target Price: N25.00
+5X Probability: 1.9%
+2X Probability: 25.4%
+Expected Return: +60.4%
+Required Monthly Return for 5X: 14.4%
+
+Score Components:
+  - Probability Score: 19.0/100
+  - Growth Score: 75.0/100
+  - Volatility Score: 100.0/100
+  - Momentum Score: 65.0/100
+  - Risk Score: 33.3/100
+
+================================================================================
+PRICE ANALYSIS
+================================================================================
+
+Current Price: N5.00
+52-Week High: N8.69
+52-Week Low: N1.68
+All-Time High: N8.69
+All-Time Low: N0.72
+
+From 52-Week High: -42.5%
+From 52-Week Low: +197.6%
+Position in Range: 47.4% (0=Low, 100=High)
+
+Average Price: N1.68
+Median Price: N1.15
+Price Std Dev: N1.44
+Price Range: 417.3%
+
+================================================================================
+TECHNICAL ANALYSIS
+================================================================================
+
+Indicators Calculated: 11
+Indicators Skipped: 0
+
+TREND: DOWNTREND
+
+RSI (14): 42.5
+  Signal: NEUTRAL
+  Status: NEUTRAL
+
+MACD:
+  MACD Line: -0.0116
+  Signal Line: -0.0664
+  Histogram: 0.0547
+  Signal: BULLISH
+
+Bollinger Bands (20, 2):
+  Upper: N5.67
+  Middle: N5.18
+  Lower: N4.69
+  %B: 0.31
+  Signal: NEUTRAL
+
+Stochastic (14, 3):
+  %K: 17.4
+  %D: 46.4
+  Signal: NEUTRAL
+
+Williams %R (14): -82.6
+  Signal: BULLISH
+
+ADX (14):
+  ADX: 18.0
+  +DI: 23.4
+  -DI: 31.6
+  Description: Weak Downtrend
+
+ATR (14): N0.33 (6.7%)
+
+Support/Resistance Levels:
+  Support: N4.80, N4.33, N3.00
+  Resistance: N5.95, N6.90, N7.00
+
+Market Regime: LOW VOL BEAR
+
+================================================================================
+VOLATILITY ANALYSIS
+================================================================================
+
+Daily Volatility: 4.2%
+Weekly Volatility: 9.3%
+Monthly Volatility: 19.1%
+Annual Volatility: 66.3%
+
+Upside Volatility: 51.9%
+Downside Volatility: 45.6%
+Volatility Skew: 0.88
+
+Current vs Historical: -7.8%
+Volatility Regime: HIGH
+
+================================================================================
+RISK ANALYSIS
+================================================================================
+
+Value at Risk (VaR) at 95% Confidence:
+  1-Day VaR: -7.6%
+  5-Day VaR: -17.0%
+  10-Day VaR: -24.1%
+
+Conditional VaR (Expected Shortfall) at 95%:
+  1-Day CVaR: -9.0%
+  5-Day CVaR: -20.2%
+
+Sharpe Ratio: 0.74
+Sortino Ratio: 1.08
+Calmar Ratio: 0.79
+
+Maximum Drawdown:
+  Max Drawdown: -62.2%
+  Duration: 0 days
+  Current Drawdown: -42.5%
+  Avg Recovery Time: 146.3 days
+
+Overall Risk Rating: VERY HIGH
+
+================================================================================
+GROWTH POTENTIAL ANALYSIS
+================================================================================
+
+Growth Score: 75.0/100
+Growth Rating: GOOD
+
+Big Move Analysis:
+  Big Up Days (>5%): 181
+  Big Down Days (>5%): 152
+  Very Big Up Days (>10%): 6
+  Very Big Down Days (>10%): 1
+  Up/Down Ratio: 1.19
+  Max Single Day Gain: 13.0%
+  Max Single Day Loss: -10.0%
+
+Momentum Analysis:
+  1-Week: -12.3%
+  1-Month: +4.2%
+  3-Month: -24.2%
+  6-Month: +8.2%
+  1-Year: +167.4%
+  Average Momentum: +28.6%
+  Momentum Consistency: 60.0%
+
+Recovery Analysis:
+  Currently in Drawdown: Yes
+  Current Drawdown: -42.5%
+  Recovery Success Rate: 88.9%
+  Avg Recovery Time: 158.6 days
+
+================================================================================
+LIQUIDITY ANALYSIS
+================================================================================
+
+Liquidity Score: 70.0/100
+Liquidity Rating: GOOD
+
+Average Daily Volume: 2.28M
+Average Daily Value: N11,403,135.74
+Volume Trend: DECREASING
+Recent Volume Change: -31.9%
+
+Zero Volume Days: 0.0%
+Volume Volatility: 1.64
+Volume Spike Days: 209
+
+================================================================================
+MONTE CARLO SIMULATION
+================================================================================
+
+Method: regime
+Simulations: 2,000
+Time Horizon: 252 days
+
+Projected Price Statistics:
+  Current Price: N5.00
+  Mean Projected: N8.02
+  Median Projected: N6.44
+  5th Percentile: N2.20
+  25th Percentile: N4.12
+  75th Percentile: N10.11
+  95th Percentile: N19.27
+
+Return Probabilities:
+  Positive Return: 64.7%
+  50%+ Gain: 41.0%
+  2X Return: 25.4%
+  3X Return: 9.6%
+  5X Return: 1.9%
+  10X Return: 0.1%
+
+Loss Probabilities:
+  Any Loss: 35.3%
+  20%+ Loss: 23.3%
+
+Confidence Intervals:
+  95% CI: N1.82 - N23.57
+  90% CI: N2.20 - N19.27
+
+================================================================================
+SCORE BREAKDOWN
+================================================================================
+
+COMPOSITE SCORE: 63.0 / 100
+
+Component Scores (weighted):
+--------------------------------------------------
+Probability Score:    19.0 x 30% =    5.7
+Growth Score:         75.0 x 25% =   18.8
+Volatility Score:    100.0 x 20% =   20.0
+Momentum Score:       65.0 x 15% =    9.8
+Risk Score:           33.3 x 10% =    3.3
+--------------------------------------------------
+Subtotal:                                      57.5
+
+Modifiers:
+  Liquidity Modifier: +1.0
+  Technical Modifier: +0.4
+  Data Quality Bonus: +4.0
+
+FINAL SCORE: 63.0
+
+Rating Scale:
+  70+ : STRONG BUY
+  55-69: BUY
+  40-54: HOLD
+  25-39: SELL
+  <25 : STRONG SELL
+
+================================================================================
+INVESTMENT RECOMMENDATION
+================================================================================
+
+============================================================
+INVESTMENT RECOMMENDATION: UPDC Stock Price History
+============================================================
+
+RATING: HOLD
+COMPOSITE SCORE: 63.0 / 100
+
+PRICE ANALYSIS:
+  Current Price: N5.00
+  5x Target: N25.00
+  5x Probability: 1.9%
+  Expected Return: +60.4%
+
+  Monthly Growth Needed for 5x: 14.4%
+
+KEY STRENGTHS:
+  + Strong growth characteristics (GOOD)
+  + Strong positive momentum
+  + Volatility in optimal range for growth
+  + Good liquidity (GOOD)
+  + Trading 42% below 52-week high (potential value)
+
+KEY RISKS:
+  - Significant historical drawdowns (62.2%)
+  - High daily value at risk (7.6%)
+  - Negative trend (DOWNTREND)
+  - Low probability of reaching 5x target (1.9%)
+
+RECOMMENDED ACTIONS:
+  1. Monitor but do not initiate new position
+  2. Wait for improved momentum or lower entry price
+  3. If already holding, maintain with stop-loss
+  4. Re-evaluate in 2-4 weeks
+  5. Look for better opportunities elsewhere
+
+------------------------------------------------------------
+DISCLAIMER: This is not financial advice. Always do your
+own research. Past performance does not guarantee future
+results. Only invest money you can afford to lose.
+------------------------------------------------------------
+
+TRADING LEVELS:
+----------------------------------------
+Entry Zone: N4.70 - N5.00
+Stop Loss: N4.11 (-30%)
+Target 1 (2X): N10.00
+Target 2 (3X): N15.00
+Target 3 (5X): N25.00
+Risk/Reward Ratio: 22.6
+Nearest Support: N4.80
+Nearest Resistance: N5.95
+
+================================================================================
+DISCLAIMER
+================================================================================
+
+IMPORTANT - PLEASE READ CAREFULLY:
+
+1. This analysis is for EDUCATIONAL and INFORMATIONAL purposes only.
+2. This is NOT financial advice or a recommendation to buy or sell.
+3. 5X targets are EXTREMELY AMBITIOUS and carry VERY HIGH RISK.
+4. Penny stocks are inherently volatile and speculative.
+5. You may lose ALL of your invested capital.
+6. Past performance does NOT guarantee future results.
+7. Monte Carlo simulations are probabilistic estimates only.
+8. Always conduct your own research before investing.
+9. Only invest money you can afford to lose COMPLETELY.
+10. Consider consulting a qualified financial advisor.
+
+The authors and developers of this tool accept NO responsibility
+for any trading losses or financial damages that may result from
+using this analysis or following any recommendations herein.
+
+================================================================================
+Report generated: 2026-01-15 11:35:12
+================================================================================

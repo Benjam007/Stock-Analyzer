@@ -1,0 +1,52 @@
+{
+  "symbol": "AMD",
+  "name": "Advanced Micro Devices",
+  "market": "US",
+  "price": 539.489990234375,
+  "change_pct": 0.0,
+  "rsi": 50.0,
+  "volatility": 58.63821658931163,
+  "recommendation": "Hold",
+  "overall_rating": 5,
+  "technical_score": 5,
+  "fundamental_score": 5,
+  "sentiment_score": 5,
+  "risk_score": 5,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "price_history": [
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 551.6300048828125,
+      "Volume": 25983200
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 519.8499755859375,
+      "Volume": 30196800
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 519.739990234375,
+      "Volume": 26548300
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 532.5700073242188,
+      "Volume": 27031300
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 521.5800170898438,
+      "Volume": 52705100
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 539.489990234375,
+      "Volume": 26628900
+    }
+  ]
+}

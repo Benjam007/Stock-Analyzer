@@ -1,0 +1,285 @@
+================================================================================
+5X PENNY STOCK ANALYSIS REPORT
+================================================================================
+
+Stock: Veritas Kapital Stock Price History
+Analysis Date: 2026-01-15
+Analysis Time: 2026-01-15 11:35:12
+Data Period: 2025-12-03 to 2026-01-02
+Trading Days: 20
+Data Quality: MINIMAL (Score: 74/100)
+Analysis Mode: minimal
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+RATING: HOLD
+COMPOSITE SCORE: 47.2 / 100
+
+Current Price: N1.83
+5X Target Price: N9.15
+5X Probability: 0.0%
+2X Probability: 0.0%
+Expected Return: 0.0%
+Required Monthly Return for 5X: 0.0%
+
+Score Components:
+  - Probability Score: 0.0/100
+  - Growth Score: 55.0/100
+  - Volatility Score: 100.0/100
+  - Momentum Score: 63.3/100
+  - Risk Score: 33.3/100
+
+================================================================================
+PRICE ANALYSIS
+================================================================================
+
+Current Price: N1.83
+52-Week High: N1.87
+52-Week Low: N1.60
+All-Time High: N1.87
+All-Time Low: N1.60
+
+From 52-Week High: -2.1%
+From 52-Week Low: +14.4%
+Position in Range: 85.2% (0=Low, 100=High)
+
+Average Price: N1.74
+Median Price: N1.75
+Price Std Dev: N0.07
+Price Range: 16.9%
+
+================================================================================
+TECHNICAL ANALYSIS
+================================================================================
+
+Indicators Calculated: 7
+Indicators Skipped: 3
+
+TREND: UPTREND
+
+RSI (14): 38.6
+  Signal: NEUTRAL
+  Status: NEUTRAL
+
+Bollinger Bands (20, 2):
+  Upper: N1.87
+  Middle: N1.74
+  Lower: N1.60
+  %B: 0.85
+  Signal: BEARISH
+
+Stochastic (14, 3):
+  %K: 100.0
+  %D: 52.9
+  Signal: NEUTRAL
+
+Williams %R (14): -0.0
+  Signal: BEARISH
+
+ATR (14): N0.11 (5.8%)
+
+Indicators Not Calculated (insufficient data or missing columns):
+  - MACD: Insufficient data
+  - ADX: Insufficient data or requires OHLC
+  - Support/Resistance: Insufficient data
+
+================================================================================
+VOLATILITY ANALYSIS
+================================================================================
+
+Daily Volatility: 5.4%
+Weekly Volatility: 12.2%
+Monthly Volatility: 25.0%
+Annual Volatility: 86.5%
+
+Upside Volatility: 57.2%
+Downside Volatility: 55.1%
+Volatility Skew: 0.96
+
+Current vs Historical: 0.0%
+Volatility Regime: HIGH
+
+================================================================================
+RISK ANALYSIS
+================================================================================
+
+Value at Risk (VaR) at 95% Confidence:
+  1-Day VaR: 0.0%
+  5-Day VaR: 0.0%
+  10-Day VaR: 0.0%
+
+Conditional VaR (Expected Shortfall) at 95%:
+  1-Day CVaR: 0.0%
+  5-Day CVaR: 0.0%
+
+Sharpe Ratio: 0.00
+Sortino Ratio: 0.00
+Calmar Ratio: 0.00
+
+Maximum Drawdown:
+  Max Drawdown: 0.0%
+  Duration: 0 days
+  Current Drawdown: 0.0%
+  Avg Recovery Time: 0.0 days
+
+Overall Risk Rating: UNKNOWN
+
+================================================================================
+GROWTH POTENTIAL ANALYSIS
+================================================================================
+
+Growth Score: 55.0/100
+Growth Rating: MODERATE
+
+Big Move Analysis:
+  Big Up Days (>5%): 5
+  Big Down Days (>5%): 4
+  Very Big Up Days (>10%): 0
+  Very Big Down Days (>10%): 0
+  Up/Down Ratio: 1.25
+  Max Single Day Gain: 10.0%
+  Max Single Day Loss: -9.1%
+
+Momentum Analysis:
+  1-Week: +4.6%
+  1-Month: 0.0%
+  3-Month: 0.0%
+  6-Month: 0.0%
+  1-Year: 0.0%
+  Average Momentum: +4.6%
+  Momentum Consistency: 100.0%
+
+Recovery Analysis:
+  Currently in Drawdown: No
+  Current Drawdown: -2.1%
+  Recovery Success Rate: 0.0%
+  Avg Recovery Time: 0.0 days
+
+================================================================================
+LIQUIDITY ANALYSIS
+================================================================================
+
+Liquidity Score: 75.0/100
+Liquidity Rating: GOOD
+
+Average Daily Volume: 6.31M
+Average Daily Value: N11,553,399.39
+Volume Trend: UNKNOWN
+Recent Volume Change: 0.0%
+
+Zero Volume Days: 0.0%
+Volume Volatility: 0.96
+Volume Spike Days: 0
+
+================================================================================
+MONTE CARLO SIMULATION
+================================================================================
+
+Monte Carlo simulation not completed.
+
+================================================================================
+SCORE BREAKDOWN
+================================================================================
+
+COMPOSITE SCORE: 47.2 / 100
+
+Component Scores (weighted):
+--------------------------------------------------
+Probability Score:     0.0 x 30% =    0.0
+Growth Score:         55.0 x 25% =   13.8
+Volatility Score:    100.0 x 20% =   20.0
+Momentum Score:       63.3 x 15% =    9.5
+Risk Score:           33.3 x 10% =    3.3
+--------------------------------------------------
+Subtotal:                                      46.6
+
+Modifiers:
+  Liquidity Modifier: +1.2
+  Technical Modifier: -0.6
+  Data Quality Bonus: +0.0
+
+FINAL SCORE: 47.2
+
+Rating Scale:
+  70+ : STRONG BUY
+  55-69: BUY
+  40-54: HOLD
+  25-39: SELL
+  <25 : STRONG SELL
+
+================================================================================
+INVESTMENT RECOMMENDATION
+================================================================================
+
+============================================================
+INVESTMENT RECOMMENDATION: Veritas Kapital Stock Price History
+============================================================
+
+RATING: HOLD
+COMPOSITE SCORE: 47.2 / 100
+
+PRICE ANALYSIS:
+  Current Price: N1.83
+  5x Target: N9.15
+  5x Probability: 0.0%
+  Expected Return: 0.0%
+
+  Monthly Growth Needed for 5x: 0.0%
+
+KEY STRENGTHS:
+  + Positive trend (UPTREND)
+  + Volatility in optimal range for growth
+  + Good liquidity (GOOD)
+
+KEY RISKS:
+  - Limited historical data (20 days)
+  - Low probability of reaching 5x target (0.0%)
+
+RECOMMENDED ACTIONS:
+  1. Monitor but do not initiate new position
+  2. Wait for improved momentum or lower entry price
+  3. If already holding, maintain with stop-loss
+  4. Re-evaluate in 2-4 weeks
+  5. Look for better opportunities elsewhere
+
+------------------------------------------------------------
+DISCLAIMER: This is not financial advice. Always do your
+own research. Past performance does not guarantee future
+results. Only invest money you can afford to lose.
+------------------------------------------------------------
+
+TRADING LEVELS:
+----------------------------------------
+Entry Zone: N1.56 - N1.83
+Stop Loss: N1.28 (-30%)
+Target 1 (2X): N3.66
+Target 2 (3X): N5.49
+Target 3 (5X): N9.15
+Risk/Reward Ratio: 13.3
+
+================================================================================
+DISCLAIMER
+================================================================================
+
+IMPORTANT - PLEASE READ CAREFULLY:
+
+1. This analysis is for EDUCATIONAL and INFORMATIONAL purposes only.
+2. This is NOT financial advice or a recommendation to buy or sell.
+3. 5X targets are EXTREMELY AMBITIOUS and carry VERY HIGH RISK.
+4. Penny stocks are inherently volatile and speculative.
+5. You may lose ALL of your invested capital.
+6. Past performance does NOT guarantee future results.
+7. Monte Carlo simulations are probabilistic estimates only.
+8. Always conduct your own research before investing.
+9. Only invest money you can afford to lose COMPLETELY.
+10. Consider consulting a qualified financial advisor.
+
+The authors and developers of this tool accept NO responsibility
+for any trading losses or financial damages that may result from
+using this analysis or following any recommendations herein.
+
+================================================================================
+Report generated: 2026-01-15 11:35:12
+================================================================================

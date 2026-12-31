@@ -1,0 +1,52 @@
+{
+  "symbol": "TSLA",
+  "name": "Tesla Inc.",
+  "market": "US",
+  "price": 411.8399963378906,
+  "change_pct": 0.0,
+  "rsi": 50.0,
+  "volatility": 82.5522276412668,
+  "recommendation": "Hold",
+  "overall_rating": 5,
+  "technical_score": 5,
+  "fundamental_score": 5,
+  "sentiment_score": 5,
+  "risk_score": 5,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "price_history": [
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 405.0499877929688,
+      "Volume": 47819500
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 381.6099853515625,
+      "Volume": 50420200
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 375.5299987792969,
+      "Volume": 37081400
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 375.1199951171875,
+      "Volume": 30138800
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 379.7099914550781,
+      "Volume": 53434100
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 411.8399963378906,
+      "Volume": 57399800
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+================================================================================
+5X PENNY STOCK ANALYSIS REPORT
+================================================================================
+
+Stock: Union Dicon Salt Stock Price History
+Analysis Date: 2026-01-15
+Analysis Time: 2026-01-15 11:35:12
+Data Period: 2025-12-15 to 2026-01-14
+Trading Days: 20
+Data Quality: MINIMAL (Score: 74/100)
+Analysis Mode: minimal
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+RATING: BUY
+COMPOSITE SCORE: 58.0 / 100
+
+Current Price: N8.70
+5X Target Price: N43.50
+5X Probability: 0.0%
+2X Probability: 0.0%
+Expected Return: 0.0%
+Required Monthly Return for 5X: 0.0%
+
+Score Components:
+  - Probability Score: 0.0/100
+  - Growth Score: 90.0/100
+  - Volatility Score: 100.0/100
+  - Momentum Score: 76.7/100
+  - Risk Score: 33.3/100
+
+================================================================================
+PRICE ANALYSIS
+================================================================================
+
+Current Price: N8.70
+52-Week High: N8.80
+52-Week Low: N6.00
+All-Time High: N8.80
+All-Time Low: N6.00
+
+From 52-Week High: -1.1%
+From 52-Week Low: +45.0%
+Position in Range: 96.4% (0=Low, 100=High)
+
+Average Price: N7.32
+Median Price: N7.00
+Price Std Dev: N0.98
+Price Range: 46.7%
+
+================================================================================
+TECHNICAL ANALYSIS
+================================================================================
+
+Indicators Calculated: 7
+Indicators Skipped: 3
+
+TREND: UPTREND
+
+RSI (14): 60.9
+  Signal: NEUTRAL
+  Status: NEUTRAL
+
+Bollinger Bands (20, 2):
+  Upper: N9.28
+  Middle: N7.32
+  Lower: N5.36
+  %B: 0.85
+  Signal: BEARISH
+
+Stochastic (14, 3):
+  %K: 77.4
+  %D: 78.1
+  Signal: NEUTRAL
+
+Williams %R (14): -22.6
+  Signal: NEUTRAL
+
+ATR (14): N0.40 (4.6%)
+
+Indicators Not Calculated (insufficient data or missing columns):
+  - MACD: Insufficient data
+  - ADX: Insufficient data or requires OHLC
+  - Support/Resistance: Insufficient data
+
+================================================================================
+VOLATILITY ANALYSIS
+================================================================================
+
+Daily Volatility: 6.1%
+Weekly Volatility: 13.6%
+Monthly Volatility: 27.9%
+Annual Volatility: 96.7%
+
+Upside Volatility: 50.7%
+Downside Volatility: 57.5%
+Volatility Skew: 1.13
+
+Current vs Historical: 0.0%
+Volatility Regime: HIGH
+
+================================================================================
+RISK ANALYSIS
+================================================================================
+
+Value at Risk (VaR) at 95% Confidence:
+  1-Day VaR: 0.0%
+  5-Day VaR: 0.0%
+  10-Day VaR: 0.0%
+
+Conditional VaR (Expected Shortfall) at 95%:
+  1-Day CVaR: 0.0%
+  5-Day CVaR: 0.0%
+
+Sharpe Ratio: 0.00
+Sortino Ratio: 0.00
+Calmar Ratio: 0.00
+
+Maximum Drawdown:
+  Max Drawdown: 0.0%
+  Duration: 0 days
+  Current Drawdown: 0.0%
+  Avg Recovery Time: 0.0 days
+
+Overall Risk Rating: UNKNOWN
+
+================================================================================
+GROWTH POTENTIAL ANALYSIS
+================================================================================
+
+Growth Score: 90.0/100
+Growth Rating: EXCELLENT
+
+Big Move Analysis:
+  Big Up Days (>5%): 6
+  Big Down Days (>5%): 2
+  Very Big Up Days (>10%): 1
+  Very Big Down Days (>10%): 0
+  Up/Down Ratio: 3.00
+  Max Single Day Gain: 10.0%
+  Max Single Day Loss: -10.0%
+
+Momentum Analysis:
+  1-Week: +8.7%
+  1-Month: 0.0%
+  3-Month: 0.0%
+  6-Month: 0.0%
+  1-Year: 0.0%
+  Average Momentum: +8.7%
+  Momentum Consistency: 100.0%
+
+Recovery Analysis:
+  Currently in Drawdown: No
+  Current Drawdown: -1.1%
+  Recovery Success Rate: 100.0%
+  Avg Recovery Time: 2.0 days
+
+================================================================================
+LIQUIDITY ANALYSIS
+================================================================================
+
+Liquidity Score: 70.0/100
+Liquidity Rating: GOOD
+
+Average Daily Volume: 739.57K
+Average Daily Value: N6,434,289.45
+Volume Trend: UNKNOWN
+Recent Volume Change: 0.0%
+
+Zero Volume Days: 0.0%
+Volume Volatility: 0.68
+Volume Spike Days: 0
+
+================================================================================
+MONTE CARLO SIMULATION
+================================================================================
+
+Monte Carlo simulation not completed.
+
+================================================================================
+SCORE BREAKDOWN
+================================================================================
+
+COMPOSITE SCORE: 58.0 / 100
+
+Component Scores (weighted):
+--------------------------------------------------
+Probability Score:     0.0 x 30% =    0.0
+Growth Score:         90.0 x 25% =   22.5
+Volatility Score:    100.0 x 20% =   20.0
+Momentum Score:       76.7 x 15% =   11.5
+Risk Score:           33.3 x 10% =    3.3
+--------------------------------------------------
+Subtotal:                                      57.3
+
+Modifiers:
+  Liquidity Modifier: +1.0
+  Technical Modifier: -0.3
+  Data Quality Bonus: +0.0
+
+FINAL SCORE: 58.0
+
+Rating Scale:
+  70+ : STRONG BUY
+  55-69: BUY
+  40-54: HOLD
+  25-39: SELL
+  <25 : STRONG SELL
+
+================================================================================
+INVESTMENT RECOMMENDATION
+================================================================================
+
+============================================================
+INVESTMENT RECOMMENDATION: Union Dicon Salt Stock Price History
+============================================================
+
+RATING: BUY
+COMPOSITE SCORE: 58.0 / 100
+
+PRICE ANALYSIS:
+  Current Price: N8.70
+  5x Target: N43.50
+  5x Probability: 0.0%
+  Expected Return: 0.0%
+
+  Monthly Growth Needed for 5x: 0.0%
+
+KEY STRENGTHS:
+  + Strong growth characteristics (EXCELLENT)
+  + More big up days than down days (ratio: 3.0)
+  + Positive trend (UPTREND)
+  + Volatility in optimal range for growth
+  + Good liquidity (GOOD)
+
+KEY RISKS:
+  - Limited historical data (20 days)
+  - Low probability of reaching 5x target (0.0%)
+
+RECOMMENDED ACTIONS:
+  1. Add to watchlist for potential entry
+  2. Wait for price to enter the suggested entry zone
+  3. Set alerts for the entry zone prices
+  4. Use strict stop-loss discipline
+  5. Consider smaller position size due to moderate conviction
+
+POSITION SIZING:
+  - Maximum position: 5-10% of portfolio
+  - Consider scaling in over multiple buys
+  - Always use stop-loss orders
+
+------------------------------------------------------------
+DISCLAIMER: This is not financial advice. Always do your
+own research. Past performance does not guarantee future
+results. Only invest money you can afford to lose.
+------------------------------------------------------------
+
+TRADING LEVELS:
+----------------------------------------
+Entry Zone: N7.39 - N8.70
+Stop Loss: N6.09 (-30%)
+Target 1 (2X): N17.40
+Target 2 (3X): N26.10
+Target 3 (5X): N43.50
+Risk/Reward Ratio: 13.3
+
+================================================================================
+DISCLAIMER
+================================================================================
+
+IMPORTANT - PLEASE READ CAREFULLY:
+
+1. This analysis is for EDUCATIONAL and INFORMATIONAL purposes only.
+2. This is NOT financial advice or a recommendation to buy or sell.
+3. 5X targets are EXTREMELY AMBITIOUS and carry VERY HIGH RISK.
+4. Penny stocks are inherently volatile and speculative.
+5. You may lose ALL of your invested capital.
+6. Past performance does NOT guarantee future results.
+7. Monte Carlo simulations are probabilistic estimates only.
+8. Always conduct your own research before investing.
+9. Only invest money you can afford to lose COMPLETELY.
+10. Consider consulting a qualified financial advisor.
+
+The authors and developers of this tool accept NO responsibility
+for any trading losses or financial damages that may result from
+using this analysis or following any recommendations herein.
+
+================================================================================
+Report generated: 2026-01-15 11:35:12
+================================================================================

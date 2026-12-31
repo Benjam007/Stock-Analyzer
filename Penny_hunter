@@ -1,0 +1,761 @@
+"""
+10X PENNY STOCK HUNTER
+======================
+SPECIALIZED FOR IDENTIFYING 10X POTENTIAL STOCKS
+
+GOAL: Find Nigerian penny stocks that can 10x in 12 months
+
+STRATEGY:
+1. Screen for stocks under ₦50 (penny stock range)
+2. Look for extreme growth patterns (20%+ monthly returns)
+3. Identify technical breakouts
+4. Calculate probability of 10x returns
+5. Rank by 10x potential
+
+INSTALLATION:
+pip install pandas numpy matplotlib ta
+
+TO RUN:
+python penny_stock_hunter.py
+"""
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from datetime import datetime, timedelta
+import warnings
+import os
+warnings.filterwarnings('ignore')
+
+# Technical analysis library
+try:
+    import ta
+    TA_AVAILABLE = True
+except ImportError:
+    print("⚠️  Install ta for better analysis: pip install ta")
+    TA_AVAILABLE = False
+
+# ============================================================================
+# CONFIGURATION
+# ============================================================================
+
+TARGET_MULTIPLIER = 5.0  # Looking for 10x returns
+TARGET_MONTHS = 12        # Within 12 months
+MAX_PRICE = 50.0          # Maximum price to consider (penny stocks)
+MIN_DATA_DAYS = 90        # Need at least 3 months of data
+SIMULATIONS = 10000       # Monte Carlo simulations
+
+# ============================================================================
+# STEP 1: SCAN ALL STOCK FILES
+# ============================================================================
+
+def scan_stock_data_folder(folder_path="stock_data"):
+    """Scan folder for all CSV files and load them"""
+    
+    print(f"\n📁 Scanning '{folder_path}' for stock data...")
+    
+    if not os.path.exists(folder_path):
+        print(f"❌ Folder '{folder_path}' not found")
+        print("   Creating folder...")
+        os.makedirs(folder_path)
+        print("   Please add your CSV files to the 'stock_data' folder")
+        return {}
+    
+    csv_files = [f for f in os.listdir(folder_path) if f.endswith('.csv')]
+    
+    if not csv_files:
+        print("❌ No CSV files found in 'stock_data' folder")
+        print("   Please add CSV files from investing.com")
+        return {}
+    
+    print(f"✅ Found {len(csv_files)} CSV files")
+    
+    stocks_data = {}
+    
+    for csv_file in csv_files:
+        stock_name = os.path.splitext(csv_file)[0]
+        file_path = os.path.join(folder_path, csv_file)
+        
+        try:
+            df = load_investing_csv(file_path)
+            if df is not None and len(df) >= MIN_DATA_DAYS:
+                stocks_data[stock_name] = df
+                print(f"   ✅ {stock_name}: {len(df)} days loaded")
+            elif df is not None:
+                print(f"   ⚠️  {stock_name}: Only {len(df)} days (need {MIN_DATA_DAYS}+)")
+            else:
+                print(f"   ❌ {stock_name}: Failed to load")
+        except Exception as e:
+            print(f"   ❌ {stock_name}: Error - {e}")
+    
+    return stocks_data
+
+# ============================================================================
+# STEP 2: LOAD AND CLEAN DATA
+# ============================================================================
+
+def load_investing_csv(filename):
+    """Load and clean investing.com CSV data"""
+    try:
+        df = pd.read_csv(filename)
+        
+        # Clean column names
+        df.columns = df.columns.str.strip()
+        
+        # Map column names
+        column_mapping = {
+            'Price': 'Close',
+            'price': 'Close',
+            'PRICE': 'Close',
+            'Close Price': 'Close',
+            'Vol.': 'Volume',
+            'Vol': 'Volume',
+            'VOL': 'Volume',
+            'Change %': 'Change',
+        }
+        
+        for old_col, new_col in column_mapping.items():
+            if old_col in df.columns and new_col not in df.columns:
+                df[new_col] = df[old_col]
+        
+        # Ensure we have required columns
+        if 'Date' not in df.columns:
+            date_cols = [col for col in df.columns if 'date' in col.lower()]
+            if date_cols:
+                df['Date'] = df[date_cols[0]]
+            else:
+                return None
+        
+        if 'Close' not in df.columns:
+            price_cols = [col for col in df.columns if 'price' in col.lower() or 'close' in col.lower()]
+            if price_cols:
+                df['Close'] = df[price_cols[0]]
+            else:
+                return None
+        
+        # Parse dates
+        try:
+            df['Date'] = pd.to_datetime(df['Date'], dayfirst=True)
+        except:
+            df['Date'] = pd.to_datetime(df['Date'], errors='coerce')
+        
+        # Clean numeric columns
+        for col in ['Open', 'High', 'Low', 'Close']:
+            if col in df.columns:
+                if df[col].dtype == 'object':
+                    df[col] = df[col].astype(str).str.replace(',', '')
+                df[col] = pd.to_numeric(df[col], errors='coerce')
+        
+        # Handle volume
+        if 'Volume' in df.columns:
+            if df['Volume'].dtype == 'object':
+                df['Volume'] = df['Volume'].astype(str).str.replace(',', '')
+                
+                # Convert M/K suffixes
+                if df['Volume'].str.contains('M', case=False, na=False).any():
+                    df['Volume'] = df['Volume'].str.replace('M', '').str.replace('m', '')
+                    df['Volume'] = pd.to_numeric(df['Volume'], errors='coerce') * 1000000
+                elif df['Volume'].str.contains('K', case=False, na=False).any():
+                    df['Volume'] = df['Volume'].str.replace('K', '').str.replace('k', '')
+                    df['Volume'] = pd.to_numeric(df['Volume'], errors='coerce') * 1000
+                else:
+                    df['Volume'] = pd.to_numeric(df['Volume'], errors='coerce')
+        
+        # Sort and clean
+        df = df.sort_values('Date')
+        df = df.dropna(subset=['Close', 'Date'])
+        df = df.reset_index(drop=True)
+        
+        # Calculate returns
+        df['Returns'] = df['Close'].pct_change()
+        
+        return df
+        
+    except Exception as e:
+        return None
+
+# ============================================================================
+# STEP 3: 10X POTENTIAL SCORING
+# ============================================================================
+
+def calculate_10x_potential(df, stock_name):
+    """Calculate the potential for 10x returns"""
+    
+    if df is None or len(df) < 30:
+        return None
+    
+    current_price = df['Close'].iloc[-1]
+    
+    # Skip if price is too high (not a penny stock)
+    if current_price > MAX_PRICE:
+        return None
+    
+    print(f"\n🔍 Analyzing {stock_name} (₦{current_price:.2f})...")
+    
+    results = {
+        'stock': stock_name,
+        'current_price': current_price,
+        'target_price': current_price * TARGET_MULTIPLIER,
+        'days_data': len(df),
+        'last_date': df['Date'].iloc[-1].strftime('%Y-%m-%d')
+    }
+    
+    # 1. HISTORICAL PERFORMANCE (0-30 points)
+    historical_score = 0
+    
+    # Monthly returns (looking for extreme growth patterns)
+    df['Month'] = df['Date'].dt.to_period('M')
+    monthly_returns = df.groupby('Month')['Close'].apply(
+        lambda x: (x.iloc[-1] - x.iloc[0]) / x.iloc[0]
+    )
+    
+    # Count extreme growth months (>20% per month)
+    extreme_months = (monthly_returns > 0.20).sum()
+    historical_score += min(extreme_months * 3, 15)  # Up to 15 points
+    
+    # Maximum historical return
+    if len(df) > 60:
+        max_return_60d = (df['Close'].iloc[-1] / df['Close'].iloc[-60] - 1) * 100
+        if max_return_60d > 100:
+            historical_score += 5
+        elif max_return_60d > 50:
+            historical_score += 3
+        elif max_return_60d > 25:
+            historical_score += 1
+    
+    # Recent momentum (last 30 days)
+    if len(df) > 30:
+        recent_return = (df['Close'].iloc[-1] / df['Close'].iloc[-30] - 1) * 100
+        if recent_return > 50:
+            historical_score += 5
+            print(f"   📈 Recent surge: +{recent_return:.0f}% in 30 days")
+        elif recent_return > 25:
+            historical_score += 3
+        elif recent_return < -10:
+            historical_score -= 2
+            print(f"   📉 Recent decline: {recent_return:.0f}% in 30 days")
+    
+    results['historical_score'] = min(historical_score, 30)
+    
+    # 2. VOLATILITY PATTERN (0-25 points)
+    volatility_score = 0
+    
+    returns = df['Returns'].dropna()
+    if len(returns) > 20:
+        # We want high volatility for 10x potential
+        annual_volatility = returns.std() * np.sqrt(252) * 100
+        
+        if annual_volatility > 150:  # Very high volatility
+            volatility_score += 15
+            print(f"   🌪️  Extreme volatility: {annual_volatility:.0f}% annual")
+        elif annual_volatility > 100:
+            volatility_score += 10
+        elif annual_volatility > 70:
+            volatility_score += 5
+        elif annual_volatility < 30:
+            volatility_score -= 5
+            print(f"   ⚠️  Low volatility: {annual_volatility:.0f}% annual")
+        
+        # Positive skewness (more big up moves than down)
+        skew = returns.skew()
+        if skew > 0.5:
+            volatility_score += 5
+        elif skew > 0.2:
+            volatility_score += 3
+        elif skew < -0.5:
+            volatility_score -= 3
+    
+    results['volatility_score'] = min(volatility_score, 25)
+    
+    # 3. TECHNICAL BREAKOUT SIGNALS (0-25 points)
+    technical_score = 0
+    
+    if TA_AVAILABLE and len(df) > 50:
+        try:
+            # RSI
+            df['RSI'] = ta.momentum.RSIIndicator(df['Close'], window=14).rsi()
+            current_rsi = df['RSI'].iloc[-1]
+            
+            if current_rsi < 40:  # Oversold could bounce
+                technical_score += 5
+            elif current_rsi > 70:  # Overbought - caution
+                technical_score -= 3
+            
+            # Volume spike
+            if 'Volume' in df.columns:
+                avg_volume_20 = df['Volume'].rolling(20).mean().iloc[-1]
+                current_volume = df['Volume'].iloc[-1]
+                if current_volume > avg_volume_20 * 2:
+                    technical_score += 5
+                    print(f"   📊 Volume spike: {current_volume/avg_volume_20:.1f}x average")
+            
+            # Moving average alignment
+            ma_20 = df['Close'].rolling(20).mean().iloc[-1]
+            ma_50 = df['Close'].rolling(50).mean().iloc[-1]
+            
+            if current_price > ma_20 > ma_50:
+                technical_score += 8
+                print(f"   🚀 Bullish alignment: Price > MA20 > MA50")
+            elif current_price > ma_20:
+                technical_score += 4
+            
+            # Price position in 52-week range
+            if len(df) > 252:
+                yearly_low = df['Close'].rolling(252).min().iloc[-1]
+                yearly_high = df['Close'].rolling(252).max().iloc[-1]
+                
+                if yearly_high > yearly_low:
+                    position = (current_price - yearly_low) / (yearly_high - yearly_low)
+                    if position < 0.3:  # Near yearly lows
+                        technical_score += 7
+                        print(f"   📉 Near 52-week low: {position*100:.0f}% of range")
+                    elif position > 0.7:  # Near yearly highs
+                        technical_score += 3
+                        
+        except:
+            pass
+    
+    results['technical_score'] = min(technical_score, 25)
+    
+    # 4. MONTE CARLO 10X PROBABILITY (0-20 points)
+    monte_carlo_score = 0
+    
+    if len(returns) > 60:
+        # Estimate parameters
+        annual_return = returns.mean() * 252
+        annual_volatility = returns.std() * np.sqrt(252)
+        
+        # Run quick simulation for 10x probability
+        days = 252  # 12 months
+        simulations = 5000
+        
+        daily_return = annual_return / 252
+        daily_volatility = annual_volatility / np.sqrt(252)
+        
+        daily_shocks = np.random.normal(daily_return, daily_volatility, (simulations, days))
+        cumulative_returns = np.cumprod(1 + daily_shocks, axis=1)
+        final_prices = current_price * cumulative_returns[:, -1]
+        
+        prob_10x = (final_prices >= current_price * TARGET_MULTIPLIER).sum() / simulations * 100
+        
+        results['prob_10x'] = prob_10x
+        
+        if prob_10x > 10:
+            monte_carlo_score = 20
+            print(f"   🎲 10x Probability: {prob_10x:.1f}% - HIGH POTENTIAL!")
+        elif prob_10x > 5:
+            monte_carlo_score = 15
+        elif prob_10x > 2:
+            monte_carlo_score = 10
+        elif prob_10x > 1:
+            monte_carlo_score = 5
+        else:
+            monte_carlo_score = 0
+        
+        print(f"   🎯 10x Target: ₦{current_price * TARGET_MULTIPLIER:.2f}")
+    
+    results['monte_carlo_score'] = monte_carlo_score
+    
+    # TOTAL SCORE
+    total_score = (
+        results['historical_score'] + 
+        results['volatility_score'] + 
+        results['technical_score'] + 
+        results['monte_carlo_score']
+    )
+    
+    results['total_score'] = total_score
+    
+    return results
+
+# ============================================================================
+# STEP 4: RANK AND DISPLAY RESULTS
+# ============================================================================
+
+def rank_and_display_results(all_results):
+    """Rank stocks by 10x potential and display results"""
+    
+    if not all_results:
+        print("\n❌ No valid stocks found for analysis")
+        print("   Check: 1) CSV files exist 2) Prices under ₦50 3) Enough data")
+        return
+    
+    # Sort by total score
+    sorted_results = sorted(all_results, key=lambda x: x['total_score'], reverse=True)
+    
+    print("\n" + "="*80)
+    print("🏆 10X PENNY STOCK RANKINGS")
+    print("="*80)
+    print(f"\n{'Rank':<6}{'Stock':<15}{'Price':<12}{'10x Target':<15}{'Score':<10}{'10x Prob':<12}{'Status':<15}")
+    print("-"*80)
+    
+    top_stocks = []
+    
+    for i, result in enumerate(sorted_results[:15], 1):
+        stock = result['stock']
+        price = result['current_price']
+        target = result['target_price']
+        score = result['total_score']
+        prob_10x = result.get('prob_10x', 0)
+        
+        # Determine status
+        if score >= 60:
+            status = "🔥 EXTREME POTENTIAL"
+            emoji = "🔥"
+        elif score >= 50:
+            status = "🚀 HIGH POTENTIAL"
+            emoji = "🚀"
+        elif score >= 40:
+            status = "📈 GOOD POTENTIAL"
+            emoji = "📈"
+        elif score >= 30:
+            status = "📊 MODERATE"
+            emoji = "📊"
+        else:
+            status = "⚠️  LOW"
+            emoji = "⚠️"
+        
+        print(f"{i:<6}{stock:<15}₦{price:<11.2f}₦{target:<14.2f}{score:<10}{prob_10x:<11.1f}%{emoji} {status:<15}")
+        
+        if score >= 40:
+            top_stocks.append(result)
+    
+    print("-"*80)
+    
+    # Show detailed analysis for top 3
+    if top_stocks:
+        print(f"\n🔬 DETAILED ANALYSIS FOR TOP {min(3, len(top_stocks))} STOCKS:")
+        
+        for i, result in enumerate(top_stocks[:3], 1):
+            print(f"\n{'='*60}")
+            print(f"{i}. {result['stock']} - ₦{result['current_price']:.2f}")
+            print(f"{'='*60}")
+            
+            print(f"📊 SCORE BREAKDOWN ({result['total_score']}/100):")
+            print(f"   Historical Performance: {result['historical_score']}/30")
+            print(f"   Volatility Pattern:     {result['volatility_score']}/25")
+            print(f"   Technical Signals:      {result['technical_score']}/25")
+            print(f"   10x Probability:        {result['monte_carlo_score']}/20")
+            
+            print(f"\n🎯 10X ANALYSIS:")
+            print(f"   Current Price:    ₦{result['current_price']:.2f}")
+            print(f"   10x Target:       ₦{result['target_price']:.2f}")
+            print(f"   Probability:      {result.get('prob_10x', 0):.1f}%")
+            print(f"   Data Days:        {result['days_data']}")
+            print(f"   Latest Data:      {result['last_date']}")
+            
+            # Generate action plan
+            print(f"\n💡 ACTION PLAN:")
+            if result['total_score'] >= 60:
+                print(f"   🟢 STRONG BUY - Allocate 15-20% of penny stock budget")
+                print(f"   🎯 Entry: Any price under ₦{result['current_price'] * 1.1:.2f}")
+                print(f"   🛑 Stop Loss: ₦{result['current_price'] * 0.7:.2f} (-30%)")
+            elif result['total_score'] >= 50:
+                print(f"   🟢 BUY - Allocate 10-15% of penny stock budget")
+                print(f"   🎯 Entry: Wait for dip to ₦{result['current_price'] * 0.9:.2f}")
+                print(f"   🛑 Stop Loss: ₦{result['current_price'] * 0.75:.2f} (-25%)")
+            else:
+                print(f"   🟡 WATCH - Allocate 5-10% if entry is good")
+                print(f"   🎯 Entry: Wait for strong dip to ₦{result['current_price'] * 0.85:.2f}")
+                print(f"   🛑 Stop Loss: ₦{result['current_price'] * 0.8:.2f} (-20%)")
+            
+            print(f"   ⏰ Timeframe: {TARGET_MONTHS} months for 10x target")
+            print(f"   📈 Exit 50% at 5x (₦{result['current_price'] * 5:.2f})")
+            print(f"   📈 Exit remaining at 8-10x (₦{result['current_price'] * 8:.2f}+)")
+    
+    # Create visual ranking chart
+    create_ranking_chart(top_stocks[:10])
+
+# ============================================================================
+# STEP 5: CREATE VISUALIZATION
+# ============================================================================
+
+def create_ranking_chart(top_stocks):
+    """Create visualization of top stocks"""
+    if not top_stocks:
+        return
+    
+    try:
+        print("\n📊 Generating ranking chart...")
+        
+        fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(14, 10))
+        
+        # Chart 1: Total Scores
+        stocks = [s['stock'] for s in top_stocks]
+        scores = [s['total_score'] for s in top_stocks]
+        prices = [s['current_price'] for s in top_stocks]
+        
+        colors = []
+        for score in scores:
+            if score >= 60:
+                colors.append('darkgreen')
+            elif score >= 50:
+                colors.append('green')
+            elif score >= 40:
+                colors.append('orange')
+            else:
+                colors.append('red')
+        
+        bars = ax1.bar(stocks, scores, color=colors, alpha=0.7, edgecolor='black')
+        ax1.set_title('Top Penny Stocks - 10x Potential Score', fontweight='bold', fontsize=14)
+        ax1.set_ylabel('Score (out of 100)', fontweight='bold')
+        ax1.set_ylim(0, 100)
+        ax1.axhline(60, color='green', linestyle='--', alpha=0.5, label='Extreme Potential')
+        ax1.axhline(40, color='orange', linestyle='--', alpha=0.5, label='Good Potential')
+        ax1.legend()
+        
+        # Add score labels
+        for bar, score in zip(bars, scores):
+            height = bar.get_height()
+            ax1.text(bar.get_x() + bar.get_width()/2., height,
+                    f'{score:.0f}', ha='center', va='bottom', fontweight='bold')
+        
+        # Chart 2: Price vs 10x Target
+        x_pos = np.arange(len(stocks))
+        width = 0.35
+        
+        bars1 = ax2.bar(x_pos - width/2, prices, width, label='Current Price', color='blue', alpha=0.6)
+        bars2 = ax2.bar(x_pos + width/2, [s['target_price'] for s in top_stocks], 
+                       width, label=f'{TARGET_MULTIPLIER}x Target', color='green', alpha=0.6)
+        
+        ax2.set_title(f'Price vs {TARGET_MULTIPLIER}x Target', fontweight='bold', fontsize=14)
+        ax2.set_ylabel('Price (₦)', fontweight='bold')
+        ax2.set_xticks(x_pos)
+        ax2.set_xticklabels(stocks, rotation=45, ha='right')
+        ax2.legend()
+        
+        # Add price labels
+        for bar in bars1:
+            height = bar.get_height()
+            if height > 0:
+                ax2.text(bar.get_x() + bar.get_width()/2., height,
+                        f'₦{height:.2f}', ha='center', va='bottom', fontsize=8)
+        
+        plt.tight_layout()
+        
+        # Save chart
+        timestamp = datetime.now().strftime('%Y%m%d_%H%M')
+        filename = f'10x_penny_stock_ranking_{timestamp}.png'
+        plt.savefig(filename, dpi=300, bbox_inches='tight')
+        print(f"✅ Chart saved as '{filename}'")
+        
+        plt.show()
+        
+    except Exception as e:
+        print(f"⚠️  Could not create chart: {e}")
+
+# ============================================================================
+# STEP 6: DEEP DIVE ANALYSIS (for selected stock)
+# ============================================================================
+
+def deep_dive_analysis(stock_name, df):
+    """Perform deep dive analysis on a selected stock"""
+    
+    print(f"\n{'='*80}")
+    print(f"🔬 DEEP DIVE: {stock_name}")
+    print(f"{'='*80}")
+    
+    current_price = df['Close'].iloc[-1]
+    target_price = current_price * TARGET_MULTIPLIER
+    
+    print(f"\n💰 PRICE ANALYSIS:")
+    print(f"   Current: ₦{current_price:.2f}")
+    print(f"   10x Target: ₦{target_price:.2f}")
+    print(f"   Gap: {target_price - current_price:.2f} ({TARGET_MULTIPLIER*100:.0f}% increase needed)")
+    
+    # Calculate historical extremes
+    print(f"\n📈 HISTORICAL EXTREMES:")
+    
+    if len(df) > 252:
+        yearly_high = df['Close'].rolling(252).max().iloc[-1]
+        yearly_low = df['Close'].rolling(252).min().iloc[-1]
+        print(f"   52-week High: ₦{yearly_high:.2f}")
+        print(f"   52-week Low:  ₦{yearly_low:.2f}")
+        print(f"   Current vs High: {current_price/yearly_high*100:.1f}% of high")
+        print(f"   Current vs Low:  {current_price/yearly_low*100:.1f}% of low")
+    
+    # Calculate required growth rate
+    print(f"\n📊 GROWTH REQUIREMENTS:")
+    
+    # Monthly growth needed for 10x in 12 months
+    monthly_growth_needed = (TARGET_MULTIPLIER ** (1/12) - 1) * 100
+    print(f"   Monthly growth needed: {monthly_growth_needed:.1f}% per month")
+    print(f"   Weekly growth needed:  {((1 + monthly_growth_needed/100) ** (1/4) - 1)*100:.1f}% per week")
+    
+    # Historical monthly performance
+    df['Month'] = df['Date'].dt.to_period('M')
+    monthly_prices = df.groupby('Month')['Close'].last()
+    monthly_returns = monthly_prices.pct_change().dropna()
+    
+    if len(monthly_returns) > 0:
+        avg_monthly_return = monthly_returns.mean() * 100
+        max_monthly_return = monthly_returns.max() * 100
+        print(f"\n📅 HISTORICAL MONTHLY PERFORMANCE:")
+        print(f"   Average monthly return: {avg_monthly_return:.1f}%")
+        print(f"   Best monthly return:    {max_monthly_return:.1f}%")
+        print(f"   Months with >20% gain:  {(monthly_returns > 0.2).sum()}")
+        print(f"   Months with >50% gain:  {(monthly_returns > 0.5).sum()}")
+        
+        # Can it achieve needed growth?
+        if max_monthly_return >= monthly_growth_needed:
+            print(f"   ✅ HAS achieved needed growth rate in the past")
+        else:
+            print(f"   ⚠️  NEVER achieved needed growth rate historically")
+    
+    # Monte Carlo simulation for 10x
+    print(f"\n🎲 MONTE CARLO 10X SIMULATION:")
+    
+    returns = df['Returns'].dropna()
+    if len(returns) > 60:
+        annual_return = returns.mean() * 252
+        annual_volatility = returns.std() * np.sqrt(252)
+        
+        print(f"   Historical annual return:    {annual_return*100:.1f}%")
+        print(f"   Historical volatility:       {annual_volatility*100:.1f}%")
+        
+        # Run detailed simulation
+        days = 252
+        simulations = 10000
+        
+        daily_return = annual_return / 252
+        daily_volatility = annual_volatility / np.sqrt(252)
+        
+        # Generate paths
+        daily_shocks = np.random.normal(daily_return, daily_volatility, (simulations, days))
+        cumulative_returns = np.cumprod(1 + daily_shocks, axis=1)
+        final_prices = current_price * cumulative_returns[:, -1]
+        
+        # Calculate probabilities
+        prob_10x = (final_prices >= target_price).sum() / simulations * 100
+        prob_5x = (final_prices >= current_price * 5).sum() / simulations * 100
+        prob_2x = (final_prices >= current_price * 2).sum() / simulations * 100
+        prob_loss = (final_prices < current_price).sum() / simulations * 100
+        
+        print(f"\n🎯 PROBABILITIES:")
+        print(f"   10x ({TARGET_MULTIPLIER}x): {prob_10x:.1f}%")
+        print(f"   5x:                        {prob_5x:.1f}%")
+        print(f"   2x:                        {prob_2x:.1f}%")
+        print(f"   Any loss:                  {prob_loss:.1f}%")
+        
+        # Create probability chart
+        fig, ax = plt.subplots(figsize=(12, 6))
+        
+        # Plot price distribution
+        ax.hist(final_prices, bins=100, color='purple', alpha=0.7, edgecolor='black', density=True)
+        ax.axvline(current_price, color='red', linestyle='--', linewidth=3, label='Current Price')
+        ax.axvline(target_price, color='green', linestyle='--', linewidth=3, label='10x Target')
+        
+        # Add probability regions
+        ax.axvspan(target_price, final_prices.max(), alpha=0.2, color='green', label=f'10x Region ({prob_10x:.1f}%)')
+        ax.axvspan(current_price * 5, target_price, alpha=0.2, color='lightgreen', label=f'5x-10x Region')
+        ax.axvspan(current_price * 0.5, current_price, alpha=0.2, color='orange', label='Loss Region')
+        ax.axvspan(0, current_price * 0.5, alpha=0.2, color='red', label='>50% Loss')
+        
+        ax.set_title(f'{stock_name} - 10x Probability Distribution', fontweight='bold', fontsize=14)
+        ax.set_xlabel('Future Price (₦)', fontweight='bold')
+        ax.set_ylabel('Probability Density', fontweight='bold')
+        ax.legend()
+        ax.grid(True, alpha=0.3)
+        
+        plt.tight_layout()
+        plt.savefig(f'{stock_name}_10x_probability.png', dpi=300, bbox_inches='tight')
+        plt.show()
+    
+    print(f"\n💡 10X STRATEGY FOR {stock_name}:")
+    print(f"   1. Entry: ₦{current_price:.2f} (current) or better on dip")
+    print(f"   2. Position Size: 10-20% of penny stock portfolio")
+    print(f"   3. Stop Loss: ₦{current_price * 0.7:.2f} (30% stop)")
+    print(f"   4. First Target: ₦{current_price * 5:.2f} (sell 50%)")
+    print(f"   5. Final Target: ₦{target_price:.2f} (sell remaining)")
+    print(f"   6. Timeframe: {TARGET_MONTHS} months")
+    print(f"   7. Key Risk: Needs {monthly_growth_needed:.1f}% monthly growth")
+
+# ============================================================================
+# MAIN PROGRAM
+# ============================================================================
+
+def main():
+    """Main 10x Penny Stock Hunter"""
+    
+    print("\n" + "="*80)
+    print("🔥 10X PENNY STOCK HUNTER")
+    print("="*80)
+    print(f"Goal: Find stocks that can 10x in {TARGET_MONTHS} months")
+    print(f"Focus: Stocks under ₦{MAX_PRICE}")
+    print("="*80)
+    
+    # Step 1: Scan and load all stocks
+    stocks_data = scan_stock_data_folder("stock_data")
+    
+    if not stocks_data:
+        print("\n❌ No data loaded. Please check:")
+        print("   1. Create 'stock_data' folder")
+        print("   2. Add CSV files from investing.com")
+        print("   3. Ensure files are named like 'ELLAHLAKES.csv'")
+        print("   4. Files should contain Date and Price columns")
+        return
+    
+    print(f"\n✅ Loaded {len(stocks_data)} stocks for analysis")
+    
+    # Step 2: Analyze each stock for 10x potential
+    print("\n" + "="*80)
+    print("🔍 ANALYZING 10X POTENTIAL")
+    print("="*80)
+    
+    all_results = []
+    
+    for stock_name, df in stocks_data.items():
+        result = calculate_10x_potential(df, stock_name)
+        if result:
+            all_results.append(result)
+    
+    # Step 3: Rank and display results
+    rank_and_display_results(all_results)
+    
+    # Step 4: Offer deep dive
+    if all_results:
+        print(f"\n💡 Want a deep dive on a specific stock?")
+        print("   Enter the stock name (or press Enter to skip):")
+        
+        stock_choice = input("   Stock name: ").strip().upper()
+        
+        if stock_choice and stock_choice in stocks_data:
+            deep_dive_analysis(stock_choice, stocks_data[stock_choice])
+        elif stock_choice:
+            print(f"❌ Stock '{stock_choice}' not found in loaded data")
+    
+    # Summary
+    print(f"\n{'='*80}")
+    print("📋 10X HUNTING SUMMARY")
+    print("="*80)
+    
+    if all_results:
+        best_stock = max(all_results, key=lambda x: x['total_score'])
+        
+        print(f"\n🏆 BEST CANDIDATE: {best_stock['stock']}")
+        print(f"   Score: {best_stock['total_score']}/100")
+        print(f"   Price: ₦{best_stock['current_price']:.2f}")
+        print(f"   10x Target: ₦{best_stock['target_price']:.2f}")
+        print(f"   10x Probability: {best_stock.get('prob_10x', 0):.1f}%")
+        
+        print(f"\n🎯 RECOMMENDED STRATEGY:")
+        print(f"   1. Focus on top 3 scored stocks")
+        print(f"   2. Wait for market dips to enter")
+        print(f"   3. Use proper position sizing (10-20% each)")
+        print(f"   4. Set strict stop losses (25-30%)")
+        print(f"   5. Monitor monthly progress")
+        print(f"   6. Take partial profits at 5x")
+    
+    print(f"\n⚠️  RISK WARNING:")
+    print("   10x targets are EXTREMELY ambitious")
+    print("   Only risk capital you can afford to lose completely")
+    print("   Penny stocks are highly volatile and can go to zero")
+    print("   This is statistical analysis, not financial advice")
+    print("="*80 + "\n")
+
+# ============================================================================
+# RUN THE PROGRAM
+# ============================================================================
+
+if __name__ == "__main__":
+    main()

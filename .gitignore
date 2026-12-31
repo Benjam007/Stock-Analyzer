@@ -1,0 +1,20 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Dashboard build & dependencies
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db

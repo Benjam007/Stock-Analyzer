@@ -1,0 +1,52 @@
+{
+  "symbol": "NVDA",
+  "name": "NVIDIA Corp.",
+  "market": "US",
+  "price": 194.97000122070312,
+  "change_pct": 0.0,
+  "rsi": 50.0,
+  "volatility": 31.162216282924383,
+  "recommendation": "Hold",
+  "overall_rating": 5,
+  "technical_score": 5,
+  "fundamental_score": 5,
+  "sentiment_score": 5,
+  "risk_score": 5,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "price_history": [
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 208.6499938964844,
+      "Volume": 122041400
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 200.0399932861328,
+      "Volume": 153496200
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 199.0,
+      "Volume": 151810700
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 195.7400054931641,
+      "Volume": 149550000
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 192.52999877929688,
+      "Volume": 179304100
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 194.97000122070312,
+      "Volume": 148328300
+    }
+  ]
+}

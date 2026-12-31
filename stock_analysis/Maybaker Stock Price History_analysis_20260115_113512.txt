@@ -1,0 +1,334 @@
+================================================================================
+5X PENNY STOCK ANALYSIS REPORT
+================================================================================
+
+Stock: Maybaker Stock Price History
+Analysis Date: 2026-01-15
+Analysis Time: 2026-01-15 11:34:41
+Data Period: 2020-01-02 to 2026-01-14
+Trading Days: 1494
+Data Quality: EXCELLENT (Score: 100/100)
+Analysis Mode: full
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+RATING: BUY
+COMPOSITE SCORE: 68.5 / 100
+
+Current Price: N28.55
+5X Target Price: N142.75
+5X Probability: 1.2%
+2X Probability: 27.5%
+Expected Return: +69.0%
+Required Monthly Return for 5X: 14.4%
+
+Score Components:
+  - Probability Score: 12.0/100
+  - Growth Score: 90.0/100
+  - Volatility Score: 100.0/100
+  - Momentum Score: 72.5/100
+  - Risk Score: 60.0/100
+
+================================================================================
+PRICE ANALYSIS
+================================================================================
+
+Current Price: N28.55
+52-Week High: N31.65
+52-Week Low: N6.70
+All-Time High: N31.65
+All-Time Low: N1.79
+
+From 52-Week High: -9.8%
+From 52-Week Low: +326.1%
+Position in Range: 87.6% (0=Low, 100=High)
+
+Average Price: N6.20
+Median Price: N4.50
+Price Std Dev: N4.32
+Price Range: 372.4%
+
+================================================================================
+TECHNICAL ANALYSIS
+================================================================================
+
+Indicators Calculated: 11
+Indicators Skipped: 0
+
+TREND: STRONG UPTREND
+
+RSI (14): 75.1
+  Signal: BEARISH
+  Status: OVERBOUGHT (>70.0)
+
+MACD:
+  MACD Line: 3.2669
+  Signal Line: 2.0914
+  Histogram: 1.1755
+  Signal: BULLISH
+
+Bollinger Bands (20, 2):
+  Upper: N31.67
+  Middle: N21.57
+  Lower: N11.48
+  %B: 0.85
+  Signal: BEARISH
+
+Stochastic (14, 3):
+  %K: 73.1
+  %D: 89.1
+  Signal: NEUTRAL
+
+Williams %R (14): -26.9
+  Signal: NEUTRAL
+
+ADX (14):
+  ADX: 50.0
+  +DI: 72.5
+  -DI: 22.8
+  Description: Very Strong Uptrend
+
+ATR (14): N1.11 (3.9%)
+
+Support/Resistance Levels:
+  Support: N17.00, N16.90, N16.50
+  Resistance: N32.50
+
+Market Regime: HIGH VOL BULL
+
+================================================================================
+VOLATILITY ANALYSIS
+================================================================================
+
+Daily Volatility: 3.4%
+Weekly Volatility: 7.7%
+Monthly Volatility: 15.7%
+Annual Volatility: 54.5%
+
+Upside Volatility: 53.8%
+Downside Volatility: 52.6%
+Volatility Skew: 0.98
+
+Current vs Historical: +56.0%
+Volatility Regime: NORMAL
+
+================================================================================
+RISK ANALYSIS
+================================================================================
+
+Value at Risk (VaR) at 95% Confidence:
+  1-Day VaR: -6.5%
+  5-Day VaR: -14.6%
+  10-Day VaR: -20.7%
+
+Conditional VaR (Expected Shortfall) at 95%:
+  1-Day CVaR: -8.6%
+  5-Day CVaR: -19.3%
+
+Sharpe Ratio: 1.11
+Sortino Ratio: 1.15
+Calmar Ratio: 1.56
+
+Maximum Drawdown:
+  Max Drawdown: -38.5%
+  Duration: 0 days
+  Current Drawdown: -9.8%
+  Avg Recovery Time: 69.9 days
+
+Overall Risk Rating: HIGH
+
+================================================================================
+GROWTH POTENTIAL ANALYSIS
+================================================================================
+
+Growth Score: 90.0/100
+Growth Rating: EXCELLENT
+
+Big Move Analysis:
+  Big Up Days (>5%): 124
+  Big Down Days (>5%): 101
+  Very Big Up Days (>10%): 4
+  Very Big Down Days (>10%): 3
+  Up/Down Ratio: 1.23
+  Max Single Day Gain: 10.0%
+  Max Single Day Loss: -14.0%
+
+Momentum Analysis:
+  1-Week: +9.0%
+  1-Month: +73.0%
+  3-Month: +67.4%
+  6-Month: +67.9%
+  1-Year: +202.1%
+  Average Momentum: +83.9%
+  Momentum Consistency: 100.0%
+
+Recovery Analysis:
+  Currently in Drawdown: Yes
+  Current Drawdown: -9.8%
+  Recovery Success Rate: 100.0%
+  Avg Recovery Time: 83.2 days
+
+================================================================================
+LIQUIDITY ANALYSIS
+================================================================================
+
+Liquidity Score: 80.0/100
+Liquidity Rating: EXCELLENT
+
+Average Daily Volume: 631.59K
+Average Daily Value: N18,031,801.63
+Volume Trend: STRONGLY INCREASING
+Recent Volume Change: +334.5%
+
+Zero Volume Days: 0.0%
+Volume Volatility: 1.54
+Volume Spike Days: 215
+
+================================================================================
+MONTE CARLO SIMULATION
+================================================================================
+
+Method: regime
+Simulations: 2,000
+Time Horizon: 252 days
+
+Projected Price Statistics:
+  Current Price: N28.55
+  Mean Projected: N48.26
+  Median Projected: N42.72
+  5th Percentile: N17.88
+  25th Percentile: N30.35
+  75th Percentile: N59.10
+  95th Percentile: N97.20
+
+Return Probabilities:
+  Positive Return: 78.5%
+  50%+ Gain: 49.8%
+  2X Return: 27.5%
+  3X Return: 7.6%
+  5X Return: 1.2%
+  10X Return: 0.0%
+
+Loss Probabilities:
+  Any Loss: 21.5%
+  20%+ Loss: 11.0%
+
+Confidence Intervals:
+  95% CI: N15.32 - N118.67
+  90% CI: N17.88 - N97.20
+
+================================================================================
+SCORE BREAKDOWN
+================================================================================
+
+COMPOSITE SCORE: 68.5 / 100
+
+Component Scores (weighted):
+--------------------------------------------------
+Probability Score:    12.0 x 30% =    3.6
+Growth Score:         90.0 x 25% =   22.5
+Volatility Score:    100.0 x 20% =   20.0
+Momentum Score:       72.5 x 15% =   10.9
+Risk Score:           60.0 x 10% =    6.0
+--------------------------------------------------
+Subtotal:                                      63.0
+
+Modifiers:
+  Liquidity Modifier: +1.5
+  Technical Modifier: +0.0
+  Data Quality Bonus: +4.0
+
+FINAL SCORE: 68.5
+
+Rating Scale:
+  70+ : STRONG BUY
+  55-69: BUY
+  40-54: HOLD
+  25-39: SELL
+  <25 : STRONG SELL
+
+================================================================================
+INVESTMENT RECOMMENDATION
+================================================================================
+
+============================================================
+INVESTMENT RECOMMENDATION: Maybaker Stock Price History
+============================================================
+
+RATING: BUY
+COMPOSITE SCORE: 68.5 / 100
+
+PRICE ANALYSIS:
+  Current Price: N28.55
+  5x Target: N142.75
+  5x Probability: 1.2%
+  Expected Return: +69.0%
+
+  Monthly Growth Needed for 5x: 14.4%
+
+KEY STRENGTHS:
+  + Strong growth characteristics (EXCELLENT)
+  + Strong positive momentum
+  + Positive trend (STRONG UPTREND)
+  + Volatility in optimal range for growth
+  + Good liquidity (EXCELLENT)
+
+KEY RISKS:
+  - High daily value at risk (6.5%)
+  - Low probability of reaching 5x target (1.2%)
+
+RECOMMENDED ACTIONS:
+  1. Add to watchlist for potential entry
+  2. Wait for price to enter the suggested entry zone
+  3. Set alerts for the entry zone prices
+  4. Use strict stop-loss discipline
+  5. Consider smaller position size due to moderate conviction
+
+POSITION SIZING:
+  - Maximum position: 5-10% of portfolio
+  - Consider scaling in over multiple buys
+  - Always use stop-loss orders
+
+------------------------------------------------------------
+DISCLAIMER: This is not financial advice. Always do your
+own research. Past performance does not guarantee future
+results. Only invest money you can afford to lose.
+------------------------------------------------------------
+
+TRADING LEVELS:
+----------------------------------------
+Entry Zone: N24.27 - N28.55
+Stop Loss: N19.98 (-30%)
+Target 1 (2X): N57.10
+Target 2 (3X): N85.65
+Target 3 (5X): N142.75
+Risk/Reward Ratio: 13.3
+Nearest Support: N17.00
+Nearest Resistance: N32.50
+
+================================================================================
+DISCLAIMER
+================================================================================
+
+IMPORTANT - PLEASE READ CAREFULLY:
+
+1. This analysis is for EDUCATIONAL and INFORMATIONAL purposes only.
+2. This is NOT financial advice or a recommendation to buy or sell.
+3. 5X targets are EXTREMELY AMBITIOUS and carry VERY HIGH RISK.
+4. Penny stocks are inherently volatile and speculative.
+5. You may lose ALL of your invested capital.
+6. Past performance does NOT guarantee future results.
+7. Monte Carlo simulations are probabilistic estimates only.
+8. Always conduct your own research before investing.
+9. Only invest money you can afford to lose COMPLETELY.
+10. Consider consulting a qualified financial advisor.
+
+The authors and developers of this tool accept NO responsibility
+for any trading losses or financial damages that may result from
+using this analysis or following any recommendations herein.
+
+================================================================================
+Report generated: 2026-01-15 11:35:12
+================================================================================

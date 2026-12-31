@@ -1,0 +1,334 @@
+================================================================================
+5X PENNY STOCK ANALYSIS REPORT
+================================================================================
+
+Stock: International Energy Insurance Stock Price History
+Analysis Date: 2026-01-15
+Analysis Time: 2026-01-15 11:34:19
+Data Period: 2022-07-27 to 2026-01-02
+Trading Days: 565
+Data Quality: EXCELLENT (Score: 100/100)
+Analysis Mode: full
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+RATING: STRONG BUY
+COMPOSITE SCORE: 71.1 / 100
+
+Current Price: N2.53
+5X Target Price: N12.65
+5X Probability: 3.5%
+2X Probability: 26.9%
+Expected Return: +69.0%
+Required Monthly Return for 5X: 14.4%
+
+Score Components:
+  - Probability Score: 34.5/100
+  - Growth Score: 75.0/100
+  - Volatility Score: 100.0/100
+  - Momentum Score: 77.5/100
+  - Risk Score: 46.7/100
+
+================================================================================
+PRICE ANALYSIS
+================================================================================
+
+Current Price: N2.53
+52-Week High: N4.11
+52-Week Low: N1.34
+All-Time High: N4.11
+All-Time Low: N0.38
+
+From 52-Week High: -38.4%
+From 52-Week Low: +88.8%
+Position in Range: 43.0% (0=Low, 100=High)
+
+Average Price: N1.80
+Median Price: N1.57
+Price Std Dev: N0.64
+Price Range: 206.7%
+
+================================================================================
+TECHNICAL ANALYSIS
+================================================================================
+
+Indicators Calculated: 11
+Indicators Skipped: 0
+
+TREND: UPTREND
+
+RSI (14): 52.8
+  Signal: NEUTRAL
+  Status: NEUTRAL
+
+MACD:
+  MACD Line: -0.0090
+  Signal Line: -0.0282
+  Histogram: 0.0193
+  Signal: BULLISH
+
+Bollinger Bands (20, 2):
+  Upper: N2.67
+  Middle: N2.42
+  Lower: N2.17
+  %B: 0.71
+  Signal: NEUTRAL
+
+Stochastic (14, 3):
+  %K: 60.0
+  %D: 45.2
+  Signal: NEUTRAL
+
+Williams %R (14): -40.0
+  Signal: NEUTRAL
+
+ADX (14):
+  ADX: 14.6
+  +DI: 38.0
+  -DI: 34.0
+  Description: Weak Uptrend
+
+ATR (14): N0.14 (5.5%)
+
+Support/Resistance Levels:
+  Support: N2.20, N2.13, N2.12
+  Resistance: N2.72, N2.75, N3.34
+
+Market Regime: HIGH VOL BULL
+
+================================================================================
+VOLATILITY ANALYSIS
+================================================================================
+
+Daily Volatility: 4.8%
+Weekly Volatility: 10.8%
+Monthly Volatility: 22.2%
+Annual Volatility: 77.0%
+
+Upside Volatility: 54.2%
+Downside Volatility: 56.0%
+Volatility Skew: 1.03
+
+Current vs Historical: +8.3%
+Volatility Regime: HIGH
+
+================================================================================
+RISK ANALYSIS
+================================================================================
+
+Value at Risk (VaR) at 95% Confidence:
+  1-Day VaR: -9.5%
+  5-Day VaR: -21.3%
+  10-Day VaR: -30.1%
+
+Conditional VaR (Expected Shortfall) at 95%:
+  1-Day CVaR: -9.8%
+  5-Day CVaR: -21.9%
+
+Sharpe Ratio: 1.49
+Sortino Ratio: 2.04
+Calmar Ratio: 2.36
+
+Maximum Drawdown:
+  Max Drawdown: -48.4%
+  Duration: 0 days
+  Current Drawdown: -38.4%
+  Avg Recovery Time: 52.5 days
+
+Overall Risk Rating: HIGH
+
+================================================================================
+GROWTH POTENTIAL ANALYSIS
+================================================================================
+
+Growth Score: 75.0/100
+Growth Rating: GOOD
+
+Big Move Analysis:
+  Big Up Days (>5%): 99
+  Big Down Days (>5%): 67
+  Very Big Up Days (>10%): 5
+  Very Big Down Days (>10%): 2
+  Up/Down Ratio: 1.48
+  Max Single Day Gain: 10.0%
+  Max Single Day Loss: -10.0%
+
+Momentum Analysis:
+  1-Week: -2.7%
+  1-Month: +5.4%
+  3-Month: -14.8%
+  6-Month: +15.0%
+  1-Year: +48.8%
+  Average Momentum: +10.3%
+  Momentum Consistency: 60.0%
+
+Recovery Analysis:
+  Currently in Drawdown: Yes
+  Current Drawdown: -38.4%
+  Recovery Success Rate: 88.9%
+  Avg Recovery Time: 50.1 days
+
+================================================================================
+LIQUIDITY ANALYSIS
+================================================================================
+
+Liquidity Score: 80.0/100
+Liquidity Rating: EXCELLENT
+
+Average Daily Volume: 1.02M
+Average Daily Value: N2,578,627.39
+Volume Trend: STRONGLY INCREASING
+Recent Volume Change: +79.4%
+
+Zero Volume Days: 0.0%
+Volume Volatility: 2.19
+Volume Spike Days: 75
+
+================================================================================
+MONTE CARLO SIMULATION
+================================================================================
+
+Method: regime
+Simulations: 2,000
+Time Horizon: 252 days
+
+Projected Price Statistics:
+  Current Price: N2.53
+  Mean Projected: N4.28
+  Median Projected: N3.26
+  5th Percentile: N1.03
+  25th Percentile: N2.01
+  75th Percentile: N5.25
+  95th Percentile: N11.05
+
+Return Probabilities:
+  Positive Return: 63.5%
+  50%+ Gain: 41.9%
+  2X Return: 26.9%
+  3X Return: 11.9%
+  5X Return: 3.5%
+  10X Return: 0.2%
+
+Loss Probabilities:
+  Any Loss: 36.4%
+  20%+ Loss: 25.2%
+
+Confidence Intervals:
+  95% CI: N0.83 - N14.11
+  90% CI: N1.03 - N11.05
+
+================================================================================
+SCORE BREAKDOWN
+================================================================================
+
+COMPOSITE SCORE: 71.1 / 100
+
+Component Scores (weighted):
+--------------------------------------------------
+Probability Score:    34.5 x 30% =   10.3
+Growth Score:         75.0 x 25% =   18.8
+Volatility Score:    100.0 x 20% =   20.0
+Momentum Score:       77.5 x 15% =   11.6
+Risk Score:           46.7 x 10% =    4.7
+--------------------------------------------------
+Subtotal:                                      65.4
+
+Modifiers:
+  Liquidity Modifier: +1.5
+  Technical Modifier: +0.2
+  Data Quality Bonus: +4.0
+
+FINAL SCORE: 71.1
+
+Rating Scale:
+  70+ : STRONG BUY
+  55-69: BUY
+  40-54: HOLD
+  25-39: SELL
+  <25 : STRONG SELL
+
+================================================================================
+INVESTMENT RECOMMENDATION
+================================================================================
+
+============================================================
+INVESTMENT RECOMMENDATION: International Energy Insurance Stock Price History
+============================================================
+
+RATING: STRONG BUY
+COMPOSITE SCORE: 71.1 / 100
+
+PRICE ANALYSIS:
+  Current Price: N2.53
+  5x Target: N12.65
+  5x Probability: 3.5%
+  Expected Return: +69.0%
+
+  Monthly Growth Needed for 5x: 14.4%
+
+KEY STRENGTHS:
+  + Strong growth characteristics (GOOD)
+  + Positive trend (UPTREND)
+  + Volatility in optimal range for growth
+  + Good liquidity (EXCELLENT)
+  + Trading 38% below 52-week high (potential value)
+
+KEY RISKS:
+  - Significant historical drawdowns (48.4%)
+  - High daily value at risk (9.5%)
+
+RECOMMENDED ACTIONS:
+  1. Consider building position within the entry zone
+  2. Set stop-loss at suggested level immediately after purchase
+  3. Plan to take partial profits at 2x target
+  4. Monitor weekly and re-analyze monthly
+  5. Scale in over 2-3 purchases to average entry price
+
+POSITION SIZING:
+  - Maximum position: 5-10% of portfolio
+  - Consider scaling in over multiple buys
+  - Always use stop-loss orders
+
+------------------------------------------------------------
+DISCLAIMER: This is not financial advice. Always do your
+own research. Past performance does not guarantee future
+results. Only invest money you can afford to lose.
+------------------------------------------------------------
+
+TRADING LEVELS:
+----------------------------------------
+Entry Zone: N2.16 - N2.53
+Stop Loss: N2.02 (-30%)
+Target 1 (2X): N5.06
+Target 2 (3X): N7.59
+Target 3 (5X): N12.65
+Risk/Reward Ratio: 20.0
+Nearest Support: N2.20
+Nearest Resistance: N2.72
+
+================================================================================
+DISCLAIMER
+================================================================================
+
+IMPORTANT - PLEASE READ CAREFULLY:
+
+1. This analysis is for EDUCATIONAL and INFORMATIONAL purposes only.
+2. This is NOT financial advice or a recommendation to buy or sell.
+3. 5X targets are EXTREMELY AMBITIOUS and carry VERY HIGH RISK.
+4. Penny stocks are inherently volatile and speculative.
+5. You may lose ALL of your invested capital.
+6. Past performance does NOT guarantee future results.
+7. Monte Carlo simulations are probabilistic estimates only.
+8. Always conduct your own research before investing.
+9. Only invest money you can afford to lose COMPLETELY.
+10. Consider consulting a qualified financial advisor.
+
+The authors and developers of this tool accept NO responsibility
+for any trading losses or financial damages that may result from
+using this analysis or following any recommendations herein.
+
+================================================================================
+Report generated: 2026-01-15 11:35:12
+================================================================================

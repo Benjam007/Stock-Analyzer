@@ -1,0 +1,284 @@
+================================================================================
+5X PENNY STOCK ANALYSIS REPORT
+================================================================================
+
+Stock: Prestige Stock Price History
+Analysis Date: 2026-01-15
+Analysis Time: 2026-01-15 11:35:02
+Data Period: 2025-12-03 to 2026-01-02
+Trading Days: 20
+Data Quality: MINIMAL (Score: 74/100)
+Analysis Mode: minimal
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+RATING: HOLD
+COMPOSITE SCORE: 47.1 / 100
+
+Current Price: N1.62
+5X Target Price: N8.10
+5X Probability: 0.0%
+2X Probability: 0.0%
+Expected Return: 0.0%
+Required Monthly Return for 5X: 0.0%
+
+Score Components:
+  - Probability Score: 0.0/100
+  - Growth Score: 50.0/100
+  - Volatility Score: 100.0/100
+  - Momentum Score: 66.7/100
+  - Risk Score: 33.3/100
+
+================================================================================
+PRICE ANALYSIS
+================================================================================
+
+Current Price: N1.62
+52-Week High: N1.70
+52-Week Low: N1.49
+All-Time High: N1.70
+All-Time Low: N1.49
+
+From 52-Week High: -4.7%
+From 52-Week Low: +8.7%
+Position in Range: 61.9% (0=Low, 100=High)
+
+Average Price: N1.59
+Median Price: N1.60
+Price Std Dev: N0.06
+Price Range: 14.1%
+
+================================================================================
+TECHNICAL ANALYSIS
+================================================================================
+
+Indicators Calculated: 7
+Indicators Skipped: 3
+
+TREND: NEUTRAL
+
+RSI (14): 53.0
+  Signal: NEUTRAL
+  Status: NEUTRAL
+
+Bollinger Bands (20, 2):
+  Upper: N1.71
+  Middle: N1.59
+  Lower: N1.46
+  %B: 0.62
+  Signal: NEUTRAL
+
+Stochastic (14, 3):
+  %K: 50.0
+  %D: 37.2
+  Signal: NEUTRAL
+
+Williams %R (14): -50.0
+  Signal: NEUTRAL
+
+ATR (14): N0.07 (4.1%)
+
+Indicators Not Calculated (insufficient data or missing columns):
+  - MACD: Insufficient data
+  - ADX: Insufficient data or requires OHLC
+  - Support/Resistance: Insufficient data
+
+================================================================================
+VOLATILITY ANALYSIS
+================================================================================
+
+Daily Volatility: 5.3%
+Weekly Volatility: 11.8%
+Monthly Volatility: 24.1%
+Annual Volatility: 83.5%
+
+Upside Volatility: 52.8%
+Downside Volatility: 50.4%
+Volatility Skew: 0.96
+
+Current vs Historical: 0.0%
+Volatility Regime: HIGH
+
+================================================================================
+RISK ANALYSIS
+================================================================================
+
+Value at Risk (VaR) at 95% Confidence:
+  1-Day VaR: 0.0%
+  5-Day VaR: 0.0%
+  10-Day VaR: 0.0%
+
+Conditional VaR (Expected Shortfall) at 95%:
+  1-Day CVaR: 0.0%
+  5-Day CVaR: 0.0%
+
+Sharpe Ratio: 0.00
+Sortino Ratio: 0.00
+Calmar Ratio: 0.00
+
+Maximum Drawdown:
+  Max Drawdown: 0.0%
+  Duration: 0 days
+  Current Drawdown: 0.0%
+  Avg Recovery Time: 0.0 days
+
+Overall Risk Rating: UNKNOWN
+
+================================================================================
+GROWTH POTENTIAL ANALYSIS
+================================================================================
+
+Growth Score: 50.0/100
+Growth Rating: MODERATE
+
+Big Move Analysis:
+  Big Up Days (>5%): 3
+  Big Down Days (>5%): 3
+  Very Big Up Days (>10%): 0
+  Very Big Down Days (>10%): 0
+  Up/Down Ratio: 1.00
+  Max Single Day Gain: 10.0%
+  Max Single Day Loss: -10.0%
+
+Momentum Analysis:
+  1-Week: +6.6%
+  1-Month: 0.0%
+  3-Month: 0.0%
+  6-Month: 0.0%
+  1-Year: 0.0%
+  Average Momentum: +6.6%
+  Momentum Consistency: 100.0%
+
+Recovery Analysis:
+  Currently in Drawdown: No
+  Current Drawdown: -4.7%
+  Recovery Success Rate: 0.0%
+  Avg Recovery Time: 0.0 days
+
+================================================================================
+LIQUIDITY ANALYSIS
+================================================================================
+
+Liquidity Score: 75.0/100
+Liquidity Rating: GOOD
+
+Average Daily Volume: 2.40M
+Average Daily Value: N3,880,435.41
+Volume Trend: UNKNOWN
+Recent Volume Change: 0.0%
+
+Zero Volume Days: 0.0%
+Volume Volatility: 0.76
+Volume Spike Days: 0
+
+================================================================================
+MONTE CARLO SIMULATION
+================================================================================
+
+Monte Carlo simulation not completed.
+
+================================================================================
+SCORE BREAKDOWN
+================================================================================
+
+COMPOSITE SCORE: 47.1 / 100
+
+Component Scores (weighted):
+--------------------------------------------------
+Probability Score:     0.0 x 30% =    0.0
+Growth Score:         50.0 x 25% =   12.5
+Volatility Score:    100.0 x 20% =   20.0
+Momentum Score:       66.7 x 15% =   10.0
+Risk Score:           33.3 x 10% =    3.3
+--------------------------------------------------
+Subtotal:                                      45.8
+
+Modifiers:
+  Liquidity Modifier: +1.2
+  Technical Modifier: +0.0
+  Data Quality Bonus: +0.0
+
+FINAL SCORE: 47.1
+
+Rating Scale:
+  70+ : STRONG BUY
+  55-69: BUY
+  40-54: HOLD
+  25-39: SELL
+  <25 : STRONG SELL
+
+================================================================================
+INVESTMENT RECOMMENDATION
+================================================================================
+
+============================================================
+INVESTMENT RECOMMENDATION: Prestige Stock Price History
+============================================================
+
+RATING: HOLD
+COMPOSITE SCORE: 47.1 / 100
+
+PRICE ANALYSIS:
+  Current Price: N1.62
+  5x Target: N8.10
+  5x Probability: 0.0%
+  Expected Return: 0.0%
+
+  Monthly Growth Needed for 5x: 0.0%
+
+KEY STRENGTHS:
+  + Volatility in optimal range for growth
+  + Good liquidity (GOOD)
+
+KEY RISKS:
+  - Limited historical data (20 days)
+  - Low probability of reaching 5x target (0.0%)
+
+RECOMMENDED ACTIONS:
+  1. Monitor but do not initiate new position
+  2. Wait for improved momentum or lower entry price
+  3. If already holding, maintain with stop-loss
+  4. Re-evaluate in 2-4 weeks
+  5. Look for better opportunities elsewhere
+
+------------------------------------------------------------
+DISCLAIMER: This is not financial advice. Always do your
+own research. Past performance does not guarantee future
+results. Only invest money you can afford to lose.
+------------------------------------------------------------
+
+TRADING LEVELS:
+----------------------------------------
+Entry Zone: N1.38 - N1.62
+Stop Loss: N1.13 (-30%)
+Target 1 (2X): N3.24
+Target 2 (3X): N4.86
+Target 3 (5X): N8.10
+Risk/Reward Ratio: 13.3
+
+================================================================================
+DISCLAIMER
+================================================================================
+
+IMPORTANT - PLEASE READ CAREFULLY:
+
+1. This analysis is for EDUCATIONAL and INFORMATIONAL purposes only.
+2. This is NOT financial advice or a recommendation to buy or sell.
+3. 5X targets are EXTREMELY AMBITIOUS and carry VERY HIGH RISK.
+4. Penny stocks are inherently volatile and speculative.
+5. You may lose ALL of your invested capital.
+6. Past performance does NOT guarantee future results.
+7. Monte Carlo simulations are probabilistic estimates only.
+8. Always conduct your own research before investing.
+9. Only invest money you can afford to lose COMPLETELY.
+10. Consider consulting a qualified financial advisor.
+
+The authors and developers of this tool accept NO responsibility
+for any trading losses or financial damages that may result from
+using this analysis or following any recommendations herein.
+
+================================================================================
+Report generated: 2026-01-15 11:35:12
+================================================================================

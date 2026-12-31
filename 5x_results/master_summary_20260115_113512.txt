@@ -1,0 +1,103 @@
+====================================================================================================
+5X PENNY STOCK HUNTER - MASTER SUMMARY REPORT
+====================================================================================================
+
+Report Date: 2026-01-15 11:35:12
+Total Stocks Analyzed: 11
+Target: 5.0X in 12 months
+Price Range: N0.10 - N50.00
+Minimum Data: 20 trading days
+
+====================================================================================================
+STOCK RANKINGS BY 5X POTENTIAL
+====================================================================================================
+
+Rank Stock            Price   Score   5X ProbRating            Vol%  SharpeQuality   
+----------------------------------------------------------------------------------------------------
+1    Mutual Bene       4.38    74.9      4.4%BUY              66.2%    1.16EXCELLENT 
+2    Japaul Gold       2.43    74.1      4.8%BUY              73.0%    0.95EXCELLENT 
+3    Internation       2.53    71.1      3.5%STRONG BUY       77.0%    1.49EXCELLENT 
+4    Maybaker St      28.55    68.5      1.2%BUY              54.5%    1.11EXCELLENT 
+5    UPDC Stock        5.00    63.0      1.9%HOLD             66.3%    0.74EXCELLENT 
+6    Union Dicon       8.70    58.0      0.0%BUY              96.7%    0.00MINIMAL   
+7    Fcmb Stock       11.20    55.5      0.3%BUY              49.6%    0.86EXCELLENT 
+8    Aiico             3.88    48.6      0.0%HOLD             50.8%    0.00MINIMAL   
+9    Veritas Kap       1.83    47.2      0.0%HOLD             86.5%    0.00MINIMAL   
+10   Prestige St       1.62    47.1      0.0%HOLD             83.5%    0.00MINIMAL   
+11   Austin Laz        4.13    38.3      0.0%SELL            127.3%    0.00MINIMAL   
+
+====================================================================================================
+ANALYSIS STATISTICS
+====================================================================================================
+
+Score Statistics:
+  Average: 58.7
+  Median: 58.0
+  Highest: 74.9
+  Lowest: 38.3
+
+5X Probability Statistics:
+  Average: 1.5%
+  Stocks with >10% probability: 0
+  Stocks with >5% probability: 0
+
+Rating Distribution:
+  STRONG BUY  :   1 (  9.1%)
+  BUY         :   5 ( 45.5%)
+  HOLD        :   4 ( 36.4%)
+  SELL        :   1 (  9.1%)
+  STRONG SELL :   0 (  0.0%)
+
+====================================================================================================
+TOP 5 PICKS
+====================================================================================================
+
+1. Mutual Benefits Assurance Stock Price History
+   Price: N4.38
+   Score: 74.9/100 (BUY)
+   5X Probability: 4.4%
+   5X Target: N21.90
+   Entry Zone: N3.72 - N4.38
+   Stop Loss: N3.09
+
+2. Japaul Gold Ventures Stock Price History
+   Price: N2.43
+   Score: 74.1/100 (BUY)
+   5X Probability: 4.8%
+   5X Target: N12.15
+   Entry Zone: N2.29 - N2.43
+   Stop Loss: N2.18
+
+3. International Energy Insurance Stock Price History
+   Price: N2.53
+   Score: 71.1/100 (STRONG BUY)
+   5X Probability: 3.5%
+   5X Target: N12.65
+   Entry Zone: N2.16 - N2.53
+   Stop Loss: N2.02
+
+4. Maybaker Stock Price History
+   Price: N28.55
+   Score: 68.5/100 (BUY)
+   5X Probability: 1.2%
+   5X Target: N142.75
+   Entry Zone: N24.27 - N28.55
+   Stop Loss: N19.98
+
+5. UPDC Stock Price History
+   Price: N5.00
+   Score: 63.0/100 (HOLD)
+   5X Probability: 1.9%
+   5X Target: N25.00
+   Entry Zone: N4.70 - N5.00
+   Stop Loss: N4.11
+
+====================================================================================================
+DISCLAIMER
+====================================================================================================
+
+This analysis is for educational purposes only. Not financial advice.
+Penny stocks carry high risk. Only invest what you can afford to lose.
+Always do your own research before making investment decisions.
+
+====================================================================================================

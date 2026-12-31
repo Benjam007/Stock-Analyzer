@@ -1,0 +1,88 @@
+======================================================================
+5X PENNY STOCK HUNTER - ANALYSIS LOG
+======================================================================
+
+SESSION SUMMARY
+----------------------------------------
+Started:    2026-01-15 11:34:08
+Ended:      2026-01-15 11:35:53
+Duration:   105.2 seconds
+Total Logs: 70
+Errors:     0
+Warnings:   0
+Stocks:     0
+
+======================================================================
+FULL LOG
+======================================================================
+
+[2026-01-15 11:34:08] [INFO    ] Target: 5.0X in 12 months
+[2026-01-15 11:34:08] [INFO    ] Price Range: N0.10 - N50.00
+[2026-01-15 11:34:08] [INFO    ] Minimum Data: 20 trading days
+[2026-01-15 11:34:08] [INFO    ] Found 11 stock files
+[2026-01-15 11:34:08] [INFO    ] Aiico: Loaded 20 days (MINIMAL quality, score: 74)
+[2026-01-15 11:34:08] [INFO    ] Austin Laz Stock Price History: Loaded 20 days (MINIMAL quality, score: 74)
+[2026-01-15 11:34:08] [INFO    ] Fcmb Stock Price History: Loaded 1495 days (EXCELLENT quality, score: 100)
+[2026-01-15 11:34:09] [INFO    ] International Energy Insurance Stock Price History: Loaded 565 days (EXCELLENT quality, score: 100)
+[2026-01-15 11:34:09] [INFO    ] Japaul Gold Ventures Stock Price History: Loaded 1480 days (EXCELLENT quality, score: 100)
+[2026-01-15 11:34:09] [INFO    ] Maybaker Stock Price History: Loaded 1494 days (EXCELLENT quality, score: 100)
+[2026-01-15 11:34:09] [INFO    ] Mutual Benefits Assurance Stock Price History: Loaded 1420 days (EXCELLENT quality, score: 99)
+[2026-01-15 11:34:09] [INFO    ] Prestige Stock Price History: Loaded 20 days (MINIMAL quality, score: 74)
+[2026-01-15 11:34:09] [INFO    ] UPDC Stock Price History: Loaded 1476 days (EXCELLENT quality, score: 100)
+[2026-01-15 11:34:09] [INFO    ] Union Dicon Salt Stock Price History: Loaded 20 days (MINIMAL quality, score: 74)
+[2026-01-15 11:34:09] [INFO    ] Veritas Kapital Stock Price History: Loaded 20 days (MINIMAL quality, score: 74)
+[2026-01-15 11:34:09] [INFO    ] Successfully loaded 11/11 stocks
+[2026-01-15 11:34:09] [INFO    ] Aiico: Starting minimal analysis...
+[2026-01-15 11:34:09] [INFO    ] Aiico: Analysis complete - Score: 48.6, Rating: HOLD
+[2026-01-15 11:34:09] [INFO    ] Austin Laz Stock Price History: Starting minimal analysis...
+[2026-01-15 11:34:09] [INFO    ] Austin Laz Stock Price History: Analysis complete - Score: 38.3, Rating: SELL
+[2026-01-15 11:34:09] [INFO    ] Fcmb Stock Price History: Starting full analysis...
+[2026-01-15 11:34:19] [INFO    ] Fcmb Stock Price History: Analysis complete - Score: 55.5, Rating: BUY
+[2026-01-15 11:34:19] [INFO    ] International Energy Insurance Stock Price History: Starting full analysis...
+[2026-01-15 11:34:30] [INFO    ] International Energy Insurance Stock Price History: Analysis complete - Score: 71.1, Rating: STRONG BUY
+[2026-01-15 11:34:30] [INFO    ] Japaul Gold Ventures Stock Price History: Starting full analysis...
+[2026-01-15 11:34:41] [INFO    ] Japaul Gold Ventures Stock Price History: Analysis complete - Score: 74.1, Rating: BUY
+[2026-01-15 11:34:41] [INFO    ] Maybaker Stock Price History: Starting full analysis...
+[2026-01-15 11:34:51] [INFO    ] Maybaker Stock Price History: Analysis complete - Score: 68.5, Rating: BUY
+[2026-01-15 11:34:51] [INFO    ] Mutual Benefits Assurance Stock Price History: Starting full analysis...
+[2026-01-15 11:35:02] [INFO    ] Mutual Benefits Assurance Stock Price History: Analysis complete - Score: 74.9, Rating: BUY
+[2026-01-15 11:35:02] [INFO    ] Prestige Stock Price History: Starting minimal analysis...
+[2026-01-15 11:35:02] [INFO    ] Prestige Stock Price History: Analysis complete - Score: 47.1, Rating: HOLD
+[2026-01-15 11:35:02] [INFO    ] UPDC Stock Price History: Starting full analysis...
+[2026-01-15 11:35:12] [INFO    ] UPDC Stock Price History: Analysis complete - Score: 63.0, Rating: HOLD
+[2026-01-15 11:35:12] [INFO    ] Union Dicon Salt Stock Price History: Starting minimal analysis...
+[2026-01-15 11:35:12] [INFO    ] Union Dicon Salt Stock Price History: Analysis complete - Score: 58.0, Rating: BUY
+[2026-01-15 11:35:12] [INFO    ] Veritas Kapital Stock Price History: Starting minimal analysis...
+[2026-01-15 11:35:12] [INFO    ] Veritas Kapital Stock Price History: Analysis complete - Score: 47.2, Rating: HOLD
+[2026-01-15 11:35:12] [INFO    ] Analyzed 11 stocks (0 failed)
+[2026-01-15 11:35:12] [INFO    ] Mutual Benefits Assurance Stock Price History: Report saved to stock_analysis\Mutual Benefits Assurance Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Japaul Gold Ventures Stock Price History: Report saved to stock_analysis\Japaul Gold Ventures Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] International Energy Insurance Stock Price History: Report saved to stock_analysis\International Energy Insurance Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Maybaker Stock Price History: Report saved to stock_analysis\Maybaker Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] UPDC Stock Price History: Report saved to stock_analysis\UPDC Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Union Dicon Salt Stock Price History: Report saved to stock_analysis\Union Dicon Salt Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Fcmb Stock Price History: Report saved to stock_analysis\Fcmb Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Aiico: Report saved to stock_analysis\Aiico_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Veritas Kapital Stock Price History: Report saved to stock_analysis\Veritas Kapital Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Prestige Stock Price History: Report saved to stock_analysis\Prestige Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Austin Laz Stock Price History: Report saved to stock_analysis\Austin Laz Stock Price History_analysis_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Master summary saved to 5x_results\master_summary_20260115_113512.txt
+[2026-01-15 11:35:12] [INFO    ] Generated 11 individual reports + master summary
+[2026-01-15 11:35:18] [INFO    ] Mutual Benefits Assurance Stock Price History: Dashboard saved to 5x_charts\Mutual Benefits Assurance Stock Price History_dashboard_20260115_113512.png
+[2026-01-15 11:35:22] [INFO    ] Japaul Gold Ventures Stock Price History: Dashboard saved to 5x_charts\Japaul Gold Ventures Stock Price History_dashboard_20260115_113518.png
+[2026-01-15 11:35:24] [INFO    ] International Energy Insurance Stock Price History: Dashboard saved to 5x_charts\International Energy Insurance Stock Price History_dashboard_20260115_113522.png
+[2026-01-15 11:35:28] [INFO    ] Maybaker Stock Price History: Dashboard saved to 5x_charts\Maybaker Stock Price History_dashboard_20260115_113524.png
+[2026-01-15 11:35:31] [INFO    ] UPDC Stock Price History: Dashboard saved to 5x_charts\UPDC Stock Price History_dashboard_20260115_113528.png
+[2026-01-15 11:35:33] [INFO    ] Union Dicon Salt Stock Price History: Dashboard saved to 5x_charts\Union Dicon Salt Stock Price History_dashboard_20260115_113531.png
+[2026-01-15 11:35:37] [INFO    ] Fcmb Stock Price History: Dashboard saved to 5x_charts\Fcmb Stock Price History_dashboard_20260115_113533.png
+[2026-01-15 11:35:39] [INFO    ] Aiico: Dashboard saved to 5x_charts\Aiico_dashboard_20260115_113537.png
+[2026-01-15 11:35:40] [INFO    ] Veritas Kapital Stock Price History: Dashboard saved to 5x_charts\Veritas Kapital Stock Price History_dashboard_20260115_113539.png
+[2026-01-15 11:35:42] [INFO    ] Prestige Stock Price History: Dashboard saved to 5x_charts\Prestige Stock Price History_dashboard_20260115_113540.png
+[2026-01-15 11:35:44] [INFO    ] Austin Laz Stock Price History: Dashboard saved to 5x_charts\Austin Laz Stock Price History_dashboard_20260115_113542.png
+[2026-01-15 11:35:45] [INFO    ] Comparison chart saved to 5x_charts\comparison_20260115_113544.png
+[2026-01-15 11:35:45] [INFO    ] Generated charts for 11 stocks
+[2026-01-15 11:35:45] [INFO    ] CSV exported to exports\analysis_results_20260115_113545.csv
+[2026-01-15 11:35:52] [INFO    ] JSON exported to exports\analysis_results_20260115_113545.json
+[2026-01-15 11:35:52] [INFO    ] Exported results to CSV, Excel, and JSON
+[2026-01-15 11:35:53] [INFO    ] Correlation heatmap saved to 5x_charts\correlation_heatmap_20260115_113552.png
+[2026-01-15 11:35:53] [INFO    ] Portfolio suggestion: ['Mutual Benefits Assurance Stock Price History', 'Japaul Gold Ventures Stock Price History', 'International Energy Insurance Stock Price History', 'Maybaker Stock Price History', 'UPDC Stock Price History']
