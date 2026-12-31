@@ -1,6 +1,10 @@
 # Stock Analyzer
 
-A multi-agent stock analysis platform and quantitative penny-stock analyzer for **US** and **Nigerian Stock Exchange (NGX)** equities, paired with an interactive React dashboard and automated GitHub Actions deployment.
+> **Rebuild in progress:** Stock-Analyzer is being reframed from a penny-stock hunter into a **Nigerian Equity Research Assistant** for research and education only. It is not financial advice and does not guarantee returns. See [docs/REBUILD_PLAN.md](docs/REBUILD_PLAN.md).
+>
+> New direction: fundamental analysis for *what* to buy, technical analysis for *when*, and sentiment / ownership flow for *who* is moving. Outputs will use Watch, Research deeper, Entry zone, Avoid / Too risky, and Insufficient data, with multi-source consensus before scoring.
+>
+> The sections below describe the original prototype until later rebuild phases replace them.
 
 ## What It Does
 
