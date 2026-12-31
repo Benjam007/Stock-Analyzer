@@ -1,0 +1,12 @@
+# Starting manifest from README/workflow. Pin exact versions after a tested install.
+requests
+beautifulsoup4
+curl_cffi
+yfinance
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+openpyxl
+google-generativeai
