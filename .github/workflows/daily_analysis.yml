@@ -48,7 +48,7 @@ jobs:
       - name: Install NPM Dependencies
         run: |
           cd dashboard
-          npm ci
+          npm install --no-audit --no-fund
 
       - name: Build React Dashboard
         run: |
