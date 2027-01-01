@@ -103,3 +103,9 @@ To create a production build (`dashboard/dist/`):
 ```bash
 npm run build
 ```
+
+## Private holding analyser
+
+The dashboard includes a private holding analyser: enter ticker, units, average buy price, optional target, horizon and portfolio value to see current value, gain/loss, approximate break-even, portfolio weight and a review label (Hold, Watch closely, Trim into strength, or Exit review) with reasons and invalidation points.
+
+Holding inputs are stored only in the visitor's browser on their device (`localStorage`), never sent to GitHub or published. A clear-data button removes them. Labels are education/research review prompts, not financial advice or instructions to hold, trim or sell.

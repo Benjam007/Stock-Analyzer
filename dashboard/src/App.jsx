@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
+import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
 import Markdown from 'markdown-to-jsx';
 
 const LABELS = ['ALL','Watch','Research deeper','Entry zone','Avoid','Insufficient data'];
@@ -65,6 +65,72 @@ function Chart({series,support,resistance}){
 }
 function MetricGrid({items}){return <div className="metrics">{items.map(([k,v])=><div key={k}><span>{k}</span><strong>{v}</strong></div>)}</div>;}
 
+const HOLDING_KEY='equity-lens-private-holding-v1';
+function loadHolding(){try{return JSON.parse(localStorage.getItem(HOLDING_KEY))||{};}catch{return{};}}
+function HoldingAnalyser({stocks}){
+ const [form,setForm]=useState(()=>({ticker:'',units:'',avgCost:'',target:'',horizon:'1-3 years',portfolioValue:'',reason:'',...loadHolding()}));
+ const [detail,setDetail]=useState(null);
+ const ticker=String(form.ticker||'').trim().toUpperCase();
+ const stock=stocks.find(x=>x.symbol===ticker);
+ useEffect(()=>{try{localStorage.setItem(HOLDING_KEY,JSON.stringify(form));}catch{}},[form]);
+ useEffect(()=>{let live=true; if(!ticker){setDetail(null);return;} fetch(`${import.meta.env.BASE_URL}data/details/${ticker}.json`).then(r=>r.ok?r.json():null).then(d=>{if(live)setDetail(d);}).catch(()=>{if(live)setDetail(null);}); return()=>{live=false;};},[ticker]);
+ const set=(k,v)=>setForm(f=>({...f,[k]:v}));
+ const clear=()=>{try{localStorage.removeItem(HOLDING_KEY);}catch{} setForm({ticker:'',units:'',avgCost:'',target:'',horizon:'1-3 years',portfolioValue:'',reason:''}); setDetail(null);};
+ const units=Number(form.units),avg=Number(form.avgCost),target=Number(form.target),port=Number(form.portfolioValue),price=Number(stock?.price);
+ const valid=ticker&&units>0&&avg>0&&Number.isFinite(price)&&price>0;
+ const cur=stock?.market==='NGX'||!stock?'₦':'$';
+ const fmtM=v=>Number.isFinite(v)?cur+v.toLocaleString(undefined,{maximumFractionDigits:2}):'—';
+ let a=null;
+ if(valid){
+  const cost=units*avg,value=units*price,gain=value-cost,gainPct=(price/avg-1)*100;
+  const breakEven=avg*1.015; // rough round-trip cost estimate, labelled as estimate in UI
+  const weight=port>0?value/port*100:null;
+  const label=normalizeLabel(stock.recommendation);
+  const rsi=Number(detail?.technical?.rsi_14), trend=detail?.technical?.trend||'';
+  const crowd=detail?.sentiment?.crowd_phase||'';
+  const reasons=[],invalid=[];
+  reasons.push(`Equity Lens research label: ${label}.`);
+  if(trend)reasons.push(`Technical trend in latest detail file: ${trend}${Number.isFinite(rsi)?`, RSI-14 ${rsi.toFixed(1)}`:''}.`);
+  if(crowd)reasons.push(`Crowd phase: ${crowd}.`);
+  reasons.push(gain>=0?`Position is above average cost by ${gainPct.toFixed(1)}% before selling costs.`:`Position is below average cost by ${Math.abs(gainPct).toFixed(1)}% before selling costs.`);
+  if(weight!=null)reasons.push(`Weight is ${weight.toFixed(1)}% of the portfolio value you entered.`);
+  if(target>0)reasons.push(price>=target?'Price is at or above your target; review whether the original thesis still justifies holding.':`Price is ${((target/price-1)*100).toFixed(1)}% below your target.`);
+  invalid.push('Thesis break in filings: earnings, cash flow, debt, dividend cover or governance deteriorates.');
+  invalid.push('Insider/significant-holder net selling, distribution crowd phase, or liquidity collapse in NGX disclosures.');
+  invalid.push('Price closes below your pre-written review level with weakening trend; do not move the level only to avoid a decision.');
+  let review='Hold';
+  if(label==='Avoid'||(gainPct<=-25&&/down|bear/i.test(trend)))review='Exit review';
+  else if((target>0&&price>=target)||gainPct>=60||(weight!=null&&weight>25)||(label==='Watch'&&gainPct>=25)||/distribution|mania|popularity/i.test(crowd))review='Trim into strength';
+  else if(gainPct<0||label==='Insufficient data'||(Number.isFinite(rsi)&&rsi>=70)||(weight!=null&&weight>15))review='Watch closely';
+  a={cost,value,gain,gainPct,breakEven,weight,review,reasons,invalid,label};
+ }
+ return <section className="panel holding-panel">
+  <div className="panel-head"><h3><Lock size={17}/> Private holding analyser</h3><span>On this device only</span></div>
+  <p className="muted">Enter one stock you own or are questioning. Inputs are saved only in this browser on this device, never sent to GitHub or shared publicly. Clear them any time.</p>
+  <div className="holding-form">
+   <label>Ticker<input list="holding-tickers" value={form.ticker} onChange={e=>set('ticker',e.target.value.toUpperCase())} placeholder="e.g. ZENITHBANK" autoComplete="off"/><datalist id="holding-tickers">{stocks.map(x=><option key={x.symbol} value={x.symbol}>{x.name}</option>)}</datalist></label>
+   <label>Units / shares<input type="number" min="0" step="any" inputMode="decimal" value={form.units} onChange={e=>set('units',e.target.value)} placeholder="1000"/></label>
+   <label>Average buy price<input type="number" min="0" step="any" inputMode="decimal" value={form.avgCost} onChange={e=>set('avgCost',e.target.value)} placeholder="50.00"/></label>
+   <label>Target price (optional)<input type="number" min="0" step="any" inputMode="decimal" value={form.target} onChange={e=>set('target',e.target.value)} placeholder="75.00"/></label>
+   <label>Time horizon<select value={form.horizon} onChange={e=>set('horizon',e.target.value)}>{['Under 6 months','6-12 months','1-3 years','3+ years'].map(x=><option key={x}>{x}</option>)}</select></label>
+   <label>Total portfolio value (optional, for weight)<input type="number" min="0" step="any" inputMode="decimal" value={form.portfolioValue} onChange={e=>set('portfolioValue',e.target.value)} placeholder="500000"/></label>
+   <label className="wide">Why did you buy it? (optional)<input value={form.reason} onChange={e=>set('reason',e.target.value)} placeholder="Dividend, growth, turnaround..."/></label>
+  </div>
+  <button type="button" className="text-btn danger" onClick={clear}><Trash2 size={15}/> Clear my holding data from this device</button>
+  {ticker&&!stock&&<p className="muted">Ticker not in the current Equity Lens data file, so no price-based analysis yet. Check spelling or wait for it to be added to the watchlist.</p>}
+  {stock&&!valid&&<p className="muted">Add units and average buy price to see value, gain/loss, break-even and a review label.</p>}
+  {a&&<div className="holding-result" aria-live="polite">
+   <div className="panel-head"><h3>{ticker} review</h3><em className={`label ${a.review.replaceAll(' ','-').toLowerCase()}`}>{a.review}</em></div>
+   <MetricGrid items={[['Latest price in data file',fmtM(price)],['Current value',fmtM(a.value)],['Cost',fmtM(a.cost)],['Gain / loss',`${fmtM(a.gain)} (${a.gainPct.toFixed(1)}%)`],['Approx. break-even sell price',fmtM(a.breakEven)],['Portfolio weight',a.weight==null?'Add portfolio value':a.weight.toFixed(1)+'%'],['Horizon',form.horizon],['Research label',a.label]]}/>
+   <p className="muted">Break-even uses a rough 1.5% round-trip cost estimate. Your broker/platform fees, spread and tax may differ; confirm before acting.</p>
+   <h4>Why this review label</h4><ul className="plain-list">{a.reasons.map(x=><li key={x}>{x}</li>)}</ul>
+   <h4>What would invalidate holding</h4><ul className="plain-list">{a.invalid.map(x=><li key={x}>{x}</li>)}</ul>
+   {form.reason&&<p className="muted"><b>Your original reason:</b> {form.reason}. If that reason is no longer true in filings, the holding needs a fresh decision, not loyalty.</p>}
+  </div>}
+  <p className="muted disclaimer"><ShieldAlert size={15}/> Education and research only, not financial advice and not an instruction to hold, trim or sell. Labels are review prompts from delayed data; verify price, filings, insider dealings and fees at primary sources, and consider a licensed adviser for personal decisions.</p>
+ </section>;
+}
+
 export default function App(){
   const [stocks,setStocks]=useState([]);
   const [selected,setSelected]=useState('');
@@ -111,7 +177,7 @@ export default function App(){
     <aside className="sidebar">
       <div className="brand"><div className="logo">◉</div><div><strong>Equity Lens</strong><span>NGX-first research desk</span></div></div>
       <p className="welcome">A shared research desk<br/><b>Learn before you leap</b></p>
-      {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'News & events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
+      {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['holding',BriefcaseBusiness,'My holding'],['events',Newspaper,'News & events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
         <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'nav active':'nav'} onClick={()=>setTab(id)}><Icon size={18}/>{text}</button>)}
       <div className="side-note"><ShieldAlert size={16}/> Research & education only. Not financial advice. No guaranteed returns.</div>
     </aside>
@@ -137,6 +203,8 @@ export default function App(){
         {['NGX All-Share','Market breadth','Value traded','Data consensus'].map((x,i)=>
           <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
       </section>
+
+      {(tab==='home'||tab==='holding') && <HoldingAnalyser stocks={stocks}/>}
 
       {(tab==='home'||tab==='learn') && <section className="panel">
         <div className="panel-head"><h3>Learn: beginner principles</h3><span>From the Nigerian investing guidebook, updated</span></div>
@@ -203,7 +271,7 @@ export default function App(){
     </main>
 
     <nav className="bottom-nav">
-      {[['home',Home,'Home'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'Events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
+      {[['home',Home,'Home'],['watchlist',ListFilter,'Watchlist'],['holding',BriefcaseBusiness,'Holding'],['events',Newspaper,'Events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
         <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'active':''} onClick={()=>setTab(id)}><Icon size={20}/><span>{text}</span></button>)}
     </nav>
   </div>;
