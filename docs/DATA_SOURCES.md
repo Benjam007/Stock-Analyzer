@@ -36,3 +36,25 @@ replacement for raw evidence. No API keys in this repo; keys live in
 secure storage outside version control. Check each vendor licence
 before any public display (GitHub Pages dashboard) or commercial use;
 free tiers are for personal research.
+
+## Next step: replace Yahoo/Investing for NGX
+
+Yahoo `*.LG` tickers and Investing.com scraping are unreliable from GitHub
+runners (403s, missing/delisted errors, layout changes). They remain only as
+legacy fallback for US tickers and old prototype paths.
+
+Planned NGX data layer (`src/research/data_sources.py`):
+
+1. Fetch watchlist snapshots from Kobo Terminal (Mansa = same pipeline) and
+   NGN Market using keys from environment/secrets only.
+2. Store raw responses with vendor, endpoint, retrieval time, trade date and
+   licence tier outside public commits unless licence allows display.
+3. Apply consensus rules above; label Conflict instead of scoring.
+4. Verify material fields (shares, dividends, director dealings, offers)
+   against NGX filings before any Research deeper / Entry zone label.
+5. Feed consensus rows into the research sheet and dashboard JSON; keep
+   personal holdings and raw vendor data out of the public Pages build
+   unless licence and privacy checks pass.
+
+No live vendor calls are wired into CI yet. Wiring requires the three NGX
+secrets above, a licence check for public display, and a verified run.
