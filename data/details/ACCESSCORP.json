@@ -2,126 +2,139 @@
   "symbol": "ACCESSCORP",
   "name": "Access Holdings Plc",
   "market": "NGX",
-  "price": 22.0,
-  "change_pct": NaN,
-  "rsi": 5.882352938754309,
-  "volatility": 26.61921215014131,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
-  "risk_score": 5,
+  "sector": "Banks",
+  "price": 24.75,
+  "change_pct": -2.1739130434782634,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 1786070162.25,
+  "market_cap": 1345800962335.5,
+  "rsi": 61.90476188825397,
+  "volatility": 48.36849002200811,
+  "recommendation": "Entry zone",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "# Research Memo: Access Holdings Plc (NGX: ACCESSCORP)\n\n## 1. Executive Summary\n* **Deterministic Research Label**: **Entry zone**\n* **Key Rationale**: Access Holdings Plc is currently trading at NGN 24.75, consolidating right at its 50-day and 200-day simple moving averages (NGN 24.75) and above its rising 20-day SMA (NGN 23.71). With solid trading liquidity (over 72.16 million shares traded daily) and positive earnings momentum (9M 2026 pre-tax profit expanding 8.29% year-on-year to NGN 667.36 billion), the stock is testing near-term breakout levels within its broader 52-week trading band of NGN 21.00 \u2013 36.00.\n\n---\n\n## 2. Technical Setup\n* **Current Price**: NGN 24.75\n* **Moving Averages**: \n  * 20-day SMA: NGN 23.71 (Price sits +4.39% above short-term trend)\n  * 50-day SMA: NGN 24.75 (At parity)\n  * 200-day SMA: NGN 24.75 (At parity)\n* **Momentum & Oscillators**: \n  * RSI-14: 61.90 (Constructive bullish momentum, not yet overbought)\n  * MACD: Flatline baseline (Line: 0.0000, Signal: 0.0000, Histogram: 0.0000)\n* **Volatility & Range**: \n  * Annualized Historical Volatility: 48.37%\n  * 30-day Range: NGN 22.00 \u2013 25.00\n  * Monte Carlo Probability (15% upside in 30 days): 25.5%\n* **Execution Parameters**:\n  * **Entry Range**: NGN 23.70 \u2013 NGN 24.75 (capturing the 20-day SMA support up to the current level)\n  * **Target 1**: NGN 28.50 (~15% upside objective)\n  * **Target 2**: NGN 36.00 (Test of 52-week structural highs)\n  * **Stop Loss**: NGN 21.80 (Below the 30-day low of NGN 22.00 and near the 52-week trough of NGN 21.00)\n\n---\n\n## 3. Fundamental Health vs. Sector\n* **Capitalization & Scale**: Market capitalization stands at NGN 1.35 trillion across 54.38 billion outstanding shares, solidifying Access Holdings as one of the largest systemic financial institutions in Nigeria.\n* **Earnings Trajectory**: Recent operational updates highlight resilience, with 9M 2026 pre-tax profits rising 8.29% to NGN 667.36 billion, underpinned by lower impairment charges and a doubling of Q3 net profitability (NGN 474 billion reported in Q3). \n* **Data Caveat**: Granular valuation multiples (P/E ratio, Price-to-Book, dividend payout/coverage ratios) are not provided in this specific feed. Full statutory filings on the NGX must be audited directly prior to sizing positions based on book value.\n\n---\n\n## 4. Sentiment & Market Narrative\n* **Earnings Delivery**: News flow is largely positive regarding bottom-line performance, driven by substantial Q3 profit acceleration and systemic balance sheet growth across core retail and commercial banking verticals.\n* **Competitive Landscape**: Media attention remains focused on the shifting capitalization hierarchy among Nigerian tier-1 banks (including First HoldCo and UBA), yet Access Holdings continues to command strong trading",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 24.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 24.7,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 24.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 23.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 23.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 22.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 22.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
       "Close": 22.0,
-      "Volume": NaN
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 24.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 24.7,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 24.75,
+      "Volume": 72164451.0
     }
   ]
 }

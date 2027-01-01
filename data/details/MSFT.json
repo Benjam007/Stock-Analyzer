@@ -2,521 +2,526 @@
   "symbol": "MSFT",
   "name": "Microsoft Corp.",
   "market": "US",
-  "price": 368.5700073242188,
+  "sector": "US tech",
+  "price": 457.30999755859375,
   "change_pct": 0.0,
-  "rsi": 31.467343029473824,
-  "volatility": 26.245758766858962,
-  "recommendation": "Sell",
-  "overall_rating": 4,
-  "technical_score": 2,
-  "fundamental_score": 9,
-  "sentiment_score": 7,
-  "risk_score": 2,
-  "entry_range": "$390.00 - $396.00",
-  "target_1": "$352.83",
-  "target_2": "$335.00",
-  "stop_loss": "$405.00",
-  "report_md": "# Investment Memo: Microsoft Corporation (MSFT)\n\n## Executive Summary\n\n**Core Thesis: Sell (Short-Term Tactical)**\n\nWhile Microsoft Corporation (MSFT) stands as a quintessential blue-chip company with unparalleled fundamental strength, robust growth prospects, and exceptionally low long-term risk, current technical indicators signal a compelling short-term bearish opportunity. This memo identifies a tactical short-selling strategy, acknowledging that any immediate downside may present a strategic long-term buying opportunity for patient investors.\n\n**Key Reasons:**\n\n*   **Dominant Technical Weakness**: MSFT is trading significantly below all key moving averages (20, 50, 200-day SMA), indicating a strong and sustained downtrend across all timeframes. The MACD confirms increasing bearish momentum, and Monte Carlo simulations show a very low probability of near-term upside.\n*   **Tactical Short Opportunity**: The technical setup suggests a high-probability short entry on a bounce towards immediate resistance levels, targeting key support breaks.\n*   **Exceptional Fundamental Health**: Microsoft boasts stellar financial health, a robust balance sheet, massive free cash flow generation, and outstanding profitability and growth. Its valuation, while premium, is largely justified by its market leadership in AI and Cloud.\n*   **Mixed Sentiment**: Public perception is generally bullish, driven by AI and Cloud narratives, with some analysts calling the stock \"oversold\" and a \"golden buying opportunity.\" However, recent price slides and specific unit challenges (Xbox) provide a counter-narrative that aligns with short-term technical weakness.\n*   **Low Corporate Risk**: As a blue-chip, MSFT carries exceptionally low corporate and financial risk, making any significant price deviation primarily a function of market dynamics rather than company-specific distress.\n\n---\n\n## Technical Setup & Action Plan\n\nMSFT exhibits a strongly bearish technical bias, making it an attractive candidate for a short-selling strategy. The stock is in a clear downtrend, with momentum indicators confirming increasing downward pressure.\n\n*   **Current Price**: $368.57\n*   **Trend**: Strongly Bearish (Price < 20-day SMA < 50-day SMA < 200-day SMA)\n*   **Momentum**: MACD bearish crossover, RSI approaching oversold (31.47)\n*   **Monte Carlo Simulation**: 3.5% probability of 10% upside in 30 days.\n\n**Action Plan: Short-Selling Strategy**\n\n*   **Recommended Entry Range (Short)**: **$390.00 - $396.00**\n    *   *Rationale*: This range targets a potential bounce towards the 20-day Simple Moving Average ($396.02), which is expected to act as strong overhead resistance, facilitating a resumption of the downtrend.\n*   **Target Price 1 (Short)**: **$352.83**\n    *   *Rationale*: This represents the 30-day low and a critical immediate support level. A break below this would confirm further downside.\n*   **Target Price 2 (Short)**: **$335.00**\n    *   *Rationale*: Should the 30-day low be convincingly breached, this level projects a continuation of the bearish trend, targeting a further decline.\n*   **Stop-Loss Level (Short)**: **$405.00**\n    *   *Rationale*: Placing the stop-loss above the 20-day and 50-day SMAs ($396.02 and $409.51 respectively) invalidates the bearish rejection thesis at these resistance levels, indicating a stronger-than-anticipated bounce or trend reversal.\n\n---\n\n## Fundamental Health vs. Sector\n\nMicrosoft Corporation exhibits **stellar financial health** and **outstanding profitability and growth**, positioning it as a leader within the technology sector.\n\n*   **Financial Strength**: The company maintains a robust balance sheet with a very low Total Debt/Equity ratio (30.27%) and strong liquidity (Quick Ratio 1.142, Current Ratio 1.283). It generates an enormous amount of Free Cash Flow ($37 billion+), providing immense financial flexibility for investments, acquisitions, and shareholder returns.\n*   **Growth & Profitability**: Microsoft's 18.3% YoY revenue growth for a company of its scale is highly impressive, driven by its dominant cloud (Azure) and productivity (Office 365) segments. Profit margins are exceptionally high (Profit Margin 39.34%, Operating Margin 46.33%), reflecting strong pricing power and operational efficiency.\n*   **Valuation**: While its valuation metrics (P/E 21.93x, PEG 1.15) suggest it is fairly valued to slightly overvalued, this premium is well-justified by its market leadership, consistent growth, and superior financial performance compared to most peers. The erroneous dividend yield of 99.0% was disregarded.\n\n---\n\n## Sentiment & Market Narrative\n\nThe market narrative for MSFT is predominantly **bullish**, driven by its strategic positioning, despite recent price weakness.\n\n*   **Dominant Narrative**: News flows heavily emphasize Microsoft's robust position in AI and Cloud computing, with analysts highlighting its deep embedding in enterprise spending. Phrases like \"Best Stock To Buy Now!\" and predictions of significant stock jumps (e.g., 33%) are common.\n*   **\"Oversold\" Perception**: Prominent analysts suggest MSFT is \"the Most Oversold Large-Cap Stock,\" framing recent dips as a \"golden buying opportunity.\"\n*   **Counter-Narratives**: Despite the overall bullish sentiment, recent headlines acknowledge a 4.5% stock slide, price target revisions, and challenges within the Xbox unit (layoffs, pricing changes). Broader \"AI concerns & market volatility\" also contribute to short-term pressures.\n*   **Retail Hype**: The language used in many headlines indicates a medium to high level of retail investor interest and excitement, particularly around the \"buy the dip\" and AI growth narratives.\n\n---\n\n## Risk Warnings & Guidelines\n\nMicrosoft (MSFT) is a quintessential blue-chip stock, characterized by **exceptionally low financial and operational risk**. Its robust fundamentals and dominant market position place it among the safest investments, though no stock is entirely immune to market forces.\n\n**Standardized Risk Description**:\nMSFT is a **Low-Risk** investment. The company exhibits outstanding financial health, market leadership, and a strong competitive moat. Corporate-specific risks such as financial distress, liquidity issues, or dilution are virtually non-existent. The primary risks are external, stemming from broader market dynamics and potential valuation adjustments.\n\n**Primary Risk Factors**:\n\n*   **Market Volatility**: MSFT's Beta of 1.103 indicates it may experience slightly larger price swings than the overall market during periods of high volatility.\n*   **Valuation Risk**: The stock's premium valuation is predicated on continued strong growth, particularly in AI and Cloud. Any slowdown in these key areas or a shift in market sentiment could lead to a re-evaluation.\n*   **Competition**: Microsoft operates in highly competitive sectors against formidable tech giants, requiring continuous innovation and strategic execution.\n\n**Liquidity & Slippage Assessment**:\n\n*   **Liquidity**: **Extremely High**. With a market capitalization exceeding $2.7 trillion and immense trading volume, MSFT is one of the most liquid stocks globally.\n*   **Slippage**: **Minimal to Negligible**. Investors can expect excellent execution and very low slippage, even for large block orders.\n\n**Corporate Risk Warning Signs**:\n**None Identified**. Microsoft's financial reports consistently demonstrate robust health, strong cash flow, and prudent management.\n\n**Risk Mitigation Guidelines (for Tactical Short Position)**:\n\n1.  **Strict Stop-Loss Discipline**: Given the tactical nature of this short position and Microsoft's underlying fundamental strength, adherence to the specified stop-loss level ($405.00) is paramount to protect against unexpected bounces or short squeezes.\n2.  **Appropriate Position Sizing**: Allocate a conservative portion of capital to this tactical short trade, aligning with your overall risk tolerance. Avoid over-leveraging.\n3.  **Monitor Market Sentiment**: While technicals are bearish, strong \"buy the dip\" sentiment could lead to volatility. Stay alert to shifts in market narrative.\n4.  **Diversification**: Ensure this tactical trade is part of a broader, diversified portfolio to mitigate overall market risk.\n5.  **Re-evaluate at Targets**: Be prepared to take profits at Target 1 and Target 2, as the underlying strength of MSFT means any significant dip could attract long-term buyers.\n\n---\n```json\n{\n  \"recommendation\": \"Sell\",\n  \"technical_score\": 2,\n  \"fundamental_score\": 9,\n  \"sentiment_score\": 7,\n  \"risk_score\": 2,\n  \"overall_rating\": 4,\n  \"entry_range\": \"$390.00 - $396.00\",\n  \"target_1\": \"$352.83\",\n  \"target_2\": \"$335.00\",\n  \"stop_loss\": \"$405.00\"\n}\n```",
+  "confidence": null,
+  "sources": [],
+  "value_traded": null,
+  "market_cap": null,
+  "rsi": 60.66529513654874,
+  "volatility": 30.281785106760346,
+  "recommendation": "Entry zone",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 5,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## MSFT research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 457.31; RSI 60.7; volatility 30.3%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.875416\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
-      "Date": "2026-04-02T00:00:00",
-      "Close": 412.3536987304688,
-      "Volume": 45012400
+      "Date": "2026-11-08T00:00:00",
+      "Close": 501.893798828125,
+      "Volume": 23049800
     },
     {
-      "Date": "2026-05-02T00:00:00",
-      "Close": 391.9246520996094,
-      "Volume": 66289200
+      "Date": "2026-12-08T00:00:00",
+      "Close": 490.5570983886719,
+      "Volume": 29001500
     },
     {
-      "Date": "2026-06-02T00:00:00",
-      "Close": 399.3615417480469,
-      "Volume": 53515300
+      "Date": "2026-08-13T00:00:00",
+      "Close": 494.99017333984375,
+      "Volume": 23039000
     },
     {
-      "Date": "2026-09-02T00:00:00",
-      "Close": 411.7662963867188,
-      "Volume": 45480500
+      "Date": "2026-08-14T00:00:00",
+      "Close": 493.51580810546875,
+      "Volume": 16217600
     },
     {
-      "Date": "2026-10-02T00:00:00",
-      "Close": 411.437744140625,
-      "Volume": 44857900
+      "Date": "2026-08-17T00:00:00",
+      "Close": 478.5230712890625,
+      "Volume": 29635800
     },
     {
-      "Date": "2026-11-02T00:00:00",
-      "Close": 402.5771789550781,
-      "Volume": 42491000
+      "Date": "2026-08-18T00:00:00",
+      "Close": 479.7981872558594,
+      "Volume": 24087600
     },
     {
-      "Date": "2026-12-02T00:00:00",
-      "Close": 400.0584106445313,
-      "Volume": 40802400
+      "Date": "2026-08-19T00:00:00",
+      "Close": 482.4679870605469,
+      "Volume": 19961900
     },
     {
-      "Date": "2026-02-13T00:00:00",
-      "Close": 399.5407409667969,
-      "Volume": 34091600
+      "Date": "2026-08-20T00:00:00",
+      "Close": 480.2223205566406,
+      "Volume": 20020800
     },
     {
-      "Date": "2026-02-17T00:00:00",
-      "Close": 395.1004943847656,
-      "Volume": 32078800
+      "Date": "2026-08-21T00:00:00",
+      "Close": 482.30828857421875,
+      "Volume": 22510800
     },
     {
-      "Date": "2026-02-18T00:00:00",
-      "Close": 397.8283386230469,
-      "Volume": 23223400
+      "Date": "2026-08-24T00:00:00",
+      "Close": 486.3704528808594,
+      "Volume": 17230800
     },
     {
-      "Date": "2026-02-19T00:00:00",
-      "Close": 397.5988464355469,
-      "Volume": 28234000
+      "Date": "2026-08-25T00:00:00",
+      "Close": 490.761962890625,
+      "Volume": 19519000
     },
     {
-      "Date": "2026-02-20T00:00:00",
-      "Close": 396.37152099609375,
-      "Volume": 34015200
+      "Date": "2026-08-26T00:00:00",
+      "Close": 495.4129638671875,
+      "Volume": 20758900
     },
     {
-      "Date": "2026-02-23T00:00:00",
-      "Close": 383.6390686035156,
-      "Volume": 43238300
+      "Date": "2026-08-27T00:00:00",
+      "Close": 504.0862121582031,
+      "Volume": 28688800
     },
     {
-      "Date": "2026-02-24T00:00:00",
-      "Close": 388.1593017578125,
-      "Volume": 33884700
+      "Date": "2026-08-28T00:00:00",
+      "Close": 512.5399169921875,
+      "Volume": 29207300
     },
     {
-      "Date": "2026-02-25T00:00:00",
-      "Close": 399.7342224121094,
-      "Volume": 43625500
+      "Date": "2026-08-31T00:00:00",
+      "Close": 506.31195068359375,
+      "Volume": 27208900
     },
     {
-      "Date": "2026-02-26T00:00:00",
-      "Close": 400.851806640625,
-      "Volume": 34405900
+      "Date": "2026-01-09T00:00:00",
+      "Close": 500.05401611328125,
+      "Volume": 21046900
     },
     {
-      "Date": "2026-02-27T00:00:00",
-      "Close": 391.8912048339844,
-      "Volume": 51367200
+      "Date": "2026-02-09T00:00:00",
+      "Close": 495.86212158203125,
+      "Volume": 15336100
     },
     {
-      "Date": "2026-02-03T00:00:00",
-      "Close": 397.6886291503906,
-      "Volume": 35474900
+      "Date": "2026-03-09T00:00:00",
+      "Close": 509.136474609375,
+      "Volume": 24125900
     },
     {
-      "Date": "2026-03-03T00:00:00",
-      "Close": 403.0570068359375,
-      "Volume": 38199200
+      "Date": "2026-04-09T00:00:00",
+      "Close": 498.736572265625,
+      "Volume": 18101800
     },
     {
-      "Date": "2026-04-03T00:00:00",
-      "Close": 404.32427978515625,
-      "Volume": 35808000
+      "Date": "2026-08-09T00:00:00",
+      "Close": 492.9976501464844,
+      "Volume": 18882300
     },
     {
-      "Date": "2026-05-03T00:00:00",
-      "Close": 409.79241943359375,
-      "Volume": 39001300
+      "Date": "2026-09-09T00:00:00",
+      "Close": 490.70208740234375,
+      "Volume": 12889600
     },
     {
-      "Date": "2026-06-03T00:00:00",
-      "Close": 408.0761413574219,
-      "Volume": 31123900
+      "Date": "2026-10-09T00:00:00",
+      "Close": 491.4905700683594,
+      "Volume": 16038800
     },
     {
-      "Date": "2026-09-03T00:00:00",
-      "Close": 408.5251770019531,
-      "Volume": 30131900
+      "Date": "2026-11-09T00:00:00",
+      "Close": 494.6744079589844,
+      "Volume": 14510500
     },
     {
-      "Date": "2026-10-03T00:00:00",
-      "Close": 404.8830871582031,
-      "Volume": 31706400
+      "Date": "2026-09-14T00:00:00",
+      "Close": 504.435546875,
+      "Volume": 23091900
     },
     {
-      "Date": "2026-11-03T00:00:00",
-      "Close": 404.0049743652344,
-      "Volume": 25512100
+      "Date": "2026-09-15T00:00:00",
+      "Close": 496.1615295410156,
+      "Volume": 17794600
     },
     {
-      "Date": "2026-12-03T00:00:00",
-      "Close": 400.9914855957031,
-      "Volume": 27263900
+      "Date": "2026-09-16T00:00:00",
+      "Close": 489.35467529296875,
+      "Volume": 16670300
     },
     {
-      "Date": "2026-03-13T00:00:00",
-      "Close": 394.6951293945313,
-      "Volume": 26848000
+      "Date": "2026-09-17T00:00:00",
+      "Close": 496.7903137207031,
+      "Volume": 17841600
     },
     {
-      "Date": "2026-03-16T00:00:00",
-      "Close": 399.0856323242188,
-      "Volume": 27733700
+      "Date": "2026-09-18T00:00:00",
+      "Close": 492.8279724121094,
+      "Volume": 39622300
     },
     {
-      "Date": "2026-03-17T00:00:00",
-      "Close": 398.5467834472656,
-      "Volume": 26228300
+      "Date": "2026-09-21T00:00:00",
+      "Close": 500.6428527832031,
+      "Volume": 27959900
     },
     {
-      "Date": "2026-03-18T00:00:00",
-      "Close": 390.9432678222656,
-      "Volume": 25908500
+      "Date": "2026-09-22T00:00:00",
+      "Close": 497.0398254394531,
+      "Volume": 21652800
     },
     {
-      "Date": "2026-03-19T00:00:00",
-      "Close": 388.1792297363281,
-      "Volume": 25138800
+      "Date": "2026-09-23T00:00:00",
+      "Close": 499.6248474121094,
+      "Volume": 19445600
     },
     {
-      "Date": "2026-03-20T00:00:00",
-      "Close": 381.0447082519531,
-      "Volume": 50853200
+      "Date": "2026-09-24T00:00:00",
+      "Close": 496.969970703125,
+      "Volume": 16657600
     },
     {
-      "Date": "2026-03-23T00:00:00",
-      "Close": 382.1722717285156,
-      "Volume": 29680100
+      "Date": "2026-09-25T00:00:00",
+      "Close": 515.1748046875,
+      "Volume": 38193100
     },
     {
-      "Date": "2026-03-24T00:00:00",
-      "Close": 371.9344177246094,
-      "Volume": 42733600
+      "Date": "2026-09-28T00:00:00",
+      "Close": 508.23822021484375,
+      "Volume": 19626900
     },
     {
-      "Date": "2026-03-25T00:00:00",
-      "Close": 370.2381286621094,
-      "Volume": 31181200
+      "Date": "2026-09-29T00:00:00",
+      "Close": 507.97869873046875,
+      "Volume": 21341800
     },
     {
-      "Date": "2026-03-26T00:00:00",
-      "Close": 365.1790771484375,
-      "Volume": 36836600
+      "Date": "2026-09-30T00:00:00",
+      "Close": 511.9111328125,
+      "Volume": 27223300
     },
     {
-      "Date": "2026-03-27T00:00:00",
-      "Close": 355.9989318847656,
-      "Volume": 37883400
+      "Date": "2026-01-10T00:00:00",
+      "Close": 511.811279296875,
+      "Volume": 19731900
     },
     {
-      "Date": "2026-03-30T00:00:00",
-      "Close": 358.1842041015625,
-      "Volume": 44797000
+      "Date": "2026-02-10T00:00:00",
+      "Close": 516.5322265625,
+      "Volume": 17822300
     },
     {
-      "Date": "2026-03-31T00:00:00",
-      "Close": 369.3699951171875,
-      "Volume": 45244400
+      "Date": "2026-05-10T00:00:00",
+      "Close": 524.1674194335938,
+      "Volume": 26604800
     },
     {
-      "Date": "2026-01-04T00:00:00",
-      "Close": 368.57171630859375,
-      "Volume": 29417200
+      "Date": "2026-06-10T00:00:00",
+      "Close": 528.2794799804688,
+      "Volume": 21107500
     },
     {
-      "Date": "2026-02-04T00:00:00",
-      "Close": 372.6528625488281,
-      "Volume": 24099100
+      "Date": "2026-07-10T00:00:00",
+      "Close": 528.7385864257812,
+      "Volume": 16790200
     },
     {
-      "Date": "2026-06-04T00:00:00",
-      "Close": 372.0741271972656,
-      "Volume": 16146600
+      "Date": "2026-08-10T00:00:00",
+      "Close": 521.6023559570312,
+      "Volume": 20228700
     },
     {
-      "Date": "2026-07-04T00:00:00",
-      "Close": 371.48541259765625,
-      "Volume": 21443300
+      "Date": "2026-09-10T00:00:00",
+      "Close": 534.0383911132812,
+      "Volume": 18500600
     },
     {
-      "Date": "2026-08-04T00:00:00",
-      "Close": 373.52099609375,
-      "Volume": 33064800
+      "Date": "2026-12-10T00:00:00",
+      "Close": 540.106689453125,
+      "Volume": 18314900
     },
     {
-      "Date": "2026-09-04T00:00:00",
-      "Close": 372.26373291015625,
-      "Volume": 30435300
+      "Date": "2026-10-13T00:00:00",
+      "Close": 542.4022216796875,
+      "Volume": 23852000
     },
     {
-      "Date": "2026-10-04T00:00:00",
-      "Close": 370.0684814453125,
-      "Volume": 28111100
+      "Date": "2026-10-14T00:00:00",
+      "Close": 532.6610107421875,
+      "Volume": 22324300
     },
     {
-      "Date": "2026-04-13T00:00:00",
-      "Close": 383.539306640625,
-      "Volume": 35745800
+      "Date": "2026-10-15T00:00:00",
+      "Close": 538.3999633789062,
+      "Volume": 24151200
     },
     {
-      "Date": "2026-04-14T00:00:00",
-      "Close": 392.2604064941406,
-      "Volume": 37504500
+      "Date": "2026-10-16T00:00:00",
+      "Close": 528.0299682617188,
+      "Volume": 24845700
     },
     {
-      "Date": "2026-04-15T00:00:00",
-      "Close": 410.3312683105469,
-      "Volume": 45063400
+      "Date": "2026-10-19T00:00:00",
+      "Close": 532.4913940429688,
+      "Volume": 17994900
     },
     {
-      "Date": "2026-04-16T00:00:00",
-      "Close": 419.3517456054688,
-      "Volume": 41642400
+      "Date": "2026-10-20T00:00:00",
+      "Close": 530.8445434570312,
+      "Volume": 14576000
     },
     {
-      "Date": "2026-04-17T00:00:00",
-      "Close": 421.8762817382813,
-      "Volume": 48568200
+      "Date": "2026-10-21T00:00:00",
+      "Close": 531.9224853515625,
+      "Volume": 13940100
     },
     {
-      "Date": "2026-04-20T00:00:00",
-      "Close": 417.1664733886719,
-      "Volume": 27582200
+      "Date": "2026-10-22T00:00:00",
+      "Close": 520.0753784179688,
+      "Volume": 21266600
     },
     {
-      "Date": "2026-04-21T00:00:00",
-      "Close": 423.2433166503906,
-      "Volume": 32048500
+      "Date": "2026-10-23T00:00:00",
+      "Close": 523.4987182617188,
+      "Volume": 13671500
     },
     {
-      "Date": "2026-04-22T00:00:00",
-      "Close": 431.984375,
-      "Volume": 29378200
+      "Date": "2026-10-26T00:00:00",
+      "Close": 531.5731201171875,
+      "Volume": 19021000
     },
     {
-      "Date": "2026-04-23T00:00:00",
-      "Close": 414.8514709472656,
-      "Volume": 38308000
+      "Date": "2026-10-27T00:00:00",
+      "Close": 530.3056030273438,
+      "Volume": 19532300
     },
     {
-      "Date": "2026-04-24T00:00:00",
-      "Close": 423.7023010253906,
-      "Volume": 27457400
+      "Date": "2026-10-28T00:00:00",
+      "Close": 529.9862060546875,
+      "Volume": 28594200
     },
     {
-      "Date": "2026-04-27T00:00:00",
-      "Close": 423.9018859863281,
-      "Volume": 30867300
+      "Date": "2026-10-29T00:00:00",
+      "Close": 529.1178588867188,
+      "Volume": 39333200
     },
     {
-      "Date": "2026-04-28T00:00:00",
-      "Close": 428.3222961425781,
-      "Volume": 30438100
+      "Date": "2026-10-30T00:00:00",
+      "Close": 520.9036865234375,
+      "Volume": 35652000
     },
     {
-      "Date": "2026-04-29T00:00:00",
-      "Close": 423.5426330566406,
-      "Volume": 38288300
+      "Date": "2026-02-11T00:00:00",
+      "Close": 506.1422424316406,
+      "Volume": 34743300
     },
     {
-      "Date": "2026-04-30T00:00:00",
-      "Close": 406.8987121582031,
-      "Volume": 70909400
+      "Date": "2026-03-11T00:00:00",
+      "Close": 519.9855346679688,
+      "Volume": 20010200
     },
     {
-      "Date": "2026-01-05T00:00:00",
-      "Close": 413.5443115234375,
-      "Volume": 31372400
+      "Date": "2026-04-11T00:00:00",
+      "Close": 554.7283935546875,
+      "Volume": 50807800
     },
     {
-      "Date": "2026-04-05T00:00:00",
-      "Close": 412.72607421875,
-      "Volume": 28066500
+      "Date": "2026-05-11T00:00:00",
+      "Close": 534.896728515625,
+      "Volume": 42507900
     },
     {
-      "Date": "2026-05-05T00:00:00",
-      "Close": 410.4909362792969,
-      "Volume": 25700900
+      "Date": "2026-06-11T00:00:00",
+      "Close": 529.5869750976562,
+      "Volume": 26956400
     },
     {
-      "Date": "2026-06-05T00:00:00",
-      "Close": 413.0653381347656,
-      "Volume": 30285900
+      "Date": "2026-09-11T00:00:00",
+      "Close": 544.1288452148438,
+      "Volume": 25337400
     },
     {
-      "Date": "2026-07-05T00:00:00",
-      "Close": 419.8606262207031,
-      "Volume": 34942400
+      "Date": "2026-10-11T00:00:00",
+      "Close": 532.1320190429688,
+      "Volume": 26940900
     },
     {
-      "Date": "2026-08-05T00:00:00",
-      "Close": 414.2228393554688,
-      "Volume": 33383800
+      "Date": "2026-11-11T00:00:00",
+      "Close": 520.125244140625,
+      "Volume": 29076800
     },
     {
-      "Date": "2026-11-05T00:00:00",
-      "Close": 411.7681579589844,
-      "Volume": 35657900
+      "Date": "2026-12-11T00:00:00",
+      "Close": 521.9916381835938,
+      "Volume": 18644000
     },
     {
-      "Date": "2026-12-05T00:00:00",
-      "Close": 406.8887023925781,
-      "Volume": 38594200
+      "Date": "2026-11-13T00:00:00",
+      "Close": 522.8699340820312,
+      "Volume": 26189200
     },
     {
-      "Date": "2026-05-13T00:00:00",
-      "Close": 404.3342590332031,
-      "Volume": 29667100
+      "Date": "2026-11-16T00:00:00",
+      "Close": 516.9912719726562,
+      "Volume": 30218600
     },
     {
-      "Date": "2026-05-14T00:00:00",
-      "Close": 408.5451354980469,
-      "Volume": 27077500
+      "Date": "2026-11-17T00:00:00",
+      "Close": 505.2639465332031,
+      "Volume": 27992800
     },
     {
-      "Date": "2026-05-15T00:00:00",
-      "Close": 421.0081481933594,
-      "Volume": 50771200
+      "Date": "2026-11-18T00:00:00",
+      "Close": 507.30999755859375,
+      "Volume": 22050100
     },
     {
-      "Date": "2026-05-18T00:00:00",
-      "Close": 422.6246643066406,
-      "Volume": 32564100
+      "Date": "2026-11-19T00:00:00",
+      "Close": 498.29998779296875,
+      "Volume": 29350600
     },
     {
-      "Date": "2026-05-19T00:00:00",
-      "Close": 416.5178833007813,
-      "Volume": 33018700
+      "Date": "2026-11-20T00:00:00",
+      "Close": 484.5199890136719,
+      "Volume": 47200000
     },
     {
-      "Date": "2026-05-20T00:00:00",
-      "Close": 420.1499938964844,
-      "Volume": 27864000
+      "Date": "2026-11-23T00:00:00",
+      "Close": 492.5,
+      "Volume": 30404400
     },
     {
-      "Date": "2026-05-21T00:00:00",
-      "Close": 419.0899963378906,
-      "Volume": 31393500
+      "Date": "2026-11-24T00:00:00",
+      "Close": 496.1300048828125,
+      "Volume": 23104500
     },
     {
-      "Date": "2026-05-22T00:00:00",
-      "Close": 418.5700073242188,
-      "Volume": 22390300
+      "Date": "2026-11-25T00:00:00",
+      "Close": 489.92999267578125,
+      "Volume": 26759500
     },
     {
-      "Date": "2026-05-26T00:00:00",
-      "Close": 416.0299987792969,
-      "Volume": 30398000
+      "Date": "2026-11-27T00:00:00",
+      "Close": 492.8500061035156,
+      "Volume": 12489400
     },
     {
-      "Date": "2026-05-27T00:00:00",
-      "Close": 412.6700134277344,
-      "Volume": 28901500
+      "Date": "2026-11-30T00:00:00",
+      "Close": 487.20001220703125,
+      "Volume": 40284300
     },
     {
-      "Date": "2026-05-28T00:00:00",
-      "Close": 426.989990234375,
-      "Volume": 47250500
+      "Date": "2026-01-12T00:00:00",
+      "Close": 475.4599914550781,
+      "Volume": 34237000
     },
     {
-      "Date": "2026-05-29T00:00:00",
-      "Close": 450.239990234375,
-      "Volume": 79654400
+      "Date": "2026-02-12T00:00:00",
+      "Close": 476.5400085449219,
+      "Volume": 22974200
     },
     {
-      "Date": "2026-01-06T00:00:00",
-      "Close": 460.5199890136719,
-      "Volume": 53628900
+      "Date": "2026-03-12T00:00:00",
+      "Close": 467.1099853515625,
+      "Volume": 20402300
     },
     {
-      "Date": "2026-02-06T00:00:00",
-      "Close": 441.30999755859375,
-      "Volume": 37036800
+      "Date": "2026-04-12T00:00:00",
+      "Close": 450.0,
+      "Volume": 28213200
     },
     {
-      "Date": "2026-03-06T00:00:00",
-      "Close": 427.3399963378906,
-      "Volume": 39037000
+      "Date": "2026-07-12T00:00:00",
+      "Close": 458.57000732421875,
+      "Volume": 22044700
     },
     {
-      "Date": "2026-04-06T00:00:00",
-      "Close": 428.0499877929688,
-      "Volume": 26899500
+      "Date": "2026-08-12T00:00:00",
+      "Close": 476.8800048828125,
+      "Volume": 27313200
     },
     {
-      "Date": "2026-05-06T00:00:00",
-      "Close": 416.6700134277344,
-      "Volume": 34782200
+      "Date": "2026-09-12T00:00:00",
+      "Close": 457.8900146484375,
+      "Volume": 26886400
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 411.739990234375,
-      "Volume": 32086700
+      "Date": "2026-10-12T00:00:00",
+      "Close": 441.6000061035156,
+      "Volume": 25867600
     },
     {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 403.4100036621094,
-      "Volume": 35317300
+      "Date": "2026-11-12T00:00:00",
+      "Close": 439.9100036621094,
+      "Volume": 26942600
     },
     {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 397.3599853515625,
-      "Volume": 32576000
+      "Date": "2026-12-14T00:00:00",
+      "Close": 428.19000244140625,
+      "Volume": 27137700
     },
     {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 390.3399963378906,
-      "Volume": 47224100
+      "Date": "2026-12-15T00:00:00",
+      "Close": 422.2799987792969,
+      "Volume": 31118000
     },
     {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 390.739990234375,
-      "Volume": 34865800
+      "Date": "2026-12-16T00:00:00",
+      "Close": 422.2900085449219,
+      "Volume": 31134600
     },
     {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 399.760009765625,
-      "Volume": 32266400
+      "Date": "2026-12-17T00:00:00",
+      "Close": 439.20001220703125,
+      "Volume": 35646300
     },
     {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 393.8299865722656,
-      "Volume": 31506800
+      "Date": "2026-12-18T00:00:00",
+      "Close": 452.1499938964844,
+      "Volume": 62867500
     },
     {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 378.9100036621094,
-      "Volume": 41987800
+      "Date": "2026-12-21T00:00:00",
+      "Close": 458.760009765625,
+      "Volume": 28511900
     },
     {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 379.3999938964844,
-      "Volume": 59714200
+      "Date": "2026-12-22T00:00:00",
+      "Close": 458.9100036621094,
+      "Volume": 18197500
     },
     {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 367.3399963378906,
-      "Volume": 45171100
+      "Date": "2026-12-23T00:00:00",
+      "Close": 460.2099914550781,
+      "Volume": 12493000
     },
     {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 373.9400024414063,
-      "Volume": 40647600
+      "Date": "2026-12-24T00:00:00",
+      "Close": 466.6300048828125,
+      "Volume": 7264200
     },
     {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 365.4599914550781,
-      "Volume": 44509900
+      "Date": "2026-12-28T00:00:00",
+      "Close": 463.7300109863281,
+      "Volume": 11063300
     },
     {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 352.8299865722656,
-      "Volume": 66179000
+      "Date": "2026-12-29T00:00:00",
+      "Close": 461.8399963378906,
+      "Volume": 11752500
     },
     {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 372.9700012207031,
-      "Volume": 186201600
+      "Date": "2026-12-30T00:00:00",
+      "Close": 462.1700134277344,
+      "Volume": 15204900
     },
     {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 368.5700073242188,
-      "Volume": 51014000
+      "Date": "2026-12-31T00:00:00",
+      "Close": 457.30999755859375,
+      "Volume": 14573500
     }
   ]
 }

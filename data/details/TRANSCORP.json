@@ -1,127 +1,140 @@
 {
   "symbol": "TRANSCORP",
-  "name": "Transnational Corporation",
+  "name": "Transnational Corporation Plc",
   "market": "NGX",
-  "price": 40.0,
-  "change_pct": NaN,
-  "rsi": 32.124352329275965,
-  "volatility": 63.214289910672164,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
+  "sector": "Energy & conglomerate",
+  "price": 33.4,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 46509967.85,
+  "market_cap": 339410718971.6,
+  "rsi": 38.65671641629494,
+  "volatility": 122.61060231622298,
+  "recommendation": "Watch",
+  "overall_rating": 4,
+  "technical_score": 4,
+  "fundamental_score": 6,
   "sentiment_score": 5,
-  "risk_score": 5,
+  "risk_score": 3,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "## TRANSCORP research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 33.40; RSI 38.7; volatility 122.6%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 46509967.85\n- Fundamentals: Stock: TRANSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 33.4 (sources {'kobo': 33.4, 'ngn_market': 33.4}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 7.92% | YTD: None%\n- Volume (conservative): 1437348.0 | Value traded NGN: 46509967.85\n- Market cap NGN: 339410718971.6 | Shares outstanding: 10161997574.0\n- Sector: CONGLOMERATES | 52wk range: 29.4 - 55.05\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 46.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 46.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 44.85,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 45.9,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 45.9,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 46.9,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 45.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 45.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 42.75,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 41.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 44.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 44.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 41.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 40.05,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 41.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 41.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 40.0,
-      "Volume": NaN
+      "Close": 39.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 45.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 46.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 45.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 45.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 33.4,
+      "Volume": 1437348.0
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "symbol": "INTENEGINS",
+  "name": "International Energy Insurance Plc",
+  "market": "NGX",
+  "sector": "Insurance",
+  "price": 3.46,
+  "change_pct": -1.9830028328611853,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 315444996.04,
+  "market_cap": 32385183031.94,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## INTENEGINS research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 3.46; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 315444996.04\n- Fundamentals: Stock: INTENEGINS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 3.46 (sources {'kobo': 3.46, 'ngn_market': 3.46}, spread 0.0%, confidence Medium)\n- Change: -1.9830028328611853% | 7d: 16.11% | YTD: None%\n- Volume (conservative): 91169074.0 | Value traded NGN: 315444996.04\n- Market cap NGN: 32385183031.94 | Shares outstanding: 9359879489.0\n- Sector: FINANCIAL SERVICES | 52wk range: 1.59 - 9.64\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 3.46,
+      "Volume": 91169074.0
+    }
+  ]
+}

@@ -2,131 +2,144 @@
   "symbol": "ZENITHBANK",
   "name": "Zenith Bank Plc",
   "market": "NGX",
-  "price": 110.5,
-  "change_pct": NaN,
-  "rsi": 25.225225224164717,
-  "volatility": 38.26993789299379,
-  "recommendation": "Hold",
-  "overall_rating": 5,
+  "sector": "Banks",
+  "price": 111.0,
+  "change_pct": 2.7777777777777777,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 2856409509.0,
+  "market_cap": 4558751130000.0,
+  "rsi": 46.153846152741615,
+  "volatility": 78.8433947753241,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
   "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "Let me analyze the data provided:\n\n**Technical metrics:**\n- Current Price: 111.00\n- 20-day SMA: 119.47 (price below 20-day SMA \u2014 bearish short-term)\n- 50-day SMA: 111.00 (price exactly at 50-day SMA)\n- 200-day SMA: 111.00 (price exactly at 200-day SMA)\n- RSI-14: 46.15 (neutral, slightly below 50)\n- MACD: 0.0000 across all lines (flat, no momentum signal \u2014 possibly data issue or flat trend)\n- Annualized Historical Volatility: 78.84% (very high)\n- Monte Carlo Probability of 15% upside in 30 days: 8.5% (low probability of near-term upside)\n- 30-day Low: 110.00, 30-day High: 129.00 (price near bottom of 30-day range)\n\n**Fundamental data:**\n- Price NGN 111.0, consensus from two sources with 0% spread, Medium confidence\n- Change: +2.78% daily, +3.06% 7d\n- Volume: 25.7M shares, NGN 2.86B traded \u2014 decent liquidity\n- Market cap: NGN 4.56 trillion\n- Sector: Financial Services\n- 52wk range: 60.0 - 136.9 (price at ~81% of 52-week range... let me compute: (111-60)/(136.9-60) = 51/76.9 = 66.3% of range)\n- Earnings, dividend cover, book value NOT available \u2014 must verify in NGX filings\n- Trade date: 2026-12-31\n\n**Headlines:**\n- Zenith Bank emerges Nigeria's biggest financial institution (Proshare)\n- First HoldCo is Nigeria's most valuable bank at $3.5bn (conflicting narrative \u2014 Zenith biggest vs First HoldCo most valuable)\n- Zenith Bank delivers 74% return to shareholders in 12 months\n- Tinubu congratulates Jim Ovia on 75th birthday\n- Assets of Nigeria's 10 biggest banks rise to N256.88tn\n- Zenith Bank, CBN stress stronger audit independence as digital risks reshape banking\n- Zenith Bank announces closed period ahead of FY 2026 financial results (important \u2014 closed period means insiders can't trade, results coming)\n- Zenith Beta Life promo\n\n**Deterministic label: Research deeper** \u2014 I must use exactly this label.\n\nKey observations:\n1. Price has pulled back from 30-day high of 129 to 111, sitting right at 50-day and 200-day SMAs (both at 111.00 \u2014 interesting coincidence, suggesting these are confluent support).\n2. Price below 20-day SMA (119.47) \u2014 short-term downtrend.\n3. RSI 46 \u2014 neutral.\n4. MACD at zero \u2014 no momentum signal.\n5. High volatility (78.84% annualized).\n6. Only 8.5% probability of 15% upside in 30 days per Monte Carlo.\n7. Closed period ahead of FY 2026 results \u2014 catalyst pending, but also risk.\n8. Strong narrative: biggest financial institution, 74% shareholder return over 12 months.\n9. Conflicting headlines about whether Zenith or First HoldCo is most valuable \u2014 narrative competition.\n10. Missing fundamentals: no P/E, no yield, no book value \u2014 must verify.\n\nThe label is \"Research deeper\" \u2014 so the memo should reflect that: data is present (price, liquidity, consensus) but fundamentals are incomplete and technicals are mixed/neutral, so deeper research is warranted before entry.\n\nHmm, the JSON schema requires those keys. I can put \"N/A\" as strings. That seems consistent with \"Do not invent entry/target/stop prices.\"\n\nActually, let me reconsider. The evidence: price at 111, sitting exactly on 50-day and 200-day SMA (111.00), 30-day low at 110. This is a technically significant confluence. But MACD is flat at zero, RSI neutral, price below 20-day SMA, and Monte Carlo says only 8.5% chance of 15% upside in 30 days. The trend is weak/mixed. The deterministic label is \"Research deeper\" not \"Entry zone.\" So entry levels should be N/A \u2014 the setup isn't confirmed. I'll note the 110-111 support zone as a watch level but not formalize entry/target/stop.\n\nFor the JSON:\n- recommendation: \"Research deeper\"\n- technical_score: mixed \u2014 price below 20SMA, at 50/200 SMA, RSI 46, MACD flat, low Monte Carlo prob. I'd say 4-5. Let's say 4.\n- fundamental_score: data missing (no P/E, yield, book value), but strong narrative (biggest bank, 74% return, rising sector assets). Missing data should lower score \u2014 maybe 5 (neutral due to insufficient verification). Actually since earnings data is absent, I'd say 5 with caveat, or 4. Let me go 5.\n- sentiment_score: headlines mostly positive (biggest financial institution, 74% return, birthday congrats, promos), some competitive narrative (First HoldCo most valuable). Sentiment is positive \u2014 7.\n- risk_score: high volatility 78.84%, closed period pending results, missing fundamentals, low Monte Carlo upside probability. Risk is elevated \u2014 7 or 8. Let's say 7.\n- overall_rating: weighted \u2014 maybe 5.\n\nWait \u2014 should I provide levels? The instruction: \"entry/target/stop only if evidence supports them, else N/A\" and \"Do not invent entry/target/stop prices.\" The evidence is mixed; the label is Research deeper. I'll go N/A but mention the 110-111 support and 119.47 (20-day SMA) / 129 (30-day high) as reference levels to watch in the technical section. That's not inventing \u2014 those are computed metrics. But formal entry/target/stop: N/A.\n\nActually, hmm. Let me think again. The support confluence at 110-111 is real evidence. But a formal entry requires a confirmed setup, which we don't have (MACD flat, price below 20SMA, low upside probability). The \"Research deeper\" label itself suggests not yet actionable. N/A is the right call.\n\nNow the memo structure:\n\n1. **Executive Summary**: Label \"Research deeper\" \u2014 key reasons: price at key SMA confluence after pullback from 129; momentum flat; fundamentals unverified in feed; closed period ahead of FY2026 results; strong sector narrative but competitive pressure from First HoldCo.\n\n2. **Technical Setup**: \n- Price 111.00, below 20-day SMA (119.47) \u2014 short-term weakness\n- Sitting exactly on 50-day and 200-day SMAs (both 111.00) \u2014 major confluence support; also 30-day low at 110\n- RSI 46.15 \u2014 neutral, no oversold bounce signal\n- MAC",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 128.85,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 125.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 124.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 124.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 128.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 128.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 129.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 127.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 124.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 124.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 123.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 120.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 119.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 115.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 110.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 117.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 117.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 114.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 115.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 114.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 113.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 110.5,
-      "Volume": NaN
+      "Close": 110.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 128.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 129.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 127.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 111.0,
+      "Volume": 25733419.0
     }
   ]
 }

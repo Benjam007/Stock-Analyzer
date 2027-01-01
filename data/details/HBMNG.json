@@ -1,0 +1,35 @@
+{
+  "symbol": "HBMNG",
+  "name": "HBM Nigeria Plc",
+  "market": "NGX",
+  "sector": "Cement & industrials",
+  "price": 363.7,
+  "change_pct": 5.42028985507246,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 528603694.6,
+  "market_cap": 5858405221895.2,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## HBMNG research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 363.70; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 528603694.6\n- Fundamentals: Stock: HBMNG (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 363.7 (sources {'kobo': 363.7, 'ngn_market': 363.7}, spread 0.0%, confidence Medium)\n- Change: 5.42028985507246% | 7d: 12.74% | YTD: None%\n- Volume (conservative): 1492603.0 | Value traded NGN: 528603694.6\n- Market cap NGN: 5858405221895.2 | Shares outstanding: 16107795496.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.0 - 389.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 363.7,
+      "Volume": 1492603.0
+    }
+  ]
+}

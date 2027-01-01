@@ -1,0 +1,35 @@
+{
+  "symbol": "DANGREF",
+  "name": "Dangote Petroleum Refinery & Petrochemicals",
+  "market": "NGX",
+  "sector": "Energy",
+  "price": 560.3,
+  "change_pct": 0.05357142857142046,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 3098115536.1,
+  "market_cap": 70294630579330.3,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nThe stock trades at NGN\u202f560.30 with virtually no price movement in the past 30\u202fdays, rendering deterministic technical indicators flat (SMA, RSI, MACD, volatility\u202f=\u202f0%). Fundamental filings lack earnings, dividend, and book\u2011value data, preventing any valuation\u2011based conclusion. News flow is mixed \u2013 profit\u2011taking pressure, regulatory free\u2011float compliance, and the company\u2019s outsized market\u2011share influence the narrative. Given the data gaps, a deeper dive into NGX filings, earnings releases, and free\u2011float compliance details is required before any positioning.\n\n---\n\n### Technical Setup  \n- **Current price:** NGN\u202f560.30  \n- **20\u2011/50\u2011/200\u2011day SMA:** NGN\u202f560.30 (identical to price)  \n- **RSI (14):** 50.0 (neutral)  \n- **MACD:** Line\u202f=\u202f0, Signal\u202f=\u202f0, Histogram\u202f=\u202f0 (no trend signal)  \n- **Annualized volatility:** 0\u202f% (no observed price variation)  \n- **Monte\u2011Carlo 30\u2011day 15\u202f% upside probability:** 0\u202f%  \n\n> **Entry / Target / Stop:** *N/A* \u2013 deterministic metrics provide no actionable levels.\n\n---\n\n### Fundamental Health vs. Sector  \n- **Market cap:** NGN\u202f70.3\u202ftrillion (very large)  \n- **Shares outstanding:** 125.5\u202fbillion  \n- **Sector:** Oil & Gas \u2013 a core driver of the Nigerian economy.  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the supplied feed.  \n\n**Verdict:** The company enjoys massive scale and sector relevance, but the absence of profitability and valuation metrics precludes a concrete fundamental health assessment. Further review of NGX filings and upcoming earnings releases is essential.\n\n---\n\n### Sentiment & Market Narrative  \n| Date | Headline (summary) | Sentiment |\n|------|--------------------|-----------|\n| 31\u202fDec\u202f2026 | \u201cStock Market Drops by N362.5bn on Profit\u2011taking in Dangote Refinery\u201d | Negative \u2013 short\u2011term profit\u2011taking pressure |\n| 01\u202fJan\u202f2027 | \u201cAliko Dangote\u2019s two companies now make up 40\u202f% of Nigeria\u2019s stock market\u201d | Positive \u2013 highlights market dominance |\n| 23\u202fDec\u202f2026 | \u201cDangote refinery reviews steps to meet new 10\u202f% free\u2011float rule\u201d (Reuters/Bloomberg) | Neutral\u2011to\u2011Positive \u2013 regulatory compliance effort |\n| 28\u202fDec\u202f2026 | \u201cDangote Cement, Dangote Refinery Help Drive N6.88\u202ftrn Christmas Eve Stock Rally\u201d | Positive \u2013 contribution to market rally |\n| 30\u202fDec\u202f2026 | \u201cNigeria\u2019s Capital Market Surpasses N220\u202ftn as Dangote Listing Boosts Growth\u201d | Positive \u2013 overall market uplift |\n| 29\u202fDec\u202f2026 | \u201cDangote Refinery Increasingly Relies on Domestic Nigerian Crude\u201d | Mixed \u2013 operational focus but potential supply\u2011risk |\n| 06\u202fDec\u202f2026 | \u201cDangote Group Eyes New Investments in Egypt\u201d | Positive \u2013 diversification signal |\n\nOverall sentiment leans **neutral\u2011to\u2011slightly positive**, driven by the company\u2019s market\u2011share weight and compliance actions, but tempered by short\u2011term profit\u2011taking and regulatory free\u2011float adjustments.\n\n---\n\n### Risk Warnings & Guidelines  \n- **Liquidity:** High average daily volume (~5.5\u202fm shares) suggests adequate tradability, but price rigidity in the data may mask hidden order\u2011book imbalances.  \n- **Regulatory risk:** Ongoing free\u2011float compliance (minimum 10\u202f% public float) could trigger share\u2011structure changes or trading restrictions.  \n- **Concentration risk:** Dangote entities represent ~40\u202f% of NGX market cap; systemic shocks to the conglomerate could affect the broader market.  \n- **Information risk:** Absence of earnings, cash\u2011flow, and valuation data increases uncertainty; reliance on unverified headlines adds narrative bias.  \n\n**Guidelines:**  \n- Limit exposure to **\u2264\u202f5\u202f% of portfolio** until earnings and free\u2011float status are clarified.  \n- Use **limit orders** near the current price to avoid slippage if a sudden price move occurs after news releases.  \n- Monitor NGX announcements on free\u2011float compliance and upcoming quarterly results closely.  \n\n---",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 560.3,
+      "Volume": 5529387.0
+    }
+  ]
+}

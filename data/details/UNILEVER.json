@@ -1,0 +1,35 @@
+{
+  "symbol": "UNILEVER",
+  "name": "Unilever Nigeria Plc",
+  "market": "NGX",
+  "sector": "Consumer & food",
+  "price": 146.9,
+  "change_pct": 8.014705882352946,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 161112243.5,
+  "market_cap": 843941295757.3,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## UNILEVER research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 146.90; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 161112243.5\n- Fundamentals: Stock: UNILEVER (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 146.9 (sources {'kobo': 146.9, 'ngn_market': 146.9}, spread 0.0%, confidence Medium)\n- Change: 8.014705882352946% | 7d: 18.18% | YTD: None%\n- Volume (conservative): 1176585.0 | Value traded NGN: 161112243.5\n- Market cap NGN: 843941295757.3 | Shares outstanding: 5745005417.0\n- Sector: CONSUMER GOODS | 52wk range: 72.0 - 172.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 146.9,
+      "Volume": 1176585.0
+    }
+  ]
+}

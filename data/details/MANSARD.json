@@ -1,0 +1,35 @@
+{
+  "symbol": "MANSARD",
+  "name": "AXA Mansard Insurance Plc",
+  "market": "NGX",
+  "sector": "Insurance",
+  "price": 11.6,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 3463957.1999999997,
+  "market_cap": 104400000000.0,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Watch",
+  "overall_rating": 5,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 3,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## MANSARD research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 11.60; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3463957.1999999997\n- Fundamentals: Stock: MANSARD (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 11.6 (sources {'kobo': 11.6, 'ngn_market': 11.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 10.48% | YTD: None%\n- Volume (conservative): 298617.0 | Value traded NGN: 3463957.1999999997\n- Market cap NGN: 104400000000.0 | Shares outstanding: 9000000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 10.25 - 18.7\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 11.6,
+      "Volume": 298617.0
+    }
+  ]
+}

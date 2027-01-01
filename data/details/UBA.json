@@ -2,131 +2,144 @@
   "symbol": "UBA",
   "name": "United Bank for Africa",
   "market": "NGX",
-  "price": 39.65,
-  "change_pct": NaN,
-  "rsi": 22.834645664256882,
-  "volatility": 21.999327060563857,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
-  "risk_score": 5,
+  "sector": "Banks",
+  "price": 42.05,
+  "change_pct": 2.5609756097560905,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 8965363474.3,
+  "market_cap": 1858449171659.3499,
+  "rsi": 58.37563450946944,
+  "volatility": 46.593255454231084,
+  "recommendation": "Entry zone",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "# UBA (United Bank for Africa) \u2014 NGX Research Memo\n\n**Research Label: Entry zone**\n*Data reference: trade date 2026-12-31 | Price NGN 42.05 | Market cap NGN 1.86trn*\n\n---\n\n## 1. Executive Summary\n\n**Label: Entry zone**\n\nUBA is trading at NGN 42.05, sitting directly on its 50-day and 200-day simple moving averages (both 42.05) and marginally above its 20-day SMA (41.39). That confluence \u2014 price reclaiming the medium- and long-term trend lines after a 13.34% seven-day advance \u2014 is the core basis for the Entry zone classification. Momentum is constructive but not stretched (RSI-14 at 58.38), and the stock remains roughly 24% below its 52-week high of NGN 55.20, leaving visible room to prior supply.\n\nTwo caveats temper conviction. First, the Monte Carlo model assigns only an **8.5% probability** of a 15% upside move within 30 days, implying the base case is a grind rather than a breakout. Second, the MACD line, signal and histogram all read 0.0000 \u2014 a degenerate/flat output that should be treated as **unavailable momentum confirmation**, not as a neutral signal. Fundamental inputs (earnings, book value, dividend cover) are absent from this feed and must be verified in NGX filings before sizing.\n\n---\n\n## 2. Technical Setup\n\n| Metric | Value | Read |\n|---|---|---|\n| Price | 42.05 | At 50DMA / 200DMA |\n| 20-day SMA | 41.39 | Price above \u2014 short-term bullish |\n| 50-day SMA | 42.05 | Price at parity |\n| 200-day SMA | 42.05 | Price at parity |\n| RSI-14 | 58.38 | Constructive, not overbought |\n| MACD (line/signal/hist) | 0.0000 / 0.0000 / 0.0000 | **Unavailable \u2014 no confirmation** |\n| Annualized volatility | 46.59% | High; wide expected range |\n| MC prob. +15% in 30 days | 8.5% | Low \u2014 breakout unlikely near-term |\n| 30-day range | 39.05 \u2013 44.50 | ~13% band |\n\n**Structure:** The 20/50/200 SMA cluster between 41.39 and 42.05 forms a tight support shelf. A sustained hold above 42.05 keeps the trend-neutral-to-positive posture intact; a daily close below 41.39 would invalidate the setup and shift the read back to Watch.\n\n**Levels (derived strictly from observed range data):**\n- **Entry range:** NGN 41.00 \u2013 42.05 (20DMA to current price; accumulation on the SMA shelf)\n- **Target 1:** NGN 44.50 (30-day high)\n- **Target 2:** NGN 55.20 (52-week high)\n- **Stop loss:** NGN 38.90 (below the 30-day low of 39.05)\n\nRisk/reward to Target 1 from a 41.50 midpoint is roughly 1.2:1; to Target 2 roughly 3.5:1. The 8.5% Monte Carlo probability argues for scaling into Target 1 rather than anticipating Target 2 in a single 30-day window.\n\n---\n\n## 3. Fundamental Health vs. Sector\n\n**Verdict: Unverified \u2014 treat as incomplete.**\n\nThe feed provides market-level data only: market cap of NGN 1.86trn on 44.20bn shares outstanding, with NGN 8.97bn traded value on 214.0m shares \u2014 deep liquidity for the NGX and a positive for execution quality. Sector classification is Financial Services (banking).\n\n**Not available in this feed and not to be assumed:** P/E, price-to-book, earnings growth, dividend yield, dividend cover, capital adequacy, NPL ratio, or ROE. No valuation conclusion can be drawn. The single most relevant fundamental datapoint is qualitative: a CardinalStone note (04 Dec 2026) titled *\"Heavier Taxes and Impairments Weigh on Earnings\"* \u2014 a direct signal that earnings quality is under pressure from tax and credit-impairment charges. That is a material headwind to any valuation-based thesis and must be reconciled against the HY2026 interim report before entry.\n\nSector context: Nigerian bank recapitalisation is driving West African banking rankings (African Business, Oct 2026), and UBA's expansion optionality is constrained by the CBN's 10% foreign-investment cap (management commentary, Nov 2026). Both are structural, not quarter-specific.\n\n---\n\n## 4. Sentiment & Market Narrative\n\n**Verdict: Mildly positive, with headline noise.**\n\nPositive flows:\n- **Price action itself is the strongest sentiment datapoint** \u2014 +2.56% on the day and +13.34% over seven days on heavy turnover (NGN 8.97bn), consistent with institutional accumulation rather than retail drift.\n- **UBA Locale** retail-experience rollout drew large crowds in Lagos (Premium Times, 19 Dec 2026) \u2014 favourable brand and SME-franchise narrative.\n- **Litigation win:** court victory in a NGN 156bn debt recovery case (Punch, Oct 2026) \u2014 removes a balance-sheet overhang.\n- Peer-group coverage placing Nigerian banks among Africa's most valuable (First HoldCo at $3.5bn) supports sector sentiment.\n\nNegative / cautionary flows:\n- **NGN 5m damages award** over an ATM accessibility rule for a blind customer (TechCabal, 31 Dec 2026) \u2014 financially immaterial, reputationally minor, but adds to a regulatory-conduct pattern.\n- **Earnings-quality commentary** (CardinalStone) on taxes and impairments.\n- **Expansion shelved** in Ethiopia/Angola due to the CBN foreign-investment cap \u2014 removes a growth narrative pillar.\n\nNet: the news tape is supportive of the price trend but does not independently justify a valuation re-rating.\n\n---\n\n## 5. Risk Warnings & Guidelines\n\n**Standardised risk description.** UBA is a large-cap Nigerian bank with high realised volatility (46.59% annual",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 44.3,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 44.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 43.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 43.3,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 43.6,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 43.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 43.3,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 43.1,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 41.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 41.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 40.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 39.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 40.05,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 40.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 39.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 39.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 39.85,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 39.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 39.65,
-      "Volume": NaN
+      "Close": 39.05,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 43.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 43.3,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 43.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 42.05,
+      "Volume": 214049711.0
     }
   ]
 }
