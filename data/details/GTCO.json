@@ -1,0 +1,132 @@
+{
+  "symbol": "GTCO",
+  "name": "Guaranty Trust Holding Co",
+  "market": "NGX",
+  "price": 125.0,
+  "change_pct": 0.0,
+  "rsi": 38.0174291927402,
+  "volatility": 58.06030745209576,
+  "recommendation": "Hold",
+  "overall_rating": 5,
+  "technical_score": 5,
+  "fundamental_score": 5,
+  "sentiment_score": 5,
+  "risk_score": 5,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 133.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 135.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 134.7,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 135.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-15T00:00:00",
+      "Close": 135.65,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 126.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 129.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 128.35,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 115.55,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 127.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 129.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 129.8,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 130.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 127.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 127.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 125.0,
+      "Volume": 0.0
+    }
+  ]
+}
