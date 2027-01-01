@@ -5,3 +5,17 @@ EXAMPLES=[
  {"symbol":"SEPLAT","pattern":"strategic stake building","lesson":"Classify block/transfer purchases separately from open-market accumulation."},
  {"symbol":"CHAMS","pattern":"buy headline, net selling","lesson":"Reconcile gross buys, gross sells and net flow before scoring sentiment."},
 ]
+
+EVENTS=[
+ {
+  "date":"2027-01-01",
+  "symbol":"SEPLAT",
+  "event":"Tony Elumelu assumed Seplat chairmanship",
+  "announced":"2026-06",
+  "classification":"governance/control catalyst",
+  "signal":"Research deeper at most; not a buy signal",
+  "stake_note":"Heirs about 20.07% initially, reported about 22.05% later; verify latest NGX disclosure",
+  "related_tickers":["SEPLAT","UBA","TRANSCORP","TRANSCORPHOTELS"],
+  "watch":["insider filings","related-party transactions","dividend/capital allocation","oil price","valuation after run","liquidity/free float"],
+ },
+]
