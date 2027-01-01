@@ -10,7 +10,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 45.259014642589314,
-  "volatility": 29.117496973162055,
+  "volatility": 29.117504310305232,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 5,
@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AAPL research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 337.3299865722656; RSI 45.259014642589314; volatility 29.117496973162055%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Apple Inc.\nSector: Technology\nIndustry: Consumer Electronics\nMarket Cap: 4902140510208\nP/E Ratio (Trailing): 37.564587\nP/E Ratio (Forward): 31.905031\nPEG Ratio: 3.81\nPrice-to-Book (P/B): 43.735252\nEV/EBITDA: 28.806\nBeta: 1.071\nDividend Yield: 32.0\nProfit Margin: 27.604\nOperating Margin: 33.009997\nRevenue Growth (YoY): 11.700000000000001\nTotal Debt/Equity: 84.286\nQuick Ratio: 0.827\nCurrent Ratio: 1.023\nFree Cash Flow: 105658376192\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## AAPL research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 337.3299865722656; RSI 45.259014642589314; volatility 29.117504310305232%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Apple Inc.\nSector: Technology\nIndustry: Consumer Electronics\nMarket Cap: 4902140510208\nP/E Ratio (Trailing): 37.564587\nP/E Ratio (Forward): 31.905031\nPEG Ratio: 3.81\nPrice-to-Book (P/B): 43.735252\nEV/EBITDA: 28.806\nBeta: 1.071\nDividend Yield: 32.0\nProfit Margin: 27.604\nOperating Margin: 33.009997\nRevenue Growth (YoY): 11.700000000000001\nTotal Debt/Equity: 84.286\nQuick Ratio: 0.827\nCurrent Ratio: 1.023\nFree Cash Flow: 105658376192\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -536,14 +536,14 @@
       },
       {
         "date": "2026-04-17",
-        "close": 269.5437927246094,
+        "close": 269.5438232421875,
         "volume": 61436200.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-20",
-        "close": 272.3566589355469,
+        "close": 272.35662841796875,
         "volume": 36590200.0,
         "sma_20": null,
         "sma_50": null
@@ -571,7 +571,7 @@
       },
       {
         "date": "2026-04-24",
-        "close": 270.3717041015625,
+        "close": 270.3716735839844,
         "volume": 38157100.0,
         "sma_20": null,
         "sma_50": null
@@ -641,7 +641,7 @@
       },
       {
         "date": "2026-08-05",
-        "close": 292.5751953125,
+        "close": 292.5752258300781,
         "volume": 52692800.0,
         "sma_20": null,
         "sma_50": null
@@ -678,7 +678,7 @@
         "date": "2026-05-15",
         "close": 299.7435607910156,
         "volume": 54862800.0,
-        "sma_20": 280.8997970581055,
+        "sma_20": 280.89979553222656,
         "sma_50": null
       },
       {
@@ -713,70 +713,70 @@
         "date": "2026-05-22",
         "close": 308.31964111328125,
         "volume": 43670200.0,
-        "sma_20": 288.74900512695314,
+        "sma_20": 288.749006652832,
         "sma_50": null
       },
       {
         "date": "2026-05-26",
         "close": 307.8304138183594,
         "volume": 48000500.0,
-        "sma_20": 290.7940048217773,
+        "sma_20": 290.79400634765625,
         "sma_50": null
       },
       {
         "date": "2026-05-27",
         "close": 310.3463134765625,
         "volume": 50430900.0,
-        "sma_20": 292.81019134521483,
+        "sma_20": 292.81019287109376,
         "sma_50": null
       },
       {
         "date": "2026-05-28",
         "close": 312.003662109375,
         "volume": 48220400.0,
-        "sma_20": 294.9361770629883,
+        "sma_20": 294.93617858886716,
         "sma_50": null
       },
       {
         "date": "2026-05-29",
         "close": 311.5543518066406,
         "volume": 70026800.0,
-        "sma_20": 296.98084564208983,
+        "sma_20": 296.98084716796876,
         "sma_50": null
       },
       {
         "date": "2026-01-06",
         "close": 305.81365966796875,
         "volume": 48849900.0,
-        "sma_20": 298.3000961303711,
+        "sma_20": 298.30009765625,
         "sma_50": null
       },
       {
         "date": "2026-02-06",
         "close": 314.6893005371094,
         "volume": 44534700.0,
-        "sma_20": 300.2282089233398,
+        "sma_20": 300.22821044921875,
         "sma_50": null
       },
       {
         "date": "2026-03-06",
         "close": 309.7572937011719,
         "volume": 50836700.0,
-        "sma_20": 301.54315490722655,
+        "sma_20": 301.5431564331055,
         "sma_50": null
       },
       {
         "date": "2026-04-06",
         "close": 310.7257385253906,
         "volume": 44869100.0,
-        "sma_20": 302.7404449462891,
+        "sma_20": 302.74044647216795,
         "sma_50": null
       },
       {
         "date": "2026-05-06",
         "close": 306.8420104980469,
         "volume": 65310500.0,
-        "sma_20": 303.7470397949219,
+        "sma_20": 303.7470413208008,
         "sma_50": null
       },
       {
@@ -889,7 +889,7 @@
         "close": 288.8911437988281,
         "volume": 65100200.0,
         "sma_20": 295.4455169677734,
-        "sma_50": 291.69746765136716
+        "sma_50": 291.6974670410156
       },
       {
         "date": "2026-01-07",
@@ -924,70 +924,70 @@
         "close": 312.8822326660156,
         "volume": 41323500.0,
         "sma_20": 295.1534896850586,
-        "sma_50": 295.37328125
+        "sma_50": 295.37328186035154
       },
       {
         "date": "2026-09-07",
         "close": 315.7076416015625,
         "volume": 48124500.0,
         "sma_20": 296.434912109375,
-        "sma_50": 296.34882568359376
+        "sma_50": 296.3488262939453
       },
       {
         "date": "2026-10-07",
         "close": 314.80908203125,
         "volume": 34132300.0,
         "sma_20": 297.6199890136719,
-        "sma_50": 297.2445556640625
+        "sma_50": 297.24455627441404
       },
       {
         "date": "2026-07-13",
         "close": 316.7958679199219,
         "volume": 43257800.0,
         "sma_20": 298.70223236083984,
-        "sma_50": 298.1907940673828
+        "sma_50": 298.1907946777344
       },
       {
         "date": "2026-07-14",
         "close": 314.3498229980469,
         "volume": 36336800.0,
         "sma_20": 299.88680877685545,
-        "sma_50": 299.06457092285154
+        "sma_50": 299.06457153320315
       },
       {
         "date": "2026-07-15",
         "close": 326.9693603515625,
         "volume": 60957600.0,
         "sma_20": 301.43829040527345,
-        "sma_50": 300.01538513183596
+        "sma_50": 300.0153857421875
       },
       {
         "date": "2026-07-16",
         "close": 332.72003173828125,
         "volume": 62970600.0,
         "sma_20": 303.13653564453125,
-        "sma_50": 301.1472448730469
+        "sma_50": 301.1472454833984
       },
       {
         "date": "2026-07-17",
         "close": 333.1992492675781,
         "volume": 63407100.0,
         "sma_20": 305.0229736328125,
-        "sma_50": 302.1420623779297
+        "sma_50": 302.1420629882812
       },
       {
         "date": "2026-07-20",
         "close": 326.0608215332031,
         "volume": 53468000.0,
         "sma_20": 306.4496566772461,
-        "sma_50": 302.92768005371096
+        "sma_50": 302.9276806640625
       },
       {
         "date": "2026-07-21",
         "close": 327.2089538574219,
         "volume": 41338900.0,
         "sma_20": 307.9836654663086,
-        "sma_50": 303.73765686035154
+        "sma_50": 303.73765747070314
       },
       {
         "date": "2026-07-22",
@@ -1791,12 +1791,12 @@
     "current_price": 337.3299865722656,
     "sma_20": 340.905500793457,
     "sma_50": 345.5360382080078,
-    "sma_200": 313.70667053222655,
+    "sma_200": 313.7066704559326,
     "rsi_14": 45.259014642589314,
-    "macd": -1.5421982631489186,
-    "macd_signal": -1.8315915490354582,
-    "macd_hist": 0.28939328588653956,
-    "volatility_pct": 29.117496973162055,
+    "macd": -1.5421982631496576,
+    "macd_signal": -1.8315915490365478,
+    "macd_hist": 0.2893932858868902,
+    "volatility_pct": 29.117504310305232,
     "support_90d": 309.6647033691406,
     "resistance_90d": 358.5400085449219,
     "low_30d": 326.57000732421875,

@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TSLA research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 389.989990234375; RSI 79.87236282286364; volatility 56.22167246964366%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Tesla, Inc.\nSector: Consumer Cyclical\nIndustry: Auto Manufacturers\nMarket Cap: 1541536088064\nP/E Ratio (Trailing): 428.56042\nP/E Ratio (Forward): 180.52501\nPEG Ratio: 38.44\nPrice-to-Book (P/B): 17.265362\nEV/EBITDA: 147.94\nBeta: 1.713\nDividend Yield: 0.0\nProfit Margin: 3.1070001\nOperating Margin: 3.4029999999999996\nRevenue Growth (YoY): -0.2\nTotal Debt/Equity: 18.295\nQuick Ratio: 1.239\nCurrent Ratio: 1.739\nFree Cash Flow: 5210999808\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## TSLA research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 389.989990234375; RSI 79.87236282286364; volatility 56.22167246964366%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Tesla, Inc.\nSector: Consumer Cyclical\nIndustry: Auto Manufacturers\nMarket Cap: 1541536088064\nP/E Ratio (Trailing): 433.32224\nP/E Ratio (Forward): 180.13478\nPEG Ratio: 38.44\nPrice-to-Book (P/B): 17.265362\nEV/EBITDA: 147.94\nBeta: 1.713\nDividend Yield: 0.0\nProfit Margin: 3.1070001\nOperating Margin: 3.4029999999999996\nRevenue Growth (YoY): -0.2\nTotal Debt/Equity: 18.295\nQuick Ratio: 1.239\nCurrent Ratio: 1.739\nFree Cash Flow: 5210999808\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -1829,8 +1829,8 @@
     "low_52wk": null,
     "high_52wk": null,
     "valuation": {
-      "pe": "428.56042",
-      "forward_pe": "180.52501",
+      "pe": "433.32224",
+      "forward_pe": "180.13478",
       "price_to_book": "17.265362",
       "ev_ebitda": "147.94",
       "dividend_yield_pct": "0.0",
@@ -1841,7 +1841,7 @@
     "source": "yfinance snapshot; verify in filings",
     "missing": [],
     "note": "Snapshot ratios can be stale; verify in filings.",
-    "raw_summary": "Long Name: Tesla, Inc.\nSector: Consumer Cyclical\nIndustry: Auto Manufacturers\nMarket Cap: 1541536088064\nP/E Ratio (Trailing): 428.56042\nP/E Ratio (Forward): 180.52501\nPEG Ratio: 38.44\nPrice-to-Book (P/B): 17.265362\nEV/EBITDA: 147.94\nBeta: 1.713\nDividend Yield: 0.0\nProfit Margin: 3.1070001\nOperating Margin: 3.4029999999999996\nRevenue Growth (YoY): -0.2\nTotal Debt/Equity: 18.295\nQuick Ratio: 1.239\nCurrent Ratio: 1.739\nFree Cash Flow: 5210999808"
+    "raw_summary": "Long Name: Tesla, Inc.\nSector: Consumer Cyclical\nIndustry: Auto Manufacturers\nMarket Cap: 1541536088064\nP/E Ratio (Trailing): 433.32224\nP/E Ratio (Forward): 180.13478\nPEG Ratio: 38.44\nPrice-to-Book (P/B): 17.265362\nEV/EBITDA: 147.94\nBeta: 1.713\nDividend Yield: 0.0\nProfit Margin: 3.1070001\nOperating Margin: 3.4029999999999996\nRevenue Growth (YoY): -0.2\nTotal Debt/Equity: 18.295\nQuick Ratio: 1.239\nCurrent Ratio: 1.739\nFree Cash Flow: 5210999808"
   },
   "sentiment": {
     "headlines": [],

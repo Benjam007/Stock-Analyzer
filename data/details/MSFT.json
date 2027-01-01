@@ -10,7 +10,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 60.66529513654874,
-  "volatility": 30.281780199198057,
+  "volatility": 30.281781169467965,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## MSFT research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 457.30999755859375; RSI 60.66529513654874; volatility 30.281780199198057%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.875416\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## MSFT research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 457.30999755859375; RSI 60.66529513654874; volatility 30.281781169467965%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.838133\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -1796,7 +1796,7 @@
     "macd": -7.055897345777055,
     "macd_signal": -11.195012337251509,
     "macd_hist": 4.139114991474454,
-    "volatility_pct": 30.281780199198057,
+    "volatility_pct": 30.281781169467965,
     "support_90d": 422.2799987792969,
     "resistance_90d": 554.7283935546875,
     "low_30d": 422.2799987792969,
@@ -1830,7 +1830,7 @@
     "high_52wk": null,
     "valuation": {
       "pe": "23.867954",
-      "forward_pe": "18.875416",
+      "forward_pe": "18.838133",
       "price_to_book": "7.2186704",
       "ev_ebitda": "16.848",
       "dividend_yield_pct": "86.0",
@@ -1841,7 +1841,7 @@
     "source": "yfinance snapshot; verify in filings",
     "missing": [],
     "note": "Snapshot ratios can be stale; verify in filings.",
-    "raw_summary": "Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.875416\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056"
+    "raw_summary": "Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.838133\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056"
   },
   "sentiment": {
     "headlines": [],
