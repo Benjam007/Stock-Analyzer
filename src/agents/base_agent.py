@@ -47,8 +47,8 @@ def _retry_after_seconds(exc):
 # orchestrator; the LLM is called once per stock for synthesis.
 PROVIDER_SPECS = {
     # name: (key env vars, model env, default model, OpenAI-compatible base or None)
-    "groq": (("GROQ_API_KEY",), "GROQ_MODEL", "llama-3.3-70b-versatile", "https://api.groq.com/openai/v1"),
-    "openrouter": (("OPENROUTER_API_KEY",), "OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct:free", "https://openrouter.ai/api/v1"),
+    "groq": (("GROQ_API_KEY",), "GROQ_MODEL", "openai/gpt-oss-120b", "https://api.groq.com/openai/v1"),
+    "openrouter": (("OPENROUTER_API_KEY",), "OPENROUTER_MODEL", "openrouter/free", "https://openrouter.ai/api/v1"),
     "gemini": (("GEMINI_API_KEY",), "GEMINI_MODEL", "gemini-flash-latest", None),
     "openai": (("OPENAI_API_KEY",), "OPENAI_MODEL", "gpt-4o-mini", "https://api.openai.com/v1"),
     "cloudflare": (("CLOUDFLARE_API_TOKEN", "CLOUDFLARE_ACCOUNT_ID"), "CLOUDFLARE_MODEL",
@@ -56,6 +56,28 @@ PROVIDER_SPECS = {
     "anthropic": (("ANTHROPIC_API_KEY",), "ANTHROPIC_MODEL", "claude-3-5-haiku-latest", None),
 }
 DEFAULT_ORDER = "groq,openrouter,gemini,openai,cloudflare,anthropic"
+# Model fallbacks tried in order when a model 404s (retired/renamed free
+# models are common). Override per provider with <PROVIDER>_MODEL_FALLBACKS
+# (comma-separated). A 404 marks that model dead for the whole process and
+# refunds the budget charge, so retired models cannot burn daily quota
+# stock after stock.
+MODEL_FALLBACKS = {
+    "groq": ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
+    "openrouter": ["openrouter/free", "google/gemma-4-31b-it:free",
+                   "nvidia/nemotron-3-ultra-550b-a55b:free", "z-ai/glm-5.3:free"],
+    "gemini": ["gemini-flash-latest"],
+    "openai": ["gpt-4o-mini"],
+    "cloudflare": ["@cf/openai/gpt-oss-120b"],
+    "anthropic": ["claude-3-5-haiku-latest"],
+}
+
+def model_candidates(provider, primary):
+    env = os.environ.get(provider.upper() + "_MODEL_FALLBACKS", "")
+    extra = [x.strip() for x in env.split(",") if x.strip()] or MODEL_FALLBACKS.get(provider, [])
+    out = []
+    for m in [primary] + extra:
+        if m and m not in out: out.append(m)
+    return out
 
 def configured_providers(model_name=None):
     order = [x.strip().lower() for x in os.environ.get("LLM_PROVIDER_ORDER", DEFAULT_ORDER).split(",") if x.strip()]
@@ -119,10 +141,19 @@ class _Budget:
                 f"LLM budget cap reached (today {used}/{daily_cap}, run {cls._run_calls}/{run_cap}); "
                 "failing fast, raise LLM_DAILY_CALL_BUDGET to spend more free quota")
         data["days"][today] = used + 1; cls._run_calls += 1; cls._save(data)
+    @classmethod
+    def refund(cls):
+        """Give back one charge (e.g. 404 retired model: no quota consumed)."""
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        data = cls._load(); used = data.setdefault("days", {}).get(today, 0)
+        if used > 0: data["days"][today] = used - 1
+        if cls._run_calls > 0: cls._run_calls -= 1
+        cls._save(data)
 
 
 class BaseAgent:
     _exhausted_until = {}  # provider -> epoch; shared across agents/stocks
+    _dead_models = set()   # (provider, model) that 404'd; never retried
 
     """
     Base Agent class that manages calls to LLMs (Gemini, OpenAI, Anthropic).
@@ -158,8 +189,16 @@ class BaseAgent:
             until=BaseAgent._exhausted_until.get(provider,0)
             if until>time.time():
                 rate_limited.append(provider); errors.append(f"{provider}: circuit open {int(until-time.time())}s"); continue
-            self.provider,self.api_key,self.model_name=provider,api_key,model_name
-            for attempt in range(max(1,retries)):
+            self.provider,self.api_key=provider,api_key
+            candidates=[m for m in model_candidates(provider,model_name)
+                        if (provider,m) not in BaseAgent._dead_models]
+            if not candidates:
+                rate_limited.append(provider); errors.append(f"{provider}: all models dead (404)"); continue
+            provider_done=False
+            for model_name in candidates:
+             if provider_done: break
+             self.model_name=model_name
+             for attempt in range(max(1,retries)):
                 try:
                     _Budget.charge()
                     if provider=="gemini": text=self._run_gemini(prompt,temperature)
@@ -175,11 +214,27 @@ class BaseAgent:
                         wait=_retry_after_seconds(e)
                         cooldown=wait if wait is not None else (900 if code==429 or "429" in str(e) else 300)
                         BaseAgent._exhausted_until[provider]=time.time()+min(max(cooldown,60),3600)
-                        rate_limited.append(provider)
+                        rate_limited.append(provider); provider_done=True
                         print(f"  [RATE-LIMIT] {provider} exhausted; honouring cooldown {cooldown}s, no retry")
                         break
-                    if code in (400,401,403,404): break
+                    if code==404 or "404" in str(e):
+                        # Retired/renamed model: kill it process-wide, refund
+                        # budget, try next fallback model immediately.
+                        BaseAgent._dead_models.add((provider,model_name)); _Budget.refund()
+                        print(f"  [MODEL-404] {provider}/{model_name} dead; trying fallback model, budget refunded")
+                        break
+                    if code in (400,401,403):
+                        # Bad request/auth: other models will fail too; open
+                        # circuit so later stocks do not burn budget.
+                        BaseAgent._exhausted_until[provider]=time.time()+3600
+                        rate_limited.append(provider); provider_done=True; break
                     if attempt<retries-1: time.sleep(2*(attempt+1))
+        # Providers whose every model 404'd: circuit-open them so the next
+        # stock fails fast with zero calls instead of re-probing dead models.
+        for provider,_,model_name in self.providers:
+            if all((provider,m) in BaseAgent._dead_models for m in model_candidates(provider,model_name)):
+                BaseAgent._exhausted_until[provider]=time.time()+3600
+                if provider not in rate_limited: rate_limited.append(provider)
         if rate_limited and len(rate_limited)>=len(self.providers):
             raise ProviderRateLimitError(f"{self.name}: all LLM providers rate-limited/unavailable ({', '.join(rate_limited)}); failing fast. "+" | ".join(errors))
         raise RuntimeError(f"{self.name}: all LLM providers failed: "+" | ".join(errors))
