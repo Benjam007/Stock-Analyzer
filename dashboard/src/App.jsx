@@ -13,18 +13,41 @@ const SECTORS = {
   NGXGROUP:'Market infrastructure',PRESCO:'Agriculture',OKOMUOIL:'Agriculture',ZICHIS:'Agriculture',
   AAPL:'US tech',MSFT:'US tech',NVDA:'US tech',TSLA:'US tech',AMD:'US tech',
 };
-const LEARN = [
-  {title:'1. Emergency fund before stocks',body:'Money you may need soon should not depend on a market recovery. Build a starter buffer in a low-volatility, liquid place first; invest only long-horizon money.'},
-  {title:'2. Saving is not investing',body:'Saving protects near-term goals. Investing buys ownership in real businesses for long-term growth, with real risk of loss. Match the tool to the time horizon.'},
-  {title:'3. What, when, who',body:'Fundamentals decide what is worth owning. Technicals only help with when. Sentiment and insider flow show who is moving. No single lens is enough.'},
-  {title:'4. Quality before cheapness',body:'Check profit, operating cash flow, debt, dividend cover and governance. A low price-to-book or high yield can be a warning, not a bargain, until you know why.'},
-  {title:'5. Valuation and margin of safety',body:'Compare P/E, price-to-book and dividend yield with sector, history, inflation and Treasury-bill or money-market alternatives. Leave room to be wrong.'},
-  {title:'6. Liquidity: can you exit?',body:'Before buying any small NGX stock, check average daily value traded and spread. Thin stocks can gap, hit price limits and trap sellers.'},
-  {title:'7. Diversify on purpose',body:'Spread across sectors and asset classes, stage entries, and cap any single stock. A teaching example of 25% in one name is concentrated for a beginner.'},
-  {title:'8. Dividends are not guaranteed',body:'Read yield with earnings quality and payout sustainability. Past dividends can pause when capital, regulation or cash flow demands it.'},
-  {title:'9. Crowd cycle',body:'Quiet accumulation, recognition, popularity, distribution, neglect. Ask which phase you are joining and who is selling to you at this price.'},
-  {title:'10. Scams and verification',body:'Verify SEC licensing, never send investment money to personal accounts, and confirm prices, filings and dividends at primary sources. Guaranteed returns are a red flag.'},
-  {title:'How labels work here',body:'Watch = monitor. Research deeper = evidence is interesting, verify filings. Entry zone = quality, valuation, liquidity and timing align for research, not an instruction to buy. Avoid / Insufficient data = risk or evidence fails the gate.'},
+const LEARN_SECTIONS = [
+  {id:'foundations',title:'Foundations',intro:'Start here: money order, time horizon and what owning a share really means.',topics:[
+    {title:'Emergency fund before stocks',body:'Money you may need soon should not depend on a market recovery. Build a starter buffer in a low-volatility, liquid place first; invest only long-horizon money.'},
+    {title:'Saving is not investing',body:'Saving protects near-term goals. Investing buys ownership in real businesses for long-term growth, with real risk of loss. Match the tool to the time horizon.'},
+    {title:'Income is the engine',body:'For a beginner, consistent earned income and regular contributions usually move wealth more than picking a perfect stock with small capital.'},
+  ]},
+  {id:'analysis',title:'Analysis',intro:'Three lenses, used together. No single chart, ratio or headline is enough.',topics:[
+    {title:'What, when, who',body:'Fundamentals decide what is worth owning. Technicals only help with when. Sentiment and insider flow show who is moving.'},
+    {title:'Quality before cheapness',body:'Check profit, operating cash flow, debt, dividend cover and governance. A low price-to-book or high yield can be a warning, not a bargain, until you know why.'},
+    {title:'Valuation and margin of safety',body:'Compare P/E, price-to-book and dividend yield with sector, history, inflation and Treasury-bill or money-market alternatives. Leave room to be wrong.'},
+    {title:'Technical timing',body:'Trend, moving averages, RSI, support and resistance can improve entry discipline. They do not prove a business is good or a price is fair.'},
+    {title:'Sentiment and crowd cycle',body:'Quiet accumulation, recognition, popularity, distribution, neglect. Ask which phase you are joining and who is selling to you at this price.'},
+  ]},
+  {id:'risk',title:'Risk',intro:'Protect capital first: exit ability, position size and thesis invalidation.',topics:[
+    {title:'Liquidity: can you exit?',body:'Before buying any small NGX stock, check average daily value traded and spread. Thin stocks can gap, hit price limits and trap sellers.'},
+    {title:'Dividends are not guaranteed',body:'Read yield with earnings quality and payout sustainability. Past dividends can pause when capital, regulation or cash flow demands it.'},
+    {title:'Write the invalidation',body:'Before buying, write what fact would prove the thesis wrong, when you will review, and the maximum position size. Decide while calm, not during panic.'},
+    {title:'Dilution and corporate actions',body:'Rights issues, public offers, bonus issues and reconstructions change share count and price meaning. Compare market cap and adjusted history, not price alone.'},
+  ]},
+  {id:'portfolio',title:'Portfolio',intro:'Build a portfolio, not a pile of exciting tickers.',topics:[
+    {title:'Diversify on purpose',body:'Spread across sectors and asset classes, stage entries, and cap any single stock. A teaching example of 25% in one name is concentrated for a beginner.'},
+    {title:'Stage entries',body:'Buying in parts reduces the damage of one bad entry price, especially after a strong run. Keep cash for better evidence or better prices.'},
+    {title:'Review, do not chase',body:'Re-check earnings, valuation, liquidity and crowd phase on a schedule. A rising price alone is not a reason to add; a falling price alone is not a bargain.'},
+  ]},
+  {id:'scams',title:'Scams & verification',intro:'Verify people, platforms, prices and filings before money moves.',topics:[
+    {title:'Verify licensing and accounts',body:'Verify SEC licensing, never send investment money to personal accounts, and confirm prices, filings and dividends at primary sources.'},
+    {title:'Guaranteed returns are a red flag',body:'No honest stock system guarantees returns. Pressure, secrecy, fake screenshots and urgent deadlines are reasons to stop and check.'},
+    {title:'Source order',body:'NGX and company filings first, reputable business press second, social media last. A headline is a prompt to verify, not proof.'},
+  ]},
+  {id:'labels',title:'Labels',intro:'How Equity Lens labels should, and should not, be used.',topics:[
+    {title:'Watch',body:'Monitor. Evidence is incomplete, price is not compelling, or the crowd phase is unclear.'},
+    {title:'Research deeper',body:'Evidence is interesting. Verify filings, valuation, liquidity, insider flow and risks before any decision.'},
+    {title:'Entry zone',body:'Quality, valuation, liquidity and timing align for research. It is not an instruction to buy and does not remove personal risk checks.'},
+    {title:'Avoid / Insufficient data',body:'Risk or evidence fails the gate: weak liquidity, poor quality, conflicted data, dilution risk, or missing fundamentals.'},
+  ]},
 ];
 const EVENTS = [
   { title:'Otedola buys more FirstHoldCo', date:'30 Dec 2026', tickers:'FIRSTHOLDCO', body:'Calvados bought 114.82m shares at ₦109.99 (about ₦12.63bn), reported stake about 26.95%. Strategic accumulation: Research deeper at most; verify stake/route in NGX filing, watch free-float squeeze and valuation.' },
@@ -192,7 +215,7 @@ export default function App(){
       </header>
 
       {dataStatus && dataStatus.status && (dataStatus.status!=='fresh' || true) && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : dataStatus.status==='fresh' ? `Data fresh • Last synced ${dataStatus.generated_at?new Date(dataStatus.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'unknown'} • ${dataStatus.analysed??''}/${dataStatus.total??''} analysed. Prices are delayed; NGX trade date is in each stock detail.` : `Research data may be stale${dataStatus.generated_at?` • Last synced ${new Date(dataStatus.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`:''}. ${dataStatus.reason||'Do not treat prices or labels as current.'}`}</p></div>}
-      <section className="hero">
+      {tab!=='learn' && <section className="hero">
         <div><span className="pill">Research desk</span><h2>See the crowd before you join it.</h2>
         <p>Fundamentals for <b>what</b>, technicals for <b>when</b>, sentiment and insider flow for <b>who</b>.</p></div>
         <div className="hero-stats">
@@ -200,18 +223,22 @@ export default function App(){
           <div><span>Research deeper</span><strong>{counts['Research deeper']||0}</strong></div>
           <div><span>Entry zone</span><strong>{counts['Entry zone']||0}</strong></div>
         </div>
-      </section>
+      </section>}
 
-      <section className="index-strip" aria-label="Market overview">
+      {tab!=='learn' && <section className="index-strip" aria-label="Market overview">
         {['NGX All-Share','Market breadth','Value traded','Data consensus'].map((x,i)=>
           <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
-      </section>
+      </section>}
 
       {(tab==='home'||tab==='holding') && <HoldingAnalyser stocks={stocks}/>}
 
-      {(tab==='home'||tab==='learn') && <section className="panel">
-        <div className="panel-head"><h3>Learn: beginner principles</h3><span>From the Nigerian investing guidebook, updated</span></div>
-        <div className="learn-grid">{LEARN.map(x=><article key={x.title} className="learn-card"><strong>{x.title}</strong><p>{x.body}</p></article>)}</div>
+      {tab==='learn' && <section className="panel learn-panel" aria-label="Learn">
+        <div className="panel-head"><div><h3>Learn</h3><p className="muted">Beginner principles from the Nigerian investing guidebook, organised by topic.</p></div><span>Separate from the research dashboard</span></div>
+        <nav className="chips learn-nav" aria-label="Learn topics">{LEARN_SECTIONS.map(section=><a key={section.id} className="chip learn-chip" href={`#learn-${section.id}`}>{section.title}</a>)}</nav>
+        {LEARN_SECTIONS.map(section=><section key={section.id} id={`learn-${section.id}`} className="learn-section" aria-labelledby={`learn-${section.id}-title`}>
+          <div className="learn-section-head"><h4 id={`learn-${section.id}-title`}>{section.title}</h4><p>{section.intro}</p></div>
+          <div className="learn-grid">{section.topics.map(x=><article key={x.title} className="learn-card"><strong>{x.title}</strong><p>{x.body}</p></article>)}</div>
+        </section>)}
         <p className="muted disclaimer"><ShieldAlert size={15}/> Education and research only, not financial advice or a recommendation to buy or sell any security. Prices can be delayed or stale; verify at NGX/company filings and consider a licensed adviser for personal decisions.</p>
       </section>}
 
