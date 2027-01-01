@@ -370,19 +370,23 @@ class InvestingComDownloader:
         print(f"Downloading: {stock_name} ({symbol})")
         print(f"{'='*60}")
         
-        # Try multiple methods
-        df = self._download_via_historical_page(url_path, days)
-        
-        if df is None or len(df) == 0:
-            print("  [WARNING] Primary method failed, trying alternative...")
-            df = self._download_via_ajax(url_path, days)
-        
-        if df is None or len(df) == 0:
-            print("  [ERROR] Could not download data.")
+        try:
+            # Try multiple methods
+            df = self._download_via_historical_page(url_path, days)
+
+            if df is None or len(df) == 0:
+                print("  [WARNING] Primary method failed, trying alternative...")
+                df = self._download_via_ajax(url_path, days)
+
+            if df is None or len(df) == 0:
+                print("  [ERROR] Could not download data.")
+                return None
+
+            # Clean and format data
+            df = self._clean_dataframe(df)
+        except Exception as e:
+            print(f"  [ERROR] Download failed for {symbol}: {e}")
             return None
-        
-        # Clean and format data
-        df = self._clean_dataframe(df)
         
         print(f"  [SUCCESS] Downloaded {len(df)} days of data")
         print(f"  Date range: {df['Date'].min()} to {df['Date'].max()}")
@@ -439,6 +443,10 @@ class InvestingComDownloader:
                 print(f"  [WARNING] Timeout (attempt {attempt + 1})")
             except requests.exceptions.RequestException as e:
                 print(f"  [WARNING] Request error: {e}")
+            except Exception as e:
+                # A changed page layout must fail this ticker, not the run.
+                print(f"  [WARNING] Could not parse historical page: {e}")
+                return None
             
             time.sleep(Config.DELAY_BETWEEN_REQUESTS)
         
@@ -502,17 +510,56 @@ class InvestingComDownloader:
             print("  [WARNING] No data rows found in table")
             return None
         
-        # Create DataFrame
-        df = pd.DataFrame(rows)
-        
-        # Assign column names
+        # Investing.com sometimes adds an eighth column (or renames/reorders
+        # columns). Never assume the table width equals the seven fields we
+        # use: map by header when possible, drop unknown extras, and only
+        # fall back to positional names for a headerless table.
         expected_cols = ['Date', 'Price', 'Open', 'High', 'Low', 'Vol.', 'Change %']
-        if len(df.columns) >= len(expected_cols):
-            df.columns = expected_cols[:len(df.columns)]
-        elif len(df.columns) >= 5:
-            df.columns = expected_cols[:len(df.columns)]
-        
-        return df
+        width = max(len(row) for row in rows)
+        rows = [row[:width] + [None] * (width - len(row)) for row in rows]
+        df = pd.DataFrame(rows)
+
+        aliases = {
+            'date': 'Date',
+            'price': 'Price',
+            'close': 'Price',
+            'adj close': 'Price',
+            'open': 'Open',
+            'high': 'High',
+            'low': 'Low',
+            'vol.': 'Vol.',
+            'vol': 'Vol.',
+            'volume': 'Vol.',
+            'change %': 'Change %',
+            'change': 'Change %',
+            '% change': 'Change %',
+        }
+        mapped = []
+        seen = set()
+        if len(headers) == width:
+            for header in headers:
+                name = aliases.get(str(header).strip().lower())
+                if name is None or name in seen:
+                    mapped.append(None)
+                else:
+                    mapped.append(name)
+                    seen.add(name)
+        if 'Date' not in seen or 'Price' not in seen:
+            # Headerless or unrecognised header: positional fallback, with
+            # any columns beyond the expected seven marked for removal.
+            mapped = [
+                expected_cols[i] if i < len(expected_cols) else None
+                for i in range(width)
+            ]
+        df.columns = [
+            name if name is not None else f'_extra_{i}'
+            for i, name in enumerate(mapped)
+        ]
+        keep = [col for col in expected_cols if col in df.columns]
+        if 'Date' not in keep or 'Price' not in keep:
+            print(f"  [WARNING] Unexpected table columns: {headers}")
+            return None
+        return df[keep]
     
     def _download_via_ajax(self, url_path: str, days: int) -> Optional[pd.DataFrame]:
         """Try downloading via AJAX endpoint (alternative method)"""
@@ -713,32 +760,39 @@ class StockDownloader:
         is_ngx = stock_info is not None
         
         df = None
-        if is_ngx:
-            # Try investing.com first for NGX stocks
-            df = self.investing_downloader.download_stock(symbol, days)
-            
-            # If failed, try Yahoo Finance with suffix
-            if df is None or len(df) < 10:
-                print("\n  Trying alternative source (Yahoo Finance)...")
-                df = self.yahoo_downloader.download_stock(symbol, days, is_ngx=True)
-        else:
-            # For US stocks, use yfinance directly
-            print(f"\n  Downloading US stock from Yahoo Finance: {symbol}")
-            df = self.yahoo_downloader.download_stock(symbol, days, is_ngx=False)
+        try:
+            if is_ngx:
+                # Try investing.com first for NGX stocks
+                df = self.investing_downloader.download_stock(symbol, days)
+
+                # If failed, try Yahoo Finance with suffix
+                if df is None or len(df) < 10:
+                    print("\n  Trying alternative source (Yahoo Finance)...")
+                    df = self.yahoo_downloader.download_stock(symbol, days, is_ngx=True)
+            else:
+                # For US stocks, use yfinance directly
+                print(f"\n  Downloading US stock from Yahoo Finance: {symbol}")
+                df = self.yahoo_downloader.download_stock(symbol, days, is_ngx=False)
+        except Exception as e:
+            print(f"\n  [FAILED] {symbol} download raised: {e}")
+            return None
         
         if df is None or len(df) == 0:
             print(f"\n  [FAILED] Could not download {symbol} from any source")
             return None
         
-        # Save to CSV
+        # Save to CSV; a save failure should not discard downloaded data.
         if save:
-            filepath = self.investing_downloader.save_to_csv(df, symbol)
-            self.download_history.append({
-                'symbol': symbol,
-                'days': len(df),
-                'filepath': filepath,
-                'timestamp': datetime.now()
-            })
+            try:
+                filepath = self.investing_downloader.save_to_csv(df, symbol)
+                self.download_history.append({
+                    'symbol': symbol,
+                    'days': len(df),
+                    'filepath': filepath,
+                    'timestamp': datetime.now()
+                })
+            except Exception as e:
+                print(f"  [WARNING] Could not save {symbol} CSV: {e}")
         
         return df
     
@@ -761,8 +815,12 @@ class StockDownloader:
         for i, symbol in enumerate(symbols, 1):
             print(f"\n[{i}/{total}] Processing {symbol}...")
             
-            df = self.download(symbol, days)
-            
+            try:
+                df = self.download(symbol, days)
+            except Exception as e:
+                print(f"  [FAILED] {symbol} skipped: {e}")
+                df = None
+
             if df is not None:
                 results[symbol] = df
             
