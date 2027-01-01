@@ -58,3 +58,45 @@ Planned NGX data layer (`src/research/data_sources.py`):
 
 No live vendor calls are wired into CI yet. Wiring requires the three NGX
 secrets above, a licence check for public display, and a verified run.
+
+## Wired in (2027-01-01)
+
+`src/research/data_sources.py` now implements the layer above and
+`src/run_pipeline.py` uses it for every NGX name; Yahoo/Investing
+downloading runs for US tickers only. One call per vendor per run
+(free-tier friendly): Kobo first, Mansa only as same-pipeline fallback,
+NGN Market as independent check. Ticker aliases: WAPCO -> HBMNG,
+FBNH -> FIRSTHOLDCO. Consensus rows (price, conservative volume/value,
+market cap, shares, sector, confidence, source prices) feed the
+orchestrator evidence pack and dashboard JSON. Conflict caps the label
+at Watch. Deterministic label/score fallback means present data no
+longer collapses to all-Insufficient when an LLM memo is empty.
+
+### Required GitHub Actions secrets (Benjamin adds; never paste in chat)
+
+Repo -> Settings -> Secrets and variables -> Actions -> New repository secret:
+
+- `KOBO_TERMINAL_API_KEY`
+- `MANSA_API_KEY`
+- `NGN_MARKET_API_KEY`
+
+Workflow env mapping needed in `.github/workflows/daily_analysis.yml`
+pipeline step (workflow file is integration-locked; apply via GitHub
+browser editor):
+
+```yaml
+        env:
+          KOBO_TERMINAL_API_KEY: ${{ secrets.KOBO_TERMINAL_API_KEY }}
+          MANSA_API_KEY: ${{ secrets.MANSA_API_KEY }}
+          NGN_MARKET_API_KEY: ${{ secrets.NGN_MARKET_API_KEY }}
+```
+
+Without these secrets the pipeline logs a clear NGX-DATA warning and
+falls back to legacy CSVs; it does not fabricate NGX prices.
+
+## News context sources
+
+Order: NGX filings/disclosures (truth) -> BusinessDay markets/company
+coverage (businessday.ng RSS) -> Google News headlines -> social last.
+BusinessDay headlines are sentiment/context only and never override a
+consensus Conflict or filing evidence.

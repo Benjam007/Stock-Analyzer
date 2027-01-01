@@ -8,6 +8,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from stock_downloader import StockDownloader, NGX_STOCKS, normalize_stock_symbol, get_stock_info
 from src.agents.orchestrator import Orchestrator
+from src.research.data_sources import fetch_ngx_consensus, canonical as ngx_canonical
 
 # Default stocks list
 DEFAULT_STOCKS = [
@@ -23,9 +24,9 @@ DEFAULT_STOCKS = [
     {"symbol": "ZENITHBANK", "name": "Zenith Bank Plc", "is_ngx": True},
     {"symbol": "GTCO", "name": "Guaranty Trust Holding Co", "is_ngx": True},
     {"symbol": "UBA", "name": "United Bank for Africa", "is_ngx": True},
-    {"symbol": "FBNH", "name": "FBN Holdings Plc", "is_ngx": True},
+    {"symbol": "FIRSTHOLDCO", "name": "First HoldCo Plc", "is_ngx": True},
     {"symbol": "ACCESSCORP", "name": "Access Holdings Plc", "is_ngx": True},
-    {"symbol": "WAPCO", "name": "Lafarge Africa Plc", "is_ngx": True},
+    {"symbol": "HBMNG", "name": "HBM Nigeria Plc", "is_ngx": True},
     {"symbol": "TRANSCORP", "name": "Transnational Corporation", "is_ngx": True},
     {"symbol": "FIDELITYBK", "name": "Fidelity Bank Plc", "is_ngx": True},
     {"symbol": "SEPLAT", "name": "Seplat Energy Plc", "is_ngx": True}
@@ -33,7 +34,7 @@ DEFAULT_STOCKS = [
 
 def parse_stocks_arg(stocks_str: str) -> List[Dict[str, Any]]:
     """Parse comma-separated stock list argument."""
-    symbols = [s.strip().upper() for s in stocks_str.split(',') if s.strip()]
+    symbols = [ngx_canonical(s) for s in stocks_str.split(',') if s.strip()]
     stocks_list = []
     
     for sym in symbols:
@@ -116,18 +117,27 @@ def main():
         
     print(f"Starting pipeline for {len(stocks_list)} stocks...")
     
-    # 2. Download stock data
-    downloader = StockDownloader()
-    symbols_to_download = [s['symbol'] for s in stocks_list]
-    print(f"Downloading historical data...")
-    downloader.download_multiple(symbols_to_download, days=args.days)
+    # 2. Data: NGX from Kobo/Mansa + NGN Market consensus (env secrets);
+    # Yahoo/Investing only for US history. NGX scraping is retired.
+    ngx_symbols = [s['symbol'] for s in stocks_list if s['is_ngx']]
+    ngx_consensus = fetch_ngx_consensus(ngx_symbols) if ngx_symbols else {}
+    us_symbols = [s['symbol'] for s in stocks_list if not s['is_ngx']]
+    if us_symbols:
+        downloader = StockDownloader()
+        print("Downloading US historical data...")
+        downloader.download_multiple(us_symbols, days=args.days)
+    if ngx_symbols and not ngx_consensus:
+        print("[NGX-DATA] WARNING: no consensus data. Add GitHub secrets "
+              "KOBO_TERMINAL_API_KEY, MANSA_API_KEY, NGN_MARKET_API_KEY "
+              "(see docs/DATA_SOURCES.md). Falling back to any legacy CSVs.")
     
     # 3. Run multi-agent pipeline
     orchestrator = Orchestrator()
     orchestrator.batch_process(
         stocks_list=stocks_list,
         data_folder=args.data_folder,
-        output_folder=args.output_folder
+        output_folder=args.output_folder,
+        ngx_consensus=ngx_consensus
     )
     
     print("\nPipeline execution complete!")

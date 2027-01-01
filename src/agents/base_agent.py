@@ -272,7 +272,10 @@ class BaseAgent:
         response = requests.post(url, headers=headers, json=payload, timeout=20, verify=True)
         response.raise_for_status()
         res_json = response.json()
-        return res_json["candidates"][0]["content"]["parts"][0]["text"]
+        parts = (((res_json.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [])
+        text = "".join(p.get("text","") for p in parts if isinstance(p,dict))
+        if not text.strip(): raise RuntimeError("gemini: empty content in response")
+        return text
 
     def _run_openai_compatible(self, provider, prompt, temperature):
         """OpenAI, Groq, OpenRouter (:free models) and Cloudflare Workers AI
@@ -291,7 +294,14 @@ class BaseAgent:
                    "max_tokens": int(os.environ.get("LLM_MAX_TOKENS", "1800"))}
         response = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=30, verify=True)
         response.raise_for_status()
-        return response.json()["choices"][0]["message"]["content"]
+        msg = (response.json().get("choices") or [{}])[0].get("message") or {}
+        text = msg.get("content") or msg.get("reasoning_content") or msg.get("reasoning")
+        if not text or not str(text).strip():
+            # Free reasoning models can return null content; treat as a
+            # provider failure so fallback runs instead of crashing the
+            # metadata parser with NoneType errors downstream.
+            raise RuntimeError(f"{provider}/{self.model_name}: empty/null content in response")
+        return str(text)
 
     def _run_openai(self, prompt, temperature):
         return self._run_openai_compatible("openai", prompt, temperature)
