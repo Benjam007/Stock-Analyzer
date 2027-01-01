@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## BUAFOODS research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 760.6; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 22672093.8\n- Fundamentals: Stock: BUAFOODS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 760.6 (sources {'kobo': 760.6, 'ngn_market': 760.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 32340.0 | Value traded NGN: 22672093.8\n- Market cap NGN: 13690800000000.0 | Shares outstanding: 18000000000.0\n- Sector: CONSUMER GOODS | 52wk range: 760.6 - 967.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Tue, 29 Dec 2026 08:18:12 GMT] BUA Foods 9M 2026 Profit After Tax Rises 11.15% as Margins Widen and Revenue Falls 19.35% - Proshare\n- [Google News Thu, 03 Sep 2026 01:06:52 GMT] Bua Foods Plc (BUAFOODS) \u2014 NGX - Dabafinance\n- [Google News Mon, 05 Oct 2026 07:00:00 GMT] Stock Market Drops by N813bn on Profit-taking in BUA Foods - THISDAYLIVE\n- [Google News Thu, 13 Aug 2026 07:00:00 GMT] NGX sheds N1tn on sell-offs in BUA Foods, banking stocks - Punch Newspapers\n- [Google News Thu, 31 Dec 2026 08:47:33 GMT] Tax relief push sets to boost Nigerian stocks - Nairametrics\n- [Google News Thu, 16 Jul 2026 07:00:00 GMT] BUA Foods Faces Repricing Risk As Valuation Outpaces Fundamentals - Independent Newspaper Nigeria\n- [Google News Wed, 16 Dec 2026 08:00:00 GMT] Nigeria\u2019s new free-float rules put $1 billion of BUA shares in focus - CEOWORLD magazine\n- [Google News Thu, 24 Sep 2026 07:00:00 GMT] MAN Kicks As Multiple Levies Raise Unilever, N/Breweries, BUA Foods, Others Tax Burden By 56% - The Whistler Newspaper\n- [Google News Tue, 03 Nov 2026 08:00:00 GMT] BUA Foods expands margin as profit rises to N450bn - Vanguard News\n- [Google News Wed, 22 Jul 2026 07:00:00 GMT] NGX: BUA Foods, Nestl\u00e9 drag market lower as investors lose N800.7bn - Tribune Online\n- [Google News Thu, 16 Jul 2026 07:00:00 GMT] BUA Group ED: Nigeria needs irrigation, cheaper fertilisers to achieve food security - TheCable\n- [Google News Wed, 12 Aug 2026 07:00:00 GMT] BUA Foods, Unilever Selloffs Drag NGX Index, Investors Lose N1.8trn - MarketForces Africa\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## BUAFOODS research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 760.6; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 22672093.8\n- Fundamentals: Stock: BUAFOODS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 760.6 (sources {'kobo': 760.6, 'ngn_market': 760.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 32340.0 | Value traded NGN: 22672093.8\n- Market cap NGN: 13690800000000.0 | Shares outstanding: 18000000000.0\n- Sector: CONSUMER GOODS | 52wk range: 760.6 - 967.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-09-03] Bua Foods Plc (BUAFOODS) \u2014 NGX\n- [Google News 2026-06-25] BUAFOODS Forecast \u2014 Price Target \u2014 Prediction for 2027\n- [Google News 2026-05-10] Dangote Cement Hits N18.4trn Market Cap, Overtakes MTN, BUAFOODS\n- [Google News 2026-04-09] BUA Foods Plc FY 2025 Audited Financial Statement for the Period Ended 31st December 2025\n- [Google News 2026-02-10] BUA Foods Plc announces executive leadership appointment\n- [Google News 2026-01-29] More money: Nigeria's most valuable company announces double profit\n- [Google News 2026-01-29] Nigeria\u2019s most valuable company rides stable naira to nearly double profit\n- [Google News 2025-08-10] BUA Foods hits N10.3trn market cap after record H1 profit\n- [Google News 2025-05-01] BUA Foods declares 24% revenue growth in Q1\n- [Google News 2025-02-20] Investors\u2019 wealth rises by N505b amid gains in BUAFoods, others\n- [Google News 2024-08-21] BUA Foods To Expand Its Wheat Flour Milling Capacity To 2.5m MTpa, Signs Agreement With IMAS Of T\u00fcrkiye\n- [Google News 2024-08-21] BUA to expand wheat flour milling capacity\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 32340.0,
+    "volume_avg_20": 32340,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,69 +130,170 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.0,
+      "position_in_52wk_pct": 0,
+      "liquidity_tier": "thin - exit risk"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: BUAFOODS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 760.6 (sources {'kobo': 760.6, 'ngn_market': 760.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 32340.0 | Value traded NGN: 22672093.8\n- Market cap NGN: 13690800000000.0 | Shares outstanding: 18000000000.0\n- Sector: CONSUMER GOODS | 52wk range: 760.6 - 967.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Tue, 29 Dec 2026 08:18:12 GMT",
-        "title": "BUA Foods 9M 2026 Profit After Tax Rises 11.15% as Margins Widen and Revenue Falls 19.35% - Proshare"
+        "title": "Bua Foods Plc (BUAFOODS) \u2014 NGX",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41d0pYNXBlc3YwcmxhVElMc0hNZGxKM0ZsYS0zTGVJbnAyX3RycE8tMzVyNm9iTjlja1dlbk5QMjJoVGlKb2pNVmVpLTBxVGNoUkJ5UmxCa1Z1SWVZY2FHal8xRUc?oc=5",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "published_at": "2026-09-03T01:06:52+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
       },
       {
-        "source": "Google News Thu, 03 Sep 2026 01:06:52 GMT",
-        "title": "Bua Foods Plc (BUAFOODS) \u2014 NGX - Dabafinance"
+        "title": "BUAFOODS Forecast \u2014 Price Target \u2014 Prediction for 2027",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdFlrYmo2d29ZRjZ1dmExZ2hnY0FYMzVyWTU3RW01czdiemVudlRYRkpnSWJxc0Q0Wm9CNUtENzVjdEQ4UVlmZm5fVWUxZF85WmM2d3Q0cDRjXzFyNkh1eklGTFpfLVlEdk40YUlnMWFLeVVUV24tVjNIYWxOdw?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2026-06-25T21:15:41+00:00",
+        "age_days": 190,
+        "stale": true,
+        "date": "2026-06-25"
       },
       {
-        "source": "Google News Mon, 05 Oct 2026 07:00:00 GMT",
-        "title": "Stock Market Drops by N813bn on Profit-taking in BUA Foods - THISDAYLIVE"
+        "title": "Dangote Cement Hits N18.4trn Market Cap, Overtakes MTN, BUAFOODS",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQlRXNUJhbHlPenYycnJhTEpFbTBrMTZZbzlCTmNveTRFWmdSbmxIZGV2eVlseVllVWNvREpWOTVlX2FzTE1NSTFvUmZIdVJTcDRiSWFxVUJzbGp1STdqZHFNU3ZSVWJUWUdWa2F3TC03V3ZtcnBRVEFnbE9XMlJVdU5PVHFYUHhzZW0tNl9BaEpFUzQ?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-05-10T07:00:00+00:00",
+        "age_days": 236,
+        "stale": true,
+        "date": "2026-05-10"
       },
       {
-        "source": "Google News Thu, 13 Aug 2026 07:00:00 GMT",
-        "title": "NGX sheds N1tn on sell-offs in BUA Foods, banking stocks - Punch Newspapers"
+        "title": "BUA Foods Plc FY 2025 Audited Financial Statement for the Period Ended 31st December 2025",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFJlU0xGNXh5NlVvVXBTTUZEbzY4MkhMdERvcTVpeW9iUXl1NzRvNGJ2am1IRExqTThNT1N6WWtyV1kxa3JtYURwMkd3bG1Hcl9GSVRncDU3Q2RNY0JGUjdEam1FNVJKZ3JMNG0zUVVrZnlaOXIyakxmM2ZsRWQwXzVkYTRCT3hlVmZZZmV2MC1VYUdncXUtTW84eFBBVS15Mk1rU2FqcFRQbHFwRGxXMVVsX3lSRVZid1E?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-04-09T07:00:00+00:00",
+        "age_days": 267,
+        "stale": true,
+        "date": "2026-04-09"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 08:47:33 GMT",
-        "title": "Tax relief push sets to boost Nigerian stocks - Nairametrics"
+        "title": "BUA Foods Plc announces executive leadership appointment",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXhUS0Q3bmpfRmptVTlSZWhLb0xsVkZ5NWRicnlsVUdTQ1NjVHFXTDdzVVAwbF85a2tmTHgyZExhYlY5NWt5cDhjSko4dk1iVm1wQjh1czFYTThoaUg5TmFiMkl2VThKdnU0NjE3ZFd3MlhTd3VsX2ZKSDVLNTJZZFZ1dXNCd0plcWJYRTItSjRrdmN4LVdVSQ?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-02-10T08:00:00+00:00",
+        "age_days": 325,
+        "stale": true,
+        "date": "2026-02-10"
       },
       {
-        "source": "Google News Thu, 16 Jul 2026 07:00:00 GMT",
-        "title": "BUA Foods Faces Repricing Risk As Valuation Outpaces Fundamentals - Independent Newspaper Nigeria"
+        "title": "More money: Nigeria's most valuable company announces double profit",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0FRbklaZzBONl9OcV95Y0RjWkFHa1dRY3Bwcm93OEtuN0FrMnl3eEtEU1psWGVyTXQ0ajhrMEQzYnBQc1lWZGxlZmM1NUhzaDVtS25JUXBCQ1FmRzlWSW1JaE1haE5sNDlNTjFUM1hYUndJQmk5emp1bDdXVDYyZzdxWTk1WEZybkNzUXFiY1hXYXluZlBUWWF3V2dtZw?oc=5",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "published_at": "2026-01-29T08:00:00+00:00",
+        "age_days": 337,
+        "stale": true,
+        "date": "2026-01-29"
       },
       {
-        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
-        "title": "Nigeria\u2019s new free-float rules put $1 billion of BUA shares in focus - CEOWORLD magazine"
+        "title": "Nigeria\u2019s most valuable company rides stable naira to nearly double profit",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEY3RmU4TEQ4dURJTGtyQ2VDRzNlOFFud3hLUDBraEtkVHBXVTNwLVdSOXRQNDJSZ0d5cTZxUmVrOTdna2FmUHd6bzJLTFVfOE11c1BkVnRKYjRWa2liWV9wcFpYU2RiRUFRMEtibEFudlhZMGhIU2JKNWd2NXRkS2hsNWkwQ1BUZW1mSFZhN2IxTnBXSkZ0Q3J3VlR2TzJVSzJtUTNkYWJUaTJWemZ0N0hXZnFpQQ?oc=5",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "published_at": "2026-01-29T08:00:00+00:00",
+        "age_days": 337,
+        "stale": true,
+        "date": "2026-01-29"
       },
       {
-        "source": "Google News Thu, 24 Sep 2026 07:00:00 GMT",
-        "title": "MAN Kicks As Multiple Levies Raise Unilever, N/Breweries, BUA Foods, Others Tax Burden By 56% - The Whistler Newspaper"
+        "title": "BUA Foods hits N10.3trn market cap after record H1 profit",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEVrcHFfNl9kNUtVeE9HdElCWHV1dmNTS3RPbnFTcWg4NWZ1ZXZhWWVqSlcyZEg3UG9LYzE4cUQ4QjI1TkdLNUtCd2xya0hETmc2XzZhZHVfYzBWakE0WUd4Wl9Bb3VTeHo2ckFVWUl5R093Y2xfTzRpdHRNZVhRYmlGWlRTeDRDMDFQMWFpYWRsZ3ktcWVkZzlR?oc=5",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "published_at": "2025-08-10T07:00:00+00:00",
+        "age_days": 509,
+        "stale": true,
+        "date": "2025-08-10"
       },
       {
-        "source": "Google News Tue, 03 Nov 2026 08:00:00 GMT",
-        "title": "BUA Foods expands margin as profit rises to N450bn - Vanguard News"
+        "title": "BUA Foods declares 24% revenue growth in Q1",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbzV4WDB1WkhxQ3hlSmpBbkZxajhiUmhGeWZxMUw4N3l6ZlhYTjEtcmM0bFQ2WEhweG5UM1NEQnZPVWJreldRc3NUU09uZ2tVbUxjQjR3LTg5M3NPVjFqVFAwd2JpaHlvNEI2Y295YmFWSk4zUEl1ZWFuSTFjQmJ5NDREWEoyUdIBiwFBVV95cUxOMjRvcXd5VnAzVVpwQXc3ZnZScVJlMWNKRXIxcG9VdWxnV2JaUWpYX3BuYlBrZHZvMGNWTURYdGZtU1ZmUnhzVkxsb1Jad0hKT3ExeHlyTVhwUmNxckpvRTh1WXphaW02cnJMOHFiVEd5U2JSbEJMUHQ1cWxyZ3JQTUJUT0ktdGpHcFFj?oc=5",
+        "source": "Google News",
+        "publisher": "Vanguard News",
+        "published_at": "2025-05-01T07:00:00+00:00",
+        "age_days": 610,
+        "stale": true,
+        "date": "2025-05-01"
       },
       {
-        "source": "Google News Wed, 22 Jul 2026 07:00:00 GMT",
-        "title": "NGX: BUA Foods, Nestl\u00e9 drag market lower as investors lose N800.7bn - Tribune Online"
+        "title": "Investors\u2019 wealth rises by N505b amid gains in BUAFoods, others",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGluX1g5RENuNG9WajZLRG5hVnByQ0hCN0piWjJuWFUyRGRCSnhYcS1FMFlCVkJqSzljYjREY3dXMzFVLW1XYkdYWFBZUnBFLTQ1U29Halg1RGlMSlpMTTItbGg0eGNhZkotTE5wZ04xaThNbzAxNEZYVG1ZdW5pU3pwQ0dXcV96MkxZMWFxR1pmd3RQWHotTVZIcXNoMEVHYk5kdG9pN091X0M3c2c?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2025-02-20T08:00:00+00:00",
+        "age_days": 680,
+        "stale": true,
+        "date": "2025-02-20"
       },
       {
-        "source": "Google News Thu, 16 Jul 2026 07:00:00 GMT",
-        "title": "BUA Group ED: Nigeria needs irrigation, cheaper fertilisers to achieve food security - TheCable"
+        "title": "BUA Foods To Expand Its Wheat Flour Milling Capacity To 2.5m MTpa, Signs Agreement With IMAS Of T\u00fcrkiye",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODRKWmRTc2VhUWdEVWd5WVlwWGxvNEhfTlZpR3hHbWNRNW5tU3FtdnlrcHN2Snp2ZzhKMDl4OUlRbkpPbHN6cUkyVi1ld0NkLWFBVHQ1X3V0cUhkM3JQTFdlVFg4cWlxNTF5ZDBKa1l1NGRWSnFNc09zbWN3bnNVNHg0VU5kSGl2YW15NWw0WFpNSlJqTFRIRG1DYTFZU0Z6RGM3bmNBT1RFcm9DVEdDb05aWXEySW0xS3dmOEZna2h4Sml6?oc=5",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "published_at": "2024-08-21T07:00:00+00:00",
+        "age_days": 863,
+        "stale": true,
+        "date": "2024-08-21"
       },
       {
-        "source": "Google News Wed, 12 Aug 2026 07:00:00 GMT",
-        "title": "BUA Foods, Unilever Selloffs Drag NGX Index, Investors Lose N1.8trn - MarketForces Africa"
+        "title": "BUA to expand wheat flour milling capacity",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kN2N3RTNtTHQwY1c5SWtkMmN3OFI4alI3c25ZWVY0cjBjckJlQXVvaVlEa3JQMWJKdDRmakxUYWJhRnlZenluZWdZd2puVWtPTE1WQk5jQ2JIZTBoVEVTbGR4ZnNWd3AwYWRyeWtWYWFzbHE0ZjNJNGpVOA?oc=5",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "published_at": "2024-08-21T07:00:00+00:00",
+        "age_days": 863,
+        "stale": true,
+        "date": "2024-08-21"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 0,
+    "latest_headline_date": "2026-09-03",
+    "stale": true,
+    "tone_score": 5,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 0,
+      "total_available": 0,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 0,
+      "net_shares": 0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 0,
+      "net_value": 0,
+      "latest": null,
+      "rows": [],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:20.288941Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

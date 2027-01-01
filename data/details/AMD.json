@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AMD research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 466.3699951171875; RSI 64.33994894084938; volatility 70.1039563490775%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Advanced Micro Devices, Inc.\nSector: Technology\nIndustry: Semiconductors\nMarket Cap: 771872915456\nP/E Ratio (Trailing): 99.65171\nP/E Ratio (Forward): 26.437248\nPEG Ratio: 13.17\nPrice-to-Book (P/B): 11.183664\nEV/EBITDA: 68.054\nBeta: 2.573\nDividend Yield: 0.0\nProfit Margin: 16.769000000000002\nOperating Margin: 17.820999\nRevenue Growth (YoY): 44.7\nTotal Debt/Equity: 13.469\nQuick Ratio: 1.725\nCurrent Ratio: 2.725\nFree Cash Flow: 7357125120\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## AMD research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 466.3699951171875; RSI 64.33994894084938; volatility 70.1039563490775%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Advanced Micro Devices, Inc.\nSector: Technology\nIndustry: Semiconductors\nMarket Cap: 771872915456\nP/E Ratio (Trailing): 99.65171\nP/E Ratio (Forward): 26.418919\nPEG Ratio: 13.17\nPrice-to-Book (P/B): 11.183664\nEV/EBITDA: 68.054\nBeta: 2.573\nDividend Yield: 0.0\nProfit Margin: 16.769000000000002\nOperating Margin: 17.820999\nRevenue Growth (YoY): 44.7\nTotal Debt/Equity: 13.469\nQuick Ratio: 1.725\nCurrent Ratio: 2.725\nFree Cash Flow: 7357125120\n- Headlines: - [Google News 2027-01-01] AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became\n- [Google News 2027-01-01] AMD Stock $466: Up 118% in 2026 but 28% Below Its Record\n- [Google News 2027-01-01] AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much\n- [Google News 2027-01-01] AMD\u2019s 2027 Bull Case Starts at $466\u2014With Wall Street\u2019s Top Target Sitting Much Higher\n- [Google News 2027-01-01] Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks\n- [Google News 2027-01-01] Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.\n- [Google News 2026-12-31] Advanced Micro Devices (AMD) Stock Price and Data\n- [Google News 2026-12-31] Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?\n- [Google News 2026-12-30] Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.\n- [Google News 2026-12-30] AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?\n- [Google News 2026-12-30] Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027\n- [Google News 2026-12-30] Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -526,6 +526,28 @@
   ],
   "technical": {
     "history_days": 501,
+    "returns_pct": {
+      "1d": -1.41,
+      "7d": -7.64,
+      "30d": -7.36,
+      "90d": 2.11
+    },
+    "distance_pct": {
+      "sma_20": 1.35,
+      "sma_50": -2.88,
+      "sma_200": 0.58,
+      "support_90d": 15.32,
+      "resistance_90d": -28.19
+    },
+    "atr_14": 21.67785426548549,
+    "volume_latest": 15765300.0,
+    "volume_avg_20": 22375315,
+    "drawdown_from_90d_high_pct": -28.19,
+    "interpretation": [
+      "Price is 1.35% above SMA20",
+      "RSI neutral (30-70)",
+      "Range position: 25% of 90d support-resistance range"
+    ],
     "series": [
       {
         "date": "2026-04-16",
@@ -1830,7 +1852,7 @@
     "high_52wk": null,
     "valuation": {
       "pe": "99.65171",
-      "forward_pe": "26.437248",
+      "forward_pe": "26.418919",
       "price_to_book": "11.183664",
       "ev_ebitda": "68.054",
       "dividend_yield_pct": "0.0",
@@ -1841,18 +1863,159 @@
     "source": "yfinance snapshot; verify in filings",
     "missing": [],
     "note": "Snapshot ratios can be stale; verify in filings.",
-    "raw_summary": "Long Name: Advanced Micro Devices, Inc.\nSector: Technology\nIndustry: Semiconductors\nMarket Cap: 771872915456\nP/E Ratio (Trailing): 99.65171\nP/E Ratio (Forward): 26.437248\nPEG Ratio: 13.17\nPrice-to-Book (P/B): 11.183664\nEV/EBITDA: 68.054\nBeta: 2.573\nDividend Yield: 0.0\nProfit Margin: 16.769000000000002\nOperating Margin: 17.820999\nRevenue Growth (YoY): 44.7\nTotal Debt/Equity: 13.469\nQuick Ratio: 1.725\nCurrent Ratio: 2.725\nFree Cash Flow: 7357125120"
+    "derived": {
+      "turnover_pct_of_market_cap": null,
+      "position_in_52wk_pct": null,
+      "liquidity_tier": "unknown"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
+    "raw_summary": "Long Name: Advanced Micro Devices, Inc.\nSector: Technology\nIndustry: Semiconductors\nMarket Cap: 771872915456\nP/E Ratio (Trailing): 99.65171\nP/E Ratio (Forward): 26.418919\nPEG Ratio: 13.17\nPrice-to-Book (P/B): 11.183664\nEV/EBITDA: 68.054\nBeta: 2.573\nDividend Yield: 0.0\nProfit Margin: 16.769000000000002\nOperating Margin: 17.820999\nRevenue Growth (YoY): 44.7\nTotal Debt/Equity: 13.469\nQuick Ratio: 1.725\nCurrent Ratio: 2.725\nFree Cash Flow: 7357125120"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkNsUjY0bGJXNHRPbkFscWE1R1RlLXhsbGp2TV9vdE1BRGpEOTk0dVBMSHh1WS1FLWtoS3FDMHNKWEpMY1dJZ2w4ZlhhYXFiU3VVb1E1U05KaTZ4ZG90enJHbGlnT2NDUGFoX193dUYzekpSMDVzbVdBUHhOS3hSVUw2cTBvUFlSdFlJSWplZ1NYbEtQOHRWTURDSjR5c042LXpuR2dtZUNYMlVGUWRaOHpB?oc=5",
+        "source": "Google News",
+        "publisher": "24/7 Wall St.",
+        "published_at": "2027-01-01T23:07:00+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "AMD Stock $466: Up 118% in 2026 but 28% Below Its Record",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3cyNXp4UUljc2NWWXV1ZXU5MHJwTzl0T2NHZHZadTk5WEZLYXF1bkNlS0xFUWRBSXNnQkYyNDBESFZ6U2sxSmJaeG45eHZPLW10SUtFMzB3enlqVmlTUHcyVnZacnVLRHNEOW42TjRWX3FZWXNsTkVCbWQwRnlwWUVfS2ExZFRXazJreA?oc=5",
+        "source": "Google News",
+        "publisher": "FinanceFeeds",
+        "published_at": "2027-01-01T19:24:31+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWtnTGYtZ2JPM1d4YmJHX0w4aGpuLVUtbFBNa2RCZTJ3amtHWGN3TWgxLWMybTJvcEJfRzdCblZqNS1Mdk54cWFWdGlWVVdmSFlzOFh4WXRyNTE4SGQwUGgxRlh2M2E0dVNqUThxcXA4aXI5NFNhekZPeWlaT25fZmpCSXN4TUdLN3RlNWpuYWR3eE93dUow?oc=5",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "published_at": "2027-01-01T13:28:21+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "AMD\u2019s 2027 Bull Case Starts at $466\u2014With Wall Street\u2019s Top Target Sitting Much Higher",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbm9aWGs5ODU2eXZLb0ZDSjgzWVdnRzBuczdxV0RvakFzbDFFcjdWeGhSUmUtLWpWN0tYRTVYZ21iUjlTLURIaVJDbUxUVXdReEF1Tk9XNmxCdHBmM0JQdUo0c3VlcDhxRjkwMjVZcnVlRlFFUGdtSnZoRHAxSmZlVElkeFd1QkV0d0dxRHY4d3RrU3N6UzM5YTRVWmo4cHBxdGxMXzJNb1pLQzloS2YtX2NOVDJOZjJrZGlBU2llbXNxV0VC?oc=5",
+        "source": "Google News",
+        "publisher": "24/7 Wall St.",
+        "published_at": "2027-01-01T12:49:00+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGtISkp6czMxUHBXWjZKM2dpN3pCb2pIdkdsNFdOUHpLMFpoWl9mNk5ZZHY4R2t0cDlQM1V1S2NjODJNUFhydVdldl9WdFFJX0xBXzkxaERHUjItcXprYTVtaWthRDV4OVhFOTlVSW9nWXM4ZEFoTVRyQTRnR1JNM0NCR1JSZUlHT1lxVC1tQ0RsUU44TE1vSEY0RlVTZw?oc=5",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "published_at": "2027-01-01T11:37:18+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcDRPRkRlb2E3WkU4NjRnZ2xzQTZnMWlIbXc0ZWtvSUNCLTJIdkpxdlVXbnR4d1RKTVVNMEM0Y2FfY2RRbnhfVHZheTJNcHBXSWFfZ3lwMXo2ckRvWlBOcncxNkV6eER3T2g3YlF4QmpmeVRFNW1nQTRaQTl4dHZZWUFrYlNzUnZ6UkJBYkEzY3BhcUpMSkdNcnltOGc5WTlHWnpZd3JzOUl5NDV6aUhlWWpNLVVQV1o4cmZpeGJjcw?oc=5",
+        "source": "Google News",
+        "publisher": "Nasdaq",
+        "published_at": "2027-01-01T00:56:00+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "Advanced Micro Devices (AMD) Stock Price and Data",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqSTk1eXJnckZKbl95bmo1Y25pWEhLWjY3WDRPY2NiVThPaDVOOV9GNEdpd2V6Q1Q3R1NtU1RSdVVMZTlyN3N5OEpONWJ5LW1yaVRKRlZMTDFNck5JSlUwaENnVmVmd0E?oc=5",
+        "source": "Google News",
+        "publisher": "Business Insider",
+        "published_at": "2026-12-31T21:15:01+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXdFVUdWTmFvbmFyMXhidFNHYml6TFU5OXlrbkVlYVAtZ052OG5OdWJmMC1NaDFxd2dfeUNjdEZvdFhTZXgwT3hGX2R2Y1k3bE5Hd05welhzLVZnTU80UUlBRVl6NTVSajdUaGM2RjE5NVJIbnZCZ2pzcXdpNGM2Ni02QlpBNDAtajVpTHFfdHVRbk1hcU1qVDBMOHNWa2ppWHRDRk1tWjlJeWNaQV85M3pLMjliTktEbWMzbQ?oc=5",
+        "source": "Google News",
+        "publisher": "Nasdaq",
+        "published_at": "2026-12-31T12:34:00+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTNMblBYV3U1Z2hhTFlGT3AyM0V4eGR1REJwSEdQRmZHZTZJQmNDTGNEcjVfWHhKT2szOUJDVnh3MlVuUVNxbzFlSjFVeS03UVdKOFh4NXRLbHB6VWVGUGE4T2pXYzJrTUdJM1pmV3ZNZDdwY0VFYVFDcFNjd2kxWHFDRm9CemZmRk9RVlNn?oc=5",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-30T20:50:02+00:00",
+        "age_days": 2,
+        "stale": false,
+        "date": "2026-12-30"
+      },
+      {
+        "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHM1eHVKSjhpLWtFM1J4U1JYd2dSeXZZNGhOSUxoUDhXTHFMejFOTjkwbHlLTS1DYmlvZ2RrV0QxTTZ2NE5zN2UzdnAyNU5XMVJfZWZEdXY4N0p4MlFUTTkxaG11NFZRTjFWN3U2aEQ0SXFkZWV2YWVnSnZuNDVtVkcyV1lfdWZNSnpMUXVQMFNEVFYwUDFKdl9EYmNRU3BSNE15Sk5kbThOR2VkODBObFN6TEV1SnowNWJENE9XbkZqdXZEWWJz?oc=5",
+        "source": "Google News",
+        "publisher": "The Motley Fool",
+        "published_at": "2026-12-30T19:22:00+00:00",
+        "age_days": 2,
+        "stale": false,
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLTBmNnNkM0Fhd0hkalNYZmNfMkZSWi03X3l2RF81RHVIRlV2SW9HVG9DdFNENHJHbTdqbjZxdzNxZG11X0hSVk9obFBKcndIbHVYUTJPUnB3aHpIa0xMWk00a2dNMFRjZGhaNDhpNzVfQnJneHJVQm1uNkFETFBpX25zcFR4WWxtZWtMNVVYQzluMUJxUVhuUE55V2R0ZHZTU1F4djEzUTNDMllFMHJUd3hFUENXWTlDazBNdUZRNVQyTEpWZDdzaWp1Y3BmdjRaWGMwN2ppaExlZ1BEMUkwQ2s4Uno?oc=5",
+        "source": "Google News",
+        "publisher": "The Motley Fool",
+        "published_at": "2026-12-30T16:15:01+00:00",
+        "age_days": 2,
+        "stale": false,
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEZJQmZpMVVoc0ZjZ3BMU0Fpem1LOE5vQzBxM1ZpNnNmZWVDRzZIVU5IeFpET29NaHdrRHBqMURuUzRTaHNhU2I3TThCSVdVMGFKbUcwLUlrbDkwS2x3TGxZRVVJQXZsVUJXUG9GcmRCMDhNbnppX1NTc01BUThUU043RmY5RFhiLTJra0JXaHpSZ1BFQ3ZKX2FVSU54emtESEthLTM5dnYwUkZvazN5cW84M1U5dHR4NzM5ckdxRW4?oc=5",
+        "source": "Google News",
+        "publisher": "The Motley Fool",
+        "published_at": "2026-12-30T10:06:01+00:00",
+        "age_days": 2,
+        "stale": false,
+        "date": "2026-12-30"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
+    "stale": false,
+    "tone_score": 2,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "not_applicable",
+      "note": "US insider filings are not in this feed; verify in SEC Form 4."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:50.588475Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

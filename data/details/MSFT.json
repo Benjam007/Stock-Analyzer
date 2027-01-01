@@ -10,7 +10,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 60.66529513654874,
-  "volatility": 30.281781169467965,
+  "volatility": 30.28178390832565,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## MSFT research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 457.30999755859375; RSI 60.66529513654874; volatility 30.281781169467965%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.838133\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## MSFT research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 457.30999755859375; RSI 60.66529513654874; volatility 30.28178390832565%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.875416\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056\n- Headlines: - [Google News 2027-01-01] Microsoft Top Pick: $678 Target Implies 47% Upside\n- [Google News 2027-01-01] Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade)\n- [Google News 2027-01-01] Microsoft: My Top Pick For 2027 (NASDAQ:MSFT)\n- [Google News 2027-01-01] Key facts: MSFT's Fable due 2027; Ives picks it as top AI stock; average target about $635\n- [Google News 2026-12-31] Microsoft (MSFT) Declines More Than Market: Some Information for Investors\n- [Google News 2026-12-31] Microsoft Corp (MSFT) Stock Price and Data\n- [Google News 2026-12-31] Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum\n- [Google News 2026-12-31] The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT)\n- [Google News 2026-12-31] Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?\n- [Google News 2026-12-31] Microsoft (MSFT) Stock Still Looks Like a Bargain Despite a 52% Run\n- [Google News 2026-12-31] Dan Ives Sees Up to 51% Upside in Microsoft From Here\n- [Google News 2026-12-31] Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 \u2014 Calls It \u2018Probably The Most Underestimated\u2019 Large Cap\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -526,6 +526,28 @@
   ],
   "technical": {
     "history_days": 501,
+    "returns_pct": {
+      "1d": -1.05,
+      "7d": -0.32,
+      "30d": -9.49,
+      "90d": -5.97
+    },
+    "distance_pct": {
+      "sma_20": 1.11,
+      "sma_50": -6.57,
+      "sma_200": 1.54,
+      "support_90d": 8.3,
+      "resistance_90d": -17.56
+    },
+    "atr_14": 8.818564278738839,
+    "volume_latest": 14573500.0,
+    "volume_avg_20": 24231745,
+    "drawdown_from_90d_high_pct": -17.56,
+    "interpretation": [
+      "Price is 1.11% above SMA20",
+      "RSI neutral (30-70)",
+      "Range position: 26% of 90d support-resistance range"
+    ],
     "series": [
       {
         "date": "2026-04-16",
@@ -564,14 +586,14 @@
       },
       {
         "date": "2026-04-23",
-        "close": 413.27362060546875,
+        "close": 413.2736511230469,
         "volume": 38308000.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-24",
-        "close": 422.0907897949219,
+        "close": 422.0908203125,
         "volume": 27457400.0,
         "sma_20": null,
         "sma_50": null
@@ -585,7 +607,7 @@
       },
       {
         "date": "2026-04-28",
-        "close": 426.6932373046875,
+        "close": 426.6932067871094,
         "volume": 30438100.0,
         "sma_20": null,
         "sma_50": null
@@ -599,28 +621,28 @@
       },
       {
         "date": "2026-04-30",
-        "close": 405.35113525390625,
+        "close": 405.3511047363281,
         "volume": 70909400.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-01-05",
-        "close": 411.9714660644531,
+        "close": 411.971435546875,
         "volume": 31372400.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-05",
-        "close": 411.1563415527344,
+        "close": 411.15631103515625,
         "volume": 28066500.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-05-05",
-        "close": 408.9296875,
+        "close": 408.9296569824219,
         "volume": 25700900.0,
         "sma_20": null,
         "sma_50": null
@@ -655,7 +677,7 @@
       },
       {
         "date": "2026-12-05",
-        "close": 405.34112548828125,
+        "close": 405.3411560058594,
         "volume": 38594200.0,
         "sma_20": null,
         "sma_50": null
@@ -664,84 +686,84 @@
         "date": "2026-05-13",
         "close": 402.7964172363281,
         "volume": 29667100.0,
-        "sma_20": 415.5007949829102,
+        "sma_20": 415.5007919311523,
         "sma_50": null
       },
       {
         "date": "2026-05-14",
         "close": 406.99127197265625,
         "volume": 27077500.0,
-        "sma_20": 414.96251983642577,
+        "sma_20": 414.96251678466797,
         "sma_50": null
       },
       {
         "date": "2026-05-15",
         "close": 419.4068908691406,
         "volume": 50771200.0,
-        "sma_20": 414.9192779541016,
+        "sma_20": 414.9192749023438,
         "sma_50": null
       },
       {
         "date": "2026-05-18",
         "close": 421.01727294921875,
         "volume": 32564100.0,
-        "sma_20": 415.19114990234374,
+        "sma_20": 415.19114685058594,
         "sma_50": null
       },
       {
         "date": "2026-05-19",
-        "close": 414.9336853027344,
+        "close": 414.9337158203125,
         "volume": 33018700.0,
-        "sma_20": 414.85615692138674,
+        "sma_20": 414.8561553955078,
         "sma_50": null
       },
       {
         "date": "2026-05-20",
         "close": 418.552001953125,
         "volume": 27864000.0,
-        "sma_20": 414.26668853759764,
+        "sma_20": 414.2666870117188,
         "sma_50": null
       },
       {
         "date": "2026-05-21",
         "close": 417.49603271484375,
         "volume": 31393500.0,
-        "sma_20": 414.4778091430664,
+        "sma_20": 414.4778060913086,
         "sma_50": null
       },
       {
         "date": "2026-05-22",
         "close": 416.97802734375,
         "volume": 22390300.0,
-        "sma_20": 414.2221710205078,
+        "sma_20": 414.22216644287107,
         "sma_50": null
       },
       {
         "date": "2026-05-26",
         "close": 414.44769287109375,
         "volume": 30398000.0,
-        "sma_20": 413.8300750732422,
+        "sma_20": 413.83007049560547,
         "sma_50": null
       },
       {
         "date": "2026-05-27",
         "close": 411.1004638671875,
         "volume": 28901500.0,
-        "sma_20": 413.05043640136716,
+        "sma_20": 413.05043334960936,
         "sma_50": null
       },
       {
         "date": "2026-05-28",
         "close": 425.365966796875,
         "volume": 47250500.0,
-        "sma_20": 413.22214660644534,
+        "sma_20": 413.2221435546875,
         "sma_50": null
       },
       {
         "date": "2026-05-29",
         "close": 448.5275573730469,
         "volume": 79654400.0,
-        "sma_20": 415.38096771240237,
+        "sma_20": 415.38096618652344,
         "sma_50": null
       },
       {
@@ -755,77 +777,77 @@
         "date": "2026-02-06",
         "close": 439.6315002441406,
         "volume": 37036800.0,
-        "sma_20": 419.14457550048826,
+        "sma_20": 419.1445770263672,
         "sma_50": null
       },
       {
         "date": "2026-03-06",
         "close": 425.71466064453125,
         "volume": 39037000.0,
-        "sma_20": 419.9838241577148,
+        "sma_20": 419.9838272094727,
         "sma_50": null
       },
       {
         "date": "2026-04-06",
         "close": 426.4219665527344,
         "volume": 26899500.0,
-        "sma_20": 420.730207824707,
+        "sma_20": 420.73021087646487,
         "sma_50": null
       },
       {
         "date": "2026-05-06",
         "close": 415.0852355957031,
         "volume": 34782200.0,
-        "sma_20": 420.5712829589844,
+        "sma_20": 420.5712860107422,
         "sma_50": null
       },
       {
         "date": "2026-08-06",
         "close": 410.1739807128906,
         "volume": 32086700.0,
-        "sma_20": 420.4476119995117,
+        "sma_20": 420.4476150512695,
         "sma_50": null
       },
       {
         "date": "2026-09-06",
         "close": 401.87567138671875,
         "volume": 35317300.0,
-        "sma_20": 420.03129425048826,
+        "sma_20": 420.0312973022461,
         "sma_50": null
       },
       {
         "date": "2026-10-06",
         "close": 395.8486633300781,
         "volume": 32576000.0,
-        "sma_20": 419.5566711425781,
+        "sma_20": 419.55667266845705,
         "sma_50": null
       },
       {
         "date": "2026-11-06",
         "close": 388.85540771484375,
         "volume": 47224100.0,
-        "sma_20": 418.85962066650393,
+        "sma_20": 418.8596221923828,
         "sma_50": null
       },
       {
         "date": "2026-12-06",
         "close": 389.25384521484375,
         "volume": 34865800.0,
-        "sma_20": 417.9727493286133,
+        "sma_20": 417.9727508544922,
         "sma_50": null
       },
       {
         "date": "2026-06-15",
         "close": 398.2395935058594,
         "volume": 32266400.0,
-        "sma_20": 416.91438446044924,
+        "sma_20": 416.9143859863281,
         "sma_50": null
       },
       {
         "date": "2026-06-16",
         "close": 392.33209228515625,
         "volume": 31506800.0,
-        "sma_20": 415.4801254272461,
+        "sma_20": 415.480126953125,
         "sma_50": null
       },
       {
@@ -875,84 +897,84 @@
         "close": 371.55145263671875,
         "volume": 186201600.0,
         "sma_20": 398.5862289428711,
-        "sma_50": 408.960595703125
+        "sma_50": 408.9605950927734
       },
       {
         "date": "2026-06-29",
         "close": 367.1681823730469,
         "volume": 51229900.0,
         "sma_20": 394.5182601928711,
-        "sma_50": 407.9488238525391
+        "sma_50": 407.9488232421875
       },
       {
         "date": "2026-06-30",
         "close": 371.60125732421875,
         "volume": 44945700.0,
         "sma_20": 390.15989990234374,
-        "sma_50": 406.97541442871096
+        "sma_50": 406.97541381835936
       },
       {
         "date": "2026-01-07",
         "close": 382.8184509277344,
         "volume": 48065800.0,
         "sma_20": 387.3192474365234,
-        "sma_50": 406.32018676757815
+        "sma_50": 406.32018615722654
       },
       {
         "date": "2026-02-07",
         "close": 389.0047912597656,
         "volume": 42128900.0,
         "sma_20": 385.48375396728517,
-        "sma_50": 405.66761169433596
+        "sma_50": 405.66761108398435
       },
       {
         "date": "2026-06-07",
         "close": 385.2690734863281,
         "volume": 34224500.0,
         "sma_20": 383.42610931396484,
-        "sma_50": 404.7661657714844
+        "sma_50": 404.7661651611328
       },
       {
         "date": "2026-07-07",
         "close": 387.361083984375,
         "volume": 29297500.0,
         "sma_20": 382.03990173339844,
-        "sma_50": 404.2479150390625
+        "sma_50": 404.2479138183594
       },
       {
         "date": "2026-08-07",
         "close": 381.88201904296875,
         "volume": 25908300.0,
         "sma_20": 380.6253036499023,
-        "sma_50": 403.44373962402346
+        "sma_50": 403.44373779296876
       },
       {
         "date": "2026-09-07",
         "close": 382.89813232421875,
         "volume": 31083200.0,
         "sma_20": 379.67642669677736,
-        "sma_50": 402.65591003417967
+        "sma_50": 402.655908203125
       },
       {
         "date": "2026-10-07",
         "close": 383.63531494140625,
         "volume": 24644600.0,
         "sma_20": 379.0657592773438,
-        "sma_50": 401.79475158691406
+        "sma_50": 401.79475036621096
       },
       {
         "date": "2026-07-13",
         "close": 389.5029296875,
         "volume": 28914900.0,
         "sma_20": 379.09813537597654,
-        "sma_50": 401.1461749267578
+        "sma_50": 401.1461737060547
       },
       {
         "date": "2026-07-14",
         "close": 383.4659729003906,
         "volume": 27863900.0,
         "sma_20": 378.8087417602539,
-        "sma_50": 400.7084716796875
+        "sma_50": 400.7084710693359
       },
       {
         "date": "2026-07-15",
@@ -966,77 +988,77 @@
         "close": 399.574462890625,
         "volume": 37047400.0,
         "sma_20": 378.9651443481445,
-        "sma_50": 400.11991027832033
+        "sma_50": 400.1199108886719
       },
       {
         "date": "2026-07-17",
         "close": 392.3221435546875,
         "volume": 33049800.0,
         "sma_20": 379.7078094482422,
-        "sma_50": 399.7877593994141
+        "sma_50": 399.7877606201172
       },
       {
         "date": "2026-07-20",
         "close": 400.75994873046875,
         "volume": 27915800.0,
         "sma_20": 380.84795837402345,
-        "sma_50": 399.5730725097656
+        "sma_50": 399.57307373046876
       },
       {
         "date": "2026-07-21",
         "close": 396.2371826171875,
         "volume": 24126600.0,
         "sma_20": 382.3626739501953,
-        "sma_50": 399.1325415039062
+        "sma_50": 399.1325427246094
       },
       {
         "date": "2026-07-22",
         "close": 388.85540771484375,
         "volume": 28142500.0,
         "sma_20": 383.17955627441404,
-        "sma_50": 398.6567016601563
+        "sma_50": 398.65670288085937
       },
       {
         "date": "2026-07-23",
         "close": 380.1286926269531,
         "volume": 30351800.0,
         "sma_20": 383.9824905395508,
-        "sma_50": 398.05523498535155
+        "sma_50": 398.0552362060547
       },
       {
         "date": "2026-07-24",
         "close": 380.2482604980469,
         "volume": 27659400.0,
         "sma_20": 385.4205017089844,
-        "sma_50": 397.5533776855469
+        "sma_50": 397.5533782958984
       },
       {
         "date": "2026-07-27",
         "close": 387.6201171875,
         "volume": 27856200.0,
         "sma_20": 386.22393493652345,
-        "sma_50": 397.24985168457033
+        "sma_50": 397.2498522949219
       },
       {
         "date": "2026-07-28",
         "close": 391.85394287109375,
         "volume": 32367500.0,
         "sma_20": 387.4582229614258,
-        "sma_50": 396.94710510253907
+        "sma_50": 396.9471057128906
       },
       {
         "date": "2026-07-29",
         "close": 389.05462646484375,
         "volume": 47209000.0,
         "sma_20": 388.33089141845704,
-        "sma_50": 396.3400598144531
+        "sma_50": 396.3400604248047
       },
       {
         "date": "2026-07-30",
         "close": 449.3843078613281,
         "volume": 110160700.0,
         "sma_20": 391.65918426513673,
-        "sma_50": 396.9074005126953
+        "sma_50": 396.9074011230469
       },
       {
         "date": "2026-07-31",
@@ -1791,12 +1813,12 @@
     "current_price": 457.30999755859375,
     "sma_20": 452.28150329589846,
     "sma_50": 489.45191772460936,
-    "sma_200": 450.36474975585935,
+    "sma_200": 450.3647496032715,
     "rsi_14": 60.66529513654874,
-    "macd": -7.055897345777055,
-    "macd_signal": -11.195012337251509,
-    "macd_hist": 4.139114991474454,
-    "volatility_pct": 30.281781169467965,
+    "macd": -7.055897345779101,
+    "macd_signal": -11.195012337254534,
+    "macd_hist": 4.139114991475433,
+    "volatility_pct": 30.28178390832565,
     "support_90d": 422.2799987792969,
     "resistance_90d": 554.7283935546875,
     "low_30d": 422.2799987792969,
@@ -1830,7 +1852,7 @@
     "high_52wk": null,
     "valuation": {
       "pe": "23.867954",
-      "forward_pe": "18.838133",
+      "forward_pe": "18.875416",
       "price_to_book": "7.2186704",
       "ev_ebitda": "16.848",
       "dividend_yield_pct": "86.0",
@@ -1841,18 +1863,159 @@
     "source": "yfinance snapshot; verify in filings",
     "missing": [],
     "note": "Snapshot ratios can be stale; verify in filings.",
-    "raw_summary": "Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.838133\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056"
+    "derived": {
+      "turnover_pct_of_market_cap": null,
+      "position_in_52wk_pct": null,
+      "liquidity_tier": "unknown"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
+    "raw_summary": "Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.875416\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "Microsoft Top Pick: $678 Target Implies 47% Upside",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXBzc3RtOXprM3Mtem5WaTJybWd1NXMzWUxpNG9NWDIxV0ZQNlh1emY2RVJIQkhIS1FWTEtZbW5SLURTZ3pvX2J6blhNUE5pVld5bTMyZndLbk1QM2hscVE2VkZOQ1o4U0Fjc2k2Ym1feHI5NkE5Z0dQNTlrbVNzelpVWk5HZFk?oc=5",
+        "source": "Google News",
+        "publisher": "shattered.io",
+        "published_at": "2027-01-01T13:20:54+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade)",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUZ6ZWYxdjNIOXN6Smt5cU9USldncHF2eHZoZFdMbEhUYTJtRGQ2aWZDYjNWNWVrMlBKZ2Z3c1hvVGwyWFRULWJyUkhRVGQwRzBJVWxfV0Z6RlJmTkp1c3Q3NkJjN29LeGNEZWhCR05FOEtzR0ZhcWw5ajEtWXZIbVJpZkJzWUhJX1N4bWxJV1NCZFI0ekdGVW82anVERE44?oc=5",
+        "source": "Google News",
+        "publisher": "Seeking Alpha",
+        "published_at": "2027-01-01T13:04:15+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "Microsoft: My Top Pick For 2027 (NASDAQ:MSFT)",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tN3J0dXFPM2xFemE2U0JkTjRNN2tnQnNiajNjX05qRTU1eEZQU18zYjBVY1VVTkdocFVhTzVhay1NbTRBR21VWS1ra1RlV1U1TGtQMEtmLTRFQ1ZfdUcwV1JmWncyRjlYaThLSG1Ccy1WbmJDYlI5RFc2TQ?oc=5",
+        "source": "Google News",
+        "publisher": "Seeking Alpha",
+        "published_at": "2027-01-01T11:11:55+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "Key facts: MSFT's Fable due 2027; Ives picks it as top AI stock; average target about $635",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSHBod1llckVCUWZEc21YY3NTalNXSHh1UlotTVVfWV90Smd5SUdzNmtVZmhBaUlqUENJNGVmTVdGcVNQTnBYcGMwSGtEbkFmQ2EtUHV1TGd5ZkNrUDFjOGNtU0ZpT25QanQyUmpHTGZqeVl2bnR5Nlp6ZXVIMnNVZlhzXzNRV2ZBYlZfNFlPV0xGMkNpWUpOcWh4VmNqbUVWYVlkT0p6Y1dsc2NrMzN6dUw4X28yNWRfNlk3R2VNV2ZaZnZRVnJ1Q1Uycmk2V0VISkl2OXcxSC1OTHVUeUkxNzBR?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2027-01-01T08:00:00+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
+        "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObm9xR2FtYWRCa0VnUF9LV25FNTByLXV5YUxwU282ai01QlllZzVjTEpydmlDMmttQXltVVQwTFU0dUtCSkdYdG9UXzd2bXVleGZJNjBBNFBmb1RRamFmSTlFMkFBQ3J2QnZrSi1QUk44WmtiWjRDUUJQSTZQMGVzeHk5NGVqNHk1MnMwWUJkUVduUFkxd3Z6Uk1B?oc=5",
+        "source": "Google News",
+        "publisher": "Nasdaq",
+        "published_at": "2026-12-31T21:45:00+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Microsoft Corp (MSFT) Stock Price and Data",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MkttT3BmSDdpamVRcmRQSjJyWGdfYUZzaFBKdG0xRXJ5VGRDSXhKam9ySHJpam5lSEx3YXJaREM2cXJxVV8xQklNZDdrSVM4XzRwY09sMXd4QWh4Y0o3anE5bFFlTzJD?oc=5",
+        "source": "Google News",
+        "publisher": "Business Insider",
+        "published_at": "2026-12-31T21:38:26+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDFqNDhPY3hXaHFxeE85eHZ2Wl9BMUFkMjFHU1Q5WVZQMzVQTUNLWHNGc3J4RE5JLXRKN2FtM0lqbngyVklZNG5COTNtUUMwdV9yTHd3RWNvdFdlR18zbWpIdjZNTTBPRWxIa2UyTWpMWk1ldUN5cFNBcS1IRjl5VHRNUWptcHBlT0RPLVdvbzdOb19xM1poaVB5VmVEX291Qm10MGlOWHFteWlkWXBz?oc=5",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-31T17:58:37+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT)",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWQ5YXpzVk5fX2VDSk5ySFVhaUxPUWNLVHU3WXcyQS1KTFlmMzQ1Qklfc0lyNy1aU3RzejJyOTFBMnBmbE5nMGtYcnlfZXBycVlzOWNuOTZZMFZLY2RuTzNJZmxwOUxtd2NvaHFFa1JraHVIZ1ZsZ29EaUxvQVFzMjBjQzduSWpaOS1mRnE3d1Q1RmVZeFhwRy1hQl9aTEpUclFZRWR0RQ?oc=5",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-31T17:41:38+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGVBRUhCRGJDM1dlUVJYZ0RKT1BtXzI2WGdYMHpkRWx5SGpSQUJIcHJnN3FXZ0tITmhLV3R2bE5pSS1Ha1BVV2tlRnBVUi1YSmh1VVhwVVNDektleERFSy1JQzl3ZnVIRU5ubVE5S0l3VEFIb1lxcmdGSnVIbklfVVI2TVZ6ZXNlNDhMbERxSlRxbWVFQlBUdkJoN2p0NmllWXhHUE1B?oc=5",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-31T15:09:44+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Microsoft (MSFT) Stock Still Looks Like a Bargain Despite a 52% Run",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVEVPUWpDTTdRdzUwQ2dtd0FmQ1JGS0RNajVmbDBaQnFrMTlWSmRubXdPTkpleUZyN2J6cDVOM1Jrb01HVXBjRTlJUWl6RTFBUmE1RzVVQXVqeGhubFczZ2FhcDdiQ2dpaEUwcU50THVJTjlFV2hUQ3lzYnh6aTJCZTVpamNTbG9QR3RQa3czWm9mZ2FvSEUwdnM3MXQtS1l3QWdqbHd1eG1mUzV2UmJ1TUJjQVBveWNVc2F1MWZ4N3plQ0szbHdJ0gHMAUFVX3lxTFBWd19OQ0tGdXNxS0xGMVdyS25NV3VDNWV1SzNoTDRTM1NaRUgzREJ3QmZxak1wTEZxdUpnMXFDU3Q4RVBvYUkyd2lYS1JpcUpJeWpfUGZDMEVzZ0Z2OVRKc3lObFI5amJVa21lb01TZUtaOWszUjI3NmFoU1JiOU05YUYxeGZLUVpYdW81Y0t5TXZzWWVTM0phSmtWbk91ZC1FNVZfelFXc1UwM3NWazRaV29ZUDZWR1Mwa1ZpVGNSY2VxaFFwUVpqaHdCeA?oc=5",
+        "source": "Google News",
+        "publisher": "Simply Wall St",
+        "published_at": "2026-12-31T15:08:34+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0wtZGF3MjRnX3Y0NHV6QUUzaWptcGtnVkZVUnpjcTVMQS1IdzAxcVVkend6Y2hWVXIybDdHd1NJX3lHLTBtZDRIbzB5SXFYblpwdEZLZGdiU2d5aUxjTFBMT1gyNVpMNmtwdERGN2tDaXA3YmprNjhBa2RDTlZ2NnpXVUhpU2gyOUhnbTZ3dW9oZl9VMURyenBDMU8?oc=5",
+        "source": "Google News",
+        "publisher": "24/7 Wall St.",
+        "published_at": "2026-12-31T13:52:00+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      },
+      {
+        "title": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 \u2014 Calls It \u2018Probably The Most Underestimated\u2019 Large Cap",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTzJISkVlQy1feEZaX3dKNzZyQW1BSEdjWXpBQXZ6UXdodGFXWG94VWRjRWEzcThoLVJFUm5hdWtRWERGYUlDTktlbHlic0U1S0c3OTFXUjZwZGZqUE1VOEZud092dENoNnhIemQ5N21MZTZ0b2Z0V05sSUFhWWJHYmVHMG1vNFBTQy1YazU1aUhIUUdMdkpvQTZQU1BVcS0zRURweGJaNjc5TzhSSDlIR2JLcWRtcVJOWDhVQ2puTWd1N1hoc0VrVS1WNkVLSVRkS1IyYW9BWXNGY0J0UUpkd0VHS3FYVkxqbU1pdGFIWHlmQi1fMTFlYnFoS2EtN2Q4bF9B?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2026-12-31T04:09:00+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
+    "stale": false,
+    "tone_score": 0,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "not_applicable",
+      "note": "US insider filings are not in this feed; verify in SEC Form 4."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:48.367780Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

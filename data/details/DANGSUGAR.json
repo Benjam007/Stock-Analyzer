@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGSUGAR research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 68.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 83915189.60000001\n- Fundamentals: Stock: DANGSUGAR (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 68.2 (sources {'kobo': 68.2, 'ngn_market': 68.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.07% | YTD: None%\n- Volume (conservative): 1230428.0 | Value traded NGN: 83915189.60000001\n- Market cap NGN: 1380695160037.6 | Shares outstanding: 20244797068.0\n- Sector: CONSUMER GOODS | 52wk range: 58.6 - 95.8\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## DANGSUGAR research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 68.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 83915189.60000001\n- Fundamentals: Stock: DANGSUGAR (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 68.2 (sources {'kobo': 68.2, 'ngn_market': 68.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.07% | YTD: None%\n- Volume (conservative): 1230428.0 | Value traded NGN: 83915189.60000001\n- Market cap NGN: 1380695160037.6 | Shares outstanding: 20244797068.0\n- Sector: CONSUMER GOODS | 52wk range: 58.6 - 95.8\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-29] Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis\n- [Google News 2026-12-02] CardinalStone: Dangote Sugar Refinery Plc: A Leaner Balance Sheet, a Long Road to Recovery\n- [Google News 2026-10-09] Dangote Sugar Lists About 8.1 billion New Shares on Stock Market |\n- [Google News 2026-08-14] Dangote Sugar Raises N486bn Rights Issue to Reduce Debt, Strengthen Capital Base\n- [Google News 2026-08-13] Dangote Sugar Refinery Plc H1 2026 Results: Swing to Profit as Gross Margin Recovery and Lower Finance Costs Offset 8.92% Revenue Decline\n- [Google News 2026-07-09] Three listed firms return to profitability, earn N19b in Q1\n- [Google News 2026-06-04] Dangote\u2019s listed firms grow Q1 profit by 52%\n- [Google News 2026-04-26] Dangote Sugar Plans N485.9bn Capital Raise Via Rights Issue\n- [Google News 2026-04-20] Dangote Sugar secures shareholders\u2019 backing for N500bn rights issue\n- [Google News 2026-03-05] Dangote Sugar Refinery Plc cuts losses in 2025 as revenue surges to US$432.6M\n- [Google News 2026-02-04] NASD Admits Dangote Sugar Refinery\u2019s \u20a696.67bn Commercial Paper to OTC Market\n- [Google News 2025-10-31] CardinalStone: Dangote Sugar Refinery PLC: Lower Cost of Sales and FX Gain Support Earnings in 9M\u201925\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 1230428.0,
+    "volume_avg_20": 1230428,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,18 +130,191 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.006,
+      "position_in_52wk_pct": 26,
+      "liquidity_tier": "adequate"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: DANGSUGAR (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 68.2 (sources {'kobo': 68.2, 'ngn_market': 68.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.07% | YTD: None%\n- Volume (conservative): 1230428.0 | Value traded NGN: 83915189.60000001\n- Market cap NGN: 1380695160037.6 | Shares outstanding: 20244797068.0\n- Sector: CONSUMER GOODS | 52wk range: 58.6 - 95.8\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VnVE5zYTJQUDB6bm5hbGxGUVdhejVBUmprLWliakgyZkVoc3lWeTU2LVk0REJtX001alF6aE9PMEZHTkFKNG43LVE3N2VrS1paeExqTW9xbjVsT0w0Ql9rZGQzbFctUFAzY0ZvdHdoQnc3bXV3WnE2cUdoRjh5c3FmRTF4WjNkNlJnUi1DcUhacW92Q1JyZ19lamJORjA?oc=5",
+        "source": "Google News",
+        "publisher": "Simply Wall St",
+        "published_at": "2026-12-29T08:00:00+00:00",
+        "age_days": 3,
+        "stale": false,
+        "date": "2026-12-29"
+      },
+      {
+        "title": "CardinalStone: Dangote Sugar Refinery Plc: A Leaner Balance Sheet, a Long Road to Recovery",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNjBBM2JsaWdNd3pKQ2RCN0hvN2VDc054S2JpVWFUUnFud2ppTmNzUkQ2ZkVIZFlPdE1HeUdJQUhJMmQ1WDcyODNQcDVMemh0Qm5ULVFUT29Wc016bDFlQW5waVNheW5Pd0M2a0UxQWdsc013a1FTNWxvNF94TzZNMG51bjRWalRzUm8tSW1UR1A4cThlYXZNN21XbHpaQUlGajBuM3lCYlpLZTlwMmxWRzBiNWJ3cjFrTEpkVg?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-12-02T08:00:00+00:00",
+        "age_days": 30,
+        "stale": true,
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Dangote Sugar Lists About 8.1 billion New Shares on Stock Market |",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmlHOXlLd25zQjV3bGVQcy1vQS1TUGpneU5OaDVfbEswMllkV3BTOWRqNUJ6NzhGeDVUUGFSZ3lWTUlDRWVoekNhSWJhOGV1aExWOUdsZDgxWnZRUEtNRnVZVmdtdWZOQkQzQ2VSeGNKVWhxUVNRQXBmMXVXRzhyZW1OVmhvUVNPdGROM3QtOXA4emVBRFdCV1poN3JhUQ?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-10-09T07:00:00+00:00",
+        "age_days": 84,
+        "stale": true,
+        "date": "2026-10-09"
+      },
+      {
+        "title": "Dangote Sugar Raises N486bn Rights Issue to Reduce Debt, Strengthen Capital Base",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1kwN2V3emVaOERtS3FVdnJhdTlTWDJPSExSUVo4cWZsdnNPdHlvSHBKQ2g4TUVvLWJhaWlDdVNmYUlLOWVSNHlrMXhOVVRKanlkbXB5N3NGc0Y3WWNpS2djYThPelBqUkJyRlFWdnNxX3NoY1I1NUpTd1B1RmM0VjB4blNVOTlDRjZpX2VPMHhPb1BHQnhIZnUzc0FpUGNGWWYtREotV0xReWpvbGNMZ0pR?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-08-14T07:00:00+00:00",
+        "age_days": 140,
+        "stale": true,
+        "date": "2026-08-14"
+      },
+      {
+        "title": "Dangote Sugar Refinery Plc H1 2026 Results: Swing to Profit as Gross Margin Recovery and Lower Finance Costs Offset 8.92% Revenue Decline",
+        "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPWUt5OHVjV1VISGRENElFLXJmN3NDT2d5SkdjWEE0eFZ0MFZueHVIdnN1WnoxSjh4Si10SlVqMHZnVEc0THhDaXVOQWVPS0pWZmxYTDBQOWY2LVo5bHNLMWkxbU05MGNTYlMxNHQwc1lfRng5c3VSLUdCWkx5OUpBRmRpc0ZPVUpmeFIxaTJPSlZCTXZ0T2ROdHI1ZVBZVXNmN2J2UndDRmRBMnNsd1VOb1lzWWN3R3JMRjNwOUhoczlRY1NXYUtwOEFyQlZYRnF2ZmsyMjlTQjE0bUFzb1U0Y0x4SG1wX1RjS1JhSzZFVk9qTTdSMXFNbmhueFlEVW9uZThSZG1HNXIzZlNoZk1QZDVOU0V3MFgta202YlRrbnp6Smc5QXlfT0JDMHE5VGVMS2lTbW4zVUdUMDhRbUI2R3Y4Qnc0QQ?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-08-13T07:00:00+00:00",
+        "age_days": 141,
+        "stale": true,
+        "date": "2026-08-13"
+      },
+      {
+        "title": "Three listed firms return to profitability, earn N19b in Q1",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaTcxZ0ZkT2N2SnhNbnc0Z1d4S1pXTDdTd0tzX3Zzb3F4b0Yzcjdobk5UR3lZc1N6c1NNc2g1WEJSS25LMGprRm11cFYtR25DRElpaXJST2ZzR1hzTVlGa1BCUHFENXp0TVF5emNpUmZGdlBkOXcxVTFIazZfb2hLaU9rSnBMc0RsSzVYVFlNSHZyZ1EzXzdneTF5Z1Izdw?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-07-09T07:00:00+00:00",
+        "age_days": 176,
+        "stale": true,
+        "date": "2026-07-09"
+      },
+      {
+        "title": "Dangote\u2019s listed firms grow Q1 profit by 52%",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFiVUlmc1h5cDMybjlMSWIySVF1VHd4bXlOR2lPVkJOcW13X2ZFMnpDeWVzVDlrd0ppY0ZxS2VPSVJUN1EzWWlyWkh4d3BMZElObENaY3dGenh5UGdhRm5pX3hsUFljZWdpbjBHOVJYazd5Q2gza1dTRHlFMW9OdGZrRXBIbG1W?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-06-04T07:00:00+00:00",
+        "age_days": 211,
+        "stale": true,
+        "date": "2026-06-04"
+      },
+      {
+        "title": "Dangote Sugar Plans N485.9bn Capital Raise Via Rights Issue",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEE0aW9paGp4cmpwLTlPRm5OeEstMEZRbEkwZnpGMm9jRDJjR1VZay04QmhhWmpHNGFBaUFMODhZNEstT3BEbkpxdTdZQlRJX2NQRFN4b1M1YWdiTUlBX3Itek1UREFTU3MyNWxQa0JtRU9NR0REUEpldE84V1paQW5hZjFseG1VaEYw?oc=5",
+        "source": "Google News",
+        "publisher": "The Whistler Newspaper",
+        "published_at": "2026-04-26T07:00:00+00:00",
+        "age_days": 250,
+        "stale": true,
+        "date": "2026-04-26"
+      },
+      {
+        "title": "Dangote Sugar secures shareholders\u2019 backing for N500bn rights issue",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTV1S0Jxck9mdi1sdG56RER6OEZKSEZsNS1VOUczMzl1a1hWTi1oZlJjWnoteldQVWtmR3pXVHBBcTRyd0t4WEI4dVJHYlR4TVhiSEQxTVZRLXk4OGNUY05SRkZGVmFvTHJtUjRrOExuRmw3YnFsVGhUMV9ENWVHQ3RCTDA0QUlmcGpWLVNnSnV5YkQ1RTJrN1otcGtWVnQ3ZlBaTkJYUTg?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-04-20T07:00:00+00:00",
+        "age_days": 256,
+        "stale": true,
+        "date": "2026-04-20"
+      },
+      {
+        "title": "Dangote Sugar Refinery Plc cuts losses in 2025 as revenue surges to US$432.6M",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWml4ZDQ2c1dPbkNScGctNnlzWHU1Q251amlNSDE3SnZZSEpIeTJla0IyaENXQkVlTTF4SE5HbzB6Ny1XMmI0eWZyQXlMZHppbm00WmFrSU9VUm1WUFdqUmJRZ0Z6d3ZxVks3TVEwVE5wNVg1clAxVXhWQmlXdks1Ql9yUFljN3MxYklLNVJ5OHpFWFVSaU9lV3dwM1FQM1JTV1M1NHBaZU42OVRzanc?oc=5",
+        "source": "Google News",
+        "publisher": "Food Business Middle East & Africa",
+        "published_at": "2026-03-05T08:00:00+00:00",
+        "age_days": 302,
+        "stale": true,
+        "date": "2026-03-05"
+      },
+      {
+        "title": "NASD Admits Dangote Sugar Refinery\u2019s \u20a696.67bn Commercial Paper to OTC Market",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkJOMTloMFo2aFE3bDhINTFsM0pQZ21xY09tVmI2dzF4ZkZ1THlTc25IaFU2X1BqaDFtN3VWVXlSWGRJQUl6YkI1OGpwQmhVUGlEMjJZUExvaUpMY1c4SFhDMWRLUGlwaGFhZE10VnBpZUNLRERjMVQzZ0F3VWVXeXZWUU5JcTY5cG5IU2NOWGVfRUVwQnhXRmdRdE1tMUhUNzlCRm1Nd05icElKcHRUcS1sVVRudjhzZmxvNEF30gHDAUFVX3lxTE0wVDVtUExHb1psZGY3S29BYUkya2UwR0ZmZTBPd0hJeGRLZU9wVUs4ZFRBMGVaUEhPYnFkUEFsVm4xRUxJNUtBTmVNVnNxamFUQ3l0Q0kyTXdwMkNqU1hLRGRLdWxDNUh6N0d1YTcyNWp1R2swYnlOUFJoWnNnVVFEOTNuTjhLbXpEcFRuY1I5ZFhZN255T1BaY1dkMWxVTDhORDBEUGZ0aXRuaFh5UmVqRVFJQnBDUDRpZ0tMMXlOQUZKMA?oc=5",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "published_at": "2026-02-04T08:00:00+00:00",
+        "age_days": 331,
+        "stale": true,
+        "date": "2026-02-04"
+      },
+      {
+        "title": "CardinalStone: Dangote Sugar Refinery PLC: Lower Cost of Sales and FX Gain Support Earnings in 9M\u201925",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTBrcWhXX2l1bmdydXhTWExKQlBVMVgyaDlyOWtfZFkwWGZhTzVCeUdHb1pfZE5vdDdtRDRHZG1yWHFBSW41T1FkbEF2SGJwdEI5dmN6SHlxR05nZEwyaUNHVUhKRnVQckZ6T05EVTdIZVE0Sk5idFJTVlJJdWRia1Ryb1YwZnJQbk03ZUtkUGxWM0dhMjkzYmxNZ040WUxEbmRDSjhxSTM3ZXo0RksyckpoYy1qUm1ST0ZYWWJ0eWNEUk1sWHZfRExR?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2025-10-31T07:00:00+00:00",
+        "age_days": 427,
+        "stale": true,
+        "date": "2025-10-31"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 1,
+    "latest_headline_date": "2026-12-29",
+    "stale": false,
+    "tone_score": -4,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 1,
+      "total_available": 1,
+      "gross_buy_shares": 0.0,
+      "gross_sell_shares": 0,
+      "net_shares": 0.0,
+      "gross_buy_value": 0.0,
+      "gross_sell_value": 0,
+      "net_value": 0.0,
+      "latest": {
+        "insider_name": "Isah Yusuf Aruwa",
+        "role": null,
+        "transaction_type": "buy",
+        "volume": null,
+        "price": null,
+        "total_value": null,
+        "dealing_date": null,
+        "disclosure_created_at": "2026-06-24T15:15:01+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/52_NOTIFICATION_OF_SHARE_DEALING_BY_INSIDER.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": "Isah Yusuf Aruwa",
+          "role": null,
+          "transaction_type": "buy",
+          "volume": null,
+          "price": null,
+          "total_value": null,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/52_NOTIFICATION_OF_SHARE_DEALING_BY_INSIDER.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:24.896627Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

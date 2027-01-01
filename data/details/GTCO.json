@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "# Investment Research Memo: Guaranty Trust Holding Company Plc (NGX: GTCO)\n\n### 1. Executive Summary\n* **Deterministic Research Label:** **Research deeper**\n* **Key Reasons:** \n  * GTCO trades at NGN 115.00, sitting directly at its 30-day low and key convergence levels (50-day and 200-day SMAs), reflecting short-term consolidation amid a weak momentum profile (RSI 39.61).\n  * Headline fundamental indicators reflect strong corporate health (H1 2026 Profit Before Tax of NGN 603.03bn and gross earnings exceeding NGN 1.1trn), but granular valuation metrics (P/E, book value, dividend cover) are omitted from the immediate feed and must be confirmed via official NGX filings.\n  * Solid liquidity is evident, with daily traded value surpassing NGN 1.83bn across 16.06 million shares, positioning the stock as a primary vehicle for Tier-1 Nigerian banking exposure.\n\n---\n\n### 2. Technical Setup\n* **Current Price:** NGN 115.00\n* **Trend & Moving Averages:** \n  * 20-day SMA: NGN 129.70 (Price trades below short-term trend)\n  * 50-day SMA: NGN 115.00 (Price testing medium-term baseline)\n  * 200-day SMA: NGN 115.00 (Price aligned with long-term average)\n* **Momentum & Range:** \n  * RSI (14-day): 39.61 (Neutral-to-oversold territory)\n  * MACD Metrics: Inactive / Flat (0.0000 across line, signal, and histogram)\n  * 30-Day Range: NGN 115.00 \u2013 NGN 136.00 (Testing support at 30-day low)\n  * 52-Week Range: NGN 90.00 \u2013 NGN 156.95\n  * Annualized Historical Volatility: 82.21%\n* **Execution Parameters:** \n  * **Entry Range:** N/A (Technical indicators show elevated volatility and lack confirmed reversal patterns)\n  * **Target 1:** N/A\n  * **Target 2:** N/A\n  * **Stop Loss:** N/A\n\n---\n\n### 3. Fundamental Health vs. Sector\n* **Capitalization & Scale:** Market capitalization stands at approximately NGN 4.20trn across 36.55bn outstanding shares, maintaining GTCO\u2019s position as one of the preeminent Tier-1 banking entities on the Nigerian Exchange.\n* **Earnings Headlines:** Unverified reports highlight strong performance for H1 2026, recording gross earnings of NGN 1.1trn and Profit Before Tax of NGN 603.03bn alongside an interim dividend declaration of NGN 1.00.\n* **Data Verification Requirement:** Feed parameters lack exact earnings multiples (P/E), price-to-book (P/B), and total dividend coverage. Investors must consult primary NGX regulatory disclosures to verify solvency, capital adequacy ratios, and statutory provisions prior to capital deployment.\n\n---\n\n### 4. Sentiment & Market Narrative\n* **Liquidity & Institutional Interest:** News flows indicate heavy institutional participation, with GTCO and First HoldCo recently absorbing over NGN 9.47bn in combined market turnover to drive overall NGX banking activity.\n* **Product Innovation:** Sentiment is bolstered by ongoing digital initiatives, including the rollout of Google Pay infrastructure to broaden retail transaction fee income.\n* **Relative Position:** While media commentary notes competition for top market capitalization among Nigerian Tier-1 lenders (e.g., First HoldCo, Zenith Bank), GTCO remains central to institutional equity allocations.\n\n---\n\n### 5. Risk Warnings & Guidelines\n* **Volatility Risk:** Annualized historical volatility sits at 82.21%, highlighting substantial price dispersion and macro-driven swings typical of frontier market equities.\n* **Macro & FX Sensitivities:** Operating in the Nigerian financial sector exposes equity holdings to currency fluctuations, central bank policy rate shifts, and domestic inflation headwinds.\n* **Execution Guidelines:** Maintain disciplined sizing given the lack of deterministic stop/target metrics in current market conditions. Limit single-counter banking exposure in frontier portfolios and confirm interim balance sheet strength via direct NGX regulatory filings.",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nGTCO is trading at NGN\u202f115, exactly at its 30\u2011day low and below the 20\u2011day SMA (NGN\u202f129.7). RSI sits at 39.6, hinting at modest oversold pressure, while volatility is elevated (\u2248\u202f82% annualized). Fundamental data are limited \u2013 market\u2011cap is sizable, but earnings, dividend and book\u2011value metrics are absent. News flow is mixed: promotional events and fintech initiatives are positive, yet a recent profit decline and broader market weakness temper sentiment. Given the incomplete fundamentals and technical weakness, a deeper dive is warranted before any positioning.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f115.00 (30\u2011day low)  \n- **20\u2011day SMA:** NGN\u202f129.70 (price below)  \n- **50\u2011day & 200\u2011day SMA:** NGN\u202f115.00 (price at)  \n- **RSI (14):** 39.61 (near\u2011oversold)  \n- **MACD:** lines at zero (no clear trend signal)  \n- **Annualized volatility:** 82.21% (high)  \n\n*Interpretation:* The price is at a short\u2011term trough and under the near\u2011term SMA, suggesting limited upside momentum. RSI does not yet indicate a strong reversal, and the flat MACD provides no bullish confirmation. With volatility this high, any trade would require tight risk controls.\n\n**Entry / Target / Stop:** *N/A* \u2013 insufficient technical conviction to define levels.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.20\u202ftrillion (large\u2011cap financial services)  \n- **Shares outstanding:** 36.55\u202fbn  \n- **Sector:** Financial Services \u2013 a core pillar of the NGX  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the provided feed.  \n\n*Verdict:* The company enjoys a strong balance\u2011sheet position by virtue of size, but the lack of earnings and valuation metrics prevents a reliable assessment of profitability and pricing relative to peers. Further review of NGX filings is essential.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive cues:** Repeated coverage of GTCO\u2019s \u201cFood & Drink Holiday Edition\u201d festivals, launch of a new app reviving the iconic 737 brand, and the rollout of Google Pay in Nigeria. These initiatives reinforce GTCO\u2019s brand visibility and fintech ambition.  \n- **Negative cues:** A headline noting a **N614\u202fbn profit drop** and broader market drag (e.g., NGX shedding N540\u202fbn on the same day).  \n- **Overall tone:** Mixed \u2013 promotional activities generate upbeat sentiment, but the profit decline and market weakness introduce caution.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **High volatility** (\u2248\u202f82% annualized) can produce large intraday swings.  \n- **Technical weakness** (price at 30\u2011day low, below 20\u2011day SMA) suggests limited short\u2011term upside.  \n- **Fundamental opacity** \u2013 absence of earnings/book\u2011value data hampers valuation and credit assessment.  \n- **Liquidity:** Volume of ~16\u202fmillion shares indicates reasonable market depth, but price impact could be material on larger orders.  \n\n**Guidelines:**  \n- Limit exposure to \u2264\u202f2% of portfolio capital on any single GTCO position.  \n- Use tight stop\u2011losses (e.g., 5\u20117% below entry) if a trade is initiated after further due\u2011diligence.  \n- Consider scaling in only after confirming a clear technical breakout or after obtaining updated earnings information.  \n\n---",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -144,6 +144,28 @@
   ],
   "technical": {
     "history_days": 23,
+    "returns_pct": {
+      "1d": -15.41,
+      "7d": -9.45,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": -11.33,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": -15.44
+    },
+    "atr_14": 2.624999999999998,
+    "volume_latest": 16063082.0,
+    "volume_avg_20": 16063082,
+    "drawdown_from_90d_high_pct": -15.44,
+    "interpretation": [
+      "Price is 11.33% below SMA20",
+      "RSI neutral (30-70)",
+      "Range position: 0% of 90d support-resistance range"
+    ],
     "series": [
       {
         "date": "2026-01-06",
@@ -374,69 +396,191 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.044,
+      "position_in_52wk_pct": 37,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "capital adequacy",
+      "NPL ratio",
+      "cost-to-income",
+      "dividend cover",
+      "loan growth vs deposits"
+    ],
     "raw_summary": "Stock: GTCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 115.0 (sources {'kobo': 115.0, 'ngn_market': 115.0}, spread 0.0%, confidence Medium)\n- Change: 0.9657594381035947% | 7d: -0.43% | YTD: None%\n- Volume (conservative): 16063082.0 | Value traded NGN: 1830121080.6\n- Market cap NGN: 4203276394110.0 | Shares outstanding: 36550229514.0\n- Sector: FINANCIAL SERVICES | 52wk range: 90.0 - 156.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Fri, 04 Sep 2026 00:09:20 GMT",
-        "title": "Guaranty Trust Holding Company Plc (GTCO) \u2014 NGX - Dabafinance"
+        "title": "GTCO Offers 205 Free Stalls as Food and Drink Holiday Edition Returns to Lagos",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1FPYmtPZW9jSktJQjhydExNUWtxOG11ZjFPQlRvblVTdjR5WkpCZnZDRjRRcWR3SU1VQ2RXNUE0bFk2eHJlY0JCeHM3bGw3aW50cTRpMzFuTWxEU1lBeklhM3FqSTQtbHNRc1RrYUR3Nl9OaXpHbEZpbjQ3U0RlZjlWaGtyNGZSQVVSZFVjMkJ2b25LR0FhWEZod21nV2JVRlZKS2I1NEZ0YkVRa056OGNhQU94elRFb1E?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-12-19T08:00:00+00:00",
+        "age_days": 13,
+        "stale": false,
+        "date": "2026-12-19"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
-        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+        "title": "GTCO, First HoldCo Attract N9.47bn as Banking Stocks Drive NGX Trading",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHYyY2ZRMFdPNXFOZ010S2xpaEsyTWd6WGJGdWF3aHNHS1AxNnNlU1RCeXF4N0I3OE1TN3ZyZ1RCZzZfMUZLUmRGem02UGU1YWl5THlra0sybDBibjl5amF4UTc2Z3NnV0luS3pHRUxuaER4S1A3VzRyb3h4M3U3aUJuNDZEaE9GWWhIYlZnblM2RWg5amNjbW9tRGVEYzVDdEZCcnFlcDNBUlHSAbABQVVfeXFMUDFLNXFyX0dMWlRfNGdNT1JjZ0ZBZWpSaUotWW5oY2M3SVNNUjhyWU44cFUyc1ZmaWI0d3lJQnRxR1hjMFhudnNySF9mU2h1eXoyVElWakpLMDkwU1FEcU9uZ2RwUmttUHVZLXcwa0FCLUJnajhpSFFtN2FCMnBGVWdQd0xmb1EwREpXNUJXV3ltOUU0Vnd1WUhGVGtTWDNNUDBuaFZLU3JVMzNVLVRZd0Q?oc=5",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "published_at": "2026-12-17T06:40:20+00:00",
+        "age_days": 15,
+        "stale": false,
+        "date": "2026-12-17"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 15:45:47 GMT",
-        "title": "First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics"
+        "title": "GTCO Food and Drink holiday edition: How zero-cost market access is powering Nigeria\u2019s culinary SMEs",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFNxX3Q2d2wyZHp0cHdyTFlfZXNiTHdWSWt2aDZGYW85R3MxUHk4aWhaYUM1bkREeldaaHJFQXBWUWtWRWFNeHhfV3JvME90WktEZGlCMlI5cXBKMzdGQjBCdW04akVhSV9aVGVxT21pcmpnUUJuV2N3c29SUC01UHlzVEtQNUNRZU52UWpOTUxZV3ZoeTF0WWxZY3ZRdTFkR29TXzhvMVRwQUx5UTEtZDIyLUt3c1k3cUdQNVQ5S1I1MG9YbUE?oc=5",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "published_at": "2026-12-16T08:00:00+00:00",
+        "age_days": 16,
+        "stale": false,
+        "date": "2026-12-16"
       },
       {
-        "source": "Google News Tue, 29 Sep 2026 07:00:00 GMT",
-        "title": "GTCO Plc releases 2026 half year audited results \u2026\u2026.. reports profit before tax of N603.03bn, pays interim dividend of N1 - TheCable"
+        "title": "GTCO Food And Drink Holiday Edition 11: Will showcase richness of Nigeria\u2019s culinary traditions, creativity, hospitality \u2013 Agbaje",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNLWJnMGpULUl1VTY0Ty16LVRyTW9heG11TjFTaHBSWTdNd3E5WXA1Nk54V3VhQzVhTnctZDczT3Q2VXFuYThDeVExblpRVzJwX3l1Z1dGTzZFdDFFZkNtQ3ZxWlBFOEJHTTU0aHNJeWNOZ2JCV0pIYS1SMjZHXzZKVVlRZmFOOU0tT3JaemV1TW8wMVB2N3FNQzFDaHgycHVocFRSekdLQUdLUTVuMkVONzA5ekNScUVFeE92dDl1LWtLM3k5UU1nazhXcjZOcHdMcDM1X014enhXSHlWZGlBdmw1UTRJUWpkT3RrUkNiMzZGZ05YS1o3ZnNXcmZEcXFldzNGTkNTUk4tUjA?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-12-12T08:00:00+00:00",
+        "age_days": 20,
+        "stale": false,
+        "date": "2026-12-12"
       },
       {
-        "source": "Google News Tue, 29 Sep 2026 07:00:00 GMT",
-        "title": "GTCO Records N1.1trn Gross Earnings, to Pay N1 Interim Dividend | - Business Post Nigeria"
+        "title": "Yuletide Flavours, Free Enterprise: GTCO sets stage for second Food and Drink Holiday Edition in Lagos",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM3NoTzBiS0lCbDMtN2R3YjZ5VzdRTHpoRjljQm02MVBvdW5wTHdtWkllNG9VT2RnQXBBTzZEb3ZfTWs4aXU4ZXJFaXA4TXJrS3Z4Q09SWXFKcnY2V3ZxUXR2czBqalhCTXlMQ2R6TWZXTjA2NGFxVHBVcnBzbVlUei02QkIwREJuN3RNaEtZc3pKRXZ1YmN0dC1jQV96NFhVQlJmQzBHWUJPbHVVTldkOERPTG1ZYjYzZ2Z2R3NWUlYwQUpfMnZOVGo5djdIUUtLdVY0QlQzaXEtU1NPc0E?oc=5",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "published_at": "2026-12-12T08:00:00+00:00",
+        "age_days": 20,
+        "stale": false,
+        "date": "2026-12-12"
       },
       {
-        "source": "Google News Fri, 21 Aug 2026 07:00:00 GMT",
-        "title": "GTCO Secures NGX Extension for H1 2026 Results - Punch Newspapers"
+        "title": "GTCO Food and Drink Festival Set for December 19",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sallzQ0tPVnUtUDlJOVE2aWN3ZFRJbmxDN2hrdHAwVllvWWVET1phVDVvaTByN2g4RnNjdXo2SkU1akZWVkxUcGlxM1V3a3MzT1pEUTZDOHlFWE1IMDI1OFVzcnE4djlrZkRpZkx3LXFuOGl1M0k0?oc=5",
+        "source": "Google News",
+        "publisher": "Voice of Nigeria",
+        "published_at": "2026-12-10T08:00:00+00:00",
+        "age_days": 22,
+        "stale": true,
+        "date": "2026-12-10"
       },
       {
-        "source": "Google News Tue, 29 Sep 2026 05:27:14 GMT",
-        "title": "Guaranty Trust HoldCo Posts N603bn Half-year Profit, Declares N1 Interim Dividend - LEADERSHIP Newspapers"
+        "title": "GTCO, BUA Cement, Fidson top stock pick this week",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFpR2J3UXY3NGR3YndRSzl4cFhEUmM5ZER2TWVQTXI1OEJIa1Z6NE14TC1BcnhweWQyV0YwOWhNOWE4X1ctYXRyMVB2MlZZODg4QXFWUFFsR0NpQWJUSW4xSWx2V2RjQVFNbGw3N3NUVkxXX0JpMVZkci1zeUp2bVdDV0tVSERvdnR1ODB2QmZMYTd0V2lGb1h0RjZsWHBBQWpfYklNX2wtZHpVR3daanhHcw?oc=5",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "published_at": "2026-12-07T08:00:00+00:00",
+        "age_days": 25,
+        "stale": true,
+        "date": "2026-12-07"
       },
       {
-        "source": "Google News Thu, 17 Dec 2026 06:40:20 GMT",
-        "title": "GTCO, First HoldCo Attract N9.47bn as Banking Stocks Drive NGX Trading - Investors King"
+        "title": "With new app, GTCO is giving its iconic 737 brand a second life",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVW51LUVxYUI3XzJGYnpZek4td1JtMkJ4OHdkRm9nVFFQZ1Q5akpaZHZDWGZLcUhheWVqQkZiSzcwOV9QbGZtdG9PcEcwTVk5WmNSbzZjWWkxaHVkQlhkYjJGR2QxSUN2amNZb2xWeTFsekF6OHFN?oc=5",
+        "source": "Google News",
+        "publisher": "TechCabal",
+        "published_at": "2026-11-20T08:00:00+00:00",
+        "age_days": 42,
+        "stale": true,
+        "date": "2026-11-20"
       },
       {
-        "source": "Google News Tue, 07 Apr 2026 07:00:00 GMT",
-        "title": "Guaranty Trust Holding Company Plc (GTCO.ng) 2025 Abridged Report - AfricanFinancials"
+        "title": "NGX sheds another N540 billion as MTN Nigeria, Zenith Bank, GTCO, drag stocks lower",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWd5RFNQSU5KZUxPd3FoanJPRUk1Yl9oWG9udl9QR3JUUTNGTl9OcE5qa3Q5ellqVUJfbV9wVWFJTmZmamJqYVpmT0xubXYzTVBrM0hNbmRZbTZyZGFyRDN2MzI1MVUxUW1wWW5Db1FfQzFTNlVSSzdjelRkYnVFSUdPMElKdVlabjV1ejRFSUc4RnJJMjBJZXRPOE85RzdIek5fNnBtVXdBTXdlWDJiTVdLQzJEcUtL?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-11-06T08:00:00+00:00",
+        "age_days": 56,
+        "stale": true,
+        "date": "2026-11-06"
       },
       {
-        "source": "Google News Sun, 09 Aug 2026 07:00:00 GMT",
-        "title": "First HoldCo, Zenith Bank, GTCO, UBA, Eight Others\u2019 Market Capitalisation Hits N27.4tn in July - THISDAYLIVE"
+        "title": "GTCO, Transpower, Zenith Bank lift NGX as equities gain 0.2%",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzM2Y3BCd1ROQ0g2MUYtUDJNeUF2SkZ6VVJHWURHU1RuWGFJY0VfQXZHdnJUMEI5OXNZd05MRkdwTHN5bzhfRmdOQWdkY0RVY3h1Y2VoVXVYeWZRQ2dXelZtcHhxSG5hUjRVaFdjRi1nY2lJYXpHbXpkZlktM1JGa0ZTVThvbmtYM1Y2Skg4RQ?oc=5",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "published_at": "2026-11-04T08:00:00+00:00",
+        "age_days": 58,
+        "stale": true,
+        "date": "2026-11-04"
       },
       {
-        "source": "Google News Wed, 28 Oct 2026 07:00:00 GMT",
-        "title": "Guaranty Trust Holding Company Plc (GTCO) Brings Google Pay to Both Sides of the Checkout - The News"
+        "title": "GTCO\u2019s N614bn Profit Drop \u2014 What The Numbers Are Not Telling Us",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMm12Q1N0OGtveVBzZjYzWjdtcHV2Y3Y4NlVRTXdNRDZ3Q1A4NUdRVUFGRktuT2ZXaTF1ZjJDWEVPT3dHdzhLUlNDNy1LZHRMTlY5NmlEOWhtRW1ING51Z3BIWWJXLXlCNEpGZ3BOd0VqR05LTERJYnhSZUhlQk1PS2RIU0VVUVI5LWZvRw?oc=5",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "published_at": "2026-11-01T07:00:00+00:00",
+        "age_days": 61,
+        "stale": true,
+        "date": "2026-11-01"
       },
       {
-        "source": "Google News Wed, 30 Sep 2026 07:00:00 GMT",
-        "title": "Guaranty Trust Holding Company Plc H1 2026 Unaudited Financial Statements for the Period Ended 30th June, 2026 - Proshare"
+        "title": "GTCO launches Google Pay in Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0Z0aWhrVjFNQWVNMnk5Um13YW5YeTJlbjMtSzhyNC1sX0NOQVJYUVVMRW5VVEpRbF9NeXlWMTZEREd2UjJ6Z0t5bXpUZW4tb0NHUFFCTzBETm1qRDBJbENTQTVQelNXQUZFZXVZMDlsMVZ0R3ZHNHJJUzVLNE1YdGt4Ql9IXzNKb2c?oc=5",
+        "source": "Google News",
+        "publisher": "Africa Business Communities",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "age_days": 65,
+        "stale": true,
+        "date": "2026-10-28"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 5,
+    "latest_headline_date": "2026-12-19",
+    "stale": false,
+    "tone_score": 1,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 1,
+      "total_available": 1,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 0,
+      "net_shares": 0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 0,
+      "net_value": 0,
+      "latest": {
+        "insider_name": null,
+        "role": null,
+        "transaction_type": "unknown",
+        "volume": null,
+        "price": null,
+        "total_value": null,
+        "dealing_date": null,
+        "disclosure_created_at": "2026-04-30T16:15:02+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/234_Notification_of_Share_Dealing_by_Insider.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": null,
+          "role": null,
+          "transaction_type": "unknown",
+          "volume": null,
+          "price": null,
+          "total_value": null,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/234_Notification_of_Share_Dealing_by_Insider.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:06.427594Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

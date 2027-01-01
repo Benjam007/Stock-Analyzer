@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**BUA Cement Plc (BUACEMENT) \u2013 NGX**  \n*Research Date: 31\u202fDec\u202f2026*  \n\n---\n\n## 1. Executive Summary  \n**Research label:** **Watch**  \n\n- Deterministic technical metrics are flat (price equals 20\u2011, 50\u2011, 200\u2011day SMAs; RSI\u202f=\u202f50; MACD neutral; zero volatility). No actionable price pattern emerges.  \n- Fundamentals show a strong market\u2011cap (~NGN\u202f9.8\u202ftrn) and a recent 9\u2011month PAT jump of **\u2248\u202f60\u202f%** with gross margin expansion to **57\u202f%**, but earnings, P/E, dividend and book\u2011value data are missing.  \n- Sentiment is mixed: profit\u2011growth headlines are offset by sector\u2011wide sell\u2011offs, legal disputes over FX contracts, and new free\u2011float compliance scrutiny.  \n\nGiven the presence of price and volume data but the lack of a clear technical edge and incomplete fundamentals, the stock merits **monitoring** rather than immediate positioning.\n\n---\n\n## 2. Technical Setup  \n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current price | **NGN\u202f290.00** | |\n| 20\u2011day SMA | 290.00 | Price exactly on SMA \u2013 neutral |\n| 50\u2011day SMA | 290.00 | Same |\n| 200\u2011day SMA | 290.00 | Same |\n| RSI (14) | 50.0 | Mid\u2011range, no over\u2011bought/over\u2011sold bias |\n| MACD (Line/Signal/Hist) | 0 / 0 / 0 | No momentum divergence |\n| 30\u2011day Low / High | 290.00 / 290.00 | No price movement in the last month |\n| Annualized Volatility | 0\u202f% | Data likely stale; no price dispersion |\n\n**Conclusion:** The deterministic technical suite provides **no entry, target, or stop\u2011loss signals**.  \n**Entry range / Targets / Stop\u2011loss:** **N/A**\n\n---\n\n## 3. Fundamental Health vs. Sector  \n\n| Item | Observation |\n|------|-------------|\n| Market cap | **NGN\u202f9.82\u202ftrn** (large\u2011cap industrial) |\n| Shares outstanding | 33.86\u202fbn |\n| Recent earnings | 9M\u202f2026 PAT \u2191\u202f59.8\u202f%; gross margin \u2191\u202f57.1\u202f% (per Proshare) |\n| Dividend / EPS / Book value | **Not available** in the feed \u2013 requires NGX filing review |\n| Sector context | Industrial Goods index down ~9\u202f% (Dec\u202f2026) driven by broader cement sell\u2011off |\n| Corporate actions | New free\u2011float rule scrutiny; legal suit with CBN over FX contracts |\n\n**Verdict:** The company appears financially robust (large cap, strong recent profit swing), but the absence of key valuation metrics (P/E, dividend yield, book value) limits a full health assessment. Relative to peers, BUA Cement is **moderately strong** but faces sector\u2011wide headwinds and regulatory attention.\n\n---\n\n## 4. Sentiment & Market Narrative  \n\n- **Positive cues:**  \n  - 9\u2011month profit surge (+60\u202f%) and widening gross margin.  \n  - Billionaire Abdul\u202fSamad\u202fRabiu\u2019s stake appreciation (+\u202f$476\u202fm).  \n  - Announcement of **N300\u202fm** community projects (social goodwill).  \n\n- **Negative / neutral cues:**  \n  - Industrial Goods Index fell **8.9\u202f%** with BUA Cement contributing to the decline.  \n  - Legal action against the Central Bank over FX contract cancellations (potential reputational / financial risk).  \n  - New free\u2011float compliance watch may affect liquidity and investor perception.  \n  - Analyst commentary highlighting \u201ccracks beneath the profits\u201d (Nairametrics).  \n\nOverall sentiment is **mixed**, leaning slightly **cautious** due to regulatory and market\u2011wide pressures despite strong earnings.\n\n---\n\n## 5. Risk Warnings & Guidelines  \n\n- **Data completeness risk:** Absence of earnings per share, P/E, dividend, and book\u2011value data hampers valuation. Verify the latest NGX filings before any trade.  \n- **Liquidity risk:** While volume (~123\u202fk shares) appears adequate, the flat price action and zero volatility suggest low intraday movement; slippage may be higher than expected.  \n- **Regulatory / Legal risk:** Ongoing FX\u2011contract litigation and free\u2011float compliance monitoring could trigger price volatility.  \n- **Sector risk:** Cement sector is sensitive to macro\u2011economic cycles, FX availability, and government policy (e.g., tax relief).  \n\n**Position sizing:** Limit exposure to **\u2264\u202f2\u202f% of portfolio capital** until clearer technical or fundamental catalysts emerge. Use limit orders to manage entry if a breakout or pull\u2011back materializes.  \n\n**Execution:** Monitor price action around key dates (e.g., NGX earnings releases, regulatory updates). Consider a **watch\u2011list** status rather than an active order.\n\n---",
+  "report_md": "## BUACEMENT research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 290.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 35124232.8\n- Fundamentals: Stock: BUACEMENT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 290.0 (sources {'kobo': 290.0, 'ngn_market': 290.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 7.41% | YTD: None%\n- Volume (conservative): 123707.0 | Value traded NGN: 35124232.8\n- Market cap NGN: 9820662677400.0 | Shares outstanding: 33864354060.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 173.0 - 460.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-11-02] CardinalStone: BUA Cement PLC: Topline Expansion and FX Tailwinds Propel 9M\u201926 Earnings\n- [Google News 2026-09-03] Bua Cement Plc (BUACEMENT) \u2014 NGX\n- [Google News 2026-08-03] Cement firms grow profit by 40% to N1.17 trillion in H1\n- [Google News 2026-07-23] BUA Cement Plc (BUAC.ng) HY2026 Interim Report\n- [Google News 2026-05-22] BUA Cement excites shareholders with strong 2025 performance, approves N10 dividend per share\n- [Google News 2026-04-24] CardinalStone: BUA Cement PLC: Lower Cost Pressures and FX Gains Drive Impressive Margin Expansion\n- [Google News 2026-03-30] Abdulsamad Rabiu gains $2.2 billion in under 30 days as BUA stocks rally\n- [Google News 2026-03-13] Guinness, BUA Cement shine as NGX Index breaks above 198,000\n- [Google News 2026-01-25] Cheap cement coming as BUA signs deal to expand supply in Nigeria\n- [Google News 2026-01-22] BUA Cement to expand Sokoto plant with $240m investment\n- [Google News 2025-09-26] BUACEMENT Stock Price and Chart \u2014 NSENG:BUACEMENT\n- [Google News 2025-07-23] BUA Cement Plc records strong revenue growth of 90.5% to N867.5bn, pays N2.05 dividend per share\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 123707.0,
+    "volume_avg_20": 123707,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,69 +130,231 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.0,
+      "position_in_52wk_pct": 41,
+      "liquidity_tier": "thin - exit risk"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: BUACEMENT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 290.0 (sources {'kobo': 290.0, 'ngn_market': 290.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 7.41% | YTD: None%\n- Volume (conservative): 123707.0 | Value traded NGN: 35124232.8\n- Market cap NGN: 9820662677400.0 | Shares outstanding: 33864354060.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 173.0 - 460.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Tue, 29 Dec 2026 07:46:49 GMT",
-        "title": "BUA Cement 9M 2026 Profit After Tax Rises 59.77% as Gross Margin Widens to 57.08% - Proshare"
+        "title": "CardinalStone: BUA Cement PLC: Topline Expansion and FX Tailwinds Propel 9M\u201926 Earnings",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZTlvSXBqcGQ4OUdZdW5uUUZZMmV5UmFJYjdPOHI0YmJCQmZXbG9LQXJuQ2dZYVludjZ4MFZUQVk2QlJwWTRqS2RoVll4RWRKMlNPckFkOFUwaktvM1NfdkxCUzBKT2s0NS1PVmo3YVpEM1ZhejFadzJOT3NDSHc3UVVxcm02YXJ4SU1WcUM4c0pxSVRVaVFIek9TMEszVDNiTV9HaFJRSm9BTWd2ZE1PRWsxeGxDUWxkY19tMkhDU1ltbmhpTS1WTG9XX1dsSTFrX01faW1kbHdBVHdOWk9GRzhBU0hsNHNkRTY3OVltbGRhTzNqX1I4cW5vOWhsRmZwMWc?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-11-02T08:00:00+00:00",
+        "age_days": 60,
+        "stale": true,
+        "date": "2026-11-02"
       },
       {
-        "source": "Google News Wed, 30 Dec 2026 12:50:39 GMT",
-        "title": "Billionaire Abdul Samad Rabiu's BUA Cement stake gains $476m - Billionaires.Africa"
+        "title": "Bua Cement Plc (BUACEMENT) \u2014 NGX",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OdTQtcWxNQjhxdS1USk1IdHRfcy1LdEpob3BlY19za0JiOE5CTXp5ZllncUROMHc4YjUwWG5nemg4Qy0tQlNWSVgtcS1DSzhsNUwwU01BbU5fc0kwQVJCYUZJTTBodw?oc=5",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "published_at": "2026-09-03T01:07:08+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
       },
       {
-        "source": "Google News Mon, 14 Dec 2026 08:00:00 GMT",
-        "title": "NGX Industrial Goods Index Plunges 8.92% as Dangote Cement, BUA Cement Shares Fall - Investors King"
+        "title": "Cement firms grow profit by 40% to N1.17 trillion in H1",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3YtSU5LdEtUMFdEeHUyZl95akNXMldEem9WR2k2QmM4ancxX2tTQ1NZcE1jNjN4Mk42d0ZBeW0yaGV6aElpc0dlVFM0R0RILVgtS001ajJpOGlHdzVlc0xXVUJ2NktQMHJUTWtWNHJoNGlabmpEYVFTNTdnY1lwbWZGVmFvZGZJNng5UGNyTGhudEN3cGhrbw?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-08-03T07:00:00+00:00",
+        "age_days": 151,
+        "stale": true,
+        "date": "2026-08-03"
       },
       {
-        "source": "Google News Thu, 03 Sep 2026 01:07:08 GMT",
-        "title": "Bua Cement Plc (BUACEMENT) \u2014 NGX - Dabafinance"
+        "title": "BUA Cement Plc (BUAC.ng) HY2026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95aFl6TEFoX3I5WFU2NE1vcGV4cmlfWU1sT2VjWnpkRGppX2pQdno4bUdUbTVZZFNTZ25iQi04clVTMUFMakloVHYyNTNNeGxDeUZrdnpaVnV0YlZvZWtxcVo1Vy1TWXNubHc?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-07-23T07:00:00+00:00",
+        "age_days": 162,
+        "stale": true,
+        "date": "2026-07-23"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 08:47:33 GMT",
-        "title": "Tax relief push sets to boost Nigerian stocks - Nairametrics"
+        "title": "BUA Cement excites shareholders with strong 2025 performance, approves N10 dividend per share",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaEtUVFB5M3FMcktNSElaRmUxUmprVlg4bXRhSk5jM0dIeEczclNLNkp3Z0I2aXJBbzJUczQ3bFZBMGpqRWp0VGFDMzdBSi1TZWZKSHJBc2xZemthamRva0JCc0ZPRm5PY0VjaVlWSTNJMjFJVXBwbHRLRThlRmtSSTJZaFFSZklCN1JPNG81UGo4OHBNbl9za2ZBZDhFRzJ3Y1N6NW5tNEgxMEFUODI5RDV1TnMzMXoxX1h5UGM0M2JhOTFuYjkwN1JxZmhwMGtGcWhfbHpRb09vOWsxWHJIUnZuOWluTnV2U05nRTB5UQ?oc=5",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "published_at": "2026-05-22T07:00:00+00:00",
+        "age_days": 224,
+        "stale": true,
+        "date": "2026-05-22"
       },
       {
-        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
-        "title": "NGX\u2019s new free-float rule puts Dangote Cement, BUA, others on compliance watch - The Sun Nigeria"
+        "title": "CardinalStone: BUA Cement PLC: Lower Cost Pressures and FX Gains Drive Impressive Margin Expansion",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSm1WUWdxQTFQUXBLckF6MG1sdTFfNEstdEVqS2t6SXB3eVpLb2thd25PQ3VNLWJJbEJNdWxpc2V3TkFCRWRHTG1rSVhQbEl6TUg1N0I2NEpxNFFJTnJjQjRLSXJwZmdiQzdoQ0lvSV9yczg4LWxGMHhKY2dSRDRuRVVJUzUtZHVSLXB3amhKVklPSzUtYXROR2tBZWJRZzJxLThYYUZJN0F3azFyWldZb2J3dE16Ykd4aFJKTG1NbE9PZlZlbzV6ZQ?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-04-24T07:00:00+00:00",
+        "age_days": 252,
+        "stale": true,
+        "date": "2026-04-24"
       },
       {
-        "source": "Google News Tue, 22 Dec 2026 14:35:00 GMT",
-        "title": "Dangote, BUA, Flour Mills sue CBN over FX contracts cancellation, demand N700bn damages - TheCable"
+        "title": "Abdulsamad Rabiu gains $2.2 billion in under 30 days as BUA stocks rally",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVpmcktremNld3RCNUhBai1sYnc4bzhhaEZDUXdoeUYwbktHcTRqSTFVWUNzRGNxMTNtY0ZPZUMtREo0MVYxLU1pVkRUMzFqdnBGZHdoWlFXSGxsM1Vxd1BMOU5ZczlqQXh1dTZhLUowanEyU2xmVFgtaFBKdldWdTdwNlA5TlJFNV9VT2FuOThOX1pkZV90Qll4NUFPaU1EbUJXN2o2V2JPMnhi?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-03-30T07:00:00+00:00",
+        "age_days": 277,
+        "stale": true,
+        "date": "2026-03-30"
       },
       {
-        "source": "Google News Wed, 04 Nov 2026 08:00:00 GMT",
-        "title": "11 Blue-chip Firms Dominate NGX With 75.9% of N165.114tn Market Cap - THISDAYLIVE"
+        "title": "Guinness, BUA Cement shine as NGX Index breaks above 198,000",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1FCRTJiM29BYl8ydjdiVHc2VHRJNkg5eUZjbkU2QUxGVU5COE5yc1NXeEVjUTJqV296VDh5NVcyaFUtenBsMHpiQWdrTnJmREdWYlFkVTRCRDFyaE9oREZ6T2tNN1JRVmVwNzdnR0JwQzFJbjhuQThUUzF4aDBTbGJrUW9rR0NtbXIyU2pQbm5BZHFWeFlSUUZObw?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-03-13T07:00:00+00:00",
+        "age_days": 294,
+        "stale": true,
+        "date": "2026-03-13"
       },
       {
-        "source": "Google News Fri, 11 Dec 2026 08:00:00 GMT",
-        "title": "Investors count losses as Dangote Cement, GTCO, others face sell-off - Legit.ng"
+        "title": "Cheap cement coming as BUA signs deal to expand supply in Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2lHZE9SdTNYOVlaS01XUTZEZVNUUXFMamMyOHJhN0JPMC0yU2FUdW9oZ2R5aG5OQVZvN2lGT2Rpd0xfVEhOalFXaDlTdFdUWnE0cXphTjcyejRnTTc5RUVIRVh4cnZkbldvUm5vWHUtUklTZC1hLTNUdDFpeWRYMWxCNno1X0MtUDBza2d0dW5nZHhCalVfX1dnNllBNGlFRDh6U1ZrM3JCbFFLV1ptMFNwWXVYZzJUSHQ3LQ?oc=5",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "published_at": "2026-01-25T08:00:00+00:00",
+        "age_days": 341,
+        "stale": true,
+        "date": "2026-01-25"
       },
       {
-        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
-        "title": "Nigeria\u2019s new free-float rules put $1 billion of BUA shares in focus - CEOWORLD magazine"
+        "title": "BUA Cement to expand Sokoto plant with $240m investment",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTYwVmRPRkZRMTRiVUtpTndaNTRRUTFxN0VvajRiX2p6STBlMzQ0MXM0OXJBWnd6NldkUmlkSExBeDdUbnZwSXllaTJRN2hCbl8xRnp1azl4QmNvN0tfLTZaSkhfdEtkb0ZNVDM5aEhVSHFrV3M2NGQ4b3lHSzdlSFZpaXo2MllEYWc?oc=5",
+        "source": "Google News",
+        "publisher": "Businessamlive",
+        "published_at": "2026-01-22T08:00:00+00:00",
+        "age_days": 344,
+        "stale": true,
+        "date": "2026-01-22"
       },
       {
-        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
-        "title": "BUA Cement Unveils N300m Projects in Sokoto Communities - THISDAYLIVE"
+        "title": "BUACEMENT Stock Price and Chart \u2014 NSENG:BUACEMENT",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBta3FRZU1BZEdHajA4OXhROEhCc2NqQnd2T2NudDNyUFJCMEh6TnE5LXJCSG9tNzA0ZXpyWkxCcndSYWphTWhmUjJ3TXV5S0hhQW4tVm1PclZvVTBvTUljSVBB?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2025-09-26T07:00:00+00:00",
+        "age_days": 462,
+        "stale": true,
+        "date": "2025-09-26"
       },
       {
-        "source": "Google News Fri, 30 Oct 2026 07:00:00 GMT",
-        "title": "Dangote Cement, BUA Cement and HBM Nigeria: The cracks beneath the profits - Nairametrics"
+        "title": "BUA Cement Plc records strong revenue growth of 90.5% to N867.5bn, pays N2.05 dividend per share",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmZNNXkwSHNWUGJzV25SQUVoT2JEX3lRUDdHbFFjUmJhVnVPSmNEeVVSOG11ak1EY2I1c25jTzlISHRGZmQ5cWNKeFJOa0Y5VmFIWnAtTFlpbVpDZXdSVkR6WDdTNkVPVGh4X1JFZDNvRUdBR2xWTVBfVWdMQzlXRmFZazlpbDAwaDRMQWctbEtjcEZUWHF4ajdIVHJMTnhIODNqZ2JnbHR2eEhENHFTU3NDWmZYcE9fMjlkNWllRF90a0ZWY1E?oc=5",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "published_at": "2025-07-23T07:00:00+00:00",
+        "age_days": 527,
+        "stale": true,
+        "date": "2025-07-23"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 0,
+    "latest_headline_date": "2026-11-02",
+    "stale": true,
+    "tone_score": 7,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 5,
+      "total_available": 8,
+      "gross_buy_shares": 579157.0,
+      "gross_sell_shares": 179157.0,
+      "net_shares": 400000.0,
+      "gross_buy_value": 172558324.4,
+      "gross_sell_value": 65318324.4,
+      "net_value": 107240000.0,
+      "latest": {
+        "insider_name": "Binji Hauwa Yusuf",
+        "role": "Relative of the Managing Director/Chief Executive Officer",
+        "transaction_type": "sell",
+        "volume": 63572,
+        "price": 340.2,
+        "total_value": 21627194.4,
+        "dealing_date": "2026-06-19",
+        "disclosure_created_at": "2026-06-26T11:50:02+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/217_Announcemen_Announcement_of_Insider_Dealings_-_Binji_Hauwa_Yusuf_-_Sale_signed.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": "Binji Hauwa Yusuf",
+          "role": "Relative of the Managing Director/Chief Executive Officer",
+          "transaction_type": "sell",
+          "volume": 63572,
+          "price": 340.2,
+          "total_value": 21627194.4,
+          "dealing_date": "2026-06-19",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/217_Announcemen_Announcement_of_Insider_Dealings_-_Binji_Hauwa_Yusuf_-_Sale_signed.pdf"
+        },
+        {
+          "insider_name": "Aisha Yusuf Binji",
+          "role": "Relative of the Managing Director/Chief Executive Officer",
+          "transaction_type": "buy",
+          "volume": 63572,
+          "price": 340.2,
+          "total_value": 21627194.4,
+          "dealing_date": "2026-06-19",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/217_Announcemen_Announcement_of_Insider_Dealings_-_Aisha_Yusuf_Binji_-_Purchase_signed.pdf"
+        },
+        {
+          "insider_name": "Abubakar Yusuf Binji",
+          "role": "Relative of a Board Member",
+          "transaction_type": "buy",
+          "volume": 115585,
+          "price": 378,
+          "total_value": 43691130,
+          "dealing_date": "2026-06-01",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/217_Notice_of_Insider_Dealings_-_Abubakar_Yusuf_Binji.pdf"
+        },
+        {
+          "insider_name": "Binji Hauwa Yusuf",
+          "role": "Relative to Board Member",
+          "transaction_type": "sell",
+          "volume": 115585,
+          "price": 378,
+          "total_value": 43691130,
+          "dealing_date": "2026-06-01",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/217_Notice_of_Insider_Dealings_-_Binji_Hauwa_Yusuf_updated.pdf"
+        },
+        {
+          "insider_name": "Hauwa Satomi",
+          "role": "Company Secretary/Chief Legal Officer",
+          "transaction_type": "buy",
+          "volume": 400000,
+          "price": 268.1,
+          "total_value": 107240000,
+          "dealing_date": "2026-03-13",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/217_EXCUTED_Announcemen_Announcement_of_Insider_Dealings_-_CS.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:14.553377Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

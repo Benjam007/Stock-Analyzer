@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## ACCESSCORP research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 24.75; RSI 61.90476188825397; volatility 48.36849002200811%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1786070162.25\n- Fundamentals: Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources {'kobo': 24.75, 'ngn_market': 24.75}, spread 0.0%, confidence Medium)\n- Change: -2.1739130434782634% | 7d: 1.43% | YTD: None%\n- Volume (conservative): 72164451.0 | Value traded NGN: 1786070162.25\n- Market cap NGN: 1345800962335.5 | Shares outstanding: 54375796458.0\n- Sector: FINANCIAL SERVICES | 52wk range: 21.0 - 36.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Mon, 28 Dec 2026 06:49:47 GMT] Access Holdings 9M 2026 Pre-tax Profit Rises 8.29% as Impairments Fall and Q3 Profit Doubles - Proshare\n- [Google News Fri, 01 Jan 2027 20:38:19 GMT] Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa\n- [Google News Sat, 03 Oct 2026 07:00:00 GMT] H1 2026: NGX Grants Access Holdings Filing Extension Deadline - THISDAYLIVE\n- [Google News Tue, 29 Dec 2026 02:28:20 GMT] Access, UBA boost combined balance sheets to N87.56tn - Punch Newspapers\n- [Google News Mon, 02 Nov 2026 08:00:00 GMT] Access Holdings Plc (ACCESS.ng) Q32026 Interim Report - AfricanFinancials\n- [Google News Tue, 03 Nov 2026 08:00:00 GMT] Access Holdings grows 9 months PBT to N667.36bn - The Sun Nigeria\n- [Google News Thu, 03 Sep 2026 01:07:12 GMT] Access Holdings Plc (ACCESSCORP) \u2014 NGX - Dabafinance\n- [Google News Thu, 31 Dec 2026 19:45:50 GMT] First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine\n- [Google News Fri, 18 Dec 2026 17:57:27 GMT] Access Holdings seeks bigger returns from years of expansion - PressReader\n- [Google News Fri, 02 Oct 2026 07:00:00 GMT] NGX Approves Extension of Access Holdings\u2019 H1 2026 Results Filing Deadline - Proshare\n- [Google News Thu, 05 Nov 2026 08:00:00 GMT] Access Holdings posts N474bn Q3 profit - Punch Newspapers\n- [Google News Mon, 02 Nov 2026 08:00:00 GMT] Access Holdings Plc (ACCESS.ng) HY2026 Interim Report - AfricanFinancials\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## ACCESSCORP research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 24.75; RSI 61.90476188825397; volatility 48.36849002200811%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1786070162.25\n- Fundamentals: Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources {'kobo': 24.75, 'ngn_market': 24.75}, spread 0.0%, confidence Medium)\n- Change: -2.1739130434782634% | 7d: 1.43% | YTD: None%\n- Volume (conservative): 72164451.0 | Value traded NGN: 1786070162.25\n- Market cap NGN: 1345800962335.5 | Shares outstanding: 54375796458.0\n- Sector: FINANCIAL SERVICES | 52wk range: 21.0 - 36.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-26] Access Holdings (NGSE:ACCESSCORP) - Stock Analysis\n- [Google News 2026-12-24] Access Holdings Plc (ACCESS.ng)\n- [Google News 2026-11-08] Access Holdings Plc\n- [Google News 2026-11-02] Access Holdings Plc (ACCESS.ng) Q32026 Interim Report\n- [Google News 2026-11-02] Access Holdings Plc (ACCESS.ng) HY2026 Interim Report\n- [Google News 2026-09-25] Tinubu Eulogises Chairman of Access Holdings Plc, Aigboje Aig-Imoukhuede, at 60\n- [Google News 2026-09-24] A Review Of The Judgment Delivered In Citilink Accesscorp Limited vs. MTN Nigeria Communications Limited And The Registrar Of Trademarks, Patent And Designs\n- [Google News 2026-09-10] Seplat, AccessCorp, Transcorp lift NGX as market rebounds marginally\n- [Google News 2026-09-03] Access Holdings Plc (ACCESSCORP) \u2014 NGX\n- [Google News 2026-08-31] Access Holdings Board Approves H1 2026 Financials\n- [Google News 2026-08-18] Access Holdings secures NGX approval to delay H1 audited results until September 30\n- [Google News 2026-05-15] CardinalStone: Access Holdings Plc: Upward Revision in TP on Improved Funding Outlook\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -139,6 +139,28 @@
   ],
   "technical": {
     "history_days": 22,
+    "returns_pct": {
+      "1d": 0.2,
+      "7d": 7.84,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": 4.38,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 12.5,
+      "resistance_90d": -1.0
+    },
+    "atr_14": 0.8249999999999998,
+    "volume_latest": 72164451.0,
+    "volume_avg_20": 72164451,
+    "drawdown_from_90d_high_pct": -1.0,
+    "interpretation": [
+      "Price is 4.38% above SMA20",
+      "RSI neutral (30-70)",
+      "Range position: 92% of 90d support-resistance range"
+    ],
     "series": [
       {
         "date": "2026-01-06",
@@ -362,69 +384,231 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.133,
+      "position_in_52wk_pct": 25,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "capital adequacy",
+      "NPL ratio",
+      "cost-to-income",
+      "dividend cover",
+      "loan growth vs deposits"
+    ],
     "raw_summary": "Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources {'kobo': 24.75, 'ngn_market': 24.75}, spread 0.0%, confidence Medium)\n- Change: -2.1739130434782634% | 7d: 1.43% | YTD: None%\n- Volume (conservative): 72164451.0 | Value traded NGN: 1786070162.25\n- Market cap NGN: 1345800962335.5 | Shares outstanding: 54375796458.0\n- Sector: FINANCIAL SERVICES | 52wk range: 21.0 - 36.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Mon, 28 Dec 2026 06:49:47 GMT",
-        "title": "Access Holdings 9M 2026 Pre-tax Profit Rises 8.29% as Impairments Fall and Q3 Profit Doubles - Proshare"
+        "title": "Access Holdings (NGSE:ACCESSCORP) - Stock Analysis",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFZWYkx4LVQ3bUYtQzNWa3VKWjNQbGRZeHB0MFdEYjZreFIxT0lnOGdGZU0tREFaMjlWOENadDhMdGRmWWdkNlhFcmFfdWNrQW96WGtkdTJYMVlxR1VmUVJhRWk5dFoyU1pycnV4LUdtNkJGV2VFVkd1cWlBYTB1MWhB?oc=5",
+        "source": "Google News",
+        "publisher": "Simply Wall St",
+        "published_at": "2026-12-26T08:00:00+00:00",
+        "age_days": 6,
+        "stale": false,
+        "date": "2026-12-26"
       },
       {
-        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
-        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+        "title": "Access Holdings Plc (ACCESS.ng)",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnaVJxeWRIVjczRG9WQzZBeXZrZ3Vha0lIa05JNkFJRnlkUm9QZnVqaE9DX01ob2t0eWlvbmpoRUY0T2IyZXd3MjExM3JsT083MHp3Y3dmT25WaVgy?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-12-24T08:00:00+00:00",
+        "age_days": 8,
+        "stale": false,
+        "date": "2026-12-24"
       },
       {
-        "source": "Google News Sat, 03 Oct 2026 07:00:00 GMT",
-        "title": "H1 2026: NGX Grants Access Holdings Filing Extension Deadline - THISDAYLIVE"
+        "title": "Access Holdings Plc",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTzUtS2ZxRlZUN0F1MmtQTUJrTGZxSnZpLXBWRGlJYm93dFZDTkkxTlNaTmJ5aUdKVUpPVjg1MXNkUE5QWS13clVzZ09rRXNBQl9WTjJn?oc=5",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "published_at": "2026-11-08T08:00:00+00:00",
+        "age_days": 54,
+        "stale": true,
+        "date": "2026-11-08"
       },
       {
-        "source": "Google News Tue, 29 Dec 2026 02:28:20 GMT",
-        "title": "Access, UBA boost combined balance sheets to N87.56tn - Punch Newspapers"
+        "title": "Access Holdings Plc (ACCESS.ng) Q32026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lMHFBVWplS2dhS3gzRFE3UUZUZnF0TFpNYzhBd3Q3eHVuLVROaXBZbDBXVzByMndwbTd3b0pBTFZsbm5ETGZHSWpoZGhFSjdCNmFLMkpGdWlmVGlqbF9tNUc3OVlCdEUzZ2dXcQ?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-11-02T08:00:00+00:00",
+        "age_days": 60,
+        "stale": true,
+        "date": "2026-11-02"
       },
       {
-        "source": "Google News Mon, 02 Nov 2026 08:00:00 GMT",
-        "title": "Access Holdings Plc (ACCESS.ng) Q32026 Interim Report - AfricanFinancials"
+        "title": "Access Holdings Plc (ACCESS.ng) HY2026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBZzZ5b0czQm9hLWlXc0Q1TmVOVFd5UTlHODdqVkpsc3locTV4SWhsUVE1b0xUZGs0N0lvTEFlMXZhQ0VZZnVUUUd2SFRpWWhiVy1tdG9tU0Y3cXcxY3VRSzJLYWhFcVZsMEdTWg?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-11-02T08:00:00+00:00",
+        "age_days": 60,
+        "stale": true,
+        "date": "2026-11-02"
       },
       {
-        "source": "Google News Tue, 03 Nov 2026 08:00:00 GMT",
-        "title": "Access Holdings grows 9 months PBT to N667.36bn - The Sun Nigeria"
+        "title": "Tinubu Eulogises Chairman of Access Holdings Plc, Aigboje Aig-Imoukhuede, at 60",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME5JZjhfLWxLYzV1cnM0ZTc4RnRqd0hwTmpvVjBmRDRVNFdxNlNTUU03TktwSkhlY1hkNVhrNzh3bkpNUlJ3N0RvM1M4cXFmZFhKUktQYW9aYTNYNmV4d3kxZUNLck1rN1cyR1RxSVAwdy15TGp4cW5KUWhtVTBxelgtY1g4Z1l4UkFwRlVrUUs4YXEwQ1JkQzRqWG95SW8xZlFoeDcyN3JqbnlNbXNfcGxYUWtQQXdY?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-09-25T07:00:00+00:00",
+        "age_days": 98,
+        "stale": true,
+        "date": "2026-09-25"
       },
       {
-        "source": "Google News Thu, 03 Sep 2026 01:07:12 GMT",
-        "title": "Access Holdings Plc (ACCESSCORP) \u2014 NGX - Dabafinance"
+        "title": "A Review Of The Judgment Delivered In Citilink Accesscorp Limited vs. MTN Nigeria Communications Limited And The Registrar Of Trademarks, Patent And Designs",
+        "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPZUI0VkNOT0hkbXphbmxqX20wemVjM0lsUWd1UU1HT3B3UVFBaGlERktoa1JzV29tamlQaXprUEFMbDJOQ0p1aEl0dWRoVkdFOFluTmJXU01qei0zMXRBUzQyT3pyOXRmZmU3Y0hCOVJOMDQ1R2luMnZ1WkoxcUFnNXJkNGI1OS1tSDkzYkJTcndXbXBPbDJIOE03b1JiZnZaNTdHSHBNUW5ZU1lSMkZYbjE5Zm9Ia2hQVVB1MWY0d3ZkWHo5akViUFloSkFTaHdFWnZCMjFuWnljTXZhM3ZJSTRLdFlHdnpKQkJiYXgwdy11NlU0VlY1UXZwT3pSb1FPNEJGejJPU29BZ013b25ReGxia08wcDdqZngzQklNSzNBUWdVZjRlNjlEcHJUY1kxVm9OeHZQQ2Nnd1lmczg0eW1mOTY?oc=5",
+        "source": "Google News",
+        "publisher": "Legal 500",
+        "published_at": "2026-09-24T22:02:40+00:00",
+        "age_days": 99,
+        "stale": true,
+        "date": "2026-09-24"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
-        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+        "title": "Seplat, AccessCorp, Transcorp lift NGX as market rebounds marginally",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMU9vWTJEUFZJUnZPZjMzN000U3F3eHI0THBvLU1yZkhac0t5U3haN014Si14dGN3aHgyS09ZOWVRV1NCbkU4YkFhNk9DX1pSTEd4c3ZyWGZRQTZPU2NoUmUzR3VWM2FCMjc5QVZEV0w1NmdqUWNxWjF1Nk5yeW5BSXhjblU4OU5EdXVfVWJ2WjZtRlRRdWJrNmJ0NNIBoAFBVV95cUxQOE1mMVVDR0lhZTJpY3NwVmZSbFZNVmdoUDB5bm14dElYY056cjlhOXNZX3A4ejZ5Y3VjLUFjNi11dkM4aTk4NjEteTBDYkMxcGFmOWZmck5rdVhxMWxvcUVFMXlCSllyUV9IX1FtR0ZQbDA0T0YxR1VVcFZhaE0zREQ0bnpValBRQXROTWpiSHdwUk9sU0xQODB4RWYxLXhy?oc=5",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "published_at": "2026-09-10T07:00:00+00:00",
+        "age_days": 113,
+        "stale": true,
+        "date": "2026-09-10"
       },
       {
-        "source": "Google News Fri, 18 Dec 2026 17:57:27 GMT",
-        "title": "Access Holdings seeks bigger returns from years of expansion - PressReader"
+        "title": "Access Holdings Plc (ACCESSCORP) \u2014 NGX",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1obnBnZVZHc1lwVDdGSm1XQm1UWUdWRnVPNmF1NEdxNk1ad21HNHdPcmVJdzhHSTBEWTNSMEhZa2RiNXhjeUd1NTZNdWc3VW51ZVRGRWxKUThXOGxiTFVEYkt0TkRPR28?oc=5",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "published_at": "2026-09-03T01:07:12+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
       },
       {
-        "source": "Google News Fri, 02 Oct 2026 07:00:00 GMT",
-        "title": "NGX Approves Extension of Access Holdings\u2019 H1 2026 Results Filing Deadline - Proshare"
+        "title": "Access Holdings Board Approves H1 2026 Financials",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yQU9PaGlqT3NPc3hpNmd3ZS13UXBCdktlaTZWMHlzdGsxNlA0YnVfamVRZWJZaUxvUVBMekRkaFE0aUZrdzhUV3RpajdLRlBDSi14d0c5c1A3eUJoLUhJYmx5YkE3VDBGb0pNdlBaNjl0NEFuc3V4OGZR?oc=5",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "published_at": "2026-08-31T07:00:00+00:00",
+        "age_days": 123,
+        "stale": true,
+        "date": "2026-08-31"
       },
       {
-        "source": "Google News Thu, 05 Nov 2026 08:00:00 GMT",
-        "title": "Access Holdings posts N474bn Q3 profit - Punch Newspapers"
+        "title": "Access Holdings secures NGX approval to delay H1 audited results until September 30",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVhsX2xUSnJlZDRHbzcycHpwOUs0aERweDZBT3Y5dEN2bTZlSkJIRUwtMEF3bmU0UzJCMmhsY2lLcnJKUnBfVzZjY2J0LTdGNFV4blR3bmY1ZVZvcXAwQi1MWTdEZUtqNkw4QTluRUY3WTloeElVbWJta1paa3MwcTdvNWRGNnNMX0w0Y0dZcW1lOXE4Y19hM1Z0ckk5YkQxakpyeEpBUWE4MGlyelM0STI5cjlWY2ptRUJKaQ?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-08-18T07:00:00+00:00",
+        "age_days": 136,
+        "stale": true,
+        "date": "2026-08-18"
       },
       {
-        "source": "Google News Mon, 02 Nov 2026 08:00:00 GMT",
-        "title": "Access Holdings Plc (ACCESS.ng) HY2026 Interim Report - AfricanFinancials"
+        "title": "CardinalStone: Access Holdings Plc: Upward Revision in TP on Improved Funding Outlook",
+        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd29NelN3OUxkcUpVcWJPekt2VGtOX1Y2S2ZRU3ZmR0pGM0hHVmo1dDdtZklVdm80ZXF0c2h0Sk80dGFELTlKTXBLQVhyMENLdXJ5R0hlbU9HOWZ1bkc5ZGJqM2dWdG5KVExkVU1wa0FhRE5iTEhCOGVPQm9ZVTRBT19TMmRYTTJVcnZSbEJQS0JLYVZBVHFHNFBIcm9LMEthMmZJc3ZuelBzenNPZmI1aGhEbWhud1psOWRST09iMFJKTXdhSlRDdGZ0OGppS1BUVGtiSWhPNmNPekZUSHpnSGxTM2ZTUDFzZEdFNnljM3ZTVzBkZXZ1TktRRzJYU3lkVy1FUkdISGdzbEV3T1dPUWJnOA?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-05-15T11:19:20+00:00",
+        "age_days": 231,
+        "stale": true,
+        "date": "2026-05-15"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 2,
+    "latest_headline_date": "2026-12-26",
+    "stale": false,
+    "tone_score": 1,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 5,
+      "total_available": 20,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 4567879.0,
+      "net_shares": -4567879.0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 117381364.12,
+      "net_value": -117381364.12,
+      "latest": {
+        "insider_name": "Bolarinwa Mageed Animashaun",
+        "role": "Group Head, Electronic Business, Access Bank Plc",
+        "transaction_type": "sell",
+        "volume": 461764,
+        "price": 25.33,
+        "total_value": 11696482.12,
+        "dealing_date": "2026-11-23",
+        "disclosure_created_at": "2026-11-27T09:55:02+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun_edited.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": "Bukola Ogedengbe",
+          "role": "Head, Risk Management",
+          "transaction_type": "sell",
+          "volume": 1900000,
+          "price": 24.65,
+          "total_value": 46835000,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bukola_Ogedengbe.pdf"
+        },
+        {
+          "insider_name": "Bolarinwa Mageed Animashaun",
+          "role": "Group Head, Electronic Business, Access Bank Plc",
+          "transaction_type": "sell",
+          "volume": 461764,
+          "price": 25.33,
+          "total_value": 11696482.12,
+          "dealing_date": "2026-11-23",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun_edited.pdf"
+        },
+        {
+          "insider_name": "Gbenga Babatunde",
+          "role": "Head, Business Performance and Strategy, Access Bank Plc",
+          "transaction_type": "sell",
+          "volume": 1600000,
+          "price": 26.55,
+          "total_value": 42480000,
+          "dealing_date": "2026-11-20",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Gbenga_Babatunde.pdf"
+        },
+        {
+          "insider_name": null,
+          "role": "Chief Internal Auditor (Access Holdings Plc)",
+          "transaction_type": "sell",
+          "volume": 186115,
+          "price": 26.8,
+          "total_value": 4987882,
+          "dealing_date": "2026-11-18",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_MR._JOSEPH_OSOGBUE_1_edited.pdf"
+        },
+        {
+          "insider_name": null,
+          "role": "GROUP HEAD, CORPORATE OPERATIONS",
+          "transaction_type": "sell",
+          "volume": 420000,
+          "price": 27.1,
+          "total_value": 11382000,
+          "dealing_date": "2026-11-10",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mrs._Adedeji.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:19.165328Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

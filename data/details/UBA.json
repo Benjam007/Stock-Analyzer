@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research Label:** **Entry zone**  \n- Price sits just above the 20\u2011day SMA (41.39) and is aligned with the 50\u2011 and 200\u2011day SMAs, indicating a neutral\u2011to\u2011slightly\u2011bullish bias.  \n- RSI at 58.4 suggests room for upside without being overbought.  \n- Volume is robust (\u2248\u202f214\u202fM shares) and market\u2011cap is sizable, providing liquidity for positioning.  \n- News flow is mixed but leans positive: UBA is highlighted as a driver of SME growth and one of Nigeria\u2019s most capitalised banks, while tax\u2011drag and regulatory caps present headwinds.  \n\n**Technical Setup**  \n- **Current price:**\u202fNGN\u202f42.05  \n- **20\u2011day SMA:**\u202fNGN\u202f41.39 (price > SMA)  \n- **50\u2011day & 200\u2011day SMA:**\u202fNGN\u202f42.05 (price \u2248 SMA)  \n- **RSI (14):**\u202f58.4 (neutral)  \n- **MACD:**\u202fLines flat at 0 \u2013 no clear momentum divergence.  \n- **30\u2011day range:**\u202fLow\u202fNGN\u202f39.05 \u2013 High\u202fNGN\u202f44.50  \n- **Annualised volatility:**\u202f46.6\u202f% (high)  \n\n*Deterministic metrics do not generate a precise entry band, target, or stop\u2011loss; traders should treat the current price as the reference point and size positions conservatively.*  \n\n**Fundamental Health vs. Sector**  \n- **Market cap:**\u202f\u2248\u202fNGN\u202f1.86\u202ftrillion; **Shares outstanding:**\u202f\u2248\u202f44.2\u202fbn \u2013 places UBA among the largest Nigerian financial institutions.  \n- **Sector:**\u202fFinancial Services \u2013 a core, relatively resilient segment in the Nigerian economy.  \n- **Data gaps:** No disclosed earnings, dividend cover, or book\u2011value in the supplied feed; analysts should verify NGX filings before committing capital.  \n- **Valuation:** With limited earnings data, relative valuation cannot be quantified, but the large market cap suggests a mature, established player.  \n\n**Sentiment & Market Narrative**  \n- Positive narratives: UBA touted as the \u201cmost valuable bank\u201d in Nigeria, a catalyst for SME financing, and a marquee brand (high\u2011profile events, celebrity endorsement).  \n- Negative/neutral narratives: Reports of heavier taxes and impairments weighing on earnings, a court\u2011ordered ATM fine, and CBN\u2019s 10\u202f% foreign\u2011investment cap limiting expansion into Ethiopia and Angola.  \n- Overall sentiment tilts modestly bullish, driven by the bank\u2019s scale and growth\u2011oriented initiatives, but regulatory and tax pressures temper enthusiasm.  \n\n**Risk Warnings & Guidelines**  \n- **Volatility:** 46\u202f% annualised implies large intraday swings; position size should be limited to \u2264\u202f2\u202f% of portfolio equity.  \n- **Regulatory risk:** CBN caps on foreign ownership could restrict geographic diversification and revenue growth.  \n- **Tax & impairment risk:** Recent analyst notes flag higher tax burdens and potential asset write\u2011downs.  \n- **Data risk:** Absence of disclosed earnings and dividend metrics limits fundamental confidence; verify latest NGX filings before scaling in.  \n- **Execution:** Use limit orders near the current price to avoid slippage in a high\u2011volatility environment; consider stop\u2011losses at or below the 30\u2011day low (NGN\u202f39.05) if risk\u2011averse.  \n\n---",
+  "report_md": "## UBA research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 42.05; RSI 58.37563450946944; volatility 46.593255454231084%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 8965363474.3\n- Fundamentals: Stock: UBA (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 42.05 (sources {'kobo': 42.05, 'ngn_market': 42.05}, spread 0.0%, confidence Medium)\n- Change: 2.5609756097560905% | 7d: 13.34% | YTD: None%\n- Volume (conservative): 214049711.0 | Value traded NGN: 8965363474.3\n- Market cap NGN: 1858449171659.3499 | Shares outstanding: 44196175307.0\n- Sector: FINANCIAL SERVICES | 52wk range: 35.1 - 55.2\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2027-01-01] 2027: \u2018Our people are behind You' - Southern Kaduna monarch assures Uba Sani\n- [Google News 2027-01-01] Tinubu pays tribute to Uba Sani on 56th birthday\n- [Google News 2027-01-01] Man seeks intervention of Tinubu, Uba Sani, NBA, security agencies over wife\u2019s absence\n- [Google News 2027-01-01] UBA Locale: How banks can drive SME growth beyond traditional lending\n- [Google News 2026-12-31] Tinubu Praises Uba Sani\u2019s Contributions To Democracy At 56\n- [Google News 2026-12-31] Uba Sani sets up committee to review 2018 sack of Kaduna district, village heads\n- [Google News 2026-12-31] Kaduna: Businessman seeks Tinubu's intervention over missing Moroccan wife\n- [Google News 2026-12-31] I Salute Uba Sani for His Courage and Sacrifices in Nigeria\u2019s Democratic Struggle\n- [Google News 2026-12-31] Uba Sani sets up committee to review sacked monarchs\u2019 appeal\n- [Google News 2026-12-31] From pro-democracy battles to government house: Tinubu celebrates Uba Sani\n- [Google News 2026-12-31] Court orders UBA to pay \u20a65M over blind customer ATM rule\n- [Google News 2026-12-31] The Architect of a New Kaduna: Uba Sani at 56\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -144,6 +144,28 @@
   ],
   "technical": {
     "history_days": 23,
+    "returns_pct": {
+      "1d": -2.21,
+      "7d": 6.46,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": 1.61,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 7.68,
+      "resistance_90d": -5.51
+    },
+    "atr_14": 1.0357142857142863,
+    "volume_latest": 214049711.0,
+    "volume_avg_20": 214049711,
+    "drawdown_from_90d_high_pct": -5.51,
+    "interpretation": [
+      "Price is 1.61% above SMA20",
+      "RSI neutral (30-70)",
+      "Range position: 55% of 90d support-resistance range"
+    ],
     "series": [
       {
         "date": "2026-01-06",
@@ -374,69 +396,211 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.482,
+      "position_in_52wk_pct": 35,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "capital adequacy",
+      "NPL ratio",
+      "cost-to-income",
+      "dividend cover",
+      "loan growth vs deposits"
+    ],
     "raw_summary": "Stock: UBA (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 42.05 (sources {'kobo': 42.05, 'ngn_market': 42.05}, spread 0.0%, confidence Medium)\n- Change: 2.5609756097560905% | 7d: 13.34% | YTD: None%\n- Volume (conservative): 214049711.0 | Value traded NGN: 8965363474.3\n- Market cap NGN: 1858449171659.3499 | Shares outstanding: 44196175307.0\n- Sector: FINANCIAL SERVICES | 52wk range: 35.1 - 55.2\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
-        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+        "title": "2027: \u2018Our people are behind You' - Southern Kaduna monarch assures Uba Sani",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkJNNi1NakZnZTQtSDBFTDNhQ2pyWDdrNlBpN1dUaXpkNUljSEJ4ZVhtZmQ3NjVrdzd4SWNXa0lRQ2pZMjJlYVdlYXBZcHU0cVYyUUw3eTBLRS1zekcyMjdRellRNUREUVdLV2c5RHVSbVdMSzhCS3Z3UVBnTjJYQjhJeXhFdlExclduN08yQzRwWjV5VXoxNENFc1Y2dWZIV2tEdUh6dw?oc=5",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "published_at": "2027-01-01T10:48:23+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
       },
       {
-        "source": "Google News Fri, 01 Jan 2027 02:55:00 GMT",
-        "title": "UBA Locale: How banks can drive SME growth beyond traditional lending - Tribune Online"
+        "title": "Tinubu pays tribute to Uba Sani on 56th birthday",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xc3VhREZWRVJLaG54Smpyc0NETW9ac0R3OUUzZ0NqV1AwSGl5MG85WXJLeGtpd013R3lHTEYtc1R3Q00tTXFvSnd2c1psREptaS0xZTFESkFwVWhGRWhoeFNpOTVvNkZrWS00azJrMkFIOU1jd1QzZnRlWjQ?oc=5",
+        "source": "Google News",
+        "publisher": "Peoples Gazette Nigeria",
+        "published_at": "2027-01-01T08:43:21+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 09:00:28 GMT",
-        "title": "Court orders UBA to pay \u20a65M over blind customer ATM rule - TechCabal"
+        "title": "Man seeks intervention of Tinubu, Uba Sani, NBA, security agencies over wife\u2019s absence",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNE9FUVJFYWRRWHFoc0dhNXhMb2lJSXg4RTd5U1poT0I4eS1Bcmdod0kycFFpYkFndlFYTjA0WXNKQWFQMmd5NEpLcG1ERm5ta0oyVW1rQkNOWlIwMEZ1N3M3dXVtM2VmVUhHcFA3T0M2MnFKUExVWHBGc2dhcERJUFdtTEVWSldIN2lZTmNoZTd0TFVuNWpULVBMV3ZITEpFQVExYTBtRkhsSEp4QVhkckV4Nlh5MXB4X0ZV0gHAAUFVX3lxTFBmeVdYa2NRekYwdHZ5RWdmNjBuSXNjZkdkNHhjZW1wazNja0k4M21JQzF1bFpWYjBZTmEwY0VjMDBnYVhHX1N2UVM1aWhjZnl1QWx0WGRvREY1dEloMlVJdi1HMktHTWpKVE9tOEhQUVBXOVVjcnVCcGlIQmZ1TDFBbTIwY1E4RC1TLXlrNlh5Z0VNOWJiMUY5cGY3ck1WRjJKZU1UVU01UTZLQnhoeTNJRnpldHFHWnBCX1BnYkk3Zw?oc=5",
+        "source": "Google News",
+        "publisher": "Vanguard News",
+        "published_at": "2027-01-01T08:18:23+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
-        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+        "title": "UBA Locale: How banks can drive SME growth beyond traditional lending",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13SkMyR1JwS2RhendyN09IcEJPMjRDaEFRaE9GaF9XTk5IMWNqSjNPdW1oTGlyNURRRHFBZG8xT2ozNDl5Z0lZX3ZNSk9HcVU?oc=5",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "published_at": "2027-01-01T02:55:00+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
       },
       {
-        "source": "Google News Sat, 19 Dec 2026 22:41:30 GMT",
-        "title": "UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night - Premium Times Nigeria"
+        "title": "Tinubu Praises Uba Sani\u2019s Contributions To Democracy At 56",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHpOTXBleFhtMkk1NzhTRXdXSVNGUnVfc1hUalF5djU0Rk1ETW5aTjFxMTVXWGZVbW5hMEdsbVBBY3BycTRiQUJ2LXdwak5rcmVzY1ZjSXBOVDNRWDRkd3UxMXlMamV0cTF4VzFHUHZ5YnJMN1RMb1pENnYzOG5sell6TEZtZW5rbFR4QU5fcw?oc=5",
+        "source": "Google News",
+        "publisher": "New National Star",
+        "published_at": "2026-12-31T22:26:02+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       },
       {
-        "source": "Google News Fri, 04 Dec 2026 08:00:00 GMT",
-        "title": "CardinalStone: United Bank for Africa Plc: Heavier Taxes and Impairments Weigh on Earnings - Proshare"
+        "title": "Uba Sani sets up committee to review 2018 sack of Kaduna district, village heads",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDFYZFhKTlg2ZFRCakNTSGhiemloblFOQTUxQjlOQzVqanEtZUVhUVlTcnhjV3NVVFhCcUtkaXIwTWFvdFE3YmZVSG5CT21yUy1pSkc5RlRjbUZSSzFDMnd5TzFaRVZUWnp1M1pkbnN0RmNSUXlMNmhUbmdraVFoR1Z5NA?oc=5",
+        "source": "Google News",
+        "publisher": "Nigerian Eye",
+        "published_at": "2026-12-31T16:38:00+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       },
       {
-        "source": "Google News Fri, 04 Sep 2026 00:39:24 GMT",
-        "title": "United Bank For Africa Plc (UBA) \u2014 NGX - Dabafinance"
+        "title": "Kaduna: Businessman seeks Tinubu's intervention over missing Moroccan wife",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcll2TDR1RDh0M29KUzJ4STlraGtBbDlZcTJBemFMV2ZKUl90ZDhEUUJpU3Nsa2l4eVQ5WXJtN3B0NElZZU5nVEV0bEZoSEU3ZnN4VS1SVjBLQVd1SUdOTG52Q2F6eUdYV05XSHU5MWc2NkxHa2VhelhXSnFCVndXSEhEQjc3RVN1dTVaMndReW5HQkRkTWpLTjZ6OHdhcUMzSHl4anhQRm5ZZzhXa3ZvTkFDVjhRdG13RkE?oc=5",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "published_at": "2026-12-31T15:58:25+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       },
       {
-        "source": "Google News Wed, 07 Oct 2026 07:00:00 GMT",
-        "title": "Africa\u2019s Top 100 Banks 2026: Nigeria bank recap drives West Africa - African Business"
+        "title": "I Salute Uba Sani for His Courage and Sacrifices in Nigeria\u2019s Democratic Struggle",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT3RaZlV1MXpPcFlKZkgzYnNqZmhzektlUmdjY25jMkhhVm5TNWs1QlR0bDVTR29TWHdWZmlNcTVLNnI3emxib2R0NGJLTkJfSlhsMXRrVmFFODY5MGxKVS1GTU55UXJfZkxEeXRKdE42QkNCeVJKbGV2czlQbHlYaWpCRGNPTUh1TnA5ZlktZElDUUtVamI5bGhWTDdqWk5JcGVBV3FNLTY0Nm9tRHZ1R3o3UHlySmNoUzZ3eUdOSQ?oc=5",
+        "source": "Google News",
+        "publisher": "The News",
+        "published_at": "2026-12-31T13:22:29+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       },
       {
-        "source": "Google News Mon, 23 Nov 2026 09:26:25 GMT",
-        "title": "United Bank for Africa PLC (UBA.ng) HY2026 Interim Report - AfricanFinancials"
+        "title": "Uba Sani sets up committee to review sacked monarchs\u2019 appeal",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTElDTklfZG9VREtaSXRrZzIxY1pvNDNWbklVVDR4Rks4ZklUQXZTMG5Od2h2cThFUlVobFhLTlJXaklIaWtaN1lFdXRNMTR5bTBucE5ocHBOZG5yb1ZDSlYycHI2WExmc0FpbC1lemZDUmgtMF9jWlhKcGh6OWNtRFV2ci0yRnlFbFEyMjc3NzZtYm9lbmtN?oc=5",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "published_at": "2026-12-31T11:53:33+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       },
       {
-        "source": "Google News Mon, 23 Nov 2026 08:00:00 GMT",
-        "title": "How CBN's 10% foreign investment cap stops UBA's expansion into Ethiopia, Angola \u2013 Elumelu - Businessfront"
+        "title": "From pro-democracy battles to government house: Tinubu celebrates Uba Sani",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTJmUTlYWXpqdmtSTG50MV9XYk1kQ0VXSU5OMjZtbm52N3k0QWsyRGdJdmQzSm5DLU95OWtzcXNlcjloTGxtMEh6X3RYWW9PczFnb0JZeDNUa2tCUy1pVUhNSDM3UjN3Q1dBLUhUVzdzRVBiS0YxMkF1M2Q0bGRvUkotMzVhS01OQUIwMkR4b1JpVEJKVWdnWVAzMmc4RWJ1MW5ZeHI3M2V6bmhmbVdhSQ?oc=5",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "published_at": "2026-12-31T10:11:24+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       },
       {
-        "source": "Google News Mon, 19 Oct 2026 07:00:00 GMT",
-        "title": "Court hands UBA victory in N156bn debt recovery case - Punch Newspapers"
+        "title": "Court orders UBA to pay \u20a65M over blind customer ATM rule",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SSlctblJxcHhpMVFTeXNfLXh4ZGhkakVuYzVtVU40bWhaa0VPUnp2ajhHcThvLTdNZE5yRHpvOUJBZENrakpySF9ObU1wVlJMckhwQzlyd0ZPMk5HUnZfNE1abXJqTmRWVU9RVFI0eFhwN2oyMS1VNG1xcw?oc=5",
+        "source": "Google News",
+        "publisher": "TechCabal",
+        "published_at": "2026-12-31T09:00:28+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       },
       {
-        "source": "Google News Mon, 23 Nov 2026 08:00:00 GMT",
-        "title": "#Video_News :-United Bank for Africa shelved Ethiopia banking expansion over Nigeria\u2019s 10% foreign investment cap"
+        "title": "The Architect of a New Kaduna: Uba Sani at 56",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjRvaHJfUVdXZ3ZDQTRIdEVYWEtFX0l5OURxVk9BMndBRENISHFYbmJ1TUJOWkVPWHdueFdFVzRHUFFISlVtOGZ4R2JTRE9ISFYwcDEzdzQwQWwzVldrUk1kRE45V0Flald5VF95ZFNkengyVF8ybVRUSHJ4S19mNElmT3Z2Q2M0?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-12-31T08:07:38+00:00",
+        "age_days": 1,
+        "stale": false,
+        "date": "2026-12-31"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
+    "stale": false,
+    "tone_score": 1,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 3,
+      "total_available": 3,
+      "gross_buy_shares": 378802.0,
+      "gross_sell_shares": 0,
+      "net_shares": 378802.0,
+      "gross_buy_value": 16708350.24,
+      "gross_sell_value": 0,
+      "net_value": 16708350.24,
+      "latest": {
+        "insider_name": "Vine Foods Limited",
+        "role": "Related party to a Non-Executive Director \u2013 Emmanuel N. Nnorom",
+        "transaction_type": "buy",
+        "volume": 85278,
+        "price": 44.6,
+        "total_value": 3803398.8,
+        "dealing_date": "2026-06-01",
+        "disclosure_created_at": "2026-06-04T14:25:36+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/175_Notification_of_Share_Dealing_by_Insider_-_Vine_Foods_Limited.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": "Vine Foods Limited",
+          "role": "Related party to a Non-Executive Director \u2013 Emmanuel N. Nnorom",
+          "transaction_type": "buy",
+          "volume": 85278,
+          "price": 44.6,
+          "total_value": 3803398.8,
+          "dealing_date": "2026-06-01",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/175_Notification_of_Share_Dealing_by_Insider_-_Vine_Foods_Limited.pdf"
+        },
+        {
+          "insider_name": "Workfield Foundation",
+          "role": "Related Party to the Group Company Secretary",
+          "transaction_type": "buy",
+          "volume": 252981,
+          "price": 44.17,
+          "total_value": 11174170.77,
+          "dealing_date": "2026-05-12",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/175_Notification_of_Share_Dealing_by_Insider_-_Workfield_Foundation.pdf"
+        },
+        {
+          "insider_name": "Workfield Foundation",
+          "role": "Related Party to the Group Company Secretary",
+          "transaction_type": "buy",
+          "volume": 40543,
+          "price": 42.69,
+          "total_value": 1730780.67,
+          "dealing_date": "2026-05-05",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/UNITED_BANK_FOR_AFRICA_-_NOTIFICATION_OF_SHARE_DEALING_BY_WORKFIELD_FOUNDATION.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:16.941866Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

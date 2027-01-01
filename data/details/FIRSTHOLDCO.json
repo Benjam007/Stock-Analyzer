@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIRSTHOLDCO research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 108.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1211596834.1\n- Fundamentals: Stock: FIRSTHOLDCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 108.0 (sources {'kobo': 108.0, 'ngn_market': 108.0}, spread 0.0%, confidence Medium)\n- Change: 6.824925816023746% | 7d: 4.85% | YTD: None%\n- Volume (conservative): 11576251.0 | Value traded NGN: 1211596834.1\n- Market cap NGN: 4911302989116.0 | Shares outstanding: 45475027677.0\n- Sector: FINANCIAL SERVICES | 52wk range: 40.6 - 165.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Fri, 01 Jan 2027 20:38:19 GMT] Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa\n- [Google News Thu, 31 Dec 2026 12:53:36 GMT] Otedola-linked firm buys \u20a612.63bn First HoldCo shares - Punch Newspapers\n- [Google News Wed, 30 Dec 2026 21:38:15 GMT] Otedola Raises First HoldCo Stake to 27% with \u20a612.63bn Share Purchase Ahead of Year-End - Proshare\n- [Google News Thu, 31 Dec 2026 19:45:50 GMT] First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine\n- [Google News Thu, 31 Dec 2026 10:05:32 GMT] Otedola Resumes First HoldCo Share Purchases With Fresh N12.63 Billion Acquisition - Investors King\n- [Google News Thu, 31 Dec 2026 09:27:39 GMT] Otedola Pumps Fresh N12.63bn into First Holdco, Raises Stake to 26.95% - Business Post Nigeria\n- [Google News Thu, 31 Dec 2026 15:45:47 GMT] First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics\n- [Google News Thu, 03 Sep 2026 01:07:12 GMT] First Holdco Plc (FIRSTHOLDCO) \u2014 NGX - Dabafinance\n- [Google News Thu, 31 Dec 2026 10:19:00 GMT] Otedola acquires N12.6bn First HoldCo shares - Nigerian Eye\n- [Google News Thu, 31 Dec 2026 08:30:59 GMT] Otedola raises stake in First HoldCo in year-end rush - The Nation Newspaper\n- [Google News Thu, 31 Dec 2026 07:50:59 GMT] Otedola makes fresh N12.63bn investment in First HoldCo, details emerge - Legit.ng\n- [Google News Wed, 30 Dec 2026 22:00:18 GMT] Otedola acquires N12.63 billion-worth of FirstHoldCo shares - Premium Times Nigeria\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## FIRSTHOLDCO research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 108.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1211596834.1\n- Fundamentals: Stock: FIRSTHOLDCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 108.0 (sources {'kobo': 108.0, 'ngn_market': 108.0}, spread 0.0%, confidence Medium)\n- Change: 6.824925816023746% | 7d: 4.85% | YTD: None%\n- Volume (conservative): 11576251.0 | Value traded NGN: 1211596834.1\n- Market cap NGN: 4911302989116.0 | Shares outstanding: 45475027677.0\n- Sector: FINANCIAL SERVICES | 52wk range: 40.6 - 165.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-01] First Holdco Lists New 2.575 billion Shares from Private Placement on NGX\n- [Google News 2026-12-01] First Holdco Non-Bank Subsidiaries Get New Board Members\n- [Google News 2026-11-08] FirstHoldco Loses N2.50trn In Market Value As Euphoria Fades\n- [Google News 2026-10-31] FirstHoldCo share sale gains momentum as investors absorb 5.2bn units\n- [Google News 2026-10-30] FirstHoldCo, RCIM share disposal gets robust investor demand\n- [Google News 2026-10-30] NGX All Share Index Rises, FirstHoldco Drives Trading Volume\n- [Google News 2026-10-28] Equities Investors Lose N719bn As FirstHoldco, GTCO Decline\n- [Google News 2026-10-23] Dangote, FirstHoldCo Halt NGX Downtrend, Investors Gain N1.47trn\n- [Google News 2026-10-21] FirstHoldco, Zenith Bank Drag NGX Index, Investors Lose N516bn\n- [Google News 2026-09-08] FirstHoldCo, MTN Nigeria, Dangote Cement, GTCO, Two Others Lead, as Six Nigerian Companies Secure Spot in FTSE Frontier 50 Index \u2013 THISDAYLIVE\n- [Google News 2026-09-08] MTNN, FirstHoldco Drag NGX Index, Investors Lose N1.88trn\n- [Google News 2026-09-03] FTSE Russell Names Dangote Cement, FirstHoldCo, GTCO, MTN Nigeria and Zenith Bank Among 10 Newly Eligible Nigerian Stocks\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 11576251.0,
+    "volume_avg_20": 11576251,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,69 +130,231 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.025,
+      "position_in_52wk_pct": 54,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "capital adequacy",
+      "NPL ratio",
+      "cost-to-income",
+      "dividend cover",
+      "loan growth vs deposits"
+    ],
     "raw_summary": "Stock: FIRSTHOLDCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 108.0 (sources {'kobo': 108.0, 'ngn_market': 108.0}, spread 0.0%, confidence Medium)\n- Change: 6.824925816023746% | 7d: 4.85% | YTD: None%\n- Volume (conservative): 11576251.0 | Value traded NGN: 1211596834.1\n- Market cap NGN: 4911302989116.0 | Shares outstanding: 45475027677.0\n- Sector: FINANCIAL SERVICES | 52wk range: 40.6 - 165.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
-        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+        "title": "First Holdco Lists New 2.575 billion Shares from Private Placement on NGX",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnhrVXJjdHRoamlDdC1UcFl6UWVvY0dSVnQtRFJ2SGZSSDJ5VHF6LUc1ZVdBUi04RTFmc1k5dDllT09iTFdIQVZXVHo1aXNCcjEyV3FvWGN2cnJtaG5CcEdnekQwSDFGVS1WcE44dVhrUDNHU19URnpRb0FROFFfXzQ1bjFJMUl0ck03bnE4dnowc09kc3dXbDhkM3FGMWVLNFRQVUV6LXlfdw?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-12-01T08:00:00+00:00",
+        "age_days": 31,
+        "stale": true,
+        "date": "2026-12-01"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 12:53:36 GMT",
-        "title": "Otedola-linked firm buys \u20a612.63bn First HoldCo shares - Punch Newspapers"
+        "title": "First Holdco Non-Bank Subsidiaries Get New Board Members",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVkg3cERrdGNfWkEwd29QQzlfaEVlVjJUNmxTZUFKLXZ3T0xuLXVRWGFGelRtbkNTaXM0TjZ1dGpoU2NGV0dyNnV0aXV1YnFzR2QxR3lRUXZnb043WUM2U1pDZ0Ryay02OENpUE9yMWxlNVRlcmZQV3N3SUJid3R3anU5UDhKczBCZHVQZXlRVQ?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-12-01T08:00:00+00:00",
+        "age_days": 31,
+        "stale": true,
+        "date": "2026-12-01"
       },
       {
-        "source": "Google News Wed, 30 Dec 2026 21:38:15 GMT",
-        "title": "Otedola Raises First HoldCo Stake to 27% with \u20a612.63bn Share Purchase Ahead of Year-End - Proshare"
+        "title": "FirstHoldco Loses N2.50trn In Market Value As Euphoria Fades",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMU5XM3k1RFBQc1RIcFQ4aXVKd2s5Rnl3ajRmWm53UlZtYkVwRjJZYXJXUjQwVTctak0wclMwOTltbUxrY0hibGtCSXhZdzRtQmNUZlN2YUdxV3RHTGJKSjBhbS0zbU5pQ3RpcndqR1JkbjcxU1hMR2syRmZ2alBJbFNuZUdQVkJUNFA0Q01waDY?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-11-08T08:00:00+00:00",
+        "age_days": 54,
+        "stale": true,
+        "date": "2026-11-08"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
-        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+        "title": "FirstHoldCo share sale gains momentum as investors absorb 5.2bn units",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejJ0ME9tYUozeDVYd3dxTl9LTEJTRF9vU2xxVE1xc1JMc2hBcWMzZUxXR0V1b2hRZjZnM2h4azNsRXcyWHdOa1RzNjlGSVZEZG54SHVvdjl5Ti1SZTQwWFQ5WjRFNURjT3otNXJJSWJzQkNBSGNOZl9CdlhvVU9TNjZFLXZjaHNZZ3gyZmk0a0VOR2cyVDR1SnR4SldaQmtZeHVJcXlzSlk3N28?oc=5",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "published_at": "2026-10-31T07:00:00+00:00",
+        "age_days": 62,
+        "stale": true,
+        "date": "2026-10-31"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 10:05:32 GMT",
-        "title": "Otedola Resumes First HoldCo Share Purchases With Fresh N12.63 Billion Acquisition - Investors King"
+        "title": "FirstHoldCo, RCIM share disposal gets robust investor demand",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1g2Y1FVYk1IWXpaTERFZTBqVWdjS0NDdWJuaDNqenAteWg4UXc5WkEyaWJseWNmQnhmU1BMY1RLeW4zR0tFQWNtZjBjMlk1a01DZ2sxbjhQa1lfQTQ3bGRvTEpsRkF2RDNnUmVaWV9OT0RxeFd6dWhGeUt5b20xVFZSS2tPMjFlalJzUGdoMTE3MVps0gGaAUFVX3lxTE1IaE9Gc04tdk03NXNlVHZORVVPZmFPdDhTNDh1Yi1fU1hLa1d6bXNKMzZYaEMzX3o5M3hYdzZBeWRsR0xMOEZsYTBjWTZVdlFiMHh3V3dOSGtxeHJHRHpfTG41ZG01SWtUT3RZaUQyZ1IwMlVkbG5kMC1LcjJvdW5XdVU5bFk4bFBfaXBKZU4tN0loTGEtWTFVREE?oc=5",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "published_at": "2026-10-30T07:00:00+00:00",
+        "age_days": 63,
+        "stale": true,
+        "date": "2026-10-30"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 09:27:39 GMT",
-        "title": "Otedola Pumps Fresh N12.63bn into First Holdco, Raises Stake to 26.95% - Business Post Nigeria"
+        "title": "NGX All Share Index Rises, FirstHoldco Drives Trading Volume",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHA4dWN1dHpUX0lKcVptSlQtUERxNVJYTjdfWFdfSzRZN1RweEJwREZLeGNZTHJCdlVyTVBwYzI1YmkxQW1ETndKMlNJdGlGTEwtcWJjSGh6Z25JM29Oamh5MGRpTlFySDg2bWtkOHVjVmtubTB0X05lN252dWJERXBoS2dPR0RFOW9jOXZzbw?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-10-30T07:00:00+00:00",
+        "age_days": 63,
+        "stale": true,
+        "date": "2026-10-30"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 15:45:47 GMT",
-        "title": "First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics"
+        "title": "Equities Investors Lose N719bn As FirstHoldco, GTCO Decline",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlB1V0NWQ3RkTm9OTEJBeGxmU1BvV0t5eE5HN1M2NVlkRUdLX3NKOVNQcHRoNEZObFlzazJqN2N2VGh5TS1xTTJSOUNoSE9LeGNsLVk1WjFMMjJmekhkeUM1NDd5ajVUUzFvZjBnVXg5YTBsa2xUNkJ6bU44YlFiQXVnRXplVXh5N1pxT2VR?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "age_days": 65,
+        "stale": true,
+        "date": "2026-10-28"
       },
       {
-        "source": "Google News Thu, 03 Sep 2026 01:07:12 GMT",
-        "title": "First Holdco Plc (FIRSTHOLDCO) \u2014 NGX - Dabafinance"
+        "title": "Dangote, FirstHoldCo Halt NGX Downtrend, Investors Gain N1.47trn",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3B5U0h2VWVISVpXaXVJMTFELXdPSUZvRGN6WFp1XzF0M1pPUXdGdS0xSXcwQkhFUEQyMEhKSEFDdVBjY0xMQ0NtVzM4RXBPQ0pQRTNGdXVoOVdicFhBbDJtUUdiS0VaNUJEREpDOC1zNGhaV25GUjBEVUVJWS1GQkVvQmd5aTBVVHY2c3VXc1F2Vms?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-10-23T07:00:00+00:00",
+        "age_days": 70,
+        "stale": true,
+        "date": "2026-10-23"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 10:19:00 GMT",
-        "title": "Otedola acquires N12.6bn First HoldCo shares - Nigerian Eye"
+        "title": "FirstHoldco, Zenith Bank Drag NGX Index, Investors Lose N516bn",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeEVPaHJldWdKNVphTnRCRjVTc0dFZEgyd19IelhYcG05Y1JZNmlaaG5oNHV5QXdUSkJnbDdPTnlSMGtSU1M0b0hRN3RMeXRkdGdsUXhWc3dGVDU5YUVVOEtVRW5DcDM3Y3EzcnZpVWd0SC10SktibTNXZkI2X3o3Zk9TejNFN1NxSmFJQXpLUnM?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-10-21T07:00:00+00:00",
+        "age_days": 72,
+        "stale": true,
+        "date": "2026-10-21"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 08:30:59 GMT",
-        "title": "Otedola raises stake in First HoldCo in year-end rush - The Nation Newspaper"
+        "title": "FirstHoldCo, MTN Nigeria, Dangote Cement, GTCO, Two Others Lead, as Six Nigerian Companies Secure Spot in FTSE Frontier 50 Index \u2013 THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzJ4bUVFVDdGR0hmTGROWWVVVkhWZVJKVlducjB6Qmhpc19neDVGVmlxTWNiM1FJdzVDNEF1VVZtZzdwRU1aU3VVMTdZUEtVQ3JKbk1ieThDTnJ3R0JyWVRsMUJtS3BFNFRXWjd4STZWd2MzZHlNSEJrbVhSc3c1TjU0YTJyR2dlaFgwRHlfVVZ1djRzNzN3eExrX3FNcEsyZ19zM19lWmg2cVI0c3FKdWlpRm1nX0JXMFZEcGs4MlczM3lqeGdObTZpNWwzaDUwakEzNm5kNzRpWHlkLUZSd0daaUd5MjlESTl6YWsyaGREQjBmcGc?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-09-08T07:00:00+00:00",
+        "age_days": 115,
+        "stale": true,
+        "date": "2026-09-08"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 07:50:59 GMT",
-        "title": "Otedola makes fresh N12.63bn investment in First HoldCo, details emerge - Legit.ng"
+        "title": "MTNN, FirstHoldco Drag NGX Index, Investors Lose N1.88trn",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGJySTdZQlB0dHQ1aWlvMEktNmkxYXQ1OGJEeW0zNGw3bHdjM3MycURWdHBXRDNNRGFrTWFSZ2Yzdk1wcEJGaXc4Njk2b0ZDdjE2UmUzV0t6UTUzbFpBQTBJZzZuVXFXVGlqSVl5QWhvS3JGRHkwSE9ZU25JY2t0MllJMzFJd1lub2c?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-09-08T07:00:00+00:00",
+        "age_days": 115,
+        "stale": true,
+        "date": "2026-09-08"
       },
       {
-        "source": "Google News Wed, 30 Dec 2026 22:00:18 GMT",
-        "title": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares - Premium Times Nigeria"
+        "title": "FTSE Russell Names Dangote Cement, FirstHoldCo, GTCO, MTN Nigeria and Zenith Bank Among 10 Newly Eligible Nigerian Stocks",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOV9tem5TWnJySEJsR2lsQlltSXZDWEhkRDFpb2VOMm14bEF0TVlNOXNXc2R3Y3dvVFgxZ3BnbmowLU9RT1pRcGMyNzY1WGZoSnk1S3VTcXBNdnhYbGI5OFlnWUo1VmVyODJ4TDVLeGRqMW5qMXpOR191dFlEWTBjcUdVMDVoRWhTNEJFeUNyTWpGUDllNDZUbFc0LWdTSXVaX2VFbk90LU1LTlJvc3RlaHY3dWZyNnc3UnlLUThid3NQc2E0dlJKdFNVNDhFcXFGY1NzaUFZaWFzYlRiTnBnYVRCRFd3Zw?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-09-03T07:00:00+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 0,
+    "latest_headline_date": "2026-12-01",
+    "stale": true,
+    "tone_score": -2,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 5,
+      "total_available": 20,
+      "gross_buy_shares": 116475568.0,
+      "gross_sell_shares": 0,
+      "net_shares": 116475568.0,
+      "gross_buy_value": 12778054519.2,
+      "gross_sell_value": 0,
+      "net_value": 12778054519.2,
+      "latest": {
+        "insider_name": null,
+        "role": "Company Related to a Significant Shareholder \u2013 Mr. Olufemi Otedola, CON",
+        "transaction_type": "buy",
+        "volume": 114820080,
+        "price": 109.99,
+        "total_value": 12629060599.2,
+        "dealing_date": "2026-12-30",
+        "disclosure_created_at": "2026-12-30T13:50:03+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_Notification_of_Insider_Dealing_-_Calvados-December__30_2026.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": null,
+          "role": "Company Related to a Significant Shareholder \u2013 Mr. Olufemi Otedola, CON",
+          "transaction_type": "buy",
+          "volume": 114820080,
+          "price": 109.99,
+          "total_value": 12629060599.2,
+          "dealing_date": "2026-12-30",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_Notification_of_Insider_Dealing_-_Calvados-December__30_2026.pdf"
+        },
+        {
+          "insider_name": "Nnaemeka Ejeh",
+          "role": "General Executive, Commercial Banking South Division, First Bank of Nigeria Limited",
+          "transaction_type": "buy",
+          "volume": 500000,
+          "price": 90,
+          "total_value": 45000000,
+          "dealing_date": "2026-11-18",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Nnaemeka_Ejeh_-_November_2026_.pdf"
+        },
+        {
+          "insider_name": "Idris Ado Ibrahim",
+          "role": "General Executive, Retail Banking North Division, First Bank of Nigeria Limited",
+          "transaction_type": "buy",
+          "volume": 100000,
+          "price": 90,
+          "total_value": 9000000,
+          "dealing_date": "2026-11-12",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Idris_Ado_Ibrahim_-_November_2026_.pdf"
+        },
+        {
+          "insider_name": "Ike Onyia",
+          "role": "Managing Director, First Asset Management Limited",
+          "transaction_type": "buy",
+          "volume": 1000000,
+          "price": 90,
+          "total_value": 90000000,
+          "dealing_date": "2026-11-18",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Ike_Onyia__-_November_2026_.pdf"
+        },
+        {
+          "insider_name": "Gbenga Falokun",
+          "role": "Technical Assistant to the General Managing Director, FirstHoldCo Plc",
+          "transaction_type": "buy",
+          "volume": 55488,
+          "price": 90,
+          "total_value": 4993920,
+          "dealing_date": "2026-11-12",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Gbenga_Falokun_-_November_2026_.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:18.111209Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGREF research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 560.3; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3098115536.1\n- Fundamentals: Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Thu, 31 Dec 2026 20:24:36 GMT] Stock Market Drops by N362.5bn on Profit-taking in Dangote Refinery - THISDAYLIVE\n- [Google News Fri, 01 Jan 2027 08:33:19 GMT] Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market - Billionaires.Africa\n- [Google News Wed, 23 Dec 2026 08:00:00 GMT] Nigeria's Dangote refinery reviews steps to meet new 10% free float rule - Reuters\n- [Google News Wed, 23 Dec 2026 08:00:00 GMT] Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule - Bloomberg\n- [Google News Mon, 28 Dec 2026 06:05:12 GMT] Dangote Cement, Dangote Refinery Help Drive N6.88 Trillion Christmas Eve Stock Rally - Investors King\n- [Google News Wed, 30 Dec 2026 15:00:00 GMT] Nigeria\u2019s Capital Market Surpasses N220tn as Dangote Listing Boosts Growth - Voice of Nigeria\n- [Google News Tue, 29 Dec 2026 16:30:00 GMT] Dangote Refinery Increasingly Relies on Domestic Nigerian Crude - Crude Oil Prices Today | OilPrice.com\n- [Google News Sun, 06 Dec 2026 08:00:00 GMT] Nigeria\u2019s Dangote Group Eyes New Investments in Egypt - Egypt Oil & Gas\n- [Google News Thu, 24 Dec 2026 08:00:00 GMT] Dangote refinery notifies NGX of free float status - Punch Newspapers\n- [Google News Wed, 23 Dec 2026 09:24:42 GMT] Dangote Petroleum Refinery and Petrochemicals Reviews Measures To Meet Revised NGX Free Float Threshold - TradingView\n- [Google News Wed, 23 Dec 2026 08:00:00 GMT] Dangote Refinery Reviews Free Float Compliance as New NGX Rules Raise Minimum Threshold to 10% - Proshare\n- [Google News Tue, 29 Dec 2026 16:40:43 GMT] Dangote\u2019s $48bn refinery valuation reshapes Nigeria\u2019s stock market - African Insider\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## DANGREF research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 560.3; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3098115536.1\n- Fundamentals: Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] NGX 2026 Return Tops 50%: 5 Things To Watch Before The Election - Brand Spur\n- [Google News 2026-12-22] DANGREF Day 15: Shares Rise 0.38% To \u20a6532, Good News As Christmas Week Opens - Brand Spur\n- [Google News 2026-12-19] DANGREF Day 14: Shares Slip 0.06% To \u20a6530, Flat For The Week - Brand Spur\n- [Google News 2026-12-11] DANGREF Day 8: Shares Drop 4.14% To \u20a6532, Worrying Slide Toward \u20a6525 IPO - Brand Spur\n- [Google News 2026-12-09] DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur\n- [Google News 2026-12-08] DANGREF Day 5: Shares Slip 3.46% To \u20a6580.20 In 1 Tough NGX Session - Brand Spur\n- [Google News 2026-12-04] Dangote refinery to join Anthropic, Saudi Aramco on MSCI global standard indexes\n- [Google News 2026-12-02] Dangote Petroleum Refinery & Petrochemicals FZE (NGSE:DANGREF) Stock Price\n- [Google News 2026-12-02] Nigerian Exchange Index Dips Over Selloffs In Dangote Refineries\n- [Google News 2026-12-02] DANGREF Day 1 In Numbers: Shares Close 19.81% Above IPO\n- [Google News 2026-12-02] Dangote Refinery Lists on Nigeria's Stock Exchange After Strong Demand\n- [Google News 2026-12-02] Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 5529387.0,
+    "volume_avg_20": 5529387,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,69 +130,170 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.004,
+      "position_in_52wk_pct": 30,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Thu, 31 Dec 2026 20:24:36 GMT",
-        "title": "Stock Market Drops by N362.5bn on Profit-taking in Dangote Refinery - THISDAYLIVE"
+        "title": "NGX 2026 Return Tops 50%: 5 Things To Watch Before The Election - Brand Spur",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rQnBCYkdZTkdfUUhZSDJvNWZmbFkwaWcyZmdSSWRPY0ctcTFHUEVJMWozS0phN0M3NVVoR2xHYnRrbEhXa25JWFFQVlRtSGI1S096bkhmRE40WHVBVmdEOFl6RXFwaE1TbVBONlF2bzV5bEXSAXhBVV95cUxQY29iX0hGOE5xMElqT0o5VVNZNzdBZEI2a05pckJZbmlKR2RKeU8tSmJDdVFwMThZUC1hYk9iaEZYVG92eHZMLWVNdVEwV3FsRlF1T2JISUxqSzFDT1ZROTZUdmpGSGFFdWw3aS0tT1hYYWFFbjd0WDQ?oc=5",
+        "source": "Google News",
+        "publisher": "Brand Spur",
+        "published_at": "2026-12-28T14:13:36+00:00",
+        "age_days": 4,
+        "stale": false,
+        "date": "2026-12-28"
       },
       {
-        "source": "Google News Fri, 01 Jan 2027 08:33:19 GMT",
-        "title": "Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market - Billionaires.Africa"
+        "title": "DANGREF Day 15: Shares Rise 0.38% To \u20a6532, Good News As Christmas Week Opens - Brand Spur",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CaTNHVzNBZ2Y3Qnl2V2JvMGhfV2F4aEM3ZkFOUXljcFd0NVhqb3lPQy10WVRhZVNFdm83bV8tNVJKWnAybDN5UHFzMEotX0pWNU8teWtVSVFCWmUxNWF0LWJza1I1a2lpZlJQRDJn0gFzQVVfeXFMTi1NLWRhVnBmN2ZjRy1aSXNOdUxSOFN2QTZEYjF1R1NIZ2h2OXhtcFFubFNRUms0MUJpdnRiNzJINXcwQlk3SXdsSDBaNWlCNGhpX2RQTWVtVF9wNlZzVFZwMnBLdy14UGYtanVVRlNXOGFxUQ?oc=5",
+        "source": "Google News",
+        "publisher": "Brand Spur",
+        "published_at": "2026-12-22T01:32:56+00:00",
+        "age_days": 10,
+        "stale": false,
+        "date": "2026-12-22"
       },
       {
-        "source": "Google News Wed, 23 Dec 2026 08:00:00 GMT",
-        "title": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule - Reuters"
+        "title": "DANGREF Day 14: Shares Slip 0.06% To \u20a6530, Flat For The Week - Brand Spur",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCQUhuMmNHNnh1U0lFT0VmalpaYVBtUkVlcmduWV9FVWo2bHUtaXZuenktN3FwcjA4aFNNcEYtNTd2UEtIR0FHWk5jaUlHZ2QtYXR1TDdlMWNwWlB5bFBuc21yVUNTcGdjX0RCXzln0gFzQVVfeXFMTU1ibmhUejh6enZPbjRQN0pBVXNCcDZESF9iMkVUQ2VKVjM2NFE5RUZKdmhoQ29mMENXNjJLeFh1RDRjbXlQUzdiV3duWGhSdFFUTWg3T0RhbnFBZ0pkVlJ5UHJXODBWbUQxZDhrbjN2VkpTQQ?oc=5",
+        "source": "Google News",
+        "publisher": "Brand Spur",
+        "published_at": "2026-12-19T00:21:29+00:00",
+        "age_days": 13,
+        "stale": false,
+        "date": "2026-12-19"
       },
       {
-        "source": "Google News Wed, 23 Dec 2026 08:00:00 GMT",
-        "title": "Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule - Bloomberg"
+        "title": "DANGREF Day 8: Shares Drop 4.14% To \u20a6532, Worrying Slide Toward \u20a6525 IPO - Brand Spur",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMkh5QllDVmhQbEdwaTY4Z09JR2swNGxGY2dhTy16eFdDd0dWc1VfX0NTSkV2azdkWmgtcVRzWFJOT3VyaV9hRWtEUEpIQ2JhM1hRWW5ROE9rQ3lmT1ROdlFzWjBweUI4RE1EOdIBckFVX3lxTE9rTjF0cTJkSzg2c2JnQmlMVWNWNFVNc2NDSkVWNDk3ZWpfMTRGMjN2SmQyRjB2N19FTll5clROU0JPNDFkX1RwWHhWM1E4b0lhYjE1QW8wRGx1RVBBUDJSOEZRQmZvR3QtTDg2ZGlabHd0UQ?oc=5",
+        "source": "Google News",
+        "publisher": "Brand Spur",
+        "published_at": "2026-12-11T08:00:00+00:00",
+        "age_days": 21,
+        "stale": false,
+        "date": "2026-12-11"
       },
       {
-        "source": "Google News Mon, 28 Dec 2026 06:05:12 GMT",
-        "title": "Dangote Cement, Dangote Refinery Help Drive N6.88 Trillion Christmas Eve Stock Rally - Investors King"
+        "title": "DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YN1pQMHB6TnVwejhFRE9FZXlUemFMemJON2NWZjh2Tm1GdGs0UTFOU0pEbkVtWlJ3YnhpQ01iWEpmSzhfTkVQOVhDaGkwS3dQTGRKZnByZjI5WFVFRTBmN2U3bmIzdkJIR3hKNtIBckFVX3lxTE14WmlJRVZDZlhrakg5aHhJSDlickRyVDNlRFdRMUg1a1VKY3Y3Z2FlT2hLbGpMTGlnQkNDcWtSVFZqMWFnVEtmdlNvQnM5Tm4tdHRuMTRNUGRrRTd0RXZKR1p4WllROWVHX3Bibjk3WG4wQQ?oc=5",
+        "source": "Google News",
+        "publisher": "Brand Spur",
+        "published_at": "2026-12-09T08:00:00+00:00",
+        "age_days": 23,
+        "stale": true,
+        "date": "2026-12-09"
       },
       {
-        "source": "Google News Wed, 30 Dec 2026 15:00:00 GMT",
-        "title": "Nigeria\u2019s Capital Market Surpasses N220tn as Dangote Listing Boosts Growth - Voice of Nigeria"
+        "title": "DANGREF Day 5: Shares Slip 3.46% To \u20a6580.20 In 1 Tough NGX Session - Brand Spur",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seGF4ZlVQRnE1QTE0bHJYdTBEUXRhb1Q5dy1tRFV5d2poS1lQd2o5R3g3anZ0U25lMWtJaG5ZT2V6RFlTdlhQWjB6UWFhdkJ4RXRkNXFsLUk1SkhGSlBXb05pY3BXZWhWZEVVTNIBckFVX3lxTE1KSmVUV01FaTFoVnhfeThZRXJDQ3ktYmZTVEpFeW9ONG1sY1pEbFlqaEhDZFlFRW5oMmJzX2tnMGM4TmQwaTBFN3F1R2Jiby04MFdZd1JMOXNFZ1laZXdpaC1fTl9CS2E2VEQzTXNrTjRIUQ?oc=5",
+        "source": "Google News",
+        "publisher": "Brand Spur",
+        "published_at": "2026-12-08T00:29:43+00:00",
+        "age_days": 24,
+        "stale": true,
+        "date": "2026-12-08"
       },
       {
-        "source": "Google News Tue, 29 Dec 2026 16:30:00 GMT",
-        "title": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude - Crude Oil Prices Today | OilPrice.com"
+        "title": "Dangote refinery to join Anthropic, Saudi Aramco on MSCI global standard indexes",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUxMaWtrYVdwWUQyOG4tUVBGS2tUbldUWjh3ZXRPenZ6ZXd6cHBEYWg2NFp3SFYtYXNpZy1keGotaDRrZDZFaFhhWl9RVG1mRFhXOXNXQ08zVVJYOHhETnJLTm5YVkVYYmhfQkdhUUJmbTVCRzlLSnNSOGJNQXBndXRVS1hSX2hTdi1YWHFGa3JSNlJfVS0tcklGUHkwLWZ3bjdaYklXTQ?oc=5",
+        "source": "Google News",
+        "publisher": "TheCable",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "age_days": 28,
+        "stale": true,
+        "date": "2026-12-04"
       },
       {
-        "source": "Google News Sun, 06 Dec 2026 08:00:00 GMT",
-        "title": "Nigeria\u2019s Dangote Group Eyes New Investments in Egypt - Egypt Oil & Gas"
+        "title": "Dangote Petroleum Refinery & Petrochemicals FZE (NGSE:DANGREF) Stock Price",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13RGd3Wm1jOHpySFlEQXhpMVVndXFWNVhuUXlXSlZoMERGRi13aHRVTVA2Q0NLdGNxTzBjSXdLRjNNTVlFN1hXNElhMnNHdy1QbVE?oc=5",
+        "source": "Google News",
+        "publisher": "Simply Wall St",
+        "published_at": "2026-12-02T23:59:32+00:00",
+        "age_days": 29,
+        "stale": true,
+        "date": "2026-12-02"
       },
       {
-        "source": "Google News Thu, 24 Dec 2026 08:00:00 GMT",
-        "title": "Dangote refinery notifies NGX of free float status - Punch Newspapers"
+        "title": "Nigerian Exchange Index Dips Over Selloffs In Dangote Refineries",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDEySjNmdUFvVUxMc3lzNk82NGREY1RCMXBZMEtrSldBbU1fQnBIMklIWFJxY3VkZWhEUTktdVF2eDVpZ1FobWt5cFNmLU93a1hydGNlaVp1QjU3NXpQZHV1UVJFVXdhWWZkTGdLcmljdmtDalhiU1JjNkdzMEc3eE1ZUkYxeVAyZUhaNHFkRUt1eTNsTGc?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-12-02T18:10:15+00:00",
+        "age_days": 30,
+        "stale": true,
+        "date": "2026-12-02"
       },
       {
-        "source": "Google News Wed, 23 Dec 2026 09:24:42 GMT",
-        "title": "Dangote Petroleum Refinery and Petrochemicals Reviews Measures To Meet Revised NGX Free Float Threshold - TradingView"
+        "title": "DANGREF Day 1 In Numbers: Shares Close 19.81% Above IPO",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zMTBORW05V1J2d29saU5IcGx4RlQ3aDhpOVVVSGdmcFpiX1o4c2YtNklBUmdjeHRIMndFVjZvVkZkMzVpNDR5UlJhaHpPRFpZUGxrUnBELUdJRm9pWERuZHA0NW1wSDBmZ0Yxa9IBckFVX3lxTFBKYWFLMGZWeW1ZOTYzdzBORUh3WTVYT1preERvQW9NaXJWSVIxWHBtZVpmREU4eGJCZGVHbl94VmF2SXlnWlVSaHFmblFQakRaT1FjbVFSR3kyTE9uWGpOeGN1TmMzbi1XZzl6aVQxd0R6dw?oc=5",
+        "source": "Google News",
+        "publisher": "Brand Spur",
+        "published_at": "2026-12-02T09:53:51+00:00",
+        "age_days": 30,
+        "stale": true,
+        "date": "2026-12-02"
       },
       {
-        "source": "Google News Wed, 23 Dec 2026 08:00:00 GMT",
-        "title": "Dangote Refinery Reviews Free Float Compliance as New NGX Rules Raise Minimum Threshold to 10% - Proshare"
+        "title": "Dangote Refinery Lists on Nigeria's Stock Exchange After Strong Demand",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9ydFFlWnVkaEoxemxIRThHYWZlVm9HT3VKczdOUnhjVWVndFJMUlpyLXprSkJjbjlCVjJzN2gtYzNoOHZaanB1enNEb1ZkTERFSUE3XzlWU01fUk50ekV2N1JzOW0wSERoNU43ZURHdndWTWM2SWZOSHdoTllXWWVMV1pNT3dfeWxyUWVFRjJCQ2Z1Mngw?oc=5",
+        "source": "Google News",
+        "publisher": "energynews.pro",
+        "published_at": "2026-12-02T08:00:00+00:00",
+        "age_days": 30,
+        "stale": true,
+        "date": "2026-12-02"
       },
       {
-        "source": "Google News Tue, 29 Dec 2026 16:40:43 GMT",
-        "title": "Dangote\u2019s $48bn refinery valuation reshapes Nigeria\u2019s stock market - African Insider"
+        "title": "Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkhnSWlXZ2JHMzRrMmZRNDZGV2gwMmZtajFQMXppakd5YTBuSXRJZkdsb2tadzIxT2FyNG5Ld3I1THJHVVUzUzQwR1ROOHB2aWg1RVJrZXJXaV9la21yc2U3Y0tuN21RVE51N1FURF9faXg1OG9Vc2VsMWJMcDJEajgzcWNWRWE2M082aWltOHVoMmFVYXpKakpVek1VTXJSbEFGMWluVmlzS2gydmpRQk52UWJaVnU4U083MlR3?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-12-02T08:00:00+00:00",
+        "age_days": 30,
+        "stale": true,
+        "date": "2026-12-02"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 4,
+    "latest_headline_date": "2026-12-28",
+    "stale": false,
+    "tone_score": -5,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 0,
+      "total_available": 0,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 0,
+      "net_shares": 0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 0,
+      "net_value": 0,
+      "latest": null,
+      "rows": [],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:21.477716Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

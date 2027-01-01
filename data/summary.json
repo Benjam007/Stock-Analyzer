@@ -23,7 +23,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 2856409509.0
+    "value_traded": 2856409509.0,
+    "generated_at": "2027-01-01T23:14:03.157026Z",
+    "latest_headline_date": "2026-12-26",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "GTCO",
@@ -49,7 +52,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1830121080.6
+    "value_traded": 1830121080.6,
+    "generated_at": "2027-01-01T23:14:06.428264Z",
+    "latest_headline_date": "2026-12-19",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "MTNN",
@@ -75,7 +81,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1861746993.7
+    "value_traded": 1861746993.7,
+    "generated_at": "2027-01-01T23:14:09.861535Z",
+    "latest_headline_date": "2026-12-29",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "DANGCEM",
@@ -101,7 +110,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1388690985.0
+    "value_traded": 1388690985.0,
+    "generated_at": "2027-01-01T23:14:13.224209Z",
+    "latest_headline_date": "2026-10-29",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "BUACEMENT",
@@ -127,7 +139,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 35124232.8
+    "value_traded": 35124232.8,
+    "generated_at": "2027-01-01T23:14:14.553969Z",
+    "latest_headline_date": "2026-11-02",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "SEPLAT",
@@ -153,7 +168,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 479199711.5
+    "value_traded": 479199711.5,
+    "generated_at": "2027-01-01T23:14:15.725533Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "UBA",
@@ -179,7 +197,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 8965363474.3
+    "value_traded": 8965363474.3,
+    "generated_at": "2027-01-01T23:14:16.942677Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "FIRSTHOLDCO",
@@ -205,7 +226,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1211596834.1
+    "value_traded": 1211596834.1,
+    "generated_at": "2027-01-01T23:14:18.111767Z",
+    "latest_headline_date": "2026-12-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "ACCESSCORP",
@@ -231,7 +255,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1786070162.25
+    "value_traded": 1786070162.25,
+    "generated_at": "2027-01-01T23:14:19.166151Z",
+    "latest_headline_date": "2026-12-26",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "BUAFOODS",
@@ -257,7 +284,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 22672093.8
+    "value_traded": 22672093.8,
+    "generated_at": "2027-01-01T23:14:20.289436Z",
+    "latest_headline_date": "2026-09-03",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "DANGREF",
@@ -283,7 +313,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 3098115536.1
+    "value_traded": 3098115536.1,
+    "generated_at": "2027-01-01T23:14:21.478200Z",
+    "latest_headline_date": "2026-12-28",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "NGXGROUP",
@@ -309,7 +342,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 137835718.5
+    "value_traded": 137835718.5,
+    "generated_at": "2027-01-01T23:14:22.683754Z",
+    "latest_headline_date": "2026-12-31",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "HBMNG",
@@ -335,7 +371,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 528603694.6
+    "value_traded": 528603694.6,
+    "generated_at": "2027-01-01T23:14:23.776011Z",
+    "latest_headline_date": "2026-12-25",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "DANGSUGAR",
@@ -361,7 +400,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 83915189.60000001
+    "value_traded": 83915189.60000001,
+    "generated_at": "2027-01-01T23:14:24.897133Z",
+    "latest_headline_date": "2026-12-29",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "NASCON",
@@ -387,7 +429,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 20589387.0
+    "value_traded": 20589387.0,
+    "generated_at": "2027-01-01T23:14:26.026730Z",
+    "latest_headline_date": "2026-12-07",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "AIRTELAFRI",
@@ -413,7 +458,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 209724068.6
+    "value_traded": 209724068.6,
+    "generated_at": "2027-01-01T23:14:27.102672Z",
+    "latest_headline_date": "2026-12-28",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "FIDELITYBK",
@@ -439,7 +487,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 422932582.20000005
+    "value_traded": 422932582.20000005,
+    "generated_at": "2027-01-01T23:14:28.141037Z",
+    "latest_headline_date": "2026-12-25",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "STANBIC",
@@ -465,7 +516,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1023701324.4
+    "value_traded": 1023701324.4,
+    "generated_at": "2027-01-01T23:14:29.269741Z",
+    "latest_headline_date": "2026-12-17",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "FCMB",
@@ -491,7 +545,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 709066751.8
+    "value_traded": 709066751.8,
+    "generated_at": "2027-01-01T23:14:30.374053Z",
+    "latest_headline_date": "2026-12-25",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "TRANSCORP",
@@ -517,7 +574,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 46509967.85
+    "value_traded": 46509967.85,
+    "generated_at": "2027-01-01T23:14:31.437520Z",
+    "latest_headline_date": "2026-12-23",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "ARADEL",
@@ -543,7 +603,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1570498373.3
+    "value_traded": 1570498373.3,
+    "generated_at": "2027-01-01T23:14:32.523479Z",
+    "latest_headline_date": "2026-12-22",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "OANDO",
@@ -569,7 +632,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 5562102865.05
+    "value_traded": 5562102865.05,
+    "generated_at": "2027-01-01T23:14:33.875153Z",
+    "latest_headline_date": "2026-12-26",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "NESTLE",
@@ -595,7 +661,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 8505842.6
+    "value_traded": 8505842.6,
+    "generated_at": "2027-01-01T23:14:34.974895Z",
+    "latest_headline_date": "2026-12-26",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "NB",
@@ -621,7 +690,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 1176585891.95
+    "value_traded": 1176585891.95,
+    "generated_at": "2027-01-01T23:14:36.173532Z",
+    "latest_headline_date": "2026-12-29",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "GUINNESS",
@@ -647,7 +719,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 44834659.6
+    "value_traded": 44834659.6,
+    "generated_at": "2027-01-01T23:14:37.290354Z",
+    "latest_headline_date": "2026-12-28",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "UNILEVER",
@@ -673,7 +748,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 161112243.5
+    "value_traded": 161112243.5,
+    "generated_at": "2027-01-01T23:14:38.390362Z",
+    "latest_headline_date": "2026-12-28",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "PZ",
@@ -699,7 +777,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 30156050.4
+    "value_traded": 30156050.4,
+    "generated_at": "2027-01-01T23:14:39.656142Z",
+    "latest_headline_date": "2026-12-27",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "PRESCO",
@@ -725,7 +806,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 22555878.1
+    "value_traded": 22555878.1,
+    "generated_at": "2027-01-01T23:14:40.823587Z",
+    "latest_headline_date": "2026-12-23",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "OKOMUOIL",
@@ -751,7 +835,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 122115753.60000001
+    "value_traded": 122115753.60000001,
+    "generated_at": "2027-01-01T23:14:41.761604Z",
+    "latest_headline_date": "2026-12-29",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "INTENEGINS",
@@ -777,7 +864,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 315444996.04
+    "value_traded": 315444996.04,
+    "generated_at": "2027-01-01T23:14:42.734691Z",
+    "latest_headline_date": "2026-12-20",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "AIICO",
@@ -803,7 +893,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 17028234.12
+    "value_traded": 17028234.12,
+    "generated_at": "2027-01-01T23:14:43.719985Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "MANSARD",
@@ -829,7 +922,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 3463957.1999999997
+    "value_traded": 3463957.1999999997,
+    "generated_at": "2027-01-01T23:14:44.755967Z",
+    "latest_headline_date": "2026-12-24",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "NEM",
@@ -855,7 +951,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 298528315.5
+    "value_traded": 298528315.5,
+    "generated_at": "2027-01-01T23:14:45.790403Z",
+    "latest_headline_date": "2026-11-30",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "ZICHIS",
@@ -881,7 +980,10 @@
       "kobo",
       "ngn_market"
     ],
-    "value_traded": 5460140.0
+    "value_traded": 5460140.0,
+    "generated_at": "2027-01-01T23:14:46.739521Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "AAPL",
@@ -891,7 +993,7 @@
     "price": 337.3299865722656,
     "change_pct": 0.0,
     "rsi": 45.259014642589314,
-    "volatility": 29.117504310305232,
+    "volatility": 29.11750174330072,
     "recommendation": "Research deeper",
     "overall_rating": 6,
     "technical_score": 5,
@@ -904,7 +1006,10 @@
     "stop_loss": "N/A",
     "confidence": null,
     "sources": [],
-    "value_traded": null
+    "value_traded": null,
+    "generated_at": "2027-01-01T23:14:47.592460Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "MSFT",
@@ -914,7 +1019,7 @@
     "price": 457.30999755859375,
     "change_pct": 0.0,
     "rsi": 60.66529513654874,
-    "volatility": 30.281781169467965,
+    "volatility": 30.28178390832565,
     "recommendation": "Entry zone",
     "overall_rating": 6,
     "technical_score": 7,
@@ -927,7 +1032,10 @@
     "stop_loss": "N/A",
     "confidence": null,
     "sources": [],
-    "value_traded": null
+    "value_traded": null,
+    "generated_at": "2027-01-01T23:14:48.369876Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "NVDA",
@@ -937,7 +1045,7 @@
     "price": 134.85000610351562,
     "change_pct": 0.0,
     "rsi": 58.76795418980259,
-    "volatility": 52.4239906798758,
+    "volatility": 52.42399216891439,
     "recommendation": "Entry zone",
     "overall_rating": 6,
     "technical_score": 7,
@@ -950,7 +1058,10 @@
     "stop_loss": "N/A",
     "confidence": null,
     "sources": [],
-    "value_traded": null
+    "value_traded": null,
+    "generated_at": "2027-01-01T23:14:49.065535Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "TSLA",
@@ -973,7 +1084,10 @@
     "stop_loss": "N/A",
     "confidence": null,
     "sources": [],
-    "value_traded": null
+    "value_traded": null,
+    "generated_at": "2027-01-01T23:14:49.812847Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   },
   {
     "symbol": "AMD",
@@ -996,6 +1110,9 @@
     "stop_loss": "N/A",
     "confidence": null,
     "sources": [],
-    "value_traded": null
+    "value_traded": null,
+    "generated_at": "2027-01-01T23:14:50.590597Z",
+    "latest_headline_date": "2027-01-01",
+    "crowd_phase": "insufficient evidence"
   }
 ]

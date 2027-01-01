@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NESTLE research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 2650.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 8505842.6\n- Fundamentals: Stock: NESTLE (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 2650.0 (sources {'kobo': 2650.0, 'ngn_market': 2650.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 3460.0 | Value traded NGN: 8505842.6\n- Market cap NGN: 2100539067800.0 | Shares outstanding: 792656252.0\n- Sector: CONSUMER GOODS | 52wk range: 2153.8 - 3395.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## NESTLE research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 2650.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 8505842.6\n- Fundamentals: Stock: NESTLE (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 2650.0 (sources {'kobo': 2650.0, 'ngn_market': 2650.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 3460.0 | Value traded NGN: 8505842.6\n- Market cap NGN: 2100539067800.0 | Shares outstanding: 792656252.0\n- Sector: CONSUMER GOODS | 52wk range: 2153.8 - 3395.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-26] 2019 Audited Financial Statements for the Period ended 31st December 2019 - Nestle Nigeria Plc\n- [Google News 2026-12-24] Nestle Nigeria Plc Market Cap \u2013 NSENG:NESTLE\n- [Google News 2026-12-21] Nestle Nigeria - In Line to Deliver Strong Earnings Growth In 2017\n- [Google News 2026-12-13] Brand strengthens beverage market penetration in Northern Nigeria\n- [Google News 2026-12-05] Nestl\u00e9 Invests N153bn In Nigeria, Opens New MILO, Golden Morn Production Lines In Ogun\n- [Google News 2026-12-05] Nestle Invests Over N153bn in Nigeria, Inaugurates New Production Facilities\n- [Google News 2026-11-16] Nestle, HBM Nigeria, Stanbic IBTC Holdings top stock pick this week\n- [Google News 2026-11-01] Nestle to stop making Milo, Nescafe, other beverages, new firm to take over\n- [Google News 2026-10-31] Nestle Nigeria Appoints Egbebi Corporate Communications, Sustainability Manager\n- [Google News 2026-10-30] Nestl\u00e9 Nigeria moves to transfer water business to new JV\n- [Google News 2026-10-28] Victoria Uwadoka retires after a career defined by purpose, reputation and impact\n- [Google News 2026-10-24] Nestle Nigeria Inaugurates Climate-smart Boreholes, Water Treatment Plants in Agbara\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 3460.0,
+    "volume_avg_20": 3460,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,18 +130,170 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.0,
+      "position_in_52wk_pct": 40,
+      "liquidity_tier": "thin - exit risk"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: NESTLE (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 2650.0 (sources {'kobo': 2650.0, 'ngn_market': 2650.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 3460.0 | Value traded NGN: 8505842.6\n- Market cap NGN: 2100539067800.0 | Shares outstanding: 792656252.0\n- Sector: CONSUMER GOODS | 52wk range: 2153.8 - 3395.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "2019 Audited Financial Statements for the Period ended 31st December 2019 - Nestle Nigeria Plc",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHVCbGxYdTd3TGdIbFN3TTVFVWVSeDZ2MlFhN05TOVJ4TkJEZVNNVHl6bEhTaVBEaUlRS05LMW5wLXdGTlVOR3YyV0ktWDA5Zy1uZ0dhQnZJeFo4MlE1S1l0Zm9XRVI4LWpreFZRYVhTQVRXeFZGTWc2ZVU5RFJsa0d6M3JQM3FHVDlQMWswWm40Y3ZXdWxQenUwTTlvdlpteE1VdHRSVTFoeTJxNmhJWXZxc3d0LVhVc0Z3NmROODBqeWM?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-12-26T13:16:39+00:00",
+        "age_days": 6,
+        "stale": false,
+        "date": "2026-12-26"
+      },
+      {
+        "title": "Nestle Nigeria Plc Market Cap \u2013 NSENG:NESTLE",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rME9tUkRnLXhnODZpVzRmN2pGSzdWZlBkUkhhWE1qcEFENy1uQ2laTk1sblFjb3RJTmd4Ny1xS2JUYzY4aXpQb2dQN2ZhOUhKamx4Zks1ZDJmWXlORG10Z1ZCR1VlYS1RRU1xcGF2eUNlS0w0endESFEtRQ?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2026-12-24T10:22:55+00:00",
+        "age_days": 8,
+        "stale": false,
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Nestle Nigeria - In Line to Deliver Strong Earnings Growth In 2017",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUhfY0NNSjFoT0l3bFNRSEIxWllJZGhJajYxN09PRDV4WnhaS25qa2haeEhJdjNQZWJpNHpnUVl2ZFdra25waEpfSGlNMk5FaWlzc21hOFZoQXkyTGtyYTB0b0k2Vzg4dkJ5Nm56Mzl1dkg3SEJ4eUNCNUNGd0djdkJsWmR0d1dPbUd2bEhuTWN3YVp1LU9pdldySXN2UQ?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-12-21T08:00:00+00:00",
+        "age_days": 11,
+        "stale": false,
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Brand strengthens beverage market penetration in Northern Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2N2ZGNYTHdzUjBQdEl5SWo2NTdxellVNG03ZjFsVHRFOXFIRUNqTFFZWTkwb1ZYVG93WTBLd3BzMzRFRmhsVndYTURSRS1mQ3VIQ1gwcVFlclUwYTJjem4zUGVZbjhFamFQREhtZk9QLWE4d0l2TkRiMDM1QU5ORmRURHlVQ1p4aFpqUjlkNTNnR1RITEsxTlgxU2NZMUgtWXZxbw?oc=5",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "published_at": "2026-12-13T08:00:00+00:00",
+        "age_days": 19,
+        "stale": false,
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Nestl\u00e9 Invests N153bn In Nigeria, Opens New MILO, Golden Morn Production Lines In Ogun",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWjRuNkFBNXFWYXJ4NV9zSUVQYjFDT0o3VmJmOXc3SEhJeXVjTDRGUEktQ1V1WTNKcV9zOFA5NnNpQ0RoRjZvQzI5TzhwUVgwTHFCRDdtcE1BejdNV1JwdzBrc1oyT3Fkd0FubV9zZGM0M0t1amJhUlBJVFg2akZxTDN4dnhsZUROTThpZFZTT1dvdXAxWEZobjVtNjI2UUZFYl9tXzBQc3Q4Zw?oc=5",
+        "source": "Google News",
+        "publisher": "Arise News",
+        "published_at": "2026-12-05T08:00:00+00:00",
+        "age_days": 27,
+        "stale": true,
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Nestle Invests Over N153bn in Nigeria, Inaugurates New Production Facilities",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjJaSTE2VUZOcHZWZV96cXJTRlJsM09mTTdRNENQQVNvaHNKckN5Vm9tUzVJWjViTTNiT1JSVzJJRTdrRE9lNnRyVDgzZGtici1SNHAtVVM4MGxBSDQ5bnNTSHlHN0xrSkJkUV9wbm15Ymxaa3FyNjQzWEF2V24tTlV2amZCWWJuSTAya1pPb1hveXhFeGpCRGd2SkJBTDdzSnU4NWxQXzRIM2lING1YMkdIVWN3Zw?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-12-05T08:00:00+00:00",
+        "age_days": 27,
+        "stale": true,
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Nestle, HBM Nigeria, Stanbic IBTC Holdings top stock pick this week",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQW1mMXc4MzV3dEpEQzFULVZxUTM1VEhuVFhnQ2tYYkV0OWhtcFVUUWY4di1MMVFnMzdDQ2s1SjZ4OGZqU2JVejVDWGJvZ29WMk9ybW1ESlVWVE5sVHNFS0IwVDg2emVzRlhPcEtwWXNTMzFQczFBT2J6TmY5YjliSWVXc01XTDljWGd6bXktUWY2VHJIeG1EaTlNYkh0YXBGMXJNb20zTVJLZE80ZUJyZW5pYXByZ0dWeGpsZk4wRQ?oc=5",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "published_at": "2026-11-16T08:00:00+00:00",
+        "age_days": 46,
+        "stale": true,
+        "date": "2026-11-16"
+      },
+      {
+        "title": "Nestle to stop making Milo, Nescafe, other beverages, new firm to take over",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcmNSd3FqbDhRSVJJdXU5RmF4VkdvZlpUTXNCcUdxYkgzd1l2NWRSYzE2OWgzZnAza1g1T2EzYkVzeDlZcmRzanBmcHZYMDY5c25rWEczaThGNzNPSHJmdFYtNTNXWHg3djZHQlMtemd1eU9tdThBWXM0bmVBeG1sVGxHQk9HU1V2N1I5Unl0Nm9ZcjQxbHNuVUVaQjNrY2NMTnhMa1doem92NU9vYzNTUWNOSFA?oc=5",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "published_at": "2026-11-01T07:00:00+00:00",
+        "age_days": 61,
+        "stale": true,
+        "date": "2026-11-01"
+      },
+      {
+        "title": "Nestle Nigeria Appoints Egbebi Corporate Communications, Sustainability Manager",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUJtWkdsMXNfREJLUUxPcThxWFZ6MFBPaUVaUDlLNmhhUXBLTEVmNjh5N2t5VFFZRjh6cFluVFVxdWRPV21MZklLMlNLUjJOYkVJRWVhZXhGRklOT08xRXdhdjZZb3U5Q2JoT01KVUIxUkxNbHpUemNDRy1BUURab29FYkdia0dGdVZBbjk0TkJubndwRnFPazVZMHp1M2ZKYW0yYnZOM2IxaXB5SUMtb3Rla3BPT0NIS1E?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-10-31T07:00:00+00:00",
+        "age_days": 62,
+        "stale": true,
+        "date": "2026-10-31"
+      },
+      {
+        "title": "Nestl\u00e9 Nigeria moves to transfer water business to new JV",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTURKYXBHcGZVRTV6WGFPcVdkSk1jZXFVMFVidXp5cGo3MHBTSnd4VHdZUV9GRjIxUGJqaWlMT1llLXp0TkU0ZTFyZUdYc2pLQVQ0cldLdTVBVUgwWWk4NGtIM09LUFJ5VUk4ajZGVXQ4SXJRTlltT3hRZnRCMjVaa3htS016Q1RiWG5xb3M5eGRIb053dHZueGVRY2N2OG9OV3l2aUZnR3Q0ZUdLd2c?oc=5",
+        "source": "Google News",
+        "publisher": "Galaxy Television",
+        "published_at": "2026-10-30T07:00:00+00:00",
+        "age_days": 63,
+        "stale": true,
+        "date": "2026-10-30"
+      },
+      {
+        "title": "Victoria Uwadoka retires after a career defined by purpose, reputation and impact",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNelNHak50Mm1iNG5yZEYxd3hfRHMwVi1sV096WHM0SWx2Y3BJbTFCbkwwMWx2eG5YcWNEeVNSX0ZORFZ1b2hSQ0d4ZGtVM1pSZDdKcEp4VDlTUUg1ZVNkVEt1cVF1MkR4ZF9WNDZsLU94bzBGS19QVWVvZUhHNzM0Z2pJRHVQUTUwenN3Tm9wZGo5Q1E4cW9SWDdpRzE5V25ibEkwWW9zaTA3dE45UHVB?oc=5",
+        "source": "Google News",
+        "publisher": "Marketing Edge",
+        "published_at": "2026-10-28T14:08:07+00:00",
+        "age_days": 65,
+        "stale": true,
+        "date": "2026-10-28"
+      },
+      {
+        "title": "Nestle Nigeria Inaugurates Climate-smart Boreholes, Water Treatment Plants in Agbara",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU24yX0l5S2h0R0E0eWwtYkNOMFFmVU00TU1TYWQ4RXJsQVJtOUhnY1luY0lpbUJObk1vNnlXS2p4LTBEcWNwaWVYRXJTdzZ2aE14bWlLLWZuYTBoX1FUZXpidmx6SmR2QzJhSmdZSEtEU1FhZDVNQzhrRG8zSE83NHJsMnRVbEZsWEF5dmg0MWFSWmpPR0J2RHZlazlqQ0R6WTNlMXYwa0ljOWFNR192eWwzbTBlZW1lM3FWSTRfX2s?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-10-24T07:00:00+00:00",
+        "age_days": 69,
+        "stale": true,
+        "date": "2026-10-24"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 4,
+    "latest_headline_date": "2026-12-26",
+    "stale": false,
+    "tone_score": 0,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 0,
+      "total_available": 0,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 0,
+      "net_shares": 0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 0,
+      "net_value": 0,
+      "latest": null,
+      "rows": [],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:34.974311Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

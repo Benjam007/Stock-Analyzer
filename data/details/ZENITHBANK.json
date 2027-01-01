@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "# Investment Research Memo: Zenith Bank Plc (NGX: ZENITHBANK)\n\n### 1. Executive Summary\n* **Deterministic Research Label:** **Research deeper**\n* **Core Rationale:** Zenith Bank Plc is trading at NGN 111.00, hovering directly on its 50-day and 200-day moving averages (NGN 111.00) while lagging its 20-day SMA (NGN 119.47). The bank boasts substantial market liquidity (daily value traded exceeding NGN 2.85 billion) and strong headline momentum\u2014having delivered an estimated 74% trailing return over 12 months. However, crucial fundamental valuation metrics (P/E, dividend yield, and book value) are not reported in the current consensus feed, and the stock is entering a closed period ahead of full-year results. A \"Research deeper\" stance is warranted to audit upcoming regulatory filings and evaluate support around current price levels before deploying capital.\n\n### 2. Technical Setup\n* **Price & Averages:** The asset last traded at NGN 111.00 (+2.78% on the session). It is positioned below its 20-day SMA of 119.47, but sits squarely on convergence support with both its 50-day and 200-day SMAs at 111.00.\n* **Momentum Indicators:** RSI-14 stands at 46.15, signaling neutral momentum leaning slightly toward oversold. The MACD line, signal line, and histogram are flat at 0.0000, reflecting consolidation or lack of trend divergence at this juncture.\n* **Volatility & Range:** Annualized historical volatility is elevated at 78.84%. The 30-day trading range is bounded by NGN 110.00 (support) and NGN 129.00 (resistance). The 52-week range spans NGN 60.00 to NGN 136.90.\n* **Execution Parameters:** \n  * **Entry Range:** N/A (Technical base is testing key moving averages; insufficient confirmation of a breakout or definitive reversal).\n  * **Target 1:** N/A\n  * **Target 2:** N/A\n  * **Stop Loss:** N/A\n\n### 3. Fundamental Health vs. Sector\n* **Capitalization & Scale:** Zenith Bank commands a market capitalization of NGN 4.56 trillion with 41.07 billion shares outstanding, solidifying its position as one of Nigeria\u2019s premier tier-1 financial institutions.\n* **Valuation & Balance Sheet:** Earnings per share, dividend cover, and book value are not provided in the current consolidated feed. While recent media coverage highlights substantial multi-trillion asset scale across the sector, investors must verify audited financial reports on the NGX to confirm asset quality, capital adequacy ratios, and non-performing loan (NPL) levels.\n\n### 4. Sentiment & Market Narrative\n* **Headline Flow:** General market narrative is constructive, led by reports designating Zenith Bank among Nigeria\u2019s largest financial institutions and noting a 74% trailing return to shareholders over the prior year. \n* **Corporate Governance & Regulatory:** The bank has officially entered a closed period in anticipation of its FY 2026 audited financial statements. Concurrently, news items highlight ongoing digital risk management initiatives with the Central Bank of Nigeria (CBN). Market headlines also track competitive positioning against First HoldCo for capitalization leadership.\n\n### 5. Risk Warnings & Guidelines\n* **Volatility Risk:** Annualized historical volatility stands at 78.84%, necessitating strict position sizing to accommodate potential rapid price swings.\n* **Data & Earnings Blackout Risk:** Crucial fundamental ratios (P/E, P/B, yield) remain unverified in the current stream; trading during a corporate closed period heightens event risk ahead of financial disclosure.\n* **Execution Protocol:** Due to the confluence of moving averages at NGN 111.00, strict risk protocols dictate awaiting confirmation from audited NGX regulatory filings before formulating entry orders, target objectives, or stop-loss limits.",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nZenith Bank Plc (NGX: ZENITHBANK) trades at NGN\u202f111, well below its 20\u2011day SMA (NGN\u202f119.5) and hovering near the 30\u2011day low (NGN\u202f110). Technical indicators are neutral (RSI\u202f46, flat MACD) and volatility is elevated (~79% annualized). Fundamental data are limited to market\u2011cap and share count; earnings, P/E, dividend yield and book value are absent, preventing a robust valuation assessment. Recent news is largely positive\u2014digital\u2011payment partnership with Google Pay, a Kenya acquisition, dividend announcement, and high\u2011profile conferences\u2014yet the lack of hard financial metrics tempers optimism.  \n\n**Technical Setup**  \n- **Current price:** NGN\u202f111.00  \n- **20\u2011day SMA:** NGN\u202f119.47 (price\u202f<\u202fSMA)  \n- **50\u2011day SMA / 200\u2011day SMA:** NGN\u202f111.00 (price \u2248 SMA)  \n- **RSI (14):** 46.15 (neutral)  \n- **MACD:** flat (no crossover)  \n- **30\u2011day range:** NGN\u202f110.00\u202f\u2013\u202fNGN\u202f129.00 (price near low)  \n- **Annualized volatility:** 78.84% (high)  \n\n*Interpretation:* The price is under short\u2011term pressure, lacking a clear bullish breakout. No decisive entry, target, or stop\u2011loss levels can be derived from the deterministic metrics alone. **Entry/Target/Stop:** **N/A**  \n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.56\u202ftrn (large\u2011cap within Nigerian financial services)  \n- **Shares outstanding:** 41.07\u202fbn  \n- **Sector:** Financial Services (banking) \u2013 generally resilient but sensitive to macro\u2011economic and regulatory shifts in Nigeria.  \n\n*Missing data:* No disclosed earnings, P/E, dividend yield, or book\u2011value figures. Without these, valuation and profitability analysis remain incomplete, limiting confidence in a fundamental \u201cbuy\u201d case.  \n\n**Sentiment & Market Narrative**  \n- Positive headlines dominate: launch of Google Pay integration, acquisition of Paramount Bank Kenya, record\u2011setting market\u2011cap milestone, dividend payout, and leadership change.  \n- The bank is positioning itself as a regional digital\u2011payments leader and expanding cross\u2011border operations, which aligns with broader African fintech growth narratives.  \n- However, the sentiment is based on event\u2011type news; there is no reported earnings beat or macro\u2011economic catalyst that would directly translate into price appreciation.  \n\n**Risk Warnings & Guidelines**  \n- **High volatility** (\u2248\u202f79% annualized) implies large intraday swings; position sizing should be conservative (\u2264\u202f2\u20113% of portfolio).  \n- **Data gaps**: Absence of earnings, cash\u2011flow, and valuation multiples makes fundamental risk assessment speculative.  \n- **Technical weakness**: Trading below the 20\u2011day SMA and near recent lows suggests short\u2011term downside pressure.  \n- **Execution**: Use limit orders near current levels; consider a tight stop if the price breaches NGN\u202f108 (below 30\u2011day low) to protect against rapid declines.  \n\n---",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -144,6 +144,28 @@
   ],
   "technical": {
     "history_days": 23,
+    "returns_pct": {
+      "1d": -10.84,
+      "7d": -2.2,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": -7.09,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.91,
+      "resistance_90d": -13.95
+    },
+    "atr_14": 3.6285714285714294,
+    "volume_latest": 25733419.0,
+    "volume_avg_20": 25733419,
+    "drawdown_from_90d_high_pct": -13.95,
+    "interpretation": [
+      "Price is 7.09% below SMA20",
+      "RSI neutral (30-70)",
+      "Range position: 5% of 90d support-resistance range"
+    ],
     "series": [
       {
         "date": "2026-01-06",
@@ -374,69 +396,231 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.063,
+      "position_in_52wk_pct": 66,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "capital adequacy",
+      "NPL ratio",
+      "cost-to-income",
+      "dividend cover",
+      "loan growth vs deposits"
+    ],
     "raw_summary": "Stock: ZENITHBANK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 111.0 (sources {'kobo': 111.0, 'ngn_market': 111.0}, spread 0.0%, confidence Medium)\n- Change: 2.7777777777777777% | 7d: 3.06% | YTD: None%\n- Volume (conservative): 25733419.0 | Value traded NGN: 2856409509.0\n- Market cap NGN: 4558751130000.0 | Shares outstanding: 41069830000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 60.0 - 136.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Thu, 31 Dec 2026 04:22:32 GMT",
-        "title": "Zenith Bank emerges Nigerias biggest financial institution - Proshare"
+        "title": "Zenith Bank Plc: RE- Annual General Meeting",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZm9UWFoxTzZsRkZSdEtSekt5Q2Vjc1J5T2ZWSHR2WmhLRGUxU1I2dUhlM19tdXFCNXdWZWhKcU11bGhoZlpnOXppZ0NvdXpRTEFwZDNqMy1yNkdUM0gzLTMzYVJTSEp1bEo5bUZ6UTl6UWJmUGYtWi1DeE9hUEE?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-12-26T07:59:32+00:00",
+        "age_days": 6,
+        "stale": false,
+        "date": "2026-12-26"
       },
       {
-        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
-        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+        "title": "Zenith Bank PLC (ZENITH.ng)",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TRVdFc1FLTmhqUFJvZVZQaGp5X085RlZhSldtZWZqNzZ5WWk4NUpETWFrMFVzY2Npcm4xczczTTZSZEUxN3RyNTBfbUxPQTUxLV8zMDE5cnY1OTdV?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-12-24T08:00:00+00:00",
+        "age_days": 8,
+        "stale": false,
+        "date": "2026-12-24"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
-        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+        "title": "ZENITH BANK PLC",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03Y0lTajRVTlI5a2NpMmJDQjF2TF9EaHd5OGVnU2YyZjhSMTRmUXhSbmE5SkVEVE1ZTElxQmdOT3M0NHV2b0Jmd2JkbDRTakg0?oc=5",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "published_at": "2026-11-08T08:00:00+00:00",
+        "age_days": 54,
+        "stale": true,
+        "date": "2026-11-08"
       },
       {
-        "source": "Google News Mon, 28 Dec 2026 06:06:39 GMT",
-        "title": "Zenith Bank delivers 74% return to shareholders in 12 months - Blueprint Newspapers"
+        "title": "Zenith Bank expands digital payment options with Google Pay launch",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQTdncF8zRUp2eTdkclpIN2Uxd29kMzBsLWc2alJhLUtZU296Z3BBSkdZYVQzT0lNSDM4eWNBeDlSbDhtTVFFNjVudFc2TDRaeUI1YXpPOUNFMHZsMnNYLVZ6SmxCZmNqeDNGeEhjR0Q5QWl3RWV2NDZjSGtVaXgxYWYwREpGUFVjN0N0VHZ6SUpJWVBTd3pnbHVMc0JCUzJDT2RDZ0hra01fWDI4bUdmX2VrdEM0dmtEa3c?oc=5",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "age_days": 65,
+        "stale": true,
+        "date": "2026-10-28"
       },
       {
-        "source": "Google News Thu, 05 Nov 2026 08:00:00 GMT",
-        "title": "PRESIDENT TINUBU CONGRATULATES ZENITH BANK FOUNDER JIM OVIA ON HIS 75TH BIRTHDAY - The State House, Abuja"
+        "title": "Zenith International Bank Plc (ZENITHBANK) \u2014 NGX",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYbFB0clBIeWdJbkVDTmFQT285ckNVWjZzUVRxOHRpSUxXc3VWY1F5UTJoNDcxeVBaVEJheUQyMUpGckFSY1U4WkhueHRteGJNV3lLNlFLcWtleDRqUFVPZ2hCQjM5aEU?oc=5",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "published_at": "2026-09-03T20:24:41+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
       },
       {
-        "source": "Google News Fri, 25 Dec 2026 09:00:30 GMT",
-        "title": "Zenith Bank Delivers 74% Return To Shareholders In 12 Months - MarketForces Africa"
+        "title": "Zenith Bank to host 10th International Trade Seminar on Unlocking Nigeria\u2019s Non-oil Export Potential",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1JUZzFWSDBpelQwaEVsc0FqQ3ljXzhHWElLRGl4NEx5Qi0tQ2QxTGM2SHpZeEYwaHJjSWc5RC1kUDF1Y3gwaFVhNFVxTUhmU25QaE9KX21aejhjc2xPWHRGVmozWS1tcDJRTXpSR1RPR1pwVUh5RW5yenpZSG1lYkhyOVR1eUhPb2dRWGRnVWQxcHNwWEdBRHdJTjVuYXRvYWF1WVBkdURudTZybjZzd3lwN0VwTmZFNTc5UEFaeU1pMGpaRU5BRkVmZHk1dDEzcWZCSGR2amdRemI5NXJza2tsVUE1QQ?oc=5",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "published_at": "2026-08-18T07:00:00+00:00",
+        "age_days": 136,
+        "stale": true,
+        "date": "2026-08-18"
       },
       {
-        "source": "Google News Sun, 27 Dec 2026 00:02:26 GMT",
-        "title": "Assets of Nigeria\u2019s 10 biggest banks rise to N256.88tn - Punch Newspapers"
+        "title": "6th Canada-Africa Business Conference Opens in Lagos, Headline Sponsored by Zenith Bank Plc",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcG9Ha2UwcTJuUDNOVkh1YlJiZXpZR2N5Uks0NEtTcWVpeExUQ0o3eXctVXVsMk92RnhmTDVLd29xYWROWkNwOUpRTGJtS0tHWFcxQ3FORzZvMXZaT283eEdzbndtalpyWFAyc0RJbzFwTjhTTF90VUZPaFAxbGRQQU5KOVYtYXZQdDVZYXg3YlpST2hXVTA0eUYyR3N5ekxZUnl2WlVTWUtWNzZmNEV4T0NjSmQ?oc=5",
+        "source": "Google News",
+        "publisher": "Africa24 TV",
+        "published_at": "2026-06-24T10:56:07+00:00",
+        "age_days": 191,
+        "stale": true,
+        "date": "2026-06-24"
       },
       {
-        "source": "Google News Thu, 03 Sep 2026 20:24:41 GMT",
-        "title": "Zenith International Bank Plc (ZENITHBANK) \u2014 NGX - Dabafinance"
+        "title": "6th Canada\u2013Africa Business Conference to take place in Lagos, Nigeria (June 24-25 2026) headline sponsored by Zenith Bank Plc",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRVZ3VHNacXFMUkJueGU0Z196SUtZYmIzYXlYd09fWTVfVWh5UUwzd3VSVDN2MEFaV25kX1Azb2t4RjVqMHk3em45dndBd0VmZHJacmplUHppQXBfS2RaY2FhQ3NMZ2R2QWJ3RHJWcG1uVHBQM2djTlNzSEN0TzBNR3R5TjNwdGFpcDZ6Ym5odjNzUm5WWkNHQUxobFJkY3VmUi11ZWhGT3NXQ3dFcktMTlB4ZHA3T2FsSFdvUmhmQU1SRDdtU2RVWVQ4YVFQckxMX0RyN1lrTzA1bldYeTR3?oc=5",
+        "source": "Google News",
+        "publisher": "Africa24 TV",
+        "published_at": "2026-05-18T11:13:02+00:00",
+        "age_days": 228,
+        "stale": true,
+        "date": "2026-05-18"
       },
       {
-        "source": "Google News Thu, 31 Dec 2026 15:45:47 GMT",
-        "title": "First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics"
+        "title": "Meet Mustafa Bello, the new chairman of Zenith Bank Plc",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWJoR3hobWtrM3hLbWozYVRGQ3pqbkxmMjhyekhfaS13U3lxbnFyclZiblVRZHVQWkxjRU9zNS14ZFRNT1VCT0JNVkhKUzFrblpFRWl6UGFrQzRHZ2s3ZXdDODVtUUxVYUs3U3FyNk1EajlPdDhRbnluSmRZYUEzRU5LcDhJR3dSUXc2aEIwOVpnOVNLc0E?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-05-05T07:00:00+00:00",
+        "age_days": 241,
+        "stale": true,
+        "date": "2026-05-05"
       },
       {
-        "source": "Google News Sun, 13 Dec 2026 08:00:00 GMT",
-        "title": "Zenith Bank, CBN Stress Stronger Audit Independence As Digital Risks Reshape Banking - THISDAYLIVE"
+        "title": "From N44 to N127: Zenith Bank hits N5trn market cap, sets new record",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT0w2ZDFqeWwya2xWak9iaXFQQnVKRzBVQ3V1Z3Z4RzVzcXgxWXR4cUZTX3M3dVExNFRya0Zjd0FJSUVKZDdJV2tMcEJKd3RyMnFLUzFscGdVLU5HSDJldjNLVkhBVkhkM3lxUGdGd1lfYURwWm5xWVU1Ry1aNDRyV1JpZkFiRDQ3Yl9CNUF1VmtYMEYyNkMxWlZOQXhmSWZEVHlJLTZ4dUhlZF9ZNnJ1Mlp5ZS1ySUZmTlJHSW05Zl84U0drOUQ5Y3NMQTBQcUd6N2RWdlpZMHYzWEU?oc=5",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "published_at": "2026-04-23T07:00:00+00:00",
+        "age_days": 253,
+        "stale": true,
+        "date": "2026-04-23"
       },
       {
-        "source": "Google News Tue, 15 Dec 2026 08:00:00 GMT",
-        "title": "Zenith Bank announces closed period ahead of FY 2026 financial results - Nigerian NewsDirect"
+        "title": "Nigeria's Zenith Bank Completes Paramount Bank Kenya Acquisition",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uY0FOTXVvNmNIOTBGamNuLXZkNmtsUGktc0VwQlc5eXBsMG12a25pdUtPZDVXVHQwdlFoSE9VVloyRkNCWm4tZHhOMy15ZG13QXllQUloaTBQX0w5eGhrUkVwejcydw?oc=5",
+        "source": "Google News",
+        "publisher": "The Kenyan Wallstreet",
+        "published_at": "2026-04-09T07:00:00+00:00",
+        "age_days": 267,
+        "stale": true,
+        "date": "2026-04-09"
       },
       {
-        "source": "Google News Thu, 17 Dec 2026 08:00:00 GMT",
-        "title": "\u2018$4.5bn fraud\u2019: Court rejects Emefiele\u2019s request to access ex- Zenith Bank MD\u2019s statement - TheCable"
+        "title": "Zenith Bank announces dividend payout for investors, as profit hits N1trn again",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWZ0MVdBRTJyWFZGYzU4M1lBWE9paWhFZlhhQmNRS1F3bmIxZ1ozc0g0THowaWw1bW1PMVhOSk9rRUhGcEczSHo3S1pUUGFqWXl4RThKdmtzTEowRExCbHU0V2lOY3ZGWUtsYXpYLXdJQml3SC1KbHUzSVlFVlotbVlyTjQxQ0ZtWEhrWUxCeWhpTzR5N1M5WklhVHkxZmItcGFvcw?oc=5",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "published_at": "2026-04-08T07:00:00+00:00",
+        "age_days": 268,
+        "stale": true,
+        "date": "2026-04-08"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 2,
+    "latest_headline_date": "2026-12-26",
+    "stale": false,
+    "tone_score": 3,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 5,
+      "total_available": 17,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 0,
+      "net_shares": 0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 0,
+      "net_value": 0,
+      "latest": {
+        "insider_name": null,
+        "role": null,
+        "transaction_type": "unknown",
+        "volume": null,
+        "price": null,
+        "total_value": null,
+        "dealing_date": null,
+        "disclosure_created_at": "2026-12-29T08:15:02+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Notification_of_Share_Dealing_Quantum_ZS.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": null,
+          "role": null,
+          "transaction_type": "unknown",
+          "volume": null,
+          "price": null,
+          "total_value": null,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Notification_of_Share_Dealing_Quantum_ZS.pdf"
+        },
+        {
+          "insider_name": null,
+          "role": null,
+          "transaction_type": "unknown",
+          "volume": null,
+          "price": null,
+          "total_value": null,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_ZSPF_Dec_4_2026.pdf"
+        },
+        {
+          "insider_name": null,
+          "role": null,
+          "transaction_type": "unknown",
+          "volume": null,
+          "price": null,
+          "total_value": null,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_ZSPF_Nov_20_2026.pdf"
+        },
+        {
+          "insider_name": null,
+          "role": null,
+          "transaction_type": "unknown",
+          "volume": null,
+          "price": null,
+          "total_value": null,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_ZSPF_Nov_11_2026.pdf"
+        },
+        {
+          "insider_name": null,
+          "role": null,
+          "transaction_type": "unknown",
+          "volume": null,
+          "price": null,
+          "total_value": null,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_Chuks_Okoh_November_6_2026.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:03.156293Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## INTENEGINS research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 3.46; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 315444996.04\n- Fundamentals: Stock: INTENEGINS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 3.46 (sources {'kobo': 3.46, 'ngn_market': 3.46}, spread 0.0%, confidence Medium)\n- Change: -1.9830028328611853% | 7d: 16.11% | YTD: None%\n- Volume (conservative): 91169074.0 | Value traded NGN: 315444996.04\n- Market cap NGN: 32385183031.94 | Shares outstanding: 9359879489.0\n- Sector: FINANCIAL SERVICES | 52wk range: 1.59 - 9.64\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## INTENEGINS research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 3.46; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 315444996.04\n- Fundamentals: Stock: INTENEGINS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 3.46 (sources {'kobo': 3.46, 'ngn_market': 3.46}, spread 0.0%, confidence Medium)\n- Change: -1.9830028328611853% | 7d: 16.11% | YTD: None%\n- Volume (conservative): 91169074.0 | Value traded NGN: 315444996.04\n- Market cap NGN: 32385183031.94 | Shares outstanding: 9359879489.0\n- Sector: FINANCIAL SERVICES | 52wk range: 1.59 - 9.64\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-20] Earnings recovery bets propel IEI to NGX top spot\n- [Google News 2026-11-09] International Energy Insurance Plc: Shares Slide 80.62% from June Peak to N1.70, 46.88% Below its N3.20 2026 Public Offer Price\n- [Google News 2026-08-27] International Energy Insurance, Prestige Assurance List Additional Stocks on NGX\n- [Google News 2026-08-19] NGX bears extend losing streak to 7 sessions, lose N556bn\n- [Google News 2026-08-03] International Energy Insurance Plc's Public Offer Records Over \u20a625.00bn in Subscriptions, Surpasses Target\n- [Google News 2026-08-03] IEI Plc Appoints Bashir Haliru Binji as Managing Director/Chief Executive Officer\n- [Google News 2026-05-21] IEI targets N17.5bn as recapitalisation drive intensifies\n- [Google News 2026-05-21] IEI launches N17.5bn public offer after signing ceremony\n- [Google News 2026-05-20] International Energy Insurance Plc announces N17.5 Billion Public Offer\n- [Google News 2026-05-20] Firm begins N17.5bn public offer, eyes expansion, digital push\n- [Google News 2026-04-19] IEI share price jumps 700% as investors bet on recapitalisation\n- [Google News 2026-04-06] Multiverse, UPDC REIT, Intenegins, others lead stocks to watch this week\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 91169074.0,
+    "volume_avg_20": 91169074,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,18 +130,170 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.974,
+      "position_in_52wk_pct": 23,
+      "liquidity_tier": "adequate"
+    },
+    "filing_checklist": [
+      "combined ratio / claims",
+      "premium growth",
+      "investment income quality",
+      "recapitalisation status",
+      "dividend cover"
+    ],
     "raw_summary": "Stock: INTENEGINS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 3.46 (sources {'kobo': 3.46, 'ngn_market': 3.46}, spread 0.0%, confidence Medium)\n- Change: -1.9830028328611853% | 7d: 16.11% | YTD: None%\n- Volume (conservative): 91169074.0 | Value traded NGN: 315444996.04\n- Market cap NGN: 32385183031.94 | Shares outstanding: 9359879489.0\n- Sector: FINANCIAL SERVICES | 52wk range: 1.59 - 9.64\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "Earnings recovery bets propel IEI to NGX top spot",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnFfcm1KaElYd1p1U0tsaXVybWlfUUtDLXp3M3dyS0hMUkRZQWdnLW9JMEtWdnFEa0NZcllrSTcwRHVXeXBSQmtucFVySnhrTWRLQUFNUVhKWU5UcmlLSTNxNmV2TVJlVVZBQVpYc3ZwUHJzU0RtOUswaWN3VjFEemZ3TEY?oc=5",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "published_at": "2026-12-20T23:20:00+00:00",
+        "age_days": 11,
+        "stale": false,
+        "date": "2026-12-20"
+      },
+      {
+        "title": "International Energy Insurance Plc: Shares Slide 80.62% from June Peak to N1.70, 46.88% Below its N3.20 2026 Public Offer Price",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUGlrLTJGSVJTNGpDblBJaXY3SnZ4VURhVXpGNXd6QXVaTHJfbmlzU2FCVWZZT3U2QXFVcjRFOU02M1FnSVpuMERJS0xVMUl1eGhSN2VtV2Z4dEhpVnFOeER1Wkk1Y2VtdF9IQkItNUFTS3VhT2l2MmhQVS11eGxFRy1wUzhiSG81LXFEaFVRNnhBcjB2cUZLZVVjd2NaYnRzd21GTU1yQTlzV1hDa3pOcDAtRk9iYXl0NldrUGdGT2VPcElMNm91T2tpN1B2SHN5VHUxS3h0SGpqdm1EU2g0b3FkTGxob21LUFdnYg?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-11-09T08:00:00+00:00",
+        "age_days": 53,
+        "stale": true,
+        "date": "2026-11-09"
+      },
+      {
+        "title": "International Energy Insurance, Prestige Assurance List Additional Stocks on NGX",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdGZTeTlaRWYtWjVuN0xteWEzMEpHQ0RjMjUxX3BQbWtfaHRKZEItMTgxdDhMTEd6UTNCOEhhVkZHZFU0QVhLVDBzOWw4UTZOMjk0b0szMmJoSVpiT3RIM3c0YUJnOFBuVXhSWkJGdG1CNmVJemRWd2hXek1nSjQxOGllNkhURktzYnYxS3hLU2U5Q1IyMzA5ZzhXSVVWQ2RiOTBRWTRSNHM3ZG02U0FnNnN3?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-08-27T07:00:00+00:00",
+        "age_days": 127,
+        "stale": true,
+        "date": "2026-08-27"
+      },
+      {
+        "title": "NGX bears extend losing streak to 7 sessions, lose N556bn",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkVXd3V6RDIyQml4bkVuOU94RlM1bjBGUWVGUWphTXRCNi00VmdRU29rY2VSYTluTlZzZmh2amU5SWdpSlg1OWlBcGIwTFUzSEgwekNnTTlLQXZ2NDRwYW5RLXBybUtaTHNhREdURzFyaUNmRHpWeTY4c0g1N2FtMmVwOUg3ellhMlVZeGF3?oc=5",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "published_at": "2026-08-19T07:00:00+00:00",
+        "age_days": 135,
+        "stale": true,
+        "date": "2026-08-19"
+      },
+      {
+        "title": "International Energy Insurance Plc's Public Offer Records Over \u20a625.00bn in Subscriptions, Surpasses Target",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0p2b3d2b1d1TExjdlh3cEZQcGN3Q3RuSjhlVjB1RGhBVTJ1M2FHR1NmSm5mNmZJR2tlYXZXQ1I3d05RZWtPY0hkWG1hT2p1QmNqQW00T2dtMk9ING1aazNuTnV6cTFHN0hXTlVxN1FyTFk1NmNpaXE0WVBxY3lsSzBiZmd6NjhoSVRNcmhVazNKTWg1dGZ0MlFtNWxFM0hJcUpXdmRiS0dFMUUydjRyTFhOUlRzN1NSTFpVbkF6TUxMTlJsZFpFc25SMUR4LXZyanVr?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-08-03T07:00:00+00:00",
+        "age_days": 151,
+        "stale": true,
+        "date": "2026-08-03"
+      },
+      {
+        "title": "IEI Plc Appoints Bashir Haliru Binji as Managing Director/Chief Executive Officer",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUWY2MzhkTnVQcS1UZlVkYjhMdENWYVR6ZGFiOVltMzg0eWRUVWtMdWJYcXVGZFRaa0F1UjZUcHM2Rnh0aXRjUFB3QVdvSHZEbW1NYTkza3lTYXhmMm82VVdjbVVKcThvdE9ReV9IRnNvUnptdVM1ZDNKTm8tUThBYm1NYkEtbVNPTmNXbGI2Tmx0VEtvWFRvcHFrVl8tR09sX2RxdzlkOEo4aExaTGpBU0RMOVEzLWdHUzVHblBTbjVrdk5CNmY4bW1HVThaMldHQzhXT3NzeVVZbERPanh2d21VSQ?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-08-03T07:00:00+00:00",
+        "age_days": 151,
+        "stale": true,
+        "date": "2026-08-03"
+      },
+      {
+        "title": "IEI targets N17.5bn as recapitalisation drive intensifies",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1NFSWFoZUZUNzY3R3gtd3Qwb1hWXzBIR2NUeGFsVzNCeUVpd2xITFlhUEpEZFllN2pxTjczdGs1ZkxVc01hdGUzc1JaeHl1VXZNbnNIcnBva2FzZVp6WkNyeVNrSFp6U3d4bzdTUVp3X2ZxaXVhdENfSnFIQzFwemZuVnU?oc=5",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "published_at": "2026-05-21T07:00:00+00:00",
+        "age_days": 225,
+        "stale": true,
+        "date": "2026-05-21"
+      },
+      {
+        "title": "IEI launches N17.5bn public offer after signing ceremony",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc3FQN0RkUlhVRUNCajBjM2lfRXJpMWZnR29tbWpRbE9aV0dGaG5qazB0Z0JpNktZVzdNYjlkcXRDSV94MDl0Zlo5dWNmcUJlTGxLY1pIcnhxV2hiZTFmU2RfeUdvWVVrR2ZvVnRVSjhQZDI2WEhJRFFzOThuTURJX3pjcXYycld6UEFwaUhlbzAtelpVeXhEX0Y3NU1pWmFxV1N1X1pGeU1YR19MZGF6dEZDZklUVkphV1J0cC1IVQ?oc=5",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "published_at": "2026-05-21T07:00:00+00:00",
+        "age_days": 225,
+        "stale": true,
+        "date": "2026-05-21"
+      },
+      {
+        "title": "International Energy Insurance Plc announces N17.5 Billion Public Offer",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmhZU2hUdHVHM3dWa1ZWbTlCRmIyQ2xBblJleEtNN0NYTEdJTy1CYTM0SUFvVjNFMUlFSzVzTU9MV0xXZ1l1ZmozOGRtUXNPRG1fWlN5ejRBT2pLWVl0TjhYUk5lVE1YLTdHSUlocWpoMXpyYjNQS0gwZjZ2VmhZYUo3OGliaGFRQ2dpZWYySTBLYU9YSDdCUTFENDhobWxNUTFOWW1HSQ?oc=5",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "published_at": "2026-05-20T07:00:00+00:00",
+        "age_days": 226,
+        "stale": true,
+        "date": "2026-05-20"
+      },
+      {
+        "title": "Firm begins N17.5bn public offer, eyes expansion, digital push",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOclBuTGFwNlZUakxqVno5SC15d2ZYNm1nVmlaZkRib2VleDl2NGZMSmhEUXJ2Vm0xSERhbU9RX3FUY2lrSDF5RG9XNng3NFhVSmVvU3ljbEFVQjRtaXRtS25mNk5ZeEtlSmZIaHY2U01CbG5UMzV6NDlfM1RHajFHeW9oMUJETTFhX1pIYkJMTWRvZWVhOTI3anBNZjl4QdIBowFBVV95cUxPTkgtc08tcmhuazFrVzlURFRpSHFnaVNzTFpEMm52N3BIRk82TEotV1lsMTBvS3BuZ1NPN3R3MlhMTTlUamdOcUJ4TW9Cdjhaa1lvYVJWRDA3ZVpWSWZNTjY0UUg4RHFpcWU5dHRIdlRZSENvUno2eFRsdGJ0bTZ2VTJzWEs0YjdSSEMzYTRLWFdzODlTbGJ5SWQ4NFI5YlpJTVJJ?oc=5",
+        "source": "Google News",
+        "publisher": "Vanguard News",
+        "published_at": "2026-05-20T07:00:00+00:00",
+        "age_days": 226,
+        "stale": true,
+        "date": "2026-05-20"
+      },
+      {
+        "title": "IEI share price jumps 700% as investors bet on recapitalisation",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUZTNTd5OGdaLVZ3WDU2aWVhTkc5MlJwd2M5UzA2U2x3Z1NEZHBkLUUxd2FyS1loOEJhVlBaQjVRSlpQcXJsRGl3YWJkdFNYSU5DMm5hanhQZGF0cTVMSDcyRmZWYWdpaWpnQWFGbl9SY19mRFVGVVM1czVlUGZYOFF5OFoyUVNfZ3dN?oc=5",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "published_at": "2026-04-19T07:00:00+00:00",
+        "age_days": 257,
+        "stale": true,
+        "date": "2026-04-19"
+      },
+      {
+        "title": "Multiverse, UPDC REIT, Intenegins, others lead stocks to watch this week",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmtjTEg4WXJ1M1hUVzNVZm1LQngtbm5YQXl6SHdWb25xQnhWSlBpSlBHR1NPbUZfSEZTSmNJMlNGSFVxS1ZfbU41SGVDSUs2X2ZYWFcySHNxTUhSZHVncnJyZFMtemZaS2ZrZVdJZHN3OXZYRG9kOVJ1UDUzWVpGY3NSYl90M2lTM0RmZEdtbEZ4bFl4WHc2UFZsRmpDLXF4LTBV?oc=5",
+        "source": "Google News",
+        "publisher": "ripplesnigeria.com",
+        "published_at": "2026-04-06T07:00:00+00:00",
+        "age_days": 270,
+        "stale": true,
+        "date": "2026-04-06"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 1,
+    "latest_headline_date": "2026-12-20",
+    "stale": false,
+    "tone_score": 2,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 0,
+      "total_available": 0,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 0,
+      "net_shares": 0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 0,
+      "net_value": 0,
+      "latest": null,
+      "rows": [],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:42.734136Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

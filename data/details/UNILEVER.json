@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## UNILEVER research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 146.9; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 161112243.5\n- Fundamentals: Stock: UNILEVER (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 146.9 (sources {'kobo': 146.9, 'ngn_market': 146.9}, spread 0.0%, confidence Medium)\n- Change: 8.014705882352946% | 7d: 18.18% | YTD: None%\n- Volume (conservative): 1176585.0 | Value traded NGN: 161112243.5\n- Market cap NGN: 843941295757.3 | Shares outstanding: 5745005417.0\n- Sector: CONSUMER GOODS | 52wk range: 72.0 - 172.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## UNILEVER research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 146.9; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 161112243.5\n- Fundamentals: Stock: UNILEVER (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 146.9 (sources {'kobo': 146.9, 'ngn_market': 146.9}, spread 0.0%, confidence Medium)\n- Change: 8.014705882352946% | 7d: 18.18% | YTD: None%\n- Volume (conservative): 1176585.0 | Value traded NGN: 161112243.5\n- Market cap NGN: 843941295757.3 | Shares outstanding: 5745005417.0\n- Sector: CONSUMER GOODS | 52wk range: 72.0 - 172.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] International Energy Insurance Gains 23.14% to Lead NGX Weekly Winners\n- [Google News 2026-12-28] Unilever Nigeria Shares Surge 11.98% to N124.30 Ahead of Year-End\n- [Google News 2026-12-23] Unilever Nigeria PLC Market Cap \u2013 NSENG:UNILEVER\n- [Google News 2026-12-21] Unilever Nigeria Q2 2020 Results Review: Recovery in Earnings Undermined by Pandemic\n- [Google News 2026-12-18] Unilever Nigeria Sustains Growth in Q3 2026, Delivers N184bn Revenue and Declares Interim Dividend\n- [Google News 2026-12-11] Call for Applications: UNILEVER Nigeria Graduate Internship 2026 \u2013 Paid Internship With \u20a6140,000 Monthly Stipend\n- [Google News 2026-12-10] Unilever Nigeria Marks International Men\u2019s Day with Focus on Health and Wellbeing\n- [Google News 2026-12-02] Unilever Nigeria Plc Plans to Divest its Food Business to McCormick & Company \u2013 Meristem\n- [Google News 2026-11-24] Unilever Nigeria Rewards Impact Investment Winner with Grant\n- [Google News 2026-11-24] Unilever Nigeria exits foods business, to focus on personal, home care\n- [Google News 2026-11-24] Unilever Nigeria to transfer Foods business to another company\n- [Google News 2026-11-23] Unilever Nigeria Board Recommends Sale of Foods Business to McCormick Subsidiary, Subject to Shareholders' Approval\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 1176585.0,
+    "volume_avg_20": 1176585,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,18 +130,170 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.019,
+      "position_in_52wk_pct": 75,
+      "liquidity_tier": "adequate"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: UNILEVER (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 146.9 (sources {'kobo': 146.9, 'ngn_market': 146.9}, spread 0.0%, confidence Medium)\n- Change: 8.014705882352946% | 7d: 18.18% | YTD: None%\n- Volume (conservative): 1176585.0 | Value traded NGN: 161112243.5\n- Market cap NGN: 843941295757.3 | Shares outstanding: 5745005417.0\n- Sector: CONSUMER GOODS | 52wk range: 72.0 - 172.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "International Energy Insurance Gains 23.14% to Lead NGX Weekly Winners",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTV9MTEtlNzRONGJvd2tYbnBrR0tmRDZPUWdXZWxXUV8wc1NObi1udHVWYVdBbklXd1NHQ0lxdDAxS0xWRmpPVXVXQ0JkLXRKZlFBeGxPSVVJS1hBUjZEbEVwR2Q4djFrWGc1Ym5pRGt5OTluRW8yVkdFRERvY1VqOUN3a00weXN0c0NQdHhadmFDZ3FRQkZIcDJtQnBENFB4aGZHM1lmRHhGTm_SAbABQVVfeXFMTmVENXhxUnZKNXpuOGltcklPZFpHZzJTT1VZclUyY0x3NlBlazBqRDhhZjdGa1JRSEgxZlFaMGV4a0tnTVllM2FEVUg5SDE5Q2lzbVZfZXFtR1o5NTRITkFqZzNfNnJfZmI3VllMbEduMmxWQ1o4aXA3OWJLalIySmxZZzZTbmRpcWJzaXQ2bEYwSjNiNGgzby1sdHNIRUtoc0ZTTUxzTVRJM2R6bkk4b1c?oc=5",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "published_at": "2026-12-28T06:36:41+00:00",
+        "age_days": 4,
+        "stale": false,
+        "date": "2026-12-28"
+      },
+      {
+        "title": "Unilever Nigeria Shares Surge 11.98% to N124.30 Ahead of Year-End",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjFVS2lSTkpTV0pNeGNYUzg5TGtUNlNZU0FBQUpxT0tmN29tNDVOVGNqRXlYRXVCMUZGU1ladUtuN0tUeGJwaF9Lbkt1bHYwY3VJSzBtb1JKd25FUG1IdFYtdXU1VUd5NGVmYTV0RGhfb2JvczF5dllNOE1FQTJtT040YndaVmJzUlNpVFpwNW1kWENPUEROeDZHa3dGbXBMblRzONIBqgFBVV95cUxPdVhXLUpoQ0p2V2RnQURMZUtSU3lUZHlHLXVRN2NDZFZLRl9kal9iT2hhZUxwRW9hWjJJT0ZkaDF1NjdEZjZSVzRZTWM0WlBiZ2FLaDl3M3NhdmpvanNVODRBY3N0TjlJUVYzeTlVWFY2b2NmSlVGWWhuTjhRRnUxV2MwTllXTEctejNGelRGQXZyYk8zSWlNYVBxNEFtUHVjNFNnazFkQU5YQQ?oc=5",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "published_at": "2026-12-28T06:09:53+00:00",
+        "age_days": 4,
+        "stale": false,
+        "date": "2026-12-28"
+      },
+      {
+        "title": "Unilever Nigeria PLC Market Cap \u2013 NSENG:UNILEVER",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yN2lvd01RWDFIU1dHcjhDeE9UbTUwalVuQXNzemVxbTFOQXc4MFRCTWkteFFiMlRjMDJsMU55QlhWMXVvWVNyNS1yak1sUWJtVlNjemZBQUtocC0xWkhKbFJuTVNuXzFDMHFaVmNKaWdBVUdXR1VsaUN3QXVTQQ?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2026-12-23T21:22:59+00:00",
+        "age_days": 9,
+        "stale": false,
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Unilever Nigeria Q2 2020 Results Review: Recovery in Earnings Undermined by Pandemic",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMjg2VEJNZlowcTg3QlZCYkUta3I0cjFjcERzbThweHpPUUcxaUNDQU1VdGR6WVFzRF9sUEMzRUY0UnF0QTRZMUgxclZHb0JLUUItWll2cVIyd0pQXzFQVWZKbnlSQXdKMzRRWm9FSmxNTVU5OW1tRE5COHJMQ3Q2bE1aSnI1ZU9ucXpRLTlONU5iZXdhTC1aLUFkSkZwbTNlakd2ZWNvU29FbzNUaDBrMTNNVmR5OVE?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-12-21T01:33:50+00:00",
+        "age_days": 11,
+        "stale": false,
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Unilever Nigeria Sustains Growth in Q3 2026, Delivers N184bn Revenue and Declares Interim Dividend",
+        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWDBGZFBHUUdRX3lBN2tQamJjel8tOF9mdTdtTkxKQkdvLU95QUFBNHhLbUVHay04b3VYU3VEY29Dc0t6bkZtMDlvaHVMb3RCR1U5NFhfVFl2YWxBRXZlZGVlQktKZk5BSDFFeHVyUl9vNGdJaG9ITGtpVVpnVzZtR1htWFZTbW5HSG9JZklqcFg5b3oyZGozRjhpTGRWRS1pcjdyemJkZTVkQjA5MDJjX2NmTFBQMFBMMDJHOUNYMGkzWUd5SE1qRWV2Q3lpZnZNRG5MZ3ZmengyQUhJMHJLdXRZaFZqakUyODVBcW8xelBDNmJVSHAwRk9feHVpM2tleXN4ODZHS3FnOExlN216VjRSZw?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-12-18T08:00:00+00:00",
+        "age_days": 14,
+        "stale": false,
+        "date": "2026-12-18"
+      },
+      {
+        "title": "Call for Applications: UNILEVER Nigeria Graduate Internship 2026 \u2013 Paid Internship With \u20a6140,000 Monthly Stipend",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTlZUHE5R1E4OGpENjE2S0hzbng0VWlGWEJEcHBDNFR5djliOVJLQ3pZWW84d3dyUkgySUx6V2Jxb1JYSTJvZXpaVnNhOHgtOGhwaHhOZEJHVzctbE5GT2tKdWg2c3JucFdjVkpPVVR6Y3pyTnZKMmRYdmplQkF6T3F3YlRFS285dUxyRjFiU0pJQjdCa3ltenNNOF8xT0hOcGM0bnhTWjZJc1phTkFaYk9Ub3JRVFl1WHotYXVON0ZKQWhGeGFZQ0NvSEF5dHNjYW5YbkE0eGhSaUVrVVRn?oc=5",
+        "source": "Google News",
+        "publisher": "MSME Africa",
+        "published_at": "2026-12-11T08:00:00+00:00",
+        "age_days": 21,
+        "stale": false,
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Unilever Nigeria Marks International Men\u2019s Day with Focus on Health and Wellbeing",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTJlVTRhZ2RLUG42eEpUR3JTeFQ3ZG1TTFlzbmZpMUIwMTd5S3l5SXFMbUVOalY5ZVBka2d5TUEyXzE4VHRlOFRERWVFTE93ZlVrRTk1ZzBDbWVmaUZmVzlFWmdpcVdRdlo3NkxOM2lKaWVxRHJCdTNxYUE2SlprZmdqa0hwSUpac1N0cEZScktnd0k4cGszRnBrRjI5WTlDMmJqNzRmbkx4Nll0cHRFa2ZEU1NqVWJlTjdvZw?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-12-10T08:00:00+00:00",
+        "age_days": 22,
+        "stale": true,
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Unilever Nigeria Plc Plans to Divest its Food Business to McCormick & Company \u2013 Meristem",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbVd6Q01qZHZnUzRuN3FGYlJBaWFoWEMxZ1ZsUGtHQ3U3Z0NuSXRsUVFhNWJqOTRRbEdZUVRBN2xJUk5hY0pVR2JweXN5THZ5MmxKTllyTWxFZ0NDQTF2TDcyNXd6RmxuejdYQ1VxbUI3X0NtVHJaa3E1elJHQmx6Q2ZwWGp2b3k5RXZXWmYycUNpVXZtdEwxWTlvM3lGa1BzRVZIOEFiek4wMjFGVUV6RWFsSQ?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-12-02T08:00:00+00:00",
+        "age_days": 30,
+        "stale": true,
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Unilever Nigeria Rewards Impact Investment Winner with Grant",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVGlpeWVmV21lX2ZfM3F1bVk5SzBfbEdhNjBWN0o4M2FWdE50UzBJaXdJYnpEaVl2WDNmQTlxdWlaWllsTUJPNnAzTjlNay1ZcUJCQTNRc3BhSUstNTlqU3U3YjVOSkJ3U2Q4SzdlNW10SEM3b2dVRHAyaV9WSHRKZjJTblVnMXdYNlpxODFrM3F1aHE2THotV3FUQ1czb3FZVFE?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-11-24T08:00:00+00:00",
+        "age_days": 38,
+        "stale": true,
+        "date": "2026-11-24"
+      },
+      {
+        "title": "Unilever Nigeria exits foods business, to focus on personal, home care",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3JTd0YtWkJnemY1RzFUdFNETnBoZ1Y1Tjh3NldPZGNrc0dpZUlqSTk3S2FIZzNkNHA2d2J6c2FvdFEyVzU4cm0xdmZ6TnU3VlZCd2dRQ014UWduZnZXVWo0bTNMWmFTN2k1Y0JVMDdXa1ZDcktwNVBOLWJEU2J0UkdDbjFSbmlTZ1o3eS1EX2NWMWlRRVFPaHN3X2xvRmpWdjdnSVA2X2RBa2s?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-11-24T08:00:00+00:00",
+        "age_days": 38,
+        "stale": true,
+        "date": "2026-11-24"
+      },
+      {
+        "title": "Unilever Nigeria to transfer Foods business to another company",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHA0bnFXTEJvMU42UENTRmlqblcyc1FVR1A5ZzNrdVJ5WXE3QjUwTXA3UW50SzM0TlU1WXBMUTg5RGpCN0dpdFJoejZ3TGlGYmpvaTRGa2ZhNEpOS1JhVnJCTU83eEpDUTMzYVp3RWlaTXpmZW1vQkRrX0hsNklHdWRiVFVmcXhQOHNyV3lBRQ?oc=5",
+        "source": "Google News",
+        "publisher": "Daily Trust",
+        "published_at": "2026-11-24T08:00:00+00:00",
+        "age_days": 38,
+        "stale": true,
+        "date": "2026-11-24"
+      },
+      {
+        "title": "Unilever Nigeria Board Recommends Sale of Foods Business to McCormick Subsidiary, Subject to Shareholders' Approval",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2tSUXVmaHZuRUxKSjZmc2xzYnZHN3VHOWpKWWhWVTJKLWxTWjBfbDNfQmRFZE8wc2l2TTU0SjRFUnBPVjVXQmt0a0RiYktRc0RUZ0wtQVB5TmhqUFBiZmo2cWxOQXVreTlvTmxMTjJQR3g2dVJaRlN5UlZzbGxqRnVCdmdINmZGanVXUGZ2SXREcXowTWVmRDJJYktDRVcySFA0Y3YxNGtLdS1YWkZzODFZenBNSlRWQ3ptUU5qSmo3QTB0OE9ZQnF6UjlXb1dmTy1BbmNkZmdKRjhZSnpr?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-11-23T08:00:00+00:00",
+        "age_days": 39,
+        "stale": true,
+        "date": "2026-11-23"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 6,
+    "latest_headline_date": "2026-12-28",
+    "stale": false,
+    "tone_score": 4,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 0,
+      "total_available": 0,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 0,
+      "net_shares": 0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 0,
+      "net_value": 0,
+      "latest": null,
+      "rows": [],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:38.389719Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

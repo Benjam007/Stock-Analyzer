@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## HBMNG research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 363.7; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 528603694.6\n- Fundamentals: Stock: HBMNG (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 363.7 (sources {'kobo': 363.7, 'ngn_market': 363.7}, spread 0.0%, confidence Medium)\n- Change: 5.42028985507246% | 7d: 12.74% | YTD: None%\n- Volume (conservative): 1492603.0 | Value traded NGN: 528603694.6\n- Market cap NGN: 5858405221895.2 | Shares outstanding: 16107795496.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.0 - 389.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## HBMNG research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 363.7; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 528603694.6\n- Fundamentals: Stock: HBMNG (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 363.7 (sources {'kobo': 363.7, 'ngn_market': 363.7}, spread 0.0%, confidence Medium)\n- Change: 5.42028985507246% | 7d: 12.74% | YTD: None%\n- Volume (conservative): 1492603.0 | Value traded NGN: 528603694.6\n- Market cap NGN: 5858405221895.2 | Shares outstanding: 16107795496.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.0 - 389.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-25] HBM Nigeria PLC Market Cap \u2013 NSENG:HBMNG\n- [Google News 2026-12-21] HBM Nigeria trains 120 persons with disabilities in vocational skills, presents toolkits\n- [Google News 2026-11-02] CardinalStone: HBM Nigeria PLC: Softer Q3 Performance Tempers Earnings Momentum\n- [Google News 2026-10-29] HBM Nigeria Plc Declares \u20a6272bn PAT in Q3 2026 Unaudited Results; (SP: N350)\n- [Google News 2026-10-29] HBM Nigeria Plc (HBMNG.ng) Q32026 Interim Report\n- [Google News 2026-10-29] HBM Nigeria Posts \u20a6272bn Profit in Nine Months, Up 31% Despite Q3 Maintenance\n- [Google News 2026-09-22] HBM Nigeria Number of Employees 2026 | Employee Count & Headcount Data\n- [Google News 2026-09-03] Hbm Nigeria Plc (HBMNG) \u2014 NGX\n- [Google News 2026-07-30] HBM Nigeria Plc H1 2026 Unaudited Financial Statements for the Period Ended 30th June, 2026\n- [Google News 2026-07-28] HBM Nigeria Plc Q1 2026 Unaudited Financial Statements for the Period Ended 31st March, 2026\n- [Google News 2026-07-26] \u2018Our transition to HBM Nigeria Plc represents a new chapter of growth\u2019\n- [Google News 2026-07-25] Technical Analysis of HBM Nigeria PLC (NSENG:HBMNG)\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 1492603.0,
+    "volume_avg_20": 1492603,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,18 +130,191 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.009,
+      "position_in_52wk_pct": 90,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: HBMNG (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 363.7 (sources {'kobo': 363.7, 'ngn_market': 363.7}, spread 0.0%, confidence Medium)\n- Change: 5.42028985507246% | 7d: 12.74% | YTD: None%\n- Volume (conservative): 1492603.0 | Value traded NGN: 528603694.6\n- Market cap NGN: 5858405221895.2 | Shares outstanding: 16107795496.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.0 - 389.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "HBM Nigeria PLC Market Cap \u2013 NSENG:HBMNG",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VldNS0xrbzVOYXNpNk5tV1ZGMllVUnp6T2VsUGtFbzBGYkkxYVNMNUNzZjFMdXlRVl8yTnkzRXhNMGN3S3FxNmwzSXk0WFBXek9BbFB4MWVsUWVNVzVRY1JoZ1VSTmNqQ2pGNV85UEZWaWhjZ09sbHJB?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2026-12-25T16:26:01+00:00",
+        "age_days": 7,
+        "stale": false,
+        "date": "2026-12-25"
+      },
+      {
+        "title": "HBM Nigeria trains 120 persons with disabilities in vocational skills, presents toolkits",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX3JycDZCQk9XeUFkTVRReERhT3JZV1ZXTG9SUTktQV8zNm83M01NSnFUYW9id192QnN0YTVhV0djVVZvOGhPcVBPbW5VY1VqMnNfdmNVdUYxQk1FSk95a0tyUy11WExTcHB3d0xXbURQNGtXUTgtdml4a3ZybkMwTEtndlVOX3k2NWNSa3FZM0ZnbkM2Y2hjRlRzRFgyVTZ5VUkzYU9IanRLSjdsRG1NaXlGRQ?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-12-21T08:00:00+00:00",
+        "age_days": 11,
+        "stale": false,
+        "date": "2026-12-21"
+      },
+      {
+        "title": "CardinalStone: HBM Nigeria PLC: Softer Q3 Performance Tempers Earnings Momentum",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYlVzdjhkZ2lWQzU1bUtHRnlIOHlpcFA4ZTdBZFlUUENlQUxBbTJPWmxyRnB1MEx2Wk9HZ3hhdlpBUDRBLTVKd2c1dXp4OXNuOUpiYUFRdEkybUxhcVpScDh4WTZOZUpPU3ptLTAxemFHUGcyNFdTZ2J1TlZyRXM2YzVpdXRGZHpVaWgzNFItWUFuUUs2Z3g4SWI2MzgyRnlhcjdlUEhfN3pndWxwOFRGTmlJSlRZX04tcGZqSTRMUkVsa29rckxxRGtWOTRmclQ2YnlpSzFNaS1tTjJNWmx5N28yaE8yT1pJbF95Zk1Vd08wQXpuY1gtWmQzQkZrT1dSSnZrVTZKbTBYWEE?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-11-02T08:00:00+00:00",
+        "age_days": 60,
+        "stale": true,
+        "date": "2026-11-02"
+      },
+      {
+        "title": "HBM Nigeria Plc Declares \u20a6272bn PAT in Q3 2026 Unaudited Results; (SP: N350)",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG1haWNNeG0zNFFJOE1zeDhUZXlkbHlUZXg0dEtEbzAybFVpbWJZd2tLRTJweko0WUVQOFFLOFYzbkdQZlZCTlNoeEdtSndPVUM2SFlQbV84bWdMSFJjcWVCNVEzM2o5RWxtNHpZU0pLcWx4WHJMWkhXQjVBbzJGOXcya1hQMmpBaE94UWJ2cENIME1BZjN5Z0dXdnhZLW1VS3NvT0RVTUg?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "age_days": 64,
+        "stale": true,
+        "date": "2026-10-29"
+      },
+      {
+        "title": "HBM Nigeria Plc (HBMNG.ng) Q32026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vejNOdS01ZnUwQl8wMEFSSks5OEplRE9kSlBOMFprcGxxX2RUSENjVkJlOFFkc1gtaFlYYTRUS1YyYjJFNTVXUkFsY3NWbUtnN2xvbzVNSTZJcEtYaU83a3lDM1E0T0xuTlVJ?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "age_days": 64,
+        "stale": true,
+        "date": "2026-10-29"
+      },
+      {
+        "title": "HBM Nigeria Posts \u20a6272bn Profit in Nine Months, Up 31% Despite Q3 Maintenance",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTTBrT0pjaWR3ZDhNRDFjdEdvNGRQM0d3WjJuZjFmLWlnaXNyR3BSbXhIMElyZW1HbUtpU2tUSmZuZkxucEVGUjhiWjh3UW9IanZWbGFOVXZpQjBNRHpHSE92aHY1NGxrTDVWLW02QjluNENsRkRvTmZra2FyZDBXUjZBZDVrMFkxeWlhbmJfMzUyUVdXS3ZsOTJlVDhpTUY4WFBFa1c5X05hX25fUE54T0dDSXZkRlJhdHVidV9jRUI?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "age_days": 64,
+        "stale": true,
+        "date": "2026-10-29"
+      },
+      {
+        "title": "HBM Nigeria Number of Employees 2026 | Employee Count & Headcount Data",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUbXR0akE0UFNkR0U2VEk0eVVkVF9ITFNOS015SC05TEVYT2tiSVdHRnQ0Q25GOVZRcUhYaGNZby1GNWt4TWhIUGl1TF93M0FpRHJicmxjSlBuU0RER3hiRGxyU1BaeHp4OEEw?oc=5",
+        "source": "Google News",
+        "publisher": "Revelio Labs",
+        "published_at": "2026-09-22T21:23:25+00:00",
+        "age_days": 101,
+        "stale": true,
+        "date": "2026-09-22"
+      },
+      {
+        "title": "Hbm Nigeria Plc (HBMNG) \u2014 NGX",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VaFZwemlYVnJHZ0RiY1VHYzRUVEg1bGg2cVE4WGZWcFkzWU9FOHdCaHNhV1p5QTNQVkpkTFh1SnpxTHEyMkxHRk03XzI0WThFc1BmUXZ6eE9WXzFYeVkzNQ?oc=5",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "published_at": "2026-09-03T21:20:54+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
+      },
+      {
+        "title": "HBM Nigeria Plc H1 2026 Unaudited Financial Statements for the Period Ended 30th June, 2026",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzlKM3NqZE1hWDZRb0UzWjF4OW9tVE5TRDBBS2oyQThiQ0tEb0trWUpMQXJrM0g0emhaRUxwSUlJVmdRakZ6Mkk4UGRkd0JRdDNRZXBfR05DM1FaNldQQVJGanN1SzZsbTNJTUg3WHdsUDY5cTl2ZVpDamM2VWFxUV9uUTZrck9nVmM2LXppOWU1VTRFRWx0d3F4STFRRkVZQ2VvNmZMM2l0V19aeGdTX3hlX1JlZE1oZk1zRnRDNDk?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-07-30T07:00:00+00:00",
+        "age_days": 155,
+        "stale": true,
+        "date": "2026-07-30"
+      },
+      {
+        "title": "HBM Nigeria Plc Q1 2026 Unaudited Financial Statements for the Period Ended 31st March, 2026",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzFCU3NSOUVIZDJOcm9zOWppVllVX2VZOWZTRWlhQzYwd1RqcDBNMUlSaFA5b2Fsam16UmxPajFpckY5ODA3LWczb2FRNF9SS0FjQVl0SFFwRFh1QThMSVBYc0txVzlneC1ndjMybmVyQzFyeUlidWhfVzAyT2lqVEFWNjFSUnJfSURfN0FPUGV6eFNyY2Z4UVhnOWJWVjhCbnR1TzNKaUIyb0tfTDBXN09EYzBpalVkWXNhd3NlelI5UQ?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-07-28T07:00:00+00:00",
+        "age_days": 157,
+        "stale": true,
+        "date": "2026-07-28"
+      },
+      {
+        "title": "\u2018Our transition to HBM Nigeria Plc represents a new chapter of growth\u2019",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjRyelpna2NfZ3JHcXBVNVNFSGk1emVKNmZkdlEteVRfQ29rN2ljT28zVFAyUlU3MUtDZ2ppVUtBdnVGazRpeU1XT25IQWdJS085TlVxQXpwSEdNcTFtcC1vVDF4U2s4VktibVpZa2JfcGlhdWhZRW9HVVMxTlNJVEJIX2pLMzVJUDQ5REwyRUxrdURrc3c3QzlUQWVENXk20gGmAUFVX3lxTE0walVGZTk2NU1Dc3dDWGszNkh4dHFFdlpZMmU0bWxjdXlSVi1qYTRySm9UUjZ4OVVoZFo1bDU2Q0hWMGpkMUYzUzZEcFU2VGJFVHlwSmhLLVBZWDl0THE4cXowb2c4eGt4YzVZNU9RU25iTmlVZzdCNDRaWDZqMk9HQ0FzU05FcmlfTVB5em1oWFNZNUJ1UDNkOTItcGtxT2NkVWZyZ3c?oc=5",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "published_at": "2026-07-26T07:00:00+00:00",
+        "age_days": 159,
+        "stale": true,
+        "date": "2026-07-26"
+      },
+      {
+        "title": "Technical Analysis of HBM Nigeria PLC (NSENG:HBMNG)",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CaDZGdUtUQWNzd041Z1BKeUdvTy1mb1dXMUl4SUp5QzY3UkRpQmhRT3cydDRnc3czazFrZHdhb25PNmhoMm9rZWREMDQ5ZUFKVjlGMFd2YXJ2SFc3aEZOQm9fdXl1MTRscTdJ?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2026-07-25T00:12:41+00:00",
+        "age_days": 160,
+        "stale": true,
+        "date": "2026-07-25"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 2,
+    "latest_headline_date": "2026-12-25",
+    "stale": false,
+    "tone_score": 2,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 1,
+      "total_available": 1,
+      "gross_buy_shares": 1894297.0,
+      "gross_sell_shares": 0,
+      "net_shares": 1894297.0,
+      "gross_buy_value": 648739893.59,
+      "gross_sell_value": 0,
+      "net_value": 648739893.59,
+      "latest": {
+        "insider_name": null,
+        "role": "Chairman, Board of Directors",
+        "transaction_type": "buy",
+        "volume": 1894297,
+        "price": 342.47,
+        "total_value": 648739893.59,
+        "dealing_date": null,
+        "disclosure_created_at": "2026-11-30T16:00:03+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/195_Notice_of_Share_Dealing_Mr._Gbenga_Oyebode_MFR.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": null,
+          "role": "Chairman, Board of Directors",
+          "transaction_type": "buy",
+          "volume": 1894297,
+          "price": 342.47,
+          "total_value": 648739893.59,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/195_Notice_of_Share_Dealing_Mr._Gbenga_Oyebode_MFR.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:23.775490Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

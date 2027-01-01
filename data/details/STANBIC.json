@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## STANBIC research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 165.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1023701324.4\n- Fundamentals: Stock: STANBIC (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 165.0 (sources {'kobo': 165.0, 'ngn_market': 165.0}, spread 0.0%, confidence Medium)\n- Change: 3.7735849056603774% | 7d: 3.77% | YTD: None%\n- Volume (conservative): 6214929.0 | Value traded NGN: 1023701324.4\n- Market cap NGN: 2623791925590.0 | Shares outstanding: 15901769246.0\n- Sector: FINANCIAL SERVICES | 52wk range: 96.0 - 188.55\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## STANBIC research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 165.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1023701324.4\n- Fundamentals: Stock: STANBIC (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 165.0 (sources {'kobo': 165.0, 'ngn_market': 165.0}, spread 0.0%, confidence Medium)\n- Change: 3.7735849056603774% | 7d: 3.77% | YTD: None%\n- Volume (conservative): 6214929.0 | Value traded NGN: 1023701324.4\n- Market cap NGN: 2623791925590.0 | Shares outstanding: 15901769246.0\n- Sector: FINANCIAL SERVICES | 52wk range: 96.0 - 188.55\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-17] Agusto Upgrades Stanbic IBTC Insurance Rating to A+\n- [Google News 2026-12-12] Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch\n- [Google News 2026-12-11] Stanbic IBTC Revamps New Haven Secondary School Enugu\n- [Google News 2026-11-16] Nestle, HBM Nigeria, Stanbic IBTC Holdings top stock pick this week\n- [Google News 2026-11-11] Stanbic IBTC unveils CIPS to cut Nigeria-China payment time\n- [Google News 2026-11-11] Stanbic IBTC unveils platform for direct naira-yuan payments\n- [Google News 2026-11-10] Stanbic IBTC Bank Rolls Out Naira-RMB Direct Payment Platform\n- [Google News 2026-11-10] NGX sheds N93 billion as First HoldCo, Stanbic IBTC, NAHCO drag stocks lower\n- [Google News 2026-11-05] Nigeria\u2019s best transaction bank 2026: Stanbic IBTC Bank\n- [Google News 2026-10-28] Stanbic IBTC Holdings Plc Q3 2026 Unaudited Financial Statement for the Period Ended 30th September, 2026\n- [Google News 2026-10-26] Stanbic IBTC Pension Managers Supports PenCom\n- [Google News 2026-10-19] NGX Loses N426bn As Investors Dump MTN, Stanbic IBTC, HBM\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -34,6 +34,26 @@
   ],
   "technical": {
     "history_days": 1,
+    "returns_pct": {
+      "1d": null,
+      "7d": null,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": null,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 0.0,
+      "resistance_90d": 0.0
+    },
+    "atr_14": null,
+    "volume_latest": 6214929.0,
+    "volume_avg_20": 6214929,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "90d range is flat"
+    ],
     "series": [
       {
         "date": "2026-12-31",
@@ -110,18 +130,191 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.039,
+      "position_in_52wk_pct": 75,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "capital adequacy",
+      "NPL ratio",
+      "cost-to-income",
+      "dividend cover",
+      "loan growth vs deposits"
+    ],
     "raw_summary": "Stock: STANBIC (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 165.0 (sources {'kobo': 165.0, 'ngn_market': 165.0}, spread 0.0%, confidence Medium)\n- Change: 3.7735849056603774% | 7d: 3.77% | YTD: None%\n- Volume (conservative): 6214929.0 | Value traded NGN: 1023701324.4\n- Market cap NGN: 2623791925590.0 | Shares outstanding: 15901769246.0\n- Sector: FINANCIAL SERVICES | 52wk range: 96.0 - 188.55\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "sources": [],
+    "headlines": [
+      {
+        "title": "Agusto Upgrades Stanbic IBTC Insurance Rating to A+",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejY4MFF0VFg3R05RVG9vcmNmRkw3VVA1UU1DRU5ZcjM2SnNURnlUcXhGUEhpT1NfOHhjOEZRWjZrWHJESVg2bmw5anoxQUJFWWllUi00SUEtWkVCcWc3WlI5dHJteENSZXNXVEhtdHZyU3hNaU1vRktkMzg2ZmFUQTVpQ1pBaDBTbVZ3?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-12-17T08:00:00+00:00",
+        "age_days": 15,
+        "stale": false,
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWkFUMmtCaEhOanBWMTl0YlZfd2wtREowbWtzTG5GOWFKdk9iNUt3cnJva29TalFfSWI4aTBMOFg1RTMzbzVUa2hudUZJT1c3a3luWFlHcDQ2dDl5UzR2U1BjVGN5bk5mYW16SFh4RlBhTTZLUm5GSVNQWQ?oc=5",
+        "source": "Google News",
+        "publisher": "How we made it in Africa",
+        "published_at": "2026-12-12T08:00:00+00:00",
+        "age_days": 20,
+        "stale": false,
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Stanbic IBTC Revamps New Haven Secondary School Enugu",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnE3MjlyYXpGejkwWktWb3hoV05BVkJFT3dJOG9GQkdpQy14em1qb2licHRFRlM2LUFrZFRJNHplUDg1WWtRcXNQSGVjSjhwUkJsRllPZG84TkxIR3kzQ01VTFBCWDNFT0pHSmROd2tpVHhMUVU5dXVvd2NsN2c3dXFoWjk5VWc1ajdfVUFaQi1TZw?oc=5",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "published_at": "2026-12-11T08:00:00+00:00",
+        "age_days": 21,
+        "stale": false,
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Nestle, HBM Nigeria, Stanbic IBTC Holdings top stock pick this week",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQW1mMXc4MzV3dEpEQzFULVZxUTM1VEhuVFhnQ2tYYkV0OWhtcFVUUWY4di1MMVFnMzdDQ2s1SjZ4OGZqU2JVejVDWGJvZ29WMk9ybW1ESlVWVE5sVHNFS0IwVDg2emVzRlhPcEtwWXNTMzFQczFBT2J6TmY5YjliSWVXc01XTDljWGd6bXktUWY2VHJIeG1EaTlNYkh0YXBGMXJNb20zTVJLZE80ZUJyZW5pYXByZ0dWeGpsZk4wRQ?oc=5",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "published_at": "2026-11-16T08:00:00+00:00",
+        "age_days": 46,
+        "stale": true,
+        "date": "2026-11-16"
+      },
+      {
+        "title": "Stanbic IBTC unveils CIPS to cut Nigeria-China payment time",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRG14bmxZN0RrM3JDZ1d0UUlPTHA5aXpXZE8xM3BnRlNHMkFoNEpabjdiVWt4MU9GMVlkLWRPVWRRVlZEa21BN2t1elRvcjFzV2tKU3BMQ19TQXNGcEdrUG1mQXRxajQ1SUtRVEFlWl9RTTgxd3Brc2p5S3kwTHVYU1F0TmI0djV5ZFJOTi10Q1JtaExFVkFaSW8zLTXSAaIBQVVfeXFMTWJmRlQ4NEdodEd6TEQzbE9fbnIxeWxrM3ZDTzFDYVRFZWFVR29vTDJuVkVRYV85ajdhSGhCbU1vek5vdTNCbUh3SUJia2VDY0kxV3hocEhDQ1pYaVdwLVdocnNqa21qanBheVN5Nl9vZDAwcVdQVnp2ZXNKeTJWZ1ozVHhrU2RWTDMtU1lUZUpMM0hBUm1JejRYXzE3a0VGbTV3?oc=5",
+        "source": "Google News",
+        "publisher": "Vanguard News",
+        "published_at": "2026-11-11T08:00:00+00:00",
+        "age_days": 51,
+        "stale": true,
+        "date": "2026-11-11"
+      },
+      {
+        "title": "Stanbic IBTC unveils platform for direct naira-yuan payments",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkFIeUFRa0kwREhUWU05TEtDLUF4Y3VOQ0JIQjZsakFnZVdDOThmR19LLTM3dlVYUGZpdjJ6ekRxM1VuQXVoVlVESlA2SGRQcm9sRE5KcVJkSmZOUUpaODNIMWJ0X2FDSHd4bDhoNTdQMmprcmltMkprMEdfOHZMdm1JRUp6YnBz?oc=5",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "published_at": "2026-11-11T08:00:00+00:00",
+        "age_days": 51,
+        "stale": true,
+        "date": "2026-11-11"
+      },
+      {
+        "title": "Stanbic IBTC Bank Rolls Out Naira-RMB Direct Payment Platform",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTVDcUdZVy1SSWxZR04xcmp3dEkwMWxBZmx6ckdkLWRSMWRYdy14M1VpWS1FaW5rV1k2Qm9lY0h2MlZQdHFIVUdpbWt5RFJqbmh2a2x1OWdoZThtblIzWjU4bDVudHJRTHg1SjNiNzBacWFtTzFIZWNXNGlldk42ZEtDOXkyWlMzYS1WTFdrdXFxcUZHRUF6QXJaSGV6SzJSaEtr?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-11-10T08:00:00+00:00",
+        "age_days": 52,
+        "stale": true,
+        "date": "2026-11-10"
+      },
+      {
+        "title": "NGX sheds N93 billion as First HoldCo, Stanbic IBTC, NAHCO drag stocks lower",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV21YM0c2VFlWUExvUklleFJIVnE1SVZlcmVWUmgwYUVzeDZDbUVYNDlqeXZ2MDJEM0JsMF9MUnpUc3dxZ0k3ZTRlM2UxLXhKalRkUHpCNDdCNVVsOUdyWFFUQ1EtNDhjX3ZLdnZ2clpMT1NWOWl0Y2l5WlZ3YXZHdWNYOVJNSW1vZlViVVR5UHpYLXhuN1BJcm9ENHkzOHlua2hfZmhOUkFoQVBuWG1BSQ?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-11-10T08:00:00+00:00",
+        "age_days": 52,
+        "stale": true,
+        "date": "2026-11-10"
+      },
+      {
+        "title": "Nigeria\u2019s best transaction bank 2026: Stanbic IBTC Bank",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVFRQdGdUdG1ySW9EbDhHeW9xaVZfYlhvOUlHZU5rSTM5LXpzdkpzbnNGSFdqWmpfdlpPb0xnRFo0TXU5cDVvbEZmZXRlb2RoMjdKYWNxX1h2X3hWVG4tY1JJNEYyc0hIdm0xV3Qwd1JYdVZOUl9YTW5BajBLVzJKU055dHFUdmdaU0c2ZUxqaXFaZ3VsZFp2M1RsVHdzUTFXRlM4SFROVldlWlpzVm03djFLRWg?oc=5",
+        "source": "Google News",
+        "publisher": "Euromoney",
+        "published_at": "2026-11-05T08:00:00+00:00",
+        "age_days": 57,
+        "stale": true,
+        "date": "2026-11-05"
+      },
+      {
+        "title": "Stanbic IBTC Holdings Plc Q3 2026 Unaudited Financial Statement for the Period Ended 30th September, 2026",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLTN3ZmxYc0dla0x4X3NvNXdHTi0tTnVSZUpUeDVSMVJYUk1aMklfNjgzRXc2dmVXZDFZc0RBZnhzUU1wdTU3YnBJWWtIOXAzbEE4azREeWRkRnVuRWVkSFV2Nk1oSHBoc0ZJVVdNMjNfdThIOVhza1N1Nko5Vkh3Rmo5NDctSXdGeFV3aXZFX1hrNERweWxnN2wwZjlSWHUwc1ZkVXRSWDhuaWgtY0ZxUGFrSnY4TmhsbGxRVXI0d1ZkSFlCTFMzbGRadjR5eVR1dFln?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "age_days": 65,
+        "stale": true,
+        "date": "2026-10-28"
+      },
+      {
+        "title": "Stanbic IBTC Pension Managers Supports PenCom",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmxXR3ZnZEh1UVI0QzJUS0F1aDkzSDlwN1hZelNybFlYOW00eDgtb0twbFBHOERFSF9PQXRBcE9xcVlsWjR3eXkxSnQ1UXBkeUotQTdWVklFTURIQ3R4YmFvbmtLVFpOSi1uVXlFcHU3YlNOQ2xaOU5uOUI0SEJJTE9BU0FRdno3d1FxMkZR?oc=5",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "published_at": "2026-10-26T07:00:00+00:00",
+        "age_days": 67,
+        "stale": true,
+        "date": "2026-10-26"
+      },
+      {
+        "title": "NGX Loses N426bn As Investors Dump MTN, Stanbic IBTC, HBM",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZkZnUl95cEppejlXdDdPQV9sRDdwWC1HSWpqaXVjd3BiX21MVjB5ZXZZYm11V2gwbHBaN3pHem40MldDamNaZEs2S1ZkQktVeUVweF9XX1l3dldlYzhvZFFma3hLSkxoR2tyalFkWjlTZllxSXRHcWt5Q2NDNnFPeDMxYzN1LVJlNlE?oc=5",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "published_at": "2026-10-19T07:00:00+00:00",
+        "age_days": 74,
+        "stale": true,
+        "date": "2026-10-19"
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 3,
+    "latest_headline_date": "2026-12-17",
+    "stale": false,
+    "tone_score": 1,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
+    "sources": [
+      "Google"
+    ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 1,
+      "total_available": 1,
+      "gross_buy_shares": 0,
+      "gross_sell_shares": 303800.0,
+      "net_shares": -303800.0,
+      "gross_buy_value": 0,
+      "gross_sell_value": 49057624.0,
+      "net_value": -49057624.0,
+      "latest": {
+        "insider_name": "Babatunde (babs) Jolayemi Omotowa",
+        "role": "INDEPENDENT NON EXECUTIVE DIRECTOR, STANBIC IBTC HOLDINGS PLC",
+        "transaction_type": "sell",
+        "volume": 303800,
+        "price": 161.48,
+        "total_value": 49057624,
+        "dealing_date": "2026-05-29",
+        "disclosure_created_at": "2026-05-29T15:45:02+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/160_Notification_of_Insider_Dealing_29_May_2026_-_Babs_Omotowa.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": "Babatunde (babs) Jolayemi Omotowa",
+          "role": "INDEPENDENT NON EXECUTIVE DIRECTOR, STANBIC IBTC HOLDINGS PLC",
+          "transaction_type": "sell",
+          "volume": 303800,
+          "price": 161.48,
+          "total_value": 49057624,
+          "dealing_date": "2026-05-29",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/160_Notification_of_Insider_Dealing_29_May_2026_-_Babs_Omotowa.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:29.269199Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

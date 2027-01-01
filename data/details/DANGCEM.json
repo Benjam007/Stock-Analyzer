@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "# Research Memo: Dangote Cement Plc (NGX: DANGCEM)\n\n## 1. Executive Summary\n* **Deterministic Research Label:** **Research deeper**\n* **Key Reasons:** \n  * Massive market presence on the Nigerian Exchange (NGX), with Dangote-affiliated firms accounting for a major portion of domestic market capitalization (DANGCEM market cap at ~NGN 22.10 trillion).\n  * Highly anomalous technical profile: RSI-14 sits at an extreme 93.59, while the 20-day SMA (NGN 474.76) displays massive dislocation against the 50-day and 200-day SMAs (both at NGN 1309.70). MACD lines reflect static behavior, and annualized volatility registers as uncomputed (NaN).\n  * Incomplete fundamental dataset: Crucial operational ratios, earnings yield, dividend coverage, and book value are not reported in the current data pipeline, requiring verification via official NGX filings before taking position exposure.\n\n## 2. Technical Setup\n* **Current Price:** NGN 1309.70\n* **Moving Averages:**\n  * 20-day SMA: NGN 474.76\n  * 50-day SMA: NGN 1309.70\n  * 200-day SMA: NGN 1309.70\n* **Momentum & Range:**\n  * RSI (14): 93.59 (heavily overbought/distorted)\n  * MACD Line / Signal / Histogram: 0.0000 / 0.0000 / 0.0000 (flatline)\n  * 30-Day Range: NGN 0.00 to NGN 1309.70\n  * 52-Week Range: NGN 635.00 to NGN 1490.00\n* **Trade Levels:** **N/A** (Given extreme moving-average dislocation, a 30-day low recording of 0.00, and flat MACD signals, evidence does not support setting entry, target, or stop levels without risking erroneous fills).\n\n## 3. Fundamental Health vs. Sector\n* **Sector:** Industrial Goods\n* **Market Capitalization:** NGN 22,099,300,551,034.70 (~NGN 22.10T)\n* **Shares Outstanding:** 16,873,559,251\n* **Liquidity:** 1,177,625 shares traded; total value traded at NGN 1,388,690,985.00.\n* **Valuation & Balance Sheet Verdict:** P/E, book value, and dividend metrics are omitted from the vendor feed. While the entity maintains unmatched scale in West African industrial manufacturing, primary regulatory filings must be cross-checked to establish actual operational margins, foreign currency debt exposure, and dividend sustainability.\n\n## 4. Sentiment & Market Narrative\n* **Domestic Dominance:** Media coverage highlights that Aliko Dangote's primary holdings compose roughly 40% of the entire NGX valuation, driving broad market rallies (e.g., Christmas Eve N6.88 trillion market expansion).\n* **Operational & Legal Headwinds:** \n  * Reports state the Gboko Plant was shut down following domestic cement market dumping pressures.\n  * Major litigation alongside BUA and Flour Mills against the Central Bank of Nigeria (CBN) regarding canceled foreign exchange contracts with N700 billion in claimed damages.\n  * Strategic pivot involving the cancellation of the London Stock Exchange (LSE) listing due to challenging international market conditions.\n* **Corporate Initiatives:** Ongoing workforce development (training 100 machinery specialists) underscoring sustained commitment to regional industrialization.\n\n## 5. Risk Warnings & Guidelines\n* **Data Dislocation Risk:** Severe technical data inconsistencies (e.g., RSI > 93, 30-day low of 0.00, zeroed MACD) suggest potential data feed latency or illiquid block trading; avoid market orders.\n* **Macro & FX Vulnerability:** The NGN 700bn FX litigation emphasizes ongoing foreign currency scarcity and regulatory volatility in Nigeria, impacting input costs and equipment procurement.\n* **Execution Guidance:** Due to wide historical spreads (52-week low of 635.00 vs. high of 1490.00), exposure sizing should remain conservative. Defer capital deployment until earnings metrics are confirmed via audited NGX statements and price stability re-anchors technical indicators.",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nDangote Cement (DANGCEM) sits at a historic high on the NGX with price well above its 20\u2011day SMA and an RSI of 93.6, indicating extreme over\u2011bought conditions. The technical picture is ambiguous \u2013 the 50\u2011day and 200\u2011day SMAs are exactly at the current price, MACD is flat, and volatility data is unavailable. Fundamentals are strong in terms of market\u2011cap size, but earnings, dividend coverage, and book\u2011value metrics are missing from the feed, preventing a solid valuation assessment. Recent news is largely positive (record profit, pricing uplift, potential London listing) yet tempered by a headline of a billionaire\u2019s loss as the stock fell, suggesting mixed market sentiment. Given the data gaps and the technical over\u2011extension, a deeper dive is warranted before any positioning.\n\n---\n\n**Technical Setup**  \n- **Current price:** 1,309.70\u202fNGN  \n- **20\u2011day SMA:** 474.76\u202fNGN (price > 2.7\u00d7 SMA)  \n- **50\u2011day & 200\u2011day SMA:** 1,309.70\u202fNGN (price exactly on both averages)  \n- **RSI\u201114:** 93.59 \u2192 over\u2011bought, risk of short\u2011term pull\u2011back  \n- **MACD:** Line\u202f=\u202f0, Signal\u202f=\u202f0, Histogram\u202f=\u202f0 \u2192 no clear momentum signal  \n- **Annualized Volatility:** not available (nan)  \n- **30\u2011day range:** Low\u202f=\u202f0, High\u202f=\u202f1,309.70 (price at 30\u2011day high)  \n\n**Interpretation:** The price is perched at a technical ceiling with no clear trailing support. The lack of volatility data and a flat MACD limit the reliability of any entry/target framework. **Entry/Target/Stop:** **N/A**.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** ~NGN\u202f22\u202ftrillion (large\u2011cap industrial goods)  \n- **Shares outstanding:** ~16.9\u202fbn  \n- **Sector:** Industrial Goods \u2013 cement demand tied to Nigeria\u2019s infrastructure spending and regional expansion.  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the current feed.  \n\n**Verdict:** The company enjoys a dominant market position and strong cash\u2011flow potential (record profit headlines), but the absence of key valuation metrics prevents a definitive fundamental rating. **Fundamental health:** **Undetermined \u2013 requires further data**.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive drivers:** Pricing uplift, lower interest costs, record profit, higher margins, positive net cash, and speculation of a London listing \u2013 all suggest growth momentum and potential premium valuation.  \n- **Negative/neutral cues:** A headline noting a billionaire\u2019s $640\u202fm loss as shares fell indicates recent price weakness or volatility.  \n- **Overall sentiment:** **Mixed\u2011to\u2011Positive** \u2013 bullish fundamentals are being offset by short\u2011term price pressure and over\u2011bought technical signals.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Over\u2011bought condition:** RSI >\u202f90 signals heightened downside risk on any pull\u2011back.  \n- **Liquidity & volatility unknown:** Absence of reliable volatility figures and a flat MACD increase execution risk, especially for large orders.  \n- **Data gaps:** Missing earnings and valuation multiples mean any trade would be speculative until the next earnings release or detailed financial filing.  \n- **Position sizing:** Limit exposure to \u2264\u202f2\u202f% of portfolio capital for speculative entries; consider using a tight stop if entering on a breakout.  \n- **Execution:** Use limit orders near the current price to avoid slippage; monitor intraday volume for signs of weakening demand.  \n\n---",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -139,6 +139,28 @@
   ],
   "technical": {
     "history_days": 22,
+    "returns_pct": {
+      "1d": 51.11,
+      "7d": 36.0,
+      "30d": null,
+      "90d": null
+    },
+    "distance_pct": {
+      "sma_20": 175.87,
+      "sma_50": null,
+      "sma_200": null,
+      "support_90d": 51.11,
+      "resistance_90d": 0.0
+    },
+    "atr_14": 11.499999999999975,
+    "volume_latest": 1177625.0,
+    "volume_avg_20": 1177625,
+    "drawdown_from_90d_high_pct": 0.0,
+    "interpretation": [
+      "Price is 175.87% above SMA20",
+      "RSI overbought zone (>70): chase risk",
+      "Range position: 100% of 90d support-resistance range"
+    ],
     "series": [
       {
         "date": "2026-01-06",
@@ -362,69 +384,231 @@
       "debt & finance costs"
     ],
     "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "derived": {
+      "turnover_pct_of_market_cap": 0.006,
+      "position_in_52wk_pct": 79,
+      "liquidity_tier": "deep"
+    },
+    "filing_checklist": [
+      "revenue & EPS trend",
+      "operating cash flow",
+      "debt & finance costs",
+      "dividend history & cover",
+      "governance / related-party flags"
+    ],
     "raw_summary": "Stock: DANGCEM (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 1309.7 (sources {'kobo': 1309.7, 'ngn_market': 1309.7}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 1177625.0 | Value traded NGN: 1388690985.0\n- Market cap NGN: 22099300551034.7 | Shares outstanding: 16873559251.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 635.0 - 1490.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
     "headlines": [
       {
-        "source": "Google News Fri, 01 Jan 2027 08:33:19 GMT",
-        "title": "Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market - Billionaires.Africa"
+        "title": "CardinalStone: Dangote Cement PLC: Pricing Uplift and Lower Interest Cost Drive Earnings Expansion",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdS1UMnR0bGtPS1ZKZHVGcUs3VW5oXzBPUlNUTFM4ek42WnBNM0ZNN2M3VDdOMmY3MmpSNVFqRFlHbHhqYzF4RjhlNXpQRERFT1BJZ1lzaVRMT0Z4UERhMmpZalcwUDVScHpUQjdsZDVmNWlrSlNpbVVhNGhNbFYyS2pWQThYZm9oNm9IYS10N05VQ0pQNktWSWE2WEFJWGZGdkVicnZsV0NDanUwRWJ6MDRCVDMtWjlaTFdxWjhwYl9TeElEMWZkZg?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "age_days": 64,
+        "stale": true,
+        "date": "2026-10-29"
       },
       {
-        "source": "Google News Thu, 03 Sep 2026 01:06:48 GMT",
-        "title": "Dangote Cement Plc (DANGCEM) \u2014 NGX - Dabafinance"
+        "title": "Dangote Cement Profit Surges as Nigeria Firm Eyes London Listing",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZE9Ma3pjTEJCdERwWURmVFRrSzVIQzFjZmtCbXpoNUdtVmZKU1BZS2pVWlZNZjZ0Mzhua0wtYlVFN3VJWmdCWjVHMVprT05YMnM4d2JhMHdIcTNnRWlwNHVDVjZGdHF4QmxwRlZ0czgxUEJtYTBwSzJIbUFsRVpFR1IyRUdvRTR0YjI3ZVdZSVJfN19xR3ZJTzZKS0R5SmpGN244alREaHZZUVRoTERJV1JiQmx6QQ?oc=5",
+        "source": "Google News",
+        "publisher": "Bloomberg",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "age_days": 65,
+        "stale": true,
+        "date": "2026-10-28"
       },
       {
-        "source": "Google News Mon, 28 Dec 2026 06:05:12 GMT",
-        "title": "Dangote Cement, Dangote Refinery Help Drive N6.88 Trillion Christmas Eve Stock Rally - Investors King"
+        "title": "Dangote Cement Plc (DANGCE.ng) Q32026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5acHVFM1dvRmdMaElQZ09YcldQRWZuclZTZ0txOGJhOHBKVnBEVzVHUzR0OXVpZUh0N1l1NWJZZE9oNXk2ZnY3VXF4bkRVWWhVX1VxQmd5c3cteWxaMms4ZDdaQlN0ZGRDamdqTg?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "age_days": 65,
+        "stale": true,
+        "date": "2026-10-28"
       },
       {
-        "source": "Google News Sun, 27 Dec 2026 03:13:50 GMT",
-        "title": "Dangote Cement's Gboko Plant shuts down as Dumping hits Nigeria's Cement Market - Proshare"
+        "title": "NGX Market Capitalization Hits Record N165 Trillion",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmkwYl9DckZQcFRtQ0gzX3hDcUxNbmRWQVg0YnFOOFdQcElMdEUxMlhGdlV6Rjk4QS12ZlNMekNVWTVpWS1VVVAyTEE2cXI5a0tfR0Fhazdlbko1ak1zWnh1VURNNmVzNWJjLUdEbnN6ejUtUEhlclQ3N3cyREY0TlZpdExFWjNoZG1NbWpZQV9HdXlnREM1dmtUa0lUZw?oc=5",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "published_at": "2026-10-27T07:00:00+00:00",
+        "age_days": 66,
+        "stale": true,
+        "date": "2026-10-27"
       },
       {
-        "source": "Google News Wed, 30 Dec 2026 02:51:32 GMT",
-        "title": "Dangote Cement Trains 100 Machinery Specialists in Africa\u2019s Industrialisation Drive - THISDAYLIVE"
+        "title": "Dangote, Nigerian Billionaire Loses $640m as Cement Shares Fall",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDAzenhWamxyR0JXbldCUENhU1BUUlUycDdPS0k4ME9HTU9QcWo2dUNQVjllNU9DMkF5VUhnOWtSTGR2X2g4eFdDaTNEVGM4aVM0cjNTd2IzcVVET3ZJRVdsWmdNTGZES2lHRWM1UTlLMGx0eldRVUNRT0ZDeHpQc01PQ1lwazNpOEdvYTRqbl9OZXF3SkRVUTNHbi03V2o0REo4cUZCOFkzWENEMjQzcHcyOA?oc=5",
+        "source": "Google News",
+        "publisher": "Nigeria Communications Week",
+        "published_at": "2026-10-21T07:00:00+00:00",
+        "age_days": 72,
+        "stale": true,
+        "date": "2026-10-21"
       },
       {
-        "source": "Google News Wed, 28 Oct 2026 07:00:00 GMT",
-        "title": "Dangote Cement Profit Surges as Nigeria Firm Eyes London Listing - Bloomberg"
+        "title": "Dangote Cement storms London as Nigeria regains frontier status",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUNFdVpHWWhhM0RkS3Z4c1U3VnB0RG5YdWhmeGhpRHJTNElvSjlOZXZieFo4U2FZbWtvb3c1RXlldDN4S3JRa0FEU0xlLTc5MHFEN3ZqOWdYWi1xZVJwMDM4SHM1N1p6enVKcktfUjRPeWlwSU1ac0FWSDFJQUltTXV5M1N2VWVqcGZMTW1yWnBrZVdteTFYOFVEOWp5QQ?oc=5",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "published_at": "2026-09-03T07:00:00+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
       },
       {
-        "source": "Google News Mon, 28 Dec 2026 18:48:42 GMT",
-        "title": "Dangote Cement trains 100 machinery specialists in Africa\u2019s Industrialization Drive - The Guardian Nigeria News"
+        "title": "Dangote Cement Plc (DANGCEM) \u2014 NGX",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZajZNTmJDd0hUT3dUb29ndl83Y09qWHJ4bWwtUjl5cW5fRWtMTGVuNWxRTUdGc2duN0gxaHMteW55RHN0QTRucXV0TFByY0FEekdsbG1ZM0tvSjl3NmZWRWstdw?oc=5",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "published_at": "2026-09-03T01:06:48+00:00",
+        "age_days": 120,
+        "stale": true,
+        "date": "2026-09-03"
       },
       {
-        "source": "Google News Tue, 22 Dec 2026 14:35:00 GMT",
-        "title": "Dangote, BUA, Flour Mills sue CBN over FX contracts cancellation, demand N700bn damages - TheCable"
+        "title": "Dangote Cement Plc H1 2026 Results: Record Profit, Higher Margins and a Swing to Positive Net Cash",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNS3lVQmtBUlo4elQ5OTJ4Q3RrOHNlSjBsZFhUUHBDRXZKUU9EVml1N1JTNHhWcXA5Vy1oWUhpSHcxMW9oZnpyV1hHd1hiNHNPbFN1cUVWeFo2WEl2MGRlQUxvVEVsMEVKdnZDQVFZX1R2elRKZ19CUlhSaGN5TzZBZ1VfZVUtNzlmeGpVb29DQS1TNU9FX3pVVlR0ZTRpRVdKeFpweVJuV21nenV0R29XaVhoQy1fUFJGU0I4c2ljY0JCMTBsVXdOd1BKV3YzVlJYMy1qMFIzMXhkZ2hueWpJMGRBTlBSb2N4cHE4akY5NmlFbjVvSW9GUllWYjNMSEJUU29MeDBSamkyMU01TzVhZFF3?oc=5",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "published_at": "2026-08-11T07:00:00+00:00",
+        "age_days": 143,
+        "stale": true,
+        "date": "2026-08-11"
       },
       {
-        "source": "Google News Tue, 10 Nov 2026 08:00:00 GMT",
-        "title": "Dangote Cement scraps London listing, blames market conditions in blow to LSE - CNBC Africa"
+        "title": "Dangote Cement Plc (DANGCE.ng) HY2026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80RVRfM2czWUJGQ0FKbTdTMWhHR1JUaDhxbWNpMEdfSERLcU03Sk55T1pzeFhhZHRRWk43YUU4NmVhR3h0M0hLblcwb1A4bFZ3X2ZELW9BbzhCc3ZIRi1ubm01VFdEOHUxc1VNVA?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-07-30T07:00:00+00:00",
+        "age_days": 155,
+        "stale": true,
+        "date": "2026-07-30"
       },
       {
-        "source": "Google News Mon, 28 Dec 2026 21:36:40 GMT",
-        "title": "Dangote Cement trains 100 machinery specialists - Blueprint Newspapers"
+        "title": "Dangote Cement Plc (DANGCE.ng) Q12026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lcVBjNVRXNGwyZFVlMVM3eXZWeWtnbmlvNXpWaGFHT2xKRDUyRnExRUhkZWVVMkN2RkhGNkZpX0pzcDBBeVYtdG00N29jWll0S200cmhCTGtsZ0VCcTVMeDY1UXZjX3F2emEybQ?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-04-30T07:00:00+00:00",
+        "age_days": 246,
+        "stale": true,
+        "date": "2026-04-30"
       },
       {
-        "source": "Google News Mon, 26 Oct 2026 07:00:00 GMT",
-        "title": "NGX rebounds 1.65% as Dangote Cement leads N2.65trn rally - Tribune Online"
+        "title": "Dangote Cement Tops Nigeria\u2019s Tax Compliance Chart for Second Consecutive Year",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFhnWmIwRUl4OHFKWENxV01wblprTHhUZkRzMWtYaEM1UFlQYWZ3a2ZEYW5qcGw5allGOURsWmxLSGpEM2Q4bmxfOWphY1YzYVJob3piZFFOTXBvWUlkd2xrSnJjSjFmUTk3aFNfbjBCeGJZdFVQOGY4dTltT3JRZTlEQTdSUVY2cWVuUzhVaWw1akstYjU0dmpXa2ZSN0tqQ2pUVg?oc=5",
+        "source": "Google News",
+        "publisher": "Kogi Reports",
+        "published_at": "2025-11-18T08:00:00+00:00",
+        "age_days": 409,
+        "stale": true,
+        "date": "2025-11-18"
       },
       {
-        "source": "Google News Fri, 11 Dec 2026 08:00:00 GMT",
-        "title": "Investors count losses as Dangote Cement, GTCO, others face sell-off - Legit.ng"
+        "title": "DAN2034S1 Bond Yield and Price \u2014 NSENG:DAN2034S1",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zMjJWN3d1YjdoQkpISkY3dkVYZlZIZHNPbVFKTTgtamhsdkt0RXBHREVRQUZVTGRnYlFGZnhqNU1QYnBLWTJ6ZXMzdHZBYTZPQS1PSWhuT3VIUkp5Yy1QelJR?oc=5",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "published_at": "2025-11-08T21:57:43+00:00",
+        "age_days": 419,
+        "stale": true,
+        "date": "2025-11-08"
       }
     ],
     "headline_count": 12,
+    "fresh_headline_count": 0,
+    "latest_headline_date": "2026-10-29",
+    "stale": true,
+    "tone_score": 5,
+    "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
     ],
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
-      "status": "not_in_feed",
-      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+      "status": "preview",
+      "locked": true,
+      "preview_rows": 5,
+      "total_available": 5,
+      "gross_buy_shares": 1000000.0,
+      "gross_sell_shares": 128560764.0,
+      "net_shares": -127560764.0,
+      "gross_buy_value": 1071000000.0,
+      "gross_sell_value": 100002723189.43,
+      "net_value": -98931723189.43,
+      "latest": {
+        "insider_name": "Devakumar Victor Gnanadoss Edwin",
+        "role": "NON-EXECUTIVE DIRECTOR",
+        "transaction_type": "buy",
+        "volume": 1000000,
+        "price": 1071,
+        "total_value": 1071000000,
+        "dealing_date": "2026-12-21",
+        "disclosure_created_at": "2026-12-23T08:45:02+00:00",
+        "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf"
+      },
+      "rows": [
+        {
+          "insider_name": "Devakumar Victor Gnanadoss Edwin",
+          "role": "NON-EXECUTIVE DIRECTOR",
+          "transaction_type": "buy",
+          "volume": 1000000,
+          "price": 1071,
+          "total_value": 1071000000,
+          "dealing_date": "2026-12-21",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf"
+        },
+        {
+          "insider_name": "Omode Emmanuel Oladimeji",
+          "role": "HEAD, TREASURY",
+          "transaction_type": "buy",
+          "volume": null,
+          "price": 1010.64,
+          "total_value": null,
+          "dealing_date": "2026-05-04",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_OMODE_EMMANUEL_OLADIMEJI_-_NGX_Approved_-_Signed.pdf"
+        },
+        {
+          "insider_name": "Ismail Bala Mohammed",
+          "role": "TEAM LEAD, TREASURY",
+          "transaction_type": "buy",
+          "volume": null,
+          "price": 1173.23,
+          "total_value": null,
+          "dealing_date": "2026-05-08",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_ISMAIL_BALA_MOHAMMED_-_NGX_Approved_-_Signed.pdf"
+        },
+        {
+          "insider_name": "Gw Grey Pte Ltd",
+          "role": "COMPANY RELATED TO A NON-EXECUTIVE DIRECTOR, VISWANATHAN SHANKAR",
+          "transaction_type": "sell",
+          "volume": 34015691,
+          "price": 850,
+          "total_value": 28913337350,
+          "dealing_date": "2026-06-08",
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_GW_GREY_PTE_LTD_(11-06-26)_-_Signed.pdf"
+        },
+        {
+          "insider_name": "Gw Grey Pte Ltd",
+          "role": "COMPANY RELATED TO A NON-EXECUTIVE DIRECTOR, VISWANATHAN SHANKAR",
+          "transaction_type": "sell",
+          "volume": 94545073,
+          "price": 751.91,
+          "total_value": 71089385839.43,
+          "dealing_date": null,
+          "pdf_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_GW_GREY_PTE_LTD_(8-04-26)_-_Signed.pdf"
+        }
+      ],
+      "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+    "generated_at": "2027-01-01T23:14:13.223477Z",
+    "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
