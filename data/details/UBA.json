@@ -2,11 +2,11 @@
   "symbol": "UBA",
   "name": "United Bank for Africa",
   "market": "NGX",
-  "price": 39.65,
-  "change_pct": NaN,
-  "rsi": 22.834645664256882,
-  "volatility": 21.999327060563857,
-  "recommendation": "Hold",
+  "price": 42.05,
+  "change_pct": 0.0,
+  "rsi": 76.32850240513429,
+  "volatility": 43.421391901652754,
+  "recommendation": "Insufficient data",
   "overall_rating": 5,
   "technical_score": 5,
   "fundamental_score": 5,
@@ -16,117 +16,112 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "# UBA (United Bank for Africa) \u2014 NGX Research Memo\n\n**Research/education only. Not financial advice.**\n\n## 1. Executive Summary\n\n**Research label: Watch**\n\nUBA is trading at **\u20a642.05**, exactly at its **30-day high** and at both its **50-day and 200-day SMA** levels. The stock is **12.5% above its 20-day SMA** and has an **RSI-14 of 76.33**, placing it in overbought territory. Momentum confirmation is weak because the MACD line, signal line, and histogram are all reported at **0.0000**, which is neutral/uninformative rather than a clear bullish signal.\n\nThe fundamental picture is **insufficient for a company-specific verdict**: only generic Nigerian banking-sector benchmarks are available. Sentiment is mixed, with positive digital-payment and brand-expansion headlines offset by regulatory expansion constraints, a legal/consumer-protection fine, and earnings pressure from taxes and impairments.\n\n**Key reasons for Watch:**\n- Price is at the top of its 30-day range and overbought on RSI.\n- No confirmed MACD momentum signal.\n- Company-specific fundamentals are missing/generic.\n- Headline flow is mixed rather than decisively supportive.\n- Volatility is elevated at **43.42% annualized**.\n\n## 2. Technical Setup\n\n| Metric | Value | Interpretation |\n|---|---:|---|\n| Current Price | \u20a642.05 | At 30-day high |\n| 20-day SMA | \u20a637.39 | Price ~12.5% above short-term average |\n| 50-day SMA | \u20a642.05 | Price at medium-term average |\n| 200-day SMA | \u20a642.05 | Price at long-term average |\n| RSI-14 | 76.33 | Overbought |\n| MACD Line / Signal / Histogram | 0.0000 / 0.0000 / 0.0000 | Neutral / uninformative |\n| Annualized Historical Volatility | 43.42% | Elevated |\n| Monte Carlo Probability of +15% in 30 Days | 48.5% | Moderate, not decisive |\n| 30-day Low / High | \u20a635.55 / \u20a642.05 | Price at range top |\n\n**Technical verdict:** Constructive short-term positioning above the 20-day SMA, but the stock is extended and overbought at the 30-day high. The lack of MACD confirmation and the price sitting exactly at the 50-day and 200-day SMAs argue against chasing.\n\n**Entry / Target / Stop:** **N/A** \u2014 the evidence does not support a defined entry, target, or stop. A valid setup would require either a controlled pullback or clearer momentum confirmation, neither of which is present in the supplied metrics.\n\n## ",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
-      "Close": 44.3,
-      "Volume": NaN
+      "Date": "2026-01-12T00:00:00",
+      "Close": 39.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
-      "Close": 44.5,
-      "Volume": NaN
+      "Date": "2026-02-12T00:00:00",
+      "Close": 37.8,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
-      "Close": 43.1,
-      "Volume": NaN
+      "Date": "2026-03-12T00:00:00",
+      "Close": 37.95,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
-      "Close": 43.3,
-      "Volume": NaN
+      "Date": "2026-04-12T00:00:00",
+      "Close": 37.3,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
-      "Close": 43.6,
-      "Volume": NaN
+      "Date": "2026-07-12T00:00:00",
+      "Close": 37.9,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 43.5,
-      "Volume": NaN
+      "Date": "2026-08-12T00:00:00",
+      "Close": 37.9,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 43.3,
-      "Volume": NaN
+      "Date": "2026-09-12T00:00:00",
+      "Close": 36.6,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 43.1,
-      "Volume": NaN
+      "Date": "2026-10-12T00:00:00",
+      "Close": 36.6,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
+      "Date": "2026-11-12T00:00:00",
+      "Close": 36.1,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
+      "Date": "2026-12-14T00:00:00",
+      "Close": 35.75,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
+      "Date": "2026-12-15T00:00:00",
+      "Close": 35.55,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 41.4,
-      "Volume": NaN
+      "Date": "2026-12-16T00:00:00",
+      "Close": 35.7,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 41.2,
-      "Volume": NaN
+      "Date": "2026-12-17T00:00:00",
+      "Close": 35.8,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 40.4,
-      "Volume": NaN
+      "Date": "2026-12-18T00:00:00",
+      "Close": 38.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 39.5,
-      "Volume": NaN
+      "Date": "2026-12-21T00:00:00",
+      "Close": 36.6,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 40.05,
-      "Volume": NaN
+      "Date": "2026-12-22T00:00:00",
+      "Close": 36.8,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 40.0,
-      "Volume": NaN
+      "Date": "2026-12-23T00:00:00",
+      "Close": 36.8,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 39.8,
-      "Volume": NaN
+      "Date": "2026-12-24T00:00:00",
+      "Close": 37.1,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 39.1,
-      "Volume": NaN
+      "Date": "2026-12-29T00:00:00",
+      "Close": 38.5,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 39.85,
-      "Volume": NaN
+      "Date": "2026-12-30T00:00:00",
+      "Close": 41.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 39.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 39.65,
-      "Volume": NaN
+      "Date": "2026-12-31T00:00:00",
+      "Close": 42.05,
+      "Volume": 0.0
     }
   ]
 }

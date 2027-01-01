@@ -3,10 +3,10 @@
   "name": "Access Holdings Plc",
   "market": "NGX",
   "price": 22.0,
-  "change_pct": NaN,
+  "change_pct": 0.0,
   "rsi": 5.882352938754309,
   "volatility": 26.61921215014131,
-  "recommendation": "Hold",
+  "recommendation": "Insufficient data",
   "overall_rating": 5,
   "technical_score": 5,
   "fundamental_score": 5,
@@ -16,112 +16,112 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "# ACCESSCORP (Access Holdings Plc) \u2014 Research Memo  \n**Market:** Nigerian Exchange (NGX) | **Currency:** NGN | **As of:** 31 Dec 2026 (latest headline date)  \n\n---\n\n## 1. Executive Summary  \n**Research Label: Watch**  \n\n**Key Reasons**  \n- **Extreme technical oversold condition:** RSI-14 at 5.88, price at 30-day low (22.00), 13.5% below 20-day SMA (23.68).  \n- **Zero near-term upside probability:** Monte Carlo simulation shows 0.0% chance of 15% gain in 30 days.  \n- **Strong earnings momentum masked by regulatory overhang:** 9M 2026 PBT +8.3% YoY, Q3 profit doubled, N667bn PBT declared \u2014 but CBN-mandated foreign subsidiary sales create structural uncertainty.  \n- **Sector valuation compelling but opaque:** Nigerian banks trade at 2\u20135\u00d7 P/E with 4\u201312% dividend yields; company-specific financials not provided.  \n- **High headline volume & liquidity:** 50.54% of NGX traded volume in one session; top-10 performer recognition.  \n\n**Verdict:** Technicals scream capitulation; fundamentals show resilient profitability. Regulatory restructuring (forced foreign-asset exits) is the swing factor. **Watch for RSI reversal + clarity on divestiture terms before considering entry.**\n\n---\n\n## 2. Technical Setup  \n\n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current Price | 22.00 | At 30-day low; 13.5% below 20-day SMA |\n| 20-day SMA | 23.68 | Near-term resistance |\n| 50-day SMA | 22.00 | Price exactly at medium-term average |\n| 200-day SMA | 22.00 | Price at long-term average \u2014 rare confluence |\n| RSI-14 | **5.88** | **Deeply oversold** (threshold <30) |\n| MACD (Line/Signal/Hist) | 0.00 / 0.00 / 0.00 | No momentum signal; flat structure |\n| Ann. Volatility (30d) | 26.62% | Moderate for NGX financials |\n| Monte Carlo 15%\u2191 (30d) | **0.0%** | Statistically negligible near-term upside |\n| 30-day Range | 22.00 \u2013 25.00 | Trading at absolute bottom of recent range |\n\n**Entry / Target / Stop:** **N/A** \u2014 No deterministic technical trigger identified. A bullish RSI divergence (>30) with volume confirmation would be minimum prerequisite.  \n\n---\n\n## 3. Fundamental Health vs. Sector  \n\n| Dimension | Assessment | Evidence |\n|-----------|------------|----------|\n| **Profitability** | **Strong** | 9M 2026 PBT N667.36bn (+8.3% YoY); Q3 profit doubled; combined balance sheet with UBA at N87.56tn |\n| **Capital Adequacy** | **Adequate / Improving** | \u201cFirst HoldCo leads Nigeria\u2019s 10 most capitalised banks\u201d; CBN recapitalisation compliance in progress |\n| **Valuation (Sector Proxy)** | **Deep Value** | Sector P/E 2\u20135\u00d7; Dividend yield 4\u20131",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 25.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 24.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 25.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 25.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 24.7,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 24.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 23.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 23.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 22.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 22.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
       "Close": 22.0,
-      "Volume": NaN
+      "Volume": 0.0
     }
   ]
 }

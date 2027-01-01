@@ -2,11 +2,11 @@
   "symbol": "WAPCO",
   "name": "Lafarge Africa Plc",
   "market": "NGX",
-  "price": 287.2,
-  "change_pct": NaN,
-  "rsi": 8.365758754635877,
-  "volatility": 50.480835053640426,
-  "recommendation": "Hold",
+  "price": 363.7,
+  "change_pct": 0.0,
+  "rsi": 69.47082767846324,
+  "volatility": 42.61276822415934,
+  "recommendation": "Insufficient data",
   "overall_rating": 5,
   "technical_score": 5,
   "fundamental_score": 5,
@@ -16,112 +16,112 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "# WAPCO (Lafarge Africa Plc) \u2013 NGX Research Memo  \n*Prepared: 2026-07-17 | Research Use Only \u2013 Not Financial Advice*\n\n---\n\n## 1. Executive Summary  \n**Research Label: Watch**  \n\n**Key Reasons**  \n- **Technical**: Price sits at the 30\u2011day high (363.70) and exactly on the 50\u2011/200\u2011day SMAs, with RSI\u201114 at 69.5 (approaching overbought). MACD is flat (zero line), indicating no clear momentum. Monte Carlo simulation gives only a 35% probability of a 15% upside in 30 days.  \n- **Fundamental**: No company\u2011specific financials provided; only generic Nigerian banking sector benchmarks (P/E 2\u20115\u00d7, yield 4\u201112%) which are not applicable to a cement manufacturer.  \n- **Sentiment**: Headlines uniformly highlight the rebranding to **HBM Nigeria Plc** following Huaxin\u2019s takeover and cite \u201cexceptional FY 2025 earnings growth.\u201d Narrative is positive but execution risk remains.  \n- **Risk**: High historical volatility (42.6%), rebranding/integration execution risk, and Nigeria macro/currency headwinds.\n\n---\n\n## 2. Technical Setup  \n\n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current Price | 363.70 | At 30\u2011day high; above 20\u2011day SMA (331.33) |\n| 20\u2011day SMA | 331.33 | Short\u2011term trend bullish |\n| 50\u2011day SMA | 363.70 | Price at medium\u2011term average \u2013 resistance/test zone |\n| 200\u2011day SMA | 363.70 | Price at long\u2011term average \u2013 major pivot |\n| RSI\u201114 | 69.47 | Near overbought (>70); caution on chase |\n| MACD (Line/Signal/Hist) | 0.00 / 0.00 / 0.00 | No momentum signal; flat |\n| Ann. Hist. Volatility | 42.61% | Elevated \u2013 wide daily swings expected |\n| Monte Carlo (15%\u2191/30d) | 35% | Low\u2011moderate statistical upside odds |\n| 30\u2011day Range | 317.50 \u2013 363.70 | Current at top of range |\n\n**Verdict**: Price is perched at a confluence of resistance (50/200\u2011day SMAs, 30\u2011day high) with waning momentum (flat MACD) and RSI nearing overbought. A break above 363.70 on volume could signal continuation; failure may see a pullback toward the 20\u2011day SMA (331.33).  \n\n**Entry / Target / Stop**: *N/A \u2013 Insufficient technical confirmation to define levels.*\n\n---\n\n## 3. Fundamental Health vs. Sector  \n**Verdict: Insufficient data**  \n\n- The provided fundamental benchmarks reference **Nigerian banking sector** metrics (P/E 2\u20115\u00d7, dividend yield 4\u201112%), which are not relevant for a cement/building materials company.  \n- No WAPCO\u2011specific financials (revenue, margins, debt,",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
-      "Close": 342.0,
-      "Volume": NaN
+      "Date": "2026-01-12T00:00:00",
+      "Close": 340.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
-      "Close": 342.0,
-      "Volume": NaN
+      "Date": "2026-02-12T00:00:00",
+      "Close": 340.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
-      "Close": 307.9,
-      "Volume": NaN
+      "Date": "2026-03-12T00:00:00",
+      "Close": 340.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
-      "Close": 320.0,
-      "Volume": NaN
+      "Date": "2026-04-12T00:00:00",
+      "Close": 340.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-07-12T00:00:00",
+      "Close": 340.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-08-12T00:00:00",
+      "Close": 320.1,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-09-12T00:00:00",
+      "Close": 335.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 328.0,
-      "Volume": NaN
+      "Date": "2026-10-12T00:00:00",
+      "Close": 329.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-11-12T00:00:00",
+      "Close": 325.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-12-14T00:00:00",
+      "Close": 324.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-12-15T00:00:00",
+      "Close": 324.5,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-12-16T00:00:00",
+      "Close": 329.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 330.0,
-      "Volume": NaN
+      "Date": "2026-12-17T00:00:00",
+      "Close": 325.5,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 315.1,
-      "Volume": NaN
+      "Date": "2026-12-18T00:00:00",
+      "Close": 319.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 316.0,
-      "Volume": NaN
+      "Date": "2026-12-21T00:00:00",
+      "Close": 317.5,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 317.4,
-      "Volume": NaN
+      "Date": "2026-12-22T00:00:00",
+      "Close": 321.9,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 317.4,
-      "Volume": NaN
+      "Date": "2026-12-23T00:00:00",
+      "Close": 321.9,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 317.4,
-      "Volume": NaN
+      "Date": "2026-12-24T00:00:00",
+      "Close": 322.6,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 317.4,
-      "Volume": NaN
+      "Date": "2026-12-29T00:00:00",
+      "Close": 343.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 310.0,
-      "Volume": NaN
+      "Date": "2026-12-30T00:00:00",
+      "Close": 345.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 287.2,
-      "Volume": NaN
+      "Date": "2026-12-31T00:00:00",
+      "Close": 363.7,
+      "Volume": 0.0
     }
   ]
 }

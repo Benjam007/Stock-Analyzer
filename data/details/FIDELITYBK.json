@@ -2,11 +2,11 @@
   "symbol": "FIDELITYBK",
   "name": "Fidelity Bank Plc",
   "market": "NGX",
-  "price": 18.35,
-  "change_pct": NaN,
-  "rsi": 17.46031745255742,
-  "volatility": 31.503294228672086,
-  "recommendation": "Hold",
+  "price": 20.1,
+  "change_pct": 0.0,
+  "rsi": 37.499999985416686,
+  "volatility": 49.48340837914969,
+  "recommendation": "Insufficient data",
   "overall_rating": 5,
   "technical_score": 5,
   "fundamental_score": 5,
@@ -16,112 +16,112 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "# FIDELITYBK (Fidelity Bank Plc) \u2014 NGX Research Memo\n\n**Prepared by:** Particle-1  \n**Scope:** Research/education only. Not financial advice.\n\n---\n\n## 1. Executive Summary\n\n**Research label: Watch**\n\nFIDELITYBK is best classified as **Watch**, not an actionable entry, because the evidence is mixed and incomplete:\n\n- **Technical picture is neutral-to-weak:** price is essentially pinned to its 50-day and 200-day SMAs, RSI is below 50 but not oversold, and MACD is flat.\n- **Volatility is elevated:** annualized historical volatility is **49.48%**, and the Monte Carlo probability of a 15% upside move in 30 days is only **10.5%**.\n- **Fundamentals are not company-specific:** available data is sector-generic, so financial health and valuation cannot be verified from the provided evidence.\n- **Sentiment is headline-driven and politically noisy:** recent news is dominated by the Peter Obi account controversy, with mixed and unverified narratives.\n\n**Key reasons:** no confirmed trend, no company-level fundamental confirmation, high volatility, and elevated headline/political risk.\n\n---\n\n## 2. Technical Setup\n\n| Metric | Value | Interpretation |\n|---|---:|---|\n| Current Price | 20.10 | At/near major moving averages |\n| 20-day SMA | 20.13 | Price slightly below short-term average |\n| 50-day SMA | 20.10 | Price at medium-term average |\n| 200-day SMA | 20.10 | Price at long-term average |\n| RSI-14 | 37.50 | Weak momentum, not oversold |\n| MACD Line / Signal / Histogram | 0.0000 / 0.0000 / 0.0000 | No directional signal |\n| Annualized Historical Volatility | 49.48% | High volatility |\n| Monte Carlo P(+15% in 30 days) | 10.5% | Low probability of sharp upside |\n| 30-day Low / High | 19.00 / 22.00 | Wide recent range |\n\n**Technical verdict:** Neutral-to-weak. The stock is not in a confirmed uptrend, and momentum indicators do not show a clear reversal. The flat MACD and price clustering around the 50-day and 200-day SMAs suggest indecision rather than a high-conviction setup.\n\n**Entry / Target / Stop:** **N/A** \u2014 the provided evidence does not support a defined entry, target, or stop-loss structure. The 30-day range of **19.00\u201322.00** is context only, not a validated trade plan.\n\n---\n\n## 3. Fundamental Health vs. Sector\n\n**Verdict: Insufficient data for company-specific fundamental assessment.**\n\nThe available fundamental information is sector-generic:\n\n- Typical Nigerian bank P/E range: **2.0\u20135.0**\n- Typical dividend yield range: **4%\u201312%**\n- Financial health is subject to **Central Bank of Nigeria capitalization thresholds**\n\nThese are sector benchmarks, not Fidelity Bank-specific financials. The evidence does not include verified company-level metrics such as capital adequacy, NPL ratios, earnings growth, book value, liquidity, or dividend sustainability. Therefore, valuation and financial strength cannot be confirmed from the provided data.\n\n**Fundamental score reflects low confidence due to missing company-specific data, not a confirmed negative fundamental conclusion.**\n\n---\n\n## 4. Sentiment & Market Narrative\n\nRecent headlines are dominated by the **Peter Obi bank account controversy**, including claims, confirmations, disputes, and political commentary. The news flow is:\n\n- **Mixed and unverified:** headlines include both confirmation and dispute narratives.\n- **Politically charged:** the story involves campaign donations and public figures, increasing headline risk.\n- **Not fundamentally operating-driven:** most recent items do not provide verified earnings, capital, or strategy updates.\n- **Potentially supportive in",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
-      "Close": 20.25,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-01-12T00:00:00",
       "Close": 21.05,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
-      "Close": 20.65,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-04-06T00:00:00",
-      "Close": 20.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-05-06T00:00:00",
-      "Close": 20.7,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
+      "Date": "2026-02-12T00:00:00",
       "Close": 20.6,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 20.4,
-      "Volume": NaN
+      "Date": "2026-03-12T00:00:00",
+      "Close": 22.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 19.9,
-      "Volume": NaN
+      "Date": "2026-04-12T00:00:00",
+      "Close": 20.65,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-11-06T00:00:00",
+      "Date": "2026-07-12T00:00:00",
+      "Close": 21.65,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-12T00:00:00",
+      "Close": 21.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-12T00:00:00",
+      "Close": 21.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-12T00:00:00",
       "Close": 20.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 19.5,
-      "Volume": NaN
+      "Date": "2026-11-12T00:00:00",
+      "Close": 19.45,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 19.4,
-      "Volume": NaN
+      "Date": "2026-12-14T00:00:00",
+      "Close": 19.15,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 18.8,
-      "Volume": NaN
+      "Date": "2026-12-15T00:00:00",
+      "Close": 19.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 18.2,
-      "Volume": NaN
+      "Date": "2026-12-16T00:00:00",
+      "Close": 19.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 18.0,
-      "Volume": NaN
+      "Date": "2026-12-17T00:00:00",
+      "Close": 19.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 17.9,
-      "Volume": NaN
+      "Date": "2026-12-18T00:00:00",
+      "Close": 19.25,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 18.15,
-      "Volume": NaN
+      "Date": "2026-12-21T00:00:00",
+      "Close": 20.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 18.15,
-      "Volume": NaN
+      "Date": "2026-12-22T00:00:00",
+      "Close": 20.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 18.2,
-      "Volume": NaN
+      "Date": "2026-12-23T00:00:00",
+      "Close": 19.75,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 18.2,
-      "Volume": NaN
+      "Date": "2026-12-24T00:00:00",
+      "Close": 19.9,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 18.35,
-      "Volume": NaN
+      "Date": "2026-12-29T00:00:00",
+      "Close": 20.0,
+      "Volume": 0.0
     },
     {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 18.35,
-      "Volume": NaN
+      "Date": "2026-12-30T00:00:00",
+      "Close": 20.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 20.1,
+      "Volume": 0.0
     }
   ]
 }
