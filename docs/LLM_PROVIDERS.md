@@ -34,8 +34,8 @@ budget of 20 even with a few fallbacks.
 
 | Provider | Secret(s) | Model env | Default model |
 |---|---|---|---|
-| Groq | `GROQ_API_KEY` | `GROQ_MODEL` | `llama-3.3-70b-versatile` |
-| OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODEL` | `meta-llama/llama-3.3-70b-instruct:free` (keep the `:free` suffix) |
+| Groq | `GROQ_API_KEY` | `GROQ_MODEL` | `openai/gpt-oss-120b` |
+| OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODEL` | `openrouter/free` (free-models router; or a `:free` model) |
 | Gemini | `GEMINI_API_KEY` | `GEMINI_MODEL` | `gemini-flash-latest` |
 | OpenAI | `OPENAI_API_KEY` | `OPENAI_MODEL` | `gpt-4o-mini` |
 | Cloudflare Workers AI | `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` | `CLOUDFLARE_MODEL` | `@cf/meta/llama-3.3-70b-instruct-fp8-fast` |
@@ -64,3 +64,17 @@ OpenAI-compatible `/chat/completions` endpoints.
 
 Never commit keys or paste them in chat/issues. Rotate at the provider
 first if a key is ever exposed.
+
+## Model fallbacks and 404 circuit breaker
+
+Free models retire without notice (Groq `llama-3.3-70b-versatile` and
+OpenRouter `meta-llama/llama-3.3-70b-instruct:free` both 404'd). Each
+provider therefore has a fallback model list, tried in order:
+Groq `openai/gpt-oss-120b` -> `openai/gpt-oss-20b` -> `qwen/qwen3.8-27b`;
+OpenRouter `openrouter/free` -> `google/gemma-4-31b-it:free` ->
+`nvidia/nemotron-3-ultra-550b-a55b:free` -> `z-ai/glm-5.3:free`.
+Override with `GROQ_MODEL_FALLBACKS` / `OPENROUTER_MODEL_FALLBACKS`
+(comma-separated). A 404 marks that model dead for the whole process,
+refunds the budget charge, and tries the next model immediately; if every
+model for a provider is dead, its circuit opens so later stocks fail fast
+with zero calls instead of burning quota on retired models.
