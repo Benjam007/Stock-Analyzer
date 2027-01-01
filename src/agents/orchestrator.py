@@ -123,6 +123,71 @@ def clean_nan(obj):
             return 0.0
     return obj
 
+
+def load_filing_fundamentals(symbol):
+    """Load filing-first fundamentals records if present.
+
+    Expected file: data/fundamentals.json with {"records":[{symbol,
+    period_end, source_url, retrieved_at, revenue, eps,
+    operating_cash_flow, net_income, total_debt, equity,
+    book_value_per_share, dividend_per_share, shares_outstanding,
+    sector_metrics:{}, notes}]}. Missing file/records returns [] and
+    the dashboard shows the checklist as unverified work, never zeros.
+    """
+    paths=[os.path.join("data","fundamentals.json"),
+           os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),"data","fundamentals.json")]
+    for path in paths:
+        try:
+            with open(path,encoding="utf-8") as f: data=json.load(f)
+            records=data.get("records",data) if isinstance(data,dict) else data
+            out=[]
+            for r in records or []:
+                if not isinstance(r,dict) or str(r.get("symbol","")).upper()!=str(symbol).upper(): continue
+                core=[r.get(k) for k in ("revenue","eps","operating_cash_flow","equity","shares_outstanding")]
+                r=dict(r); r["completeness"]=round(sum(v is not None for v in core)/len(core),2)
+                out.append(r)
+            out.sort(key=lambda r:str(r.get("period_end","")),reverse=True)
+            return out[:8]
+        except Exception:
+            continue
+    return []
+
+def write_daily_snapshot(output_folder, summary_items):
+    """Append today's derived snapshot to data/snapshots.json.
+
+    Derived fields only (no raw vendor payloads, no personal holdings).
+    One entry per symbol per UTC date; same-day reruns replace that
+    symbol. History is capped at 365 days. run_pipeline restores the
+    deployed snapshots.json from gh-pages first so history accumulates
+    across ephemeral CI runs.
+    """
+    try:
+        os.makedirs(output_folder,exist_ok=True)
+        path=os.path.join(output_folder,"snapshots.json")
+        data={"generated_at":None,"days":{}}
+        try:
+            with open(path,encoding="utf-8") as f:
+                old=json.load(f)
+                if isinstance(old,dict) and isinstance(old.get("days"),dict): data=old
+        except Exception: pass
+        now=datetime.now(timezone.utc); day=now.date().isoformat()
+        rows={r.get("symbol"):r for r in data["days"].get(day,[]) if isinstance(r,dict)}
+        for i in summary_items:
+            rows[i["symbol"]]={k:i.get(k) for k in ("symbol","name","market","sector","price","change_pct","recommendation","technical_score","fundamental_score","sentiment_score","risk_score","rsi","volatility","confidence","crowd_phase","latest_headline_date","generated_at")}
+        data["days"][day]=sorted(rows.values(),key=lambda r:r.get("symbol") or "")
+        for old_day in sorted(data["days"])[:-365]: del data["days"][old_day]
+        data["generated_at"]=now.isoformat().replace("+00:00","Z")
+        data["note"]="Derived daily snapshots for history/paper validation. Delayed vendor-derived prices; check licence before redistribution or commercial use."
+        tmp=path+".tmp"
+        with open(tmp,"w",encoding="utf-8") as f: json.dump(clean_nan(data),f,indent=2)
+        os.replace(tmp,path)
+        print(f"[SNAPSHOT] {day}: {len(rows)} symbols, {len(data['days'])} day(s) stored")
+        return path
+    except Exception as e:
+        print(f"[WARNING] Could not write daily snapshot: {e}")
+        return None
+
+
 class Orchestrator(BaseAgent):
     """
     Orchestrates the multi-agent analysis pipeline.
@@ -432,7 +497,10 @@ state that NGX filings must be checked.
             for line in str(fundamental_summary or '').splitlines():
                 if ': ' in line:
                     k,v=line.split(': ',1); us[k]=v
-        fundamental={"sector":sector or snap.get('sector'),"market_cap":snap.get('market_cap'),
+        filing_records=load_filing_fundamentals(symbol)
+        fundamental={"sector":sector or snap.get('sector'),"filing_records":filing_records,
+          "filing_completeness":(filing_records[0].get("completeness") if filing_records else 0),
+          "filing_status":("filing record loaded; verify period/source before use" if filing_records else "no filing record loaded yet; checklist below is the work queue"),"market_cap":snap.get('market_cap'),
           "shares_outstanding":snap.get('shares_outstanding'),"value_traded":snap.get('value_traded'),
           "volume":snap.get('volume'),"change_pct":snap.get('change_pct'),"change_7d_pct":snap.get('change_7d_pct'),
           "change_ytd_pct":snap.get('change_ytd_pct'),"low_52wk":snap.get('low_52wk'),"high_52wk":snap.get('high_52wk'),
@@ -725,3 +793,4 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             json.dump(cleaned_summary, f, indent=2)
         os.replace(tmp_filepath, summary_filepath)
         print(f"\n[SUMMARY SAVED] {summary_filepath}")
+        write_daily_snapshot(output_folder, summary_items)

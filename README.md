@@ -109,3 +109,16 @@ npm run build
 The dashboard includes a private holding analyser: enter ticker, units, average buy price, optional target, horizon and portfolio value to see current value, gain/loss, approximate break-even, portfolio weight and a review label (Hold, Watch closely, Trim into strength, or Exit review) with reasons and invalidation points.
 
 Holding inputs are stored only in the visitor's browser on their device (`localStorage`), never sent to GitHub or published. A clear-data button removes them. Labels are education/research review prompts, not financial advice or instructions to hold, trim or sell.
+
+
+## Compare, paper diary and alerts
+
+Compare up to three stocks side by side in the Watchlist. The Paper
+diary and Alerts live in the My holding tab and are stored only on the
+visitor's device: paper signals are recorded before outcomes are known,
+and alerts are checked in-app against the latest published (delayed)
+data, not real-time server push. Daily derived snapshots accumulate in
+`data/snapshots.json` for history and validation. Filing-first
+fundamentals records belong in `data/fundamentals.json`; see
+`docs/FUNDAMENTALS.md`. Check vendor/NGX licence terms before public
+redistribution or commercial use; see `docs/DATA_SOURCES.md`.

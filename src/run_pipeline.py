@@ -65,6 +65,10 @@ LAST_GOOD_SUMMARY_URL = (
     "https://raw.githubusercontent.com/Benjam007/Stock-Analyzer/"
     "gh-pages/data/summary.json"
 )
+LAST_GOOD_SNAPSHOTS_URL = (
+    "https://raw.githubusercontent.com/Benjam007/Stock-Analyzer/"
+    "gh-pages/data/snapshots.json"
+)
 
 def restore_last_good_summary(output_folder):
     """Seed local summary from deployed gh-pages if it is larger.
@@ -107,6 +111,26 @@ def restore_last_good_summary(output_folder):
     os.replace(tmp, path)
     print(f"[LAST-GOOD] restored {len(remote)} rows from gh-pages (local had {len(local)})")
     return len(remote)
+
+
+def restore_daily_snapshots(output_folder):
+    """Restore accumulated snapshots.json from gh-pages if it has more days."""
+    path=os.path.join(output_folder,"snapshots.json"); local_days=0
+    try:
+        with open(path,encoding="utf-8") as f: local_days=len((json.load(f) or {}).get("days",{}))
+    except Exception: local_days=0
+    try:
+        req=urllib.request.Request(LAST_GOOD_SNAPSHOTS_URL,headers={"User-Agent":"EquityLens/1.0 (+snapshot restore)"})
+        with urllib.request.urlopen(req,timeout=20) as resp: remote=json.load(resp)
+    except Exception as e:
+        print(f"[SNAPSHOT] restore skipped ({e}); local days={local_days}"); return local_days
+    remote_days=len((remote or {}).get("days",{})) if isinstance(remote,dict) else 0
+    if remote_days<=local_days:
+        print(f"[SNAPSHOT] local days={local_days} remote days={remote_days}; keeping local"); return local_days
+    os.makedirs(output_folder,exist_ok=True); tmp=path+".tmp"
+    with open(tmp,"w",encoding="utf-8") as f: json.dump(remote,f,indent=2)
+    os.replace(tmp,path); print(f"[SNAPSHOT] restored {remote_days} day(s) from gh-pages")
+    return remote_days
 
 
 def parse_stocks_arg(stocks_str: str) -> List[Dict[str, Any]]:
@@ -194,6 +218,7 @@ def main():
         
     print(f"Starting pipeline for {len(stocks_list)} stocks...")
     restore_last_good_summary(args.output_folder)
+    restore_daily_snapshots(args.output_folder)
     
     # 2. Data: NGX from Kobo/Mansa + NGN Market consensus (env secrets);
     # Yahoo/Investing only for US history. NGX scraping is retired.

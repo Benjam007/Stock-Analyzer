@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
+import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight, GitCompareArrows, NotebookPen, Bell, BellRing, Download } from 'lucide-react';
 import Markdown from 'markdown-to-jsx';
 
 const LABELS = ['ALL','Watch','Research deeper','Entry zone','Avoid','Insufficient data'];
@@ -154,6 +154,66 @@ function HoldingAnalyser({stocks}){
  </section>;
 }
 
+
+const COMPARE_KEY='equity-lens-compare-v1';
+function CompareStocks({stocks}){
+ const defaults=['ZENITHBANK','GTCO','UBA'];
+ const [picked,setPicked]=useState(()=>{try{const v=JSON.parse(localStorage.getItem(COMPARE_KEY));return Array.isArray(v)&&v.length?v.slice(0,3):defaults;}catch{return defaults;}});
+ useEffect(()=>{try{localStorage.setItem(COMPARE_KEY,JSON.stringify(picked));}catch{}},[picked]);
+ const rows=picked.map(sym=>stocks.find(s=>s.symbol===sym)).filter(Boolean);
+ const setAt=(i,v)=>setPicked(p=>p.map((x,j)=>j===i?v:x));
+ const metrics=[['Price',s=>money(s)],['Label',s=>normalizeLabel(s.recommendation)],['Sector',s=>s.sector||SECTORS[s.symbol]||'—'],['Change',s=>s.change_pct!=null?Number(s.change_pct).toFixed(2)+'%':'—'],['Technical',s=>s.technical_score??'—'],['Fundamental',s=>s.fundamental_score??'—'],['Sentiment',s=>s.sentiment_score??'—'],['Risk score',s=>s.risk_score??'—'],['RSI',s=>fmt(s.rsi)],['Volatility',s=>fmt(s.volatility,'%')],['Crowd phase',s=>s.crowd_phase||'—'],['Consensus',s=>s.confidence||'—'],['Value traded',s=>fmt(s.value_traded)],['Latest headline',s=>s.latest_headline_date||'—']];
+ return <section className="panel compare-panel" aria-label="Compare stocks">
+  <div className="panel-head"><h3><GitCompareArrows size={17}/> Compare stocks</h3><span>Up to 3, saved on this device</span></div>
+  <p className="muted">Side-by-side research prompts, not a ranking or buy list. Compare like with like where possible, then verify filings, valuation and liquidity in each detail drawer.</p>
+  <div className="compare-selects">{[0,1,2].map(i=><label key={i}>Stock {i+1}<select value={picked[i]||''} onChange={e=>setAt(i,e.target.value)}><option value="">None</option>{stocks.map(s=><option key={s.symbol} value={s.symbol}>{s.symbol} · {s.name}</option>)}</select></label>)}</div>
+  {rows.length?<div className="compare-scroll"><table className="compare-table"><thead><tr><th>Metric</th>{rows.map(s=><th key={s.symbol}>{s.symbol}<small>{s.name}</small></th>)}</tr></thead><tbody>{metrics.map(([name,fn])=><tr key={name}><th>{name}</th>{rows.map(s=><td key={s.symbol}>{fn(s)}</td>)}</tr>)}</tbody></table></div>:<p className="muted">Choose at least one stock from the current data file.</p>}
+ </section>;
+}
+
+const PAPER_KEY='equity-lens-paper-diary-v1';
+const ALERTS_KEY='equity-lens-alerts-v1';
+function loadLocal(key,fallback){try{const v=JSON.parse(localStorage.getItem(key));return v??fallback;}catch{return fallback;}}
+function PaperDiary({stocks}){
+ const [entries,setEntries]=useState(()=>loadLocal(PAPER_KEY,[]));
+ const [ticker,setTicker]=useState('ZENITHBANK'); const [thesis,setThesis]=useState(''); const [invalidation,setInvalidation]=useState('');
+ useEffect(()=>{try{localStorage.setItem(PAPER_KEY,JSON.stringify(entries));}catch{}},[entries]);
+ const stock=stocks.find(s=>s.symbol===ticker);
+ const add=()=>{if(!stock)return; setEntries(e=>[{id:Date.now(),date:new Date().toISOString().slice(0,10),symbol:ticker,label:normalizeLabel(stock.recommendation),price:stock.price,crowd_phase:stock.crowd_phase||'',confidence:stock.confidence||'',thesis,invalidation,review_date:'',outcome:''},...e]); setThesis('');setInvalidation('');};
+ const update=(id,k,v)=>setEntries(e=>e.map(x=>x.id===id?{...x,[k]:v}:x));
+ const download=()=>{const blob=new Blob([JSON.stringify(entries,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='equity-lens-paper-diary.json';a.click();URL.revokeObjectURL(a.href);};
+ return <section className="panel paper-panel" aria-label="Paper diary">
+  <div className="panel-head"><h3><NotebookPen size={17}/> Paper diary</h3><span>Local device only</span></div>
+  <p className="muted">Record a label before knowing the outcome. Review later with fees, spread and benchmark in mind. This is how Equity Lens earns trust; no ML probability is shown until calibration is proven.</p>
+  <div className="holding-form">
+   <label>Ticker<select value={ticker} onChange={e=>setTicker(e.target.value)}>{stocks.map(s=><option key={s.symbol} value={s.symbol}>{s.symbol} · {normalizeLabel(s.recommendation)} · {money(s)}</option>)}</select></label>
+   <label>Thesis<input value={thesis} onChange={e=>setThesis(e.target.value)} placeholder="Why this label might work"/></label>
+   <label className="wide">Invalidation<input value={invalidation} onChange={e=>setInvalidation(e.target.value)} placeholder="What fact would prove this wrong?"/></label>
+  </div>
+  <div className="button-row"><button type="button" className="text-btn" onClick={add} disabled={!stock}>Add paper signal</button><button type="button" className="text-btn" onClick={download} disabled={!entries.length}><Download size={15}/> Export JSON</button><button type="button" className="text-btn danger" onClick={()=>setEntries([])} disabled={!entries.length}><Trash2 size={15}/> Clear diary</button></div>
+  {entries.length?<ul className="diary-list">{entries.map(x=>{const now=stocks.find(s=>s.symbol===x.symbol);const move=now&&x.price?((now.price/x.price-1)*100):null;return <li key={x.id}><div><strong>{x.date} · {x.symbol}</strong><span>{x.label} at {fmt(x.price)} · crowd {x.crowd_phase||'—'} · confidence {x.confidence||'—'}{move!=null?` · now ${move>=0?'+':''}${move.toFixed(1)}% before costs`:''}</span>{x.thesis&&<p><b>Thesis:</b> {x.thesis}</p>}{x.invalidation&&<p><b>Invalidation:</b> {x.invalidation}</p>}</div><label>Review date<input type="date" value={x.review_date||''} onChange={e=>update(x.id,'review_date',e.target.value)}/></label><label>Outcome<input value={x.outcome||''} onChange={e=>update(x.id,'outcome',e.target.value)} placeholder="Worked / failed / still open"/></label><button type="button" className="text-btn danger" onClick={()=>setEntries(e=>e.filter(y=>y.id!==x.id))}>Delete</button></li>;})}</ul>:<p className="muted">No paper signals yet. Add one when a label interests you, especially Entry zone, and review it honestly later.</p>}
+ </section>;
+}
+function AlertsPanel({stocks}){
+ const [alerts,setAlerts]=useState(()=>loadLocal(ALERTS_KEY,[]));
+ const [ticker,setTicker]=useState('ZENITHBANK'); const [kind,setKind]=useState('price_above'); const [value,setValue]=useState('');
+ useEffect(()=>{try{localStorage.setItem(ALERTS_KEY,JSON.stringify(alerts));}catch{}},[alerts]);
+ const triggered=a=>{const s=stocks.find(x=>x.symbol===a.ticker); if(!s)return false; if(a.kind==='price_above')return Number(s.price)>=Number(a.value); if(a.kind==='price_below')return Number(s.price)<=Number(a.value); if(a.kind==='label_is')return normalizeLabel(s.recommendation)===a.value; if(a.kind==='crowd_is')return String(s.crowd_phase||'').toLowerCase().includes(String(a.value).toLowerCase()); return false;};
+ const add=()=>{if(!ticker||!value)return; setAlerts(a=>[{id:Date.now(),ticker,kind,value,created:new Date().toISOString().slice(0,10)},...a]); setValue('');};
+ const notify=async()=>{if(!('Notification' in window)){alert('Browser notifications are not supported here. Alerts still show in-app when data refreshes.');return;} const p=await Notification.requestPermission(); if(p==='granted')new Notification('Equity Lens alerts on',{body:'In-app alerts will be checked when Equity Lens data refreshes. No server push is configured yet.'});};
+ return <section className="panel alerts-panel" aria-label="Alerts">
+  <div className="panel-head"><h3><Bell size={17}/> Alerts</h3><span>In-app, local device</span></div>
+  <p className="muted">Design: price, label and crowd-phase alerts are checked against the latest published Equity Lens data when you open or refresh the app. This is not real-time or server push yet; delayed data can trigger late. Dividend qualification and insider alerts need filing/insider feeds before they can be trusted.</p>
+  <div className="holding-form">
+   <label>Ticker<select value={ticker} onChange={e=>setTicker(e.target.value)}>{stocks.map(s=><option key={s.symbol} value={s.symbol}>{s.symbol} · {money(s)}</option>)}</select></label>
+   <label>Condition<select value={kind} onChange={e=>setKind(e.target.value)}><option value="price_above">Price at or above</option><option value="price_below">Price at or below</option><option value="label_is">Label becomes</option><option value="crowd_is">Crowd phase contains</option></select></label>
+   <label className="wide">{kind.startsWith('price')?'Price level':kind==='label_is'?'Label (Watch, Research deeper, Entry zone, Avoid)':'Crowd text (e.g. distribution)'}<input value={value} onChange={e=>setValue(e.target.value)} placeholder={kind.startsWith('price')?'120.00':kind==='label_is'?'Entry zone':'distribution'}/></label>
+  </div>
+  <div className="button-row"><button type="button" className="text-btn" onClick={add}>Add alert</button><button type="button" className="text-btn" onClick={notify}><BellRing size={15}/> Enable browser notification</button><button type="button" className="text-btn danger" onClick={()=>setAlerts([])} disabled={!alerts.length}>Clear alerts</button></div>
+  {alerts.length?<ul className="diary-list">{alerts.map(a=>{const s=stocks.find(x=>x.symbol===a.ticker);const hit=triggered(a);return <li key={a.id} className={hit?'alert-hit':''}><div><strong>{a.ticker} · {a.kind.replaceAll('_',' ')} {a.value}</strong><span>{hit?'Triggered in latest data':'Not triggered'} · latest {s?money(s):'—'} · {s?normalizeLabel(s.recommendation):'—'} · crowd {s?.crowd_phase||'—'} · created {a.created}</span></div><button type="button" className="text-btn danger" onClick={()=>setAlerts(x=>x.filter(y=>y.id!==a.id))}>Delete</button></li>;})}</ul>:<p className="muted">No alerts yet.</p>}
+ </section>;
+}
+
 export default function App(){
   const [stocks,setStocks]=useState([]);
   const [selected,setSelected]=useState('');
@@ -230,7 +290,7 @@ export default function App(){
           <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
       </section>}
 
-      {tab==='holding' && <HoldingAnalyser stocks={stocks}/>}
+      {tab==='holding' && <><HoldingAnalyser stocks={stocks}/><PaperDiary stocks={stocks}/><AlertsPanel stocks={stocks}/></>}
 
       {tab==='learn' && <section className="panel learn-panel" aria-label="Learn">
         <div className="panel-head"><div><h3>Learn</h3><p className="muted">Beginner principles from the Nigerian investing guidebook, organised by topic.</p></div><span>Separate from the research dashboard</span></div>
@@ -258,6 +318,8 @@ export default function App(){
           </button>)})}</div>
       </section>}
 
+      {(tab==='home'||tab==='watchlist') && <CompareStocks stocks={stocks}/>}
+
       {(tab==='home'||tab==='events') && <section className="grid2">
         <article className="panel"><div className="panel-head"><h3><Users size={17}/> Crowd & insider flow</h3></div>
           <ol className="phases">{['Quiet accumulation','Recognition','Popularity / mania','Distribution','Capitulation / neglect'].map((p,i)=><li key={p}><b>{i+1}</b>{p}</li>)}</ol>
@@ -284,7 +346,7 @@ export default function App(){
         {detail && detailTab==='fundamental' && <div>
           <MetricGrid items={[['Market cap',fmt(detail.fundamental?.market_cap)],['Shares outstanding',fmt(detail.fundamental?.shares_outstanding)],['Value traded',fmt(detail.fundamental?.value_traded)],['52wk low',fmt(detail.fundamental?.low_52wk)],['52wk high',fmt(detail.fundamental?.high_52wk)],['YTD',fmt(detail.fundamental?.change_ytd_pct,'%')],['P/E',detail.fundamental?.valuation?.pe??'—'],['Price/book',detail.fundamental?.valuation?.price_to_book??'—'],['Dividend yield',detail.fundamental?.valuation?.dividend_yield_pct??'—'],['Profit margin',detail.fundamental?.valuation?.profit_margin_pct??'—'],['Revenue growth',detail.fundamental?.valuation?.revenue_growth_pct??'—'],['Debt/equity',detail.fundamental?.valuation?.debt_to_equity??'—']]}/>
           <MetricGrid items={[['Liquidity tier',detail.fundamental?.derived?.liquidity_tier||'—'],['Turnover % of market cap',fmt(detail.fundamental?.derived?.turnover_pct_of_market_cap,'%')],['Position in 52wk range',fmt(detail.fundamental?.derived?.position_in_52wk_pct,'%')],['Change 7d',fmt(detail.fundamental?.change_7d_pct,'%')]]}/>
-          {detail.fundamental?.filing_checklist?.length>0 && <p className="muted"><b>Filing checklist for this sector:</b> {detail.fundamental.filing_checklist.join(' · ')}.</p>}
+          {detail.fundamental?.filing_checklist?.length>0 && <div><h4>Filing checklist</h4><ul className="plain-list checklist">{detail.fundamental.filing_checklist.map(x=><li key={x}><span>Verify in filing</span>{x}</li>)}</ul><p className="muted">Record period end, source URL and retrieval date for each item. Vendor ratios are hints only; missing filing data stays missing, never estimated.</p></div>}
           <p className="muted"><b>Source:</b> {detail.fundamental?.source||'Filing-first'}.</p>
           {detail.fundamental?.missing?.length>0 && <p className="muted"><b>Not in feed (verify in NGX filings):</b> {detail.fundamental.missing.join(', ')}. Missing is not zero; no P/E or yield is invented.</p>}
           <p className="muted">{detail.fundamental?.note}</p>
@@ -301,7 +363,7 @@ export default function App(){
         <p className="muted">Research prompts, not instructions. Legacy entry/target/stop stay hidden until valuation, liquidity and invalidation are verified.</p><button type="button" className="back-btn bottom-back" onClick={closeDetail}><ArrowLeft size={18}/> Back to watchlist</button>
       </section></div>}
 
-      <footer>Equity Lens is a shared research and education desk. Not financial advice, not a stock-tip service, and no returns are guaranteed. Verify prices, filings and dividends at primary sources before any decision.</footer>
+      <footer>Equity Lens is a shared research and education desk. Not financial advice, not a stock-tip service, and no returns are guaranteed. Verify prices, filings and dividends at primary sources before any decision. Market data is delayed and vendor-derived; check Kobo/Mansa, NGN Market and NGX licence terms before public redistribution or commercial use.</footer>
     </main>
 
     <nav className="bottom-nav">

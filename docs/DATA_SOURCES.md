@@ -100,3 +100,16 @@ Order: NGX filings/disclosures (truth) -> BusinessDay markets/company
 coverage (businessday.ng RSS) -> Google News headlines -> social last.
 BusinessDay headlines are sentiment/context only and never override a
 consensus Conflict or filing evidence.
+
+
+## Licence note before sharing or commercial use (2027-01-02)
+
+Equity Lens is currently a personal research/education desk shared
+with a small circle. Before wider public redistribution, charging,
+advertising, or building a product on vendor-derived prices, verify in
+writing: Kobo Terminal, Mansa API and NGN Market free-tier display /
+redistribution terms; NGX market-data licensing for derived display;
+BusinessDay headline/link use; and Nigerian SEC positioning as general
+education, not personalised investment advice or a paid tip service.
+Free tiers are assumed personal-research only until proven otherwise.
+Daily snapshots store derived fields only for the same reason.
