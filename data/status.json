@@ -1,7 +1,7 @@
 {
-  "status": "fresh",
-  "analysed": 39,
+  "status": "stale",
+  "analysed": 0,
   "total": 39,
-  "reason": "",
-  "generated_at": "2027-01-01T21:58:19.920296Z"
+  "reason": "No fresh analysis this run; showing last good research data if available",
+  "generated_at": "2027-01-01T22:15:50.642851Z"
 }

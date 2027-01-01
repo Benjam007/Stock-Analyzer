@@ -2,144 +2,131 @@
   "symbol": "SEPLAT",
   "name": "Seplat Energy Plc",
   "market": "NGX",
-  "sector": "Energy",
-  "price": 15918.6,
-  "change_pct": 0.0,
-  "confidence": "Medium",
-  "sources": [
-    "kobo",
-    "ngn_market"
-  ],
-  "value_traded": 479199711.5,
-  "market_cap": 9550277488734.6,
-  "rsi": 99.7871942529461,
-  "volatility": 9602.497445677047,
-  "recommendation": "Research deeper",
+  "price": 510.0,
+  "change_pct": NaN,
+  "rsi": 35.430463575830444,
+  "volatility": 40.57495496259222,
+  "recommendation": "Hold",
   "overall_rating": 5,
   "technical_score": 5,
-  "fundamental_score": 6,
+  "fundamental_score": 5,
   "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research deeper** \u2013 The stock shows extreme technical overbought conditions (RSI\u202f\u2248\u202f99.8) with no momentum (MACD\u202f=\u202f0) and a 0\u202f% probability of a 15\u202f% upside in the next 30\u202fdays. Fundamental data hint at solid recent performance (142\u202f% PAT growth, stake increase to 22.05\u202f% and a $281.6\u202fm asset sale), but missing earnings, dividend cover and valuation metrics prevent a definitive judgment.\n\n**Technical Setup**  \n- Current price (NGN\u202f15,918.60) sits exactly on the 50\u2011day and 200\u2011day SMAs.  \n- RSI\u202f=\u202f99.79 \u2192 severe overbought; no bullish momentum (MACD\u202f=\u202f0).  \n- Annualized volatility\u202f=\u202f9,602\u202f% \u2192 extremely high price swings.  \n- Monte Carlo 0\u202f% chance of 15\u202f% upside in 30\u202fdays.  \n\n*Entry/target/stop*: **N/A** \u2013 no clear support or upside catalyst identified.\n\n**Fundamental Health vs. Sector**  \n- Recent 9\u2011month profit after tax up 142\u202f% driven by higher oil prices and output.  \n- Completed $281.6\u202fm sale of a 10\u202f% NNPC JV stake, suggesting capital discipline.  \n- Chairman change to Tony\u202fElumelu (22.05\u202f% stake) signals insider confidence.  \n- No P/E, dividend cover, or book value provided; valuation remains opaque.  \n\n*Verdict*: **Solid recent fundamentals** but **valuation uncertainty** \u2192 moderate fundamental strength.\n\n**Sentiment & Market Narrative**  \n- Multiple headlines (Jan\u202f1\u202f2027) highlight Elumelu\u2019s assumption of chairman duties and stake increase, portraying a positive leadership transition.  \n- Profit surge and asset sale reinforce a narrative of operational improvement and value creation.  \n- Overall sentiment appears **constructive**, though the extreme technical overbought level may temper immediate optimism.\n\n**Risk Warnings & Guidelines**  \n- **High volatility** (\u2248\u202f9,600\u202f% annualized) can cause sharp price swings.  \n- **Technical overbought** (RSI\u202f\u2248\u202f99.8) suggests a potential reversal; no momentum support.  \n- **Liquidity** appears limited (conservative volume\u202f\u2248\u202f31,218), increasing execution risk.  \n\n*Execution guidelines*:  \n- Use **small position sizes** relative to portfolio.  \n- Prefer **limit orders** near the 50\u2011day SMA (\u2248\u202fNGN\u202f15,918) to avoid slippage.  \n- Set a **tight stop\u2011loss** below the recent 30\u2011day low (\u2248\u202fNGN\u202f477) only if entering; otherwise remain out until clearer signals appear.",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 570.04,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 565.07,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 574.02,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 566.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 566.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 520.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 534.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 525.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 477.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 488.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 498.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 496.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 500.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 504.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 499.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 500.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 514.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 568.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 564.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 554.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 550.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-12-06T00:00:00",
       "Close": 542.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-31T00:00:00",
-      "Close": 15918.6,
-      "Volume": 31218.0
+      "Date": "2026-06-15T00:00:00",
+      "Close": 520.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 534.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 525.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 477.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 488.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 498.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 496.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 500.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 504.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 499.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 500.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 510.0,
+      "Volume": NaN
     }
   ]
 }
