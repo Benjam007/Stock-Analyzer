@@ -325,6 +325,64 @@ state that NGX filings must be checked.
         except Exception as e:
             return f"Error fetching US fundamental data: {e}"
 
+
+    def build_detail_tabs(self, symbol, name, df, is_ngx, snapshot, sector, tech, fundamental_summary, headlines):
+        snap=snapshot or {}
+        hist=[]
+        d=df.tail(180).copy()
+        d['sma20']=d['Close'].rolling(20).mean(); d['sma50']=d['Close'].rolling(50).mean()
+        for _,r in d.iterrows():
+            hist.append({"date":str(r.get('Date'))[:10],"close":float(r['Close']) if pd.notna(r['Close']) else None,
+              "volume":float(r['Volume']) if 'Volume' in d and pd.notna(r['Volume']) else None,
+              "sma_20":float(r['sma20']) if pd.notna(r['sma20']) else None,
+              "sma_50":float(r['sma_50']) if pd.notna(r['sma_50']) else None})
+        closes=[h['close'] for h in hist if h['close']]
+        support=min(closes[-90:]) if closes else None; resistance=max(closes[-90:]) if closes else None
+        technical={"history_days":len(df),"series":hist,"current_price":tech['current_price'],
+          "sma_20":tech['sma_20'] if len(df)>=20 else None,"sma_50":tech['sma_50'] if len(df)>=50 else None,
+          "sma_200":tech['sma_200'] if len(df)>=200 else None,"rsi_14":tech['rsi'] if len(df)>=15 else None,
+          "macd":tech['macd'] if len(df)>=26 else None,"macd_signal":tech['macd_signal'] if len(df)>=26 else None,
+          "macd_hist":tech['macd_hist'] if len(df)>=26 else None,"volatility_pct":tech['volatility'],
+          "support_90d":support,"resistance_90d":resistance,"low_30d":tech['min_30d'],"high_30d":tech['max_30d'],
+          "trend":("above SMA20" if len(df)>=20 and tech['current_price']>=tech['sma_20'] else "below SMA20" if len(df)>=20 else "insufficient history"),
+          "consensus":{"confidence":snap.get('confidence'),"sources":snap.get('sources',[]),"source_prices":snap.get('source_prices'),"spread_pct":snap.get('price_spread_pct'),"trade_date":snap.get('trade_date')},
+          "ml":{"status":"paper_validation_only","calibrated":False,"probability":None,
+                "note":"No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."},
+          "missing":[] if len(df)>=50 else ["50+ sessions for SMA50/MACD reliability"] if len(df)>=20 else ["20+ sessions for SMA20/RSI reliability"]}
+        # fundamental structured, filing-first honest
+        us={}
+        if not is_ngx:
+            for line in str(fundamental_summary).splitlines():
+                if ': ' in line:
+                    k,v=line.split(': ',1); us[k]=v
+        fundamental={"sector":sector or snap.get('sector'),"market_cap":snap.get('market_cap'),
+          "shares_outstanding":snap.get('shares_outstanding'),"value_traded":snap.get('value_traded'),
+          "volume":snap.get('volume'),"change_pct":snap.get('change_pct'),"change_7d_pct":snap.get('change_7d_pct'),
+          "change_ytd_pct":snap.get('change_ytd_pct'),"low_52wk":snap.get('low_52wk'),"high_52wk":snap.get('high_52wk'),
+          "valuation":{"pe":us.get('P/E Ratio (Trailing)'),"forward_pe":us.get('P/E Ratio (Forward)'),
+            "price_to_book":us.get('Price-to-Book (P/B)'),"ev_ebitda":us.get('EV/EBITDA'),
+            "dividend_yield_pct":us.get('Dividend Yield'),"profit_margin_pct":us.get('Profit Margin'),
+            "revenue_growth_pct":us.get('Revenue Growth (YoY)'),"debt_to_equity":us.get('Total Debt/Equity')},
+          "source":"NGX/company filings first; vendor snapshot for price/market cap only" if is_ngx else "yfinance snapshot; verify in filings",
+          "missing":(["EPS/P/E","book value/P/B","dividend history & cover","operating cash flow","debt & finance costs"] if is_ngx else []),
+          "note":"Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results." if is_ngx else "Snapshot ratios can be stale; verify in filings.",
+          "raw_summary":fundamental_summary}
+        heads=[]
+        for line in str(headlines).splitlines():
+            line=line.strip()
+            if line.startswith('- ['):
+                heads.append({"source":line[3:].split(']')[0],"title":line.split('] ',1)[-1]})
+        ytd=snap.get('change_ytd_pct'); rsi=tech['rsi']
+        phase="insufficient evidence"
+        if ytd is not None:
+            phase="popularity / crowding risk" if ytd>100 and rsi>65 else "recognition" if ytd>30 else "quiet / neglect" if ytd<0 else "early recognition"
+        sentiment={"headlines":heads,"headline_count":len(heads),
+          "sources":sorted(set(h['source'].split()[0] for h in heads)),
+          "crowd_phase":phase,"crowd_evidence":f"YTD {ytd}%, RSI {rsi:.1f}" if ytd is not None else "No YTD/consensus evidence in feed",
+          "insider":{"status":"not_in_feed","note":"Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."},
+          "note":"BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."}
+        return {"technical":technical,"fundamental":fundamental,"sentiment":sentiment}
+
     def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None, use_llm: bool = True, sector: str = None) -> Dict[str, Any]:
         """Run the full multi-agent pipeline on a stock."""
         print(f"\nAnalyzing stock: {symbol} - {name}...")
@@ -340,7 +398,7 @@ MACD Line: {tech_metrics['macd']:.4f}
 MACD Signal Line: {tech_metrics['macd_signal']:.4f}
 MACD Histogram: {tech_metrics['macd_hist']:.4f}
 Annualized Historical Volatility: {tech_metrics['volatility']:.2f}%
-Monte Carlo Probability of reaching 15% upside in 30 days: {tech_metrics['mc_prob_15pct_up']:.1f}%
+ML/Monte Carlo: uncalibrated simulation excluded; paper validation only, no probability claim.
 30-day Low: {tech_metrics['min_30d']:.2f}
 30-day High: {tech_metrics['max_30d']:.2f}
 """
@@ -408,7 +466,8 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             "target_2": json_meta.get("target_2", "N/A"),
             "stop_loss": json_meta.get("stop_loss", "N/A"),
             "report_md": narrative_report,
-            "price_history": df.tail(100)[['Date', 'Close', 'Volume']].to_dict('records')
+            "price_history": df.tail(100)[['Date', 'Close', 'Volume']].to_dict('records'),
+            **self.build_detail_tabs(symbol,name,df,is_ngx,snapshot,sector,tech_metrics,fundamental_summary,news_headlines)
         }
         
     def _write_status(self, output_folder, status, analysed, total, reason=""):

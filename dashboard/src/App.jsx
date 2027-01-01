@@ -47,6 +47,24 @@ function money(stock){
   const n=Number(stock.price); return Number.isFinite(n)?cur+n.toLocaleString(undefined,{maximumFractionDigits:2}):'—';
 }
 
+
+function fmt(v,suffix=''){return v==null||v===''||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString(undefined,{maximumFractionDigits:2})+suffix;}
+function Chart({series,support,resistance}){
+ const pts=(series||[]).filter(x=>Number.isFinite(Number(x.close)));
+ if(pts.length<2) return <p className="muted">Chart needs at least 2 sessions of history. Consensus close is shown in metrics; no fake line is drawn.</p>;
+ const vals=pts.flatMap(x=>[x.close,x.sma_20,x.sma_50].filter(v=>Number.isFinite(Number(v)))).map(Number);
+ let min=Math.min(...vals),max=Math.max(...vals); if(min===max){min*=0.99;max*=1.01;}
+ const W=640,H=220,P=14; const X=i=>P+i*(W-2*P)/(pts.length-1); const Y=v=>H-P-(Number(v)-min)*(H-2*P)/(max-min);
+ const line=k=>pts.map((x,i)=>Number.isFinite(Number(x[k]))?`${X(i)},${Y(x[k])}`:null).filter(Boolean).join(' ');
+ return <div className="chart-wrap"><svg className="price-chart" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Price chart, ${pts.length} sessions, low ${fmt(min)} high ${fmt(max)}`}>
+  {support!=null&&<line x1={P} x2={W-P} y1={Y(support)} y2={Y(support)} className="sr-line support"/>}
+  {resistance!=null&&<line x1={P} x2={W-P} y1={Y(resistance)} y2={Y(resistance)} className="sr-line resistance"/>}
+  <polyline points={line('sma_50')} className="chart-line sma50"/><polyline points={line('sma_20')} className="chart-line sma20"/>
+  <polyline points={line('close')} className="chart-line close"/></svg>
+  <div className="chart-legend"><span className="lg close">Close</span><span className="lg sma20">SMA20</span><span className="lg sma50">SMA50</span><span>{pts[0].date} → {pts[pts.length-1].date} · {pts.length} sessions</span></div></div>;
+}
+function MetricGrid({items}){return <div className="metrics">{items.map(([k,v])=><div key={k}><span>{k}</span><strong>{v}</strong></div>)}</div>;}
+
 export default function App(){
   const [stocks,setStocks]=useState([]);
   const [selected,setSelected]=useState('');
@@ -57,7 +75,7 @@ export default function App(){
   const [label,setLabel]=useState('ALL');
   const [sector,setSector]=useState('ALL');
   const [tab,setTab]=useState('home');
-  const [dataStatus,setDataStatus]=useState(null);
+  const [dataStatus,setDataStatus]=useState(null); const [detailTab,setDetailTab]=useState('technical');
 
   const loadSummary=async()=>{
     setLoading(true); setError('');
@@ -153,11 +171,32 @@ export default function App(){
       {selectedStock && <section className="panel detail" aria-live="polite">
         <div className="panel-head"><div><span className="eyebrow">Stock detail</span><h3>{selectedStock.symbol} · {selectedStock.name}</h3></div>
         <em className={`label ${normalizeLabel(selectedStock.recommendation).replaceAll(' ','-').toLowerCase()}`}>{normalizeLabel(selectedStock.recommendation)}</em></div>
-        <div className="metrics">
-          {[['Price in data file',money(selectedStock)],['RSI',selectedStock.rsi?.toFixed?.(1)??'—'],['Volatility',selectedStock.volatility?`${Number(selectedStock.volatility).toFixed(1)}%`:'—'],['Risk score',selectedStock.risk_score??'—'],['Fundamental score',selectedStock.fundamental_score??'—'],['Sentiment score',selectedStock.sentiment_score??'—']].map(([k,v])=><div key={k}><span>{k}</span><strong>{v}</strong></div>)}
+        <MetricGrid items={[['Price in data file',money(selectedStock)],['Sector',selectedStock.sector||SECTORS[selectedStock.symbol]||'—'],['Consensus',detail?.technical?.consensus?.confidence||selectedStock.confidence||'—'],['Technical score',selectedStock.technical_score??'—'],['Fundamental score',selectedStock.fundamental_score??'—'],['Sentiment score',selectedStock.sentiment_score??'—']]}/>
+        <div className="chips detail-tabs" role="tablist" aria-label="Stock detail tabs">
+          {[['technical','Technical'],['fundamental','Fundamental'],['sentiment','Sentiment & insider'],['memo','Memo']].map(([id,text])=>
+          <button key={id} type="button" role="tab" aria-selected={detailTab===id} className={detailTab===id?'chip active':'chip'} onClick={()=>setDetailTab(id)}>{text}</button>)}
         </div>
-        <p className="muted">Legacy entry/target/stop fields are hidden until valuation, liquidity and invalidation are verified. Treat memos as research prompts, not instructions.</p>
-        {detail?.report_md ? <div className="memo"><Markdown>{detail.report_md}</Markdown></div> : <p className="muted">Detail memo not available for this ticker yet.</p>}
+        {!detail && <p className="muted">Detail file not available for this ticker yet. Summary metrics above are from the last published run.</p>}
+        {detail && detailTab==='technical' && <div>
+          <Chart series={detail.technical?.series||detail.price_history?.map(x=>({date:String(x.Date).slice(0,10),close:x.Close,volume:x.Volume}))} support={detail.technical?.support_90d} resistance={detail.technical?.resistance_90d}/>
+          <MetricGrid items={[['Trend',detail.technical?.trend||'—'],['SMA20',fmt(detail.technical?.sma_20)],['SMA50',fmt(detail.technical?.sma_50)],['SMA200',fmt(detail.technical?.sma_200)],['RSI-14',fmt(detail.technical?.rsi_14)],['MACD',fmt(detail.technical?.macd)],['MACD signal',fmt(detail.technical?.macd_signal)],['MACD hist',fmt(detail.technical?.macd_hist)],['Volatility',fmt(detail.technical?.volatility_pct,'%')],['Support 90d',fmt(detail.technical?.support_90d)],['Resistance 90d',fmt(detail.technical?.resistance_90d)],['History sessions',detail.technical?.history_days??'—']]}/>
+          {detail.technical?.missing?.length>0 && <p className="muted">Missing / unreliable yet: {detail.technical.missing.join('; ')}.</p>}
+          <p className="muted"><b>ML:</b> {detail.technical?.ml?.note||'Paper validation only; no calibrated probability shown.'}</p>
+        </div>}
+        {detail && detailTab==='fundamental' && <div>
+          <MetricGrid items={[['Market cap',fmt(detail.fundamental?.market_cap)],['Shares outstanding',fmt(detail.fundamental?.shares_outstanding)],['Value traded',fmt(detail.fundamental?.value_traded)],['52wk low',fmt(detail.fundamental?.low_52wk)],['52wk high',fmt(detail.fundamental?.high_52wk)],['YTD',fmt(detail.fundamental?.change_ytd_pct,'%')],['P/E',detail.fundamental?.valuation?.pe??'—'],['Price/book',detail.fundamental?.valuation?.price_to_book??'—'],['Dividend yield',detail.fundamental?.valuation?.dividend_yield_pct??'—'],['Profit margin',detail.fundamental?.valuation?.profit_margin_pct??'—'],['Revenue growth',detail.fundamental?.valuation?.revenue_growth_pct??'—'],['Debt/equity',detail.fundamental?.valuation?.debt_to_equity??'—']]}/>
+          <p className="muted"><b>Source:</b> {detail.fundamental?.source||'Filing-first'}.</p>
+          {detail.fundamental?.missing?.length>0 && <p className="muted"><b>Not in feed (verify in NGX filings):</b> {detail.fundamental.missing.join(', ')}. Missing is not zero; no P/E or yield is invented.</p>}
+          <p className="muted">{detail.fundamental?.note}</p>
+        </div>}
+        {detail && detailTab==='sentiment' && <div>
+          <MetricGrid items={[['Crowd phase',detail.sentiment?.crowd_phase||'—'],['Evidence',detail.sentiment?.crowd_evidence||'—'],['Headlines',detail.sentiment?.headline_count??0],['Sources',(detail.sentiment?.sources||[]).join(', ')||'—']]}/>
+          <p className="muted"><b>Insider flow:</b> {detail.sentiment?.insider?.note||'Verify director dealings in NGX disclosures.'}</p>
+          {detail.sentiment?.headlines?.length ? <ul className="headlines">{detail.sentiment.headlines.map((h,i)=><li key={i}><span>{h.source}</span>{h.title}</li>)}</ul> : <p className="muted">No headlines in this run (deterministic tail or no recent BusinessDay/Google News matches).</p>}
+          <p className="muted">{detail.sentiment?.note}</p>
+        </div>}
+        {detail && detailTab==='memo' && (detail.report_md ? <div className="memo"><Markdown>{detail.report_md}</Markdown></div> : <p className="muted">Detail memo not available for this ticker yet.</p>)}
+        <p className="muted">Research prompts, not instructions. Legacy entry/target/stop stay hidden until valuation, liquidity and invalidation are verified.</p>
       </section>}
 
       <footer>Equity Lens is a shared research and education desk. Not financial advice, not a stock-tip service, and no returns are guaranteed. Verify prices, filings and dividends at primary sources before any decision.</footer>
