@@ -2,143 +2,131 @@
   "symbol": "GTCO",
   "name": "Guaranty Trust Holding Co",
   "market": "NGX",
-  "price": 115.0,
-  "change_pct": 0.9657594381035947,
-  "confidence": "Medium",
-  "sources": [
-    "kobo",
-    "ngn_market"
-  ],
-  "value_traded": 1830121080.6,
-  "market_cap": 4203276394110.0,
-  "rsi": 39.610894940771125,
-  "volatility": 82.20684157909265,
-  "recommendation": "Research deeper",
+  "price": 125.55,
+  "change_pct": NaN,
+  "rsi": 38.47850055008005,
+  "volatility": 57.963231264535686,
+  "recommendation": "Hold",
   "overall_rating": 5,
-  "technical_score": 4,
-  "fundamental_score": 6,
+  "technical_score": 5,
+  "fundamental_score": 5,
   "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "Let me analyze the evidence carefully.\n\nStock: GTCO (Guaranty Trust Holding Co), market: NGX.\n\nDeterministic technical metrics:\n- Current Price: 115.00\n- 20-day SMA: 129.70\n- 50-day SMA: 115.00\n- 200-day SMA: 115.00\n- RSI-14: 39.61 (neutral, below 50)\n- MACD: 0.0000 line, 0.0000 signal, 0.0000 histogram (flat/neutral)\n- Annualized historical volatility: 82.21% (very high)\n- Monte Carlo probability of reaching 15% upside in 30 days: 11.5% (low probability)\n- 30-day Low: 115.00, 30-day High: 136.00\n\nPrice 115.00 equals 50-day and 200-day SMA. Price below 20-day SMA (129.70). RSI 39.61 indicates weak momentum, not overbought. MACD flat at zero.\n\nFundamental data:\n- Price NGN 115.0, sources agree (kobo, ngn_market), spread 0.0%, confidence Medium.\n- Change: 0.9657% | 7d: -0.43% | YTD: None%\n- Volume: 16,063,082; Value traded NGN 1,830,121,080.6\n- Market cap NGN: 4,203,276,394,110 (~4.2 trillion NGN)\n- Shares outstanding: 36,550,229,514\n- Sector: FINANCIAL SERVICES; 52wk range 90.0 - 156.95\n- Earnings, dividend cover, book value NOT available \u2014 must verify in NGX filings.\n\nHeadlines (unverified sentiment):\n- GTCO leads Nigeria's 10 most capitalized banks in 2026 (multiple sources)\n- H1 2026 results: profit before tax N603.03bn, interim dividend N1 (unverified)\n- GTCO secures NGX extension for H1 2026 results\n- Various mentions of market cap hits N27.4tn in July (with other banks)\n\nDeterministic research label: \"Research deeper\" (authoritative, use exactly this label).\n\nWait \u2014 the instruction says: \"Deterministic research label (authoritative, use exactly this label and no other): Research deeper\". So the recommendation label must be \"Research deeper\". But also the memo must include \"Research label (Watch / Research deeper / Entry zone / Avoid / Insufficient data)\". So the label is \"Research deeper\".\n\nAlso: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" Price, liquidity (volume present), consensus (price sources agree) are present. So label options: Watch or Research deeper. The deterministic label says Research deeper.\n\nNow, entry/target/stop: \"What the deterministic metrics say; entry/target/stop only if evidence supports them, else N/A.\" Do not invent entry/target/stop prices. Let's see:\n\n- Current price 115.00. 30-day low 115.00, 30-day high 136.00.\n- Price is below 20-day SMA (129.70) \u2192 bearish short-term signal. Price at/below 50-day and 200-day SMA (115.00) \u2192 price at the 50/200 SMA, neutral-to-below.\n- RSI 39.61: neutral, below 50, not oversold (not below 30).\n- MACD flat at zero: no momentum.\n- High volatility 82.21% annualized.\n- Monte Carlo: 11.5% probability of reaching 15% upside in 30 days \u2014 low.\n- 52-week range: 90.0 - 156.95. Current 115 is within range.\n\nLet's think: Is there any supported entry? The 30-day low is 115.00 and current price is 115.00. The 20-day SMA is 129.70 above price. The 50/200 SMA at 115.00. Price at the 50/200 SMA could act as support. But no clear breakout. The Monte Carlo says only 11.5% chance of 15% upside in 30 days. The RSI is neutral. There's no pullback signal to buy; price is below the 20-day SMA, indicating short-term weakness. A \"Research deeper\" label suggests no trade signal.\n\n- Resistance: 20-day SMA 129.70, then 30-day high 136.00, 52-week high 156.95.\n- Support: 50/200 SMA 115.00, 30-day low 115.00.\n\nHmm, but maybe there's a nuance: The current price equals the 50-day and 200-day SMA, and equals the 30-day low. That could be a \"potential support\" but no confirmation. I'll go with N/A to avoid inventing.\n\nNow compute scores for JSON:\n- technical_score: 1-10. Technical picture: price below 20-SMA (bearish short-term), RSI neutral (39.61), MACD flat, high volatility (82.21%), low Monte Carlo upside probability (11.5%). This is weak/neutral-bearish. Score maybe 3 or 4. Let's think: The metrics indicate no momentum, price below short-term average, high volatility. I'd give technical_score = 3.\n\n- fundamental_score: Fundamentals not fully available (earnings, P/E, yield missing). But we have market cap, sector, price consensus, dividend info from headlines (interim dividend N1 mentioned, H1 profit N603bn). But fundamentals data says \"Earnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\" So fundamental score should reflect insufficient fundamental detail. But we have some: market cap ~4.2tn NGN, sector financial services, price consensus. I'd give fundamental_score = 4 maybe (low-moderate due to missing earnings). Hmm.\n\nLet's assign: fundamental_score = 4 (limited data: missing earnings/P&E/yield; only market cap, sector, price data available).\n\n- sentiment_score: Headlines positive (leads top 10 most capitalized banks, H1 profit, dividend). But unverified. Sentiment suggests positive narrative. Score maybe 6.\n\n- risk_score: High volatility 82.21%, high uncertainty, missing fundamentals, low Monte Carlo upside. Risk",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 136.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 136.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 133.4,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 135.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 134.7,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 135.65,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 126.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 129.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 128.35,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 115.55,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 127.1,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 129.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 129.8,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 130.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 127.9,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 127.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 125.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 135.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 136.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 136.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 135.95,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-12-06T00:00:00",
       "Close": 135.95,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-31T00:00:00",
-      "Close": 115.0,
-      "Volume": 16063082.0
+      "Date": "2026-06-15T00:00:00",
+      "Close": 135.65,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 126.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 129.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 128.35,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 115.55,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 127.1,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 129.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 129.8,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 130.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 127.9,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 127.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 125.55,
+      "Volume": NaN
     }
   ]
 }

@@ -2,138 +2,126 @@
   "symbol": "FIDELITYBK",
   "name": "Fidelity Bank Plc",
   "market": "NGX",
-  "price": 20.1,
-  "change_pct": 0.0,
-  "confidence": "Medium",
-  "sources": [
-    "kobo",
-    "ngn_market"
-  ],
-  "value_traded": 422932582.20000005,
-  "market_cap": 1269797400000.0,
-  "rsi": 63.82978721502939,
-  "volatility": 58.62430452812374,
-  "recommendation": "Research deeper",
-  "overall_rating": 6,
-  "technical_score": 7,
-  "fundamental_score": 6,
+  "price": 18.35,
+  "change_pct": NaN,
+  "rsi": 17.46031745255742,
+  "volatility": 31.503294228672086,
+  "recommendation": "Hold",
+  "overall_rating": 5,
+  "technical_score": 5,
+  "fundamental_score": 5,
   "sentiment_score": 5,
-  "risk_score": 7,
+  "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIDELITYBK research memo (deterministic fallback)\n\n**Label: Research deeper.** LLM synthesis was empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 20.10; RSI 63.8; volatility 58.6%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 422932582.20000005\n- Fundamentals: Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.1 (sources {'kobo': 20.1, 'ngn_market': 20.1}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 1.01% | YTD: None%\n- Volume (conservative): 21041422.0 | Value traded NGN: 422932582.20000005\n- Market cap NGN: 1269797400000.0 | Shares outstanding: 63174000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 17.5 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Mon, 28 Dec 2026 12:41:18 GMT] Fidelity Bank confims authenticity of account number in Peter Obi\u2019s asset declaration forms - The Sun Nigeria\n- [Google News Tue, 29 Dec 2026 03:46:13 GMT] Peter Obi Counters Fake Account Allegation with Fidelity Bank Letter - THISDAYLIVE\n- [Google News Fri, 01 Jan 2027 14:58:36 GMT] Amuchie assumes duty as Fidelity Bank Managing Director and CEO - Starconnect Media\n- [Google News Tue, 29 Dec 2026 18:47:25 GMT] Fidelity Bank Shares Rise Amid Peter Obi\u2019s Bank Account Controversy & - Business Post Nigeria\n- [Google News Thu, 29 Oct 2026 07:00:00 GMT] Nigeria\u2019s Investment Push Takes Centre Stage at Fidelity Bank Webinar - Fidelity Bank Plc\n- [Google News Mon, 28 Dec 2026 16:23:27 GMT] UPDATED: NDC publishes letters on Obi\u2019s disputed account report as Fidelity bank refuses to comment - Business News Nigeria\n- [Google News Tue, 29 Dec 2026 17:21:22 GMT] 6 Things Fidelity Bank Said About Peter Obi\u2019s Account Number - LEADERSHIP Newspapers\n- [Google News Mon, 28 Dec 2026 13:06:23 GMT] Obi\u2019s aide releases Fidelity letter on disputed bank account - Punch Newspapers\n- [Google News Thu, 03 Sep 2026 01:07:11 GMT] Fidelity Bank Plc (FIDELITYBK) \u2014 NGX - Dabafinance\n- [Google News Wed, 30 Dec 2026 06:20:54 GMT] Fidelity Bank Restores Power Supply to Charity Home after 18years - Nigeria Communications Week\n- [Google News Tue, 29 Dec 2026 07:06:49 GMT] Purported Fidelity letter clarifies Peter Obi\u2019s 10-digit account number - Legit.ng\n- [Google News Wed, 30 Dec 2026 08:28:18 GMT] Obi acknowledges donations into Fidelity Bank account, vows to give his life for better Nigeria - Vanguard News\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 20.25,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 21.05,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 20.65,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 20.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 20.7,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 19.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 19.4,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 18.8,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 18.2,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 18.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 17.9,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 18.15,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 18.15,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 18.2,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 18.2,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 18.35,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 18.25,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 20.6,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 20.4,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 19.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 20.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-31T00:00:00",
-      "Close": 20.1,
-      "Volume": 21041422.0
+      "Date": "2026-06-15T00:00:00",
+      "Close": 19.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 19.4,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 18.8,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 18.2,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 18.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 17.9,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 18.15,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 18.15,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 18.2,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 18.2,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 18.35,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 18.35,
+      "Volume": NaN
     }
   ]
 }

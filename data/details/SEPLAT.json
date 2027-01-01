@@ -2,143 +2,131 @@
   "symbol": "SEPLAT",
   "name": "Seplat Energy Plc",
   "market": "NGX",
-  "price": 15918.6,
-  "change_pct": 0.0,
-  "confidence": "Medium",
-  "sources": [
-    "kobo",
-    "ngn_market"
-  ],
-  "value_traded": 479199711.5,
-  "market_cap": 9550277488734.6,
-  "rsi": 99.7871942529461,
-  "volatility": 9602.497445677047,
-  "recommendation": "Research deeper",
+  "price": 510.0,
+  "change_pct": NaN,
+  "rsi": 35.430463575830444,
+  "volatility": 40.57495496259222,
+  "recommendation": "Hold",
   "overall_rating": 5,
   "technical_score": 5,
-  "fundamental_score": 6,
+  "fundamental_score": 5,
   "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "Let me analyze this data carefully.\n\nKey observations:\n1. Current price: 15918.60 NGN\n2. 20-day SMA: 1294.25 \u2014 this is wildly below the current price, suggesting either a data error or a massive price jump (possibly a share consolidation/split adjustment issue, or a huge rally)\n3. 50-day SMA and 200-day SMA both equal to current price: 15918.60 \u2014 suspicious, likely data issues (SMA equal to current price exactly suggests limited data or the price has been flat at this level)\n4. RSI-14: 99.79 \u2014 extremely overbought, but this could be an artifact of a sudden price jump\n5. MACD: 0.0000 across the board \u2014 flat, suggesting data issues\n6. Annualized volatility: 9602.50% \u2014 absurdly high, indicating a massive recent price discontinuity (likely a corporate action like share reconstruction or a data error)\n7. Monte Carlo probability of 15% upside in 30 days: 0.0%\n8. 30-day low: 477.50, 30-day high: 15918.60 \u2014 massive range, suggesting a huge jump from 477.50 to 15918.60. This looks like a share consolidation (reverse split) \u2014 Seplat did a share reconstruction? Actually, Seplat had a share consolidation historically. The 20-day SMA of 1294.25 vs current 15918.60 suggests the price series has a discontinuity.\n\nActually, wait \u2014 Seplat Energy did undergo a share reconstruction. In real life, Seplat's shares trade around 4000-5000 NGN. But here the data shows 15918.60. The 30-day low of 477.50 suggests pre-consolidation prices. A consolidation ratio could explain the jump from ~477 to ~15918 (roughly 33:1? 477.50 \u00d7 33 \u2248 15,757; hmm, or the price just rallied).\n\nActually the volatility of 9602.50% annualized and the 30-day range from 477.50 to 15918.60 strongly suggest either:\n- A share reconstruction (reverse split) that the data pipeline didn't adjust for\n- Or a massive speculative rally\n\nThe 52-week range: 5610.0 - 16500.0. So the current price of 15918.60 is near the 52-week high of 16500. The 30-day low of 477.50 is below the 52-week low of 5610, which is inconsistent \u2014 confirming a data discontinuity (likely a corporate action adjustment issue).\n\nSo the technical metrics are unreliable/distorted. The deterministic label is \"Research deeper\" \u2014 I must use exactly that label.\n\nFundamental data:\n- Market cap: NGN 9,550,277,488,734.6 (~9.55 trillion NGN)\n- Shares outstanding: 599,944,561 (~600 million shares)\n- Price \u00d7 shares = 15918.6 \u00d7 599,944,561 \u2248 9.55 trillion NGN \u2713 consistent\n- Sector: Oil and Gas\n- Earnings, dividend cover, book value NOT available \u2014 must verify in NGX filings\n- Volume: 31,218 shares, value traded NGN 479,199,711.5 (~479 million NGN) \u2014 relatively thin\n\nHeadlines:\n- Tony Elumelu assumes office as Seplat Energy Chairman after raising stake to 22.05% \u2014 very bullish narrative (Elumelu is a prominent Nigerian businessman, chairman of UBA/Heirs Holdings)\n- Seplat 9M 2026 PAT rises 142.47% on higher oil prices and output \u2014 strong fundamentals narrative\n- Udoma retires (former chairman)\n\nSentiment is clearly positive/bullish.\n\nThe label: \"Research deeper\" \u2014 authoritative, use exactly.\n\nFor the JSON:\n- recommendation: \"Research deeper\"\n- technical_score: The technicals are distorted \u2014 RSI 99.79 (extreme overbought), MACD flat/zero, volatility absurd, Monte Carlo 0% upside probability. The metrics are unreliable due to apparent data discontinuity. I'd score technicals low, maybe 2-3. Given the distortion, maybe 2.\n- fundamental_score: 9M PAT up 142.47% is strong, but no P/E, yield, book value data. Market cap near 52-week high. Score maybe 6 \u2014 strong profit growth narrative but unverified valuation metrics.\n- sentiment_score: Very positive \u2014 Elumelu chairmanship, strong earnings. Score 8-9.\n- risk_score: High risk \u2014 extreme volatility reading, thin liquidity, near 52-week high, data quality issues. Risk score high = 8 or 9 (higher score = higher risk presumably).\n- overall_rating: maybe 5-6.\n\nLet me draft the memo.\n\nStructure:\n1. Executive Summary \u2014 Research deeper label, key reasons\n2. Technical Setup \u2014 describe metrics, note data discontinuity, N/A for entry/target/stop\n3. Fundamental Health vs. Sector \u2014 verdict\n4. Sentiment & Market Narrative\n5. Risk Warnings & Guidelines\n6. JSON block\n\nLet me write it carefully.\n\nExecutive Summary:\n- Label: Research deeper\n- Reasons: Strong bullish narrative (Elumelu chairmanship, 142% PAT growth), but technical metrics show severe data discontinuity (30-day range 477.50\u201315,918.60, annualized volatility 9,602.50%, RSI 99.79, MACD flat at zero) suggesting an unadjusted corporate action (possible share reconstruction) or data pipeline error. Price sits near 52-week high (16,500). Earnings/dividend/book data missing from feed. Verify NGX filings before any decision.\n\nTechnical Setup:\n- Price 15,918.60 vs 20-day SMA 1,294.25 (price ~12.3x above 20-SMA) \u2014 implausible without corporate action\n- 50-day and 200-day SMA both exactly equal to current price \u2014 indicates truncated/flat data window, not a genuine trend signal\n- RSI-14 at 99.79 \u2014 extreme overbought, but likely artifact of one-off price jump\n- MACD all zeros \u2014 no reliable momentum signal\n- Annualized volatility 9,602.50% \u2014 flags a price discontinuity\n- Monte Carlo: 0.0% probability of 15% upside in 30 days \u2014 model sees no upside at these levels\n- 30-day low 477.50 below 52-week low 5,610 \u2014 internal inconsistency confirms data issue\n- Entry/target/stop: N/A \u2014 metrics unreliable; do not act on them\n\nFundamental Health vs. Sector:\n- Market cap ~NGN 9.55 trillion; ~600m shares; Oil & Gas sector\n- 9M 2026 PAT +142.47% on higher oil prices and output (headline, unverified)\n- No P/E, dividend cover, book value in feed \u2014 cannot assess valuation; verify NGX filings\n- Liquidity: 31,218 shares / NGN 479.2m traded \u2014 moderate/thin for the size\n- Verdict: fundamentally strong per headlines but unverified; valuation unknown\n\nSentiment & Market Narrative:\n- Overwhelmingly positive: Elumelu (22.05% stake) assumes chairmanship, Udoma retires\n- Multiple outlets covering \u2014 high visibility\n- Strong earnings narrative\n- Risk: narrative-driven euphoria near 52-week high; crowding risk\n\nRisk Warnings & Guidelines:\n- Data integrity risk: apparent unadjusted corporate action; do not trade on these technicals\n- Extreme overbought reading; 0% modeled upside probability\n- Liquidity thin relative to market cap\n- Currency/political/regulatory risk (Nigerian oil & gas), oil price sensitivity\n- Guidelines: verify NGX filings (earnings, dividends, book value, corporate actions); confirm share count and any reconstruction; use small position sizing if entering after verification; stagger entries; hard stop discipline",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 570.04,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 565.07,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 574.02,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 566.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 566.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 520.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 534.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 525.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 477.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 488.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 498.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 496.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 500.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 504.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 499.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 500.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 514.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 568.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 564.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 554.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 550.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-12-06T00:00:00",
       "Close": 542.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-31T00:00:00",
-      "Close": 15918.6,
-      "Volume": 31218.0
+      "Date": "2026-06-15T00:00:00",
+      "Close": 520.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 534.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 525.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 477.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 488.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 498.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 496.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 500.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 504.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 499.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 500.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 510.0,
+      "Volume": NaN
     }
   ]
 }

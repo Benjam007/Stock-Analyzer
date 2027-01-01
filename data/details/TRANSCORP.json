@@ -2,138 +2,126 @@
   "symbol": "TRANSCORP",
   "name": "Transnational Corporation",
   "market": "NGX",
-  "price": 33.4,
-  "change_pct": 0.0,
-  "confidence": "Medium",
-  "sources": [
-    "kobo",
-    "ngn_market"
-  ],
-  "value_traded": 46509967.85,
-  "market_cap": 339410718971.6,
-  "rsi": 38.65671641629494,
-  "volatility": 122.61060231622298,
-  "recommendation": "Watch",
-  "overall_rating": 4,
-  "technical_score": 4,
-  "fundamental_score": 6,
+  "price": 40.0,
+  "change_pct": NaN,
+  "rsi": 32.124352329275965,
+  "volatility": 63.214289910672164,
+  "recommendation": "Hold",
+  "overall_rating": 5,
+  "technical_score": 5,
+  "fundamental_score": 5,
   "sentiment_score": 5,
-  "risk_score": 3,
+  "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Watch** \u2013 The stock is currently priced at NGN\u202f33.40, near its 30\u2011day low, with a 20\u2011day SMA well above the price and a flat 50\u2011day/200\u2011day SMA, indicating limited upward momentum. RSI is modestly low (38.66) and MACD is flat, while volatility is extremely high (122.61%). The Monte Carlo model gives only an 11\u202f% probability of a 15\u202f% upside in the next 30 days. No clear entry, target, or stop levels are supported by the data.\n\n**Technical Setup**  \n- **Entry**: Not indicated (price is at a low but lacks a defined trigger).  \n- **Target**: N/A  \n- **Stop\u2011loss**: N/A  \n- **Deterministic metrics**: Price below the 20\u2011day SMA (bearish), equal to 50\u2011day and 200\u2011day SMAs (neutral). RSI 38.66 suggests modest oversold condition; MACD shows no momentum. Annualized volatility 122.61\u202f% signals high risk. Monte Carlo 11\u202f% chance of 15\u202f% upside in 30 days.\n\n**Fundamental Health vs. Sector**  \n- **Financial Strength**: Market cap \u2248 NGN\u202f339\u202fbn with 10.2\u202fbn shares outstanding; however, earnings, dividend cover, and book value are unavailable in the feed, preventing a full fundamental assessment.  \n- **Valuation**: Price near the lower end of the 52\u2011week range (29.40\u201155.05), implying potential undervaluation, but the lack of earnings metrics limits confidence.\n\n**Sentiment & Market Narrative**  \nRecent headlines mix modestly positive corporate activities (training programmes, safety award) with reports of declining nine\u2011month profit and year\u2011on\u2011year earnings weakness. The overall sentiment appears neutral to slightly negative, reinforced by the technical weakness and high volatility.\n\n**Risk Warnings & Guidelines**  \n- **Risk Description**: Extremely high price volatility (122\u202f% annualized) combined with low immediate upside probability and limited fundamental transparency creates substantial downside risk.  \n- **Size & Execution**: Position size should be small relative to portfolio risk due to volatility. Use limit orders near the current price (NGN\u202f33.40) and be prepared for rapid price swings. No specific entry, target, or stop levels are justified by the available data.",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 46.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 46.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 44.85,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 43.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 45.9,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 42.75,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 43.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 41.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 44.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 44.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 41.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 43.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 43.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 40.05,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 41.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 41.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 39.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 45.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 46.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 45.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 45.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-31T00:00:00",
-      "Close": 33.4,
-      "Volume": 1437348.0
+      "Date": "2026-06-15T00:00:00",
+      "Close": 42.75,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 43.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 41.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 44.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 44.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 41.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 43.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 43.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 40.05,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 41.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 41.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 40.0,
+      "Volume": NaN
     }
   ]
 }

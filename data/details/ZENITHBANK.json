@@ -2,143 +2,131 @@
   "symbol": "ZENITHBANK",
   "name": "Zenith Bank Plc",
   "market": "NGX",
-  "price": 111.0,
-  "change_pct": 2.7777777777777777,
-  "confidence": "Medium",
-  "sources": [
-    "kobo",
-    "ngn_market"
-  ],
-  "value_traded": 2856409509.0,
-  "market_cap": 4558751130000.0,
-  "rsi": 46.153846152741615,
-  "volatility": 78.8433947753241,
-  "recommendation": "Research deeper",
-  "overall_rating": 6,
+  "price": 110.5,
+  "change_pct": NaN,
+  "rsi": 25.225225224164717,
+  "volatility": 38.26993789299379,
+  "recommendation": "Hold",
+  "overall_rating": 5,
   "technical_score": 5,
-  "fundamental_score": 6,
-  "sentiment_score": 6,
+  "fundamental_score": 5,
+  "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## ZENITHBANK research memo (deterministic fallback)\n\n**Label: Research deeper.** LLM synthesis was empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 111.00; RSI 46.2; volatility 78.8%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 2856409509.0\n- Fundamentals: Stock: ZENITHBANK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 111.0 (sources {'kobo': 111.0, 'ngn_market': 111.0}, spread 0.0%, confidence Medium)\n- Change: 2.7777777777777777% | 7d: 3.06% | YTD: None%\n- Volume (conservative): 25733419.0 | Value traded NGN: 2856409509.0\n- Market cap NGN: 4558751130000.0 | Shares outstanding: 41069830000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 60.0 - 136.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Thu, 31 Dec 2026 04:22:32 GMT] Zenith Bank emerges Nigerias biggest financial institution - Proshare\n- [Google News Thu, 31 Dec 2026 19:45:50 GMT] First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine\n- [Google News Mon, 28 Dec 2026 06:06:39 GMT] Zenith Bank delivers 74% return to shareholders in 12 months - Blueprint Newspapers\n- [Google News Thu, 05 Nov 2026 08:00:00 GMT] PRESIDENT TINUBU CONGRATULATES ZENITH BANK FOUNDER JIM OVIA ON HIS 75TH BIRTHDAY - The State House, Abuja\n- [Google News Fri, 25 Dec 2026 09:00:30 GMT] Zenith Bank Delivers 74% Return To Shareholders In 12 Months - MarketForces Africa\n- [Google News Sun, 27 Dec 2026 00:02:26 GMT] Assets of Nigeria\u2019s 10 biggest banks rise to N256.88tn - Punch Newspapers\n- [Google News Thu, 03 Sep 2026 20:24:41 GMT] Zenith International Bank Plc (ZENITHBANK) \u2014 NGX - Dabafinance\n- [Google News Thu, 31 Dec 2026 15:45:47 GMT] First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics\n- [Google News Sun, 13 Dec 2026 08:00:00 GMT] Zenith Bank, CBN Stress Stronger Audit Independence As Digital Risks Reshape Banking - THISDAYLIVE\n- [Google News Tue, 15 Dec 2026 08:00:00 GMT] Zenith Bank announces closed period ahead of FY 2026 financial results - Nigerian NewsDirect\n- [Google News Thu, 17 Dec 2026 08:00:00 GMT] \u2018$4.5bn fraud\u2019: Court rejects Emefiele\u2019s request to access ex- Zenith Bank MD\u2019s statement - TheCable\n- [Google News Fri, 25 Dec 2026 08:22:32 GMT] Ikenna Obele joins bank executives, traditional rulers at opening of Zenith Bank\u2019s Ezinifite branch - Vanguard News\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 128.85,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 125.95,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 124.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 124.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 128.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 123.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 120.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 119.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 115.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-19T00:00:00",
-      "Close": 110.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 117.8,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 117.9,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 114.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 115.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 114.95,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 113.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-06-30T00:00:00",
-      "Close": 110.4,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 128.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 129.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 127.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 124.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-12-06T00:00:00",
       "Close": 124.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-31T00:00:00",
-      "Close": 111.0,
-      "Volume": 25733419.0
+      "Date": "2026-06-15T00:00:00",
+      "Close": 123.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 120.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 119.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 115.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 110.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 117.8,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 117.9,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 114.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 115.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 114.95,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 113.5,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 110.5,
+      "Volume": NaN
     }
   ]
 }
