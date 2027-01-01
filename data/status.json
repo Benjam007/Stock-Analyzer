@@ -2,6 +2,6 @@
   "status": "stale",
   "analysed": 0,
   "total": 15,
-  "reason": "LLM providers rate-limited (429/503); showing last good research data",
-  "generated_at": "2027-01-01T15:10:56.323103Z"
+  "reason": "No fresh analysis this run; showing last good research data if available",
+  "generated_at": "2027-01-01T16:16:41.234732Z"
 }
