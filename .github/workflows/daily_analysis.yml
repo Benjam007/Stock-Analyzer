@@ -10,13 +10,17 @@ on:
 jobs:
   analyze-and-deploy:
     runs-on: ubuntu-latest
+    permissions:
+      # Required by peaceiris/actions-gh-pages to push the gh-pages branch.
+      # The repository default GITHUB_TOKEN permissions are read-only.
+      contents: write
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -35,9 +39,9 @@ jobs:
           python src/run_pipeline.py --all --days 730
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
           cache-dependency-path: 'dashboard/package-lock.json'
 
