@@ -103,7 +103,7 @@ def deterministic_memo(symbol, rec, tech, snapshot, fundamentals, headlines, rea
 **Label: {rec}.** {reason} Generated from computed evidence only.
 Research/education only, not financial advice.
 
-- Price: {tech['current_price']:.2f}; RSI {tech['rsi']:.1f}; volatility {tech['volatility']:.1f}%
+- Price: {(tech or {}).get('current_price')}; RSI {(tech or {}).get('rsi')}; volatility {(tech or {}).get('volatility')}%
 - Consensus: {(snapshot or {}).get('confidence','n/a')} from {(snapshot or {}).get('sources',[])}; value traded {(snapshot or {}).get('value_traded')}
 - Fundamentals: {fundamentals}
 - Headlines: {headlines}
@@ -206,9 +206,9 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
 
     def calculate_technical_metrics(self, df: pd.DataFrame) -> Dict[str, Any]:
         """Calculate technical indicators in python."""
+        if df is None or len(df)==0 or 'Close' not in df:
+            return {k:0.0 for k in ('current_price','sma_20','sma_50','sma_200','macd','macd_signal','macd_hist','volatility','mc_prob_15pct_up','min_30d','max_30d')} | {'rsi':50.0}
         close = df['Close'].values
-        high = df['High'].values
-        low = df['Low'].values
         
         # Calculate moving averages
         sma_20 = float(df['Close'].rolling(20).mean().iloc[-1]) if len(df) >= 20 else close[-1]
@@ -327,32 +327,41 @@ state that NGX filings must be checked.
 
 
     def build_detail_tabs(self, symbol, name, df, is_ngx, snapshot, sector, tech, fundamental_summary, headlines):
-        snap=snapshot or {}
-        hist=[]
-        d=df.tail(180).copy()
-        d['sma20']=d['Close'].rolling(20).mean(); d['sma50']=d['Close'].rolling(50).mean()
-        for _,r in d.iterrows():
-            hist.append({"date":str(r.get('Date'))[:10],"close":float(r['Close']) if pd.notna(r['Close']) else None,
-              "volume":float(r['Volume']) if 'Volume' in d and pd.notna(r['Volume']) else None,
-              "sma_20":float(r['sma20']) if pd.notna(r['sma20']) else None,
-              "sma_50":float(r['sma_50']) if pd.notna(r['sma_50']) else None})
-        closes=[h['close'] for h in hist if h['close']]
+        snap=snapshot or {}; tech=tech or {}
+        def num(v):
+            try:
+                return float(v) if v is not None and pd.notna(v) else None
+            except Exception:
+                return None
+        def ind(key, min_len):
+            return num(tech.get(key)) if df is not None and len(df)>=min_len else None
+        hist=[]; n=0 if df is None else len(df)
+        if n and 'Close' in df:
+            d=df.tail(180).copy()
+            # Column names are sma20/sma50 (no underscore); access via .get guards.
+            d['sma20']=d['Close'].rolling(20).mean(); d['sma50']=d['Close'].rolling(50).mean()
+            for _,r in d.iterrows():
+                hist.append({"date":str(r.get('Date'))[:10],"close":num(r.get('Close')),
+                  "volume":num(r.get('Volume')),
+                  "sma_20":num(r.get('sma20')),"sma_50":num(r.get('sma50'))})
+        closes=[h['close'] for h in hist if h.get('close')]
         support=min(closes[-90:]) if closes else None; resistance=max(closes[-90:]) if closes else None
-        technical={"history_days":len(df),"series":hist,"current_price":tech['current_price'],
-          "sma_20":tech['sma_20'] if len(df)>=20 else None,"sma_50":tech['sma_50'] if len(df)>=50 else None,
-          "sma_200":tech['sma_200'] if len(df)>=200 else None,"rsi_14":tech['rsi'] if len(df)>=15 else None,
-          "macd":tech['macd'] if len(df)>=26 else None,"macd_signal":tech['macd_signal'] if len(df)>=26 else None,
-          "macd_hist":tech['macd_hist'] if len(df)>=26 else None,"volatility_pct":tech['volatility'],
-          "support_90d":support,"resistance_90d":resistance,"low_30d":tech['min_30d'],"high_30d":tech['max_30d'],
-          "trend":("above SMA20" if len(df)>=20 and tech['current_price']>=tech['sma_20'] else "below SMA20" if len(df)>=20 else "insufficient history"),
+        cp=num(tech.get('current_price')) or (closes[-1] if closes else num(snap.get('price')))
+        sma20=ind('sma_20',20)
+        technical={"history_days":n,"series":hist,"current_price":cp,
+          "sma_20":sma20,"sma_50":ind('sma_50',50),
+          "sma_200":ind('sma_200',200),"rsi_14":ind('rsi',15),
+          "macd":ind('macd',26),"macd_signal":ind('macd_signal',26),
+          "macd_hist":ind('macd_hist',26),"volatility_pct":num(tech.get('volatility')),
+          "support_90d":support,"resistance_90d":resistance,"low_30d":num(tech.get('min_30d')),"high_30d":num(tech.get('max_30d')),
+          "trend":(("above SMA20" if cp>=sma20 else "below SMA20") if cp is not None and sma20 is not None else "insufficient history"),
           "consensus":{"confidence":snap.get('confidence'),"sources":snap.get('sources',[]),"source_prices":snap.get('source_prices'),"spread_pct":snap.get('price_spread_pct'),"trade_date":snap.get('trade_date')},
           "ml":{"status":"paper_validation_only","calibrated":False,"probability":None,
                 "note":"No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."},
-          "missing":[] if len(df)>=50 else ["50+ sessions for SMA50/MACD reliability"] if len(df)>=20 else ["20+ sessions for SMA20/RSI reliability"]}
-        # fundamental structured, filing-first honest
+          "missing":[] if n>=50 else ["50+ sessions for SMA50/MACD reliability"] if n>=20 else ["20+ sessions for SMA20/RSI reliability"]}
         us={}
         if not is_ngx:
-            for line in str(fundamental_summary).splitlines():
+            for line in str(fundamental_summary or '').splitlines():
                 if ': ' in line:
                     k,v=line.split(': ',1); us[k]=v
         fundamental={"sector":sector or snap.get('sector'),"market_cap":snap.get('market_cap'),
@@ -368,17 +377,17 @@ state that NGX filings must be checked.
           "note":"Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results." if is_ngx else "Snapshot ratios can be stale; verify in filings.",
           "raw_summary":fundamental_summary}
         heads=[]
-        for line in str(headlines).splitlines():
+        for line in str(headlines or '').splitlines():
             line=line.strip()
             if line.startswith('- ['):
                 heads.append({"source":line[3:].split(']')[0],"title":line.split('] ',1)[-1]})
-        ytd=snap.get('change_ytd_pct'); rsi=tech['rsi']
+        ytd=num(snap.get('change_ytd_pct')); rsi=num(tech.get('rsi'))
         phase="insufficient evidence"
         if ytd is not None:
-            phase="popularity / crowding risk" if ytd>100 and rsi>65 else "recognition" if ytd>30 else "quiet / neglect" if ytd<0 else "early recognition"
+            phase="popularity / crowding risk" if ytd>100 and (rsi or 0)>65 else "recognition" if ytd>30 else "quiet / neglect" if ytd<0 else "early recognition"
         sentiment={"headlines":heads,"headline_count":len(heads),
-          "sources":sorted(set(h['source'].split()[0] for h in heads)),
-          "crowd_phase":phase,"crowd_evidence":f"YTD {ytd}%, RSI {rsi:.1f}" if ytd is not None else "No YTD/consensus evidence in feed",
+          "sources":sorted(set(h['source'].split()[0] for h in heads if h.get('source'))),
+          "crowd_phase":phase,"crowd_evidence":(f"YTD {ytd}%, RSI {rsi:.1f}" if ytd is not None and rsi is not None else f"YTD {ytd}%" if ytd is not None else "No YTD/consensus evidence in feed"),
           "insider":{"status":"not_in_feed","note":"Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."},
           "note":"BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."}
         return {"technical":technical,"fundamental":fundamental,"sentiment":sentiment}
