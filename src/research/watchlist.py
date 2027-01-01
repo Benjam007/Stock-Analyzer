@@ -1,25 +1,30 @@
-"""Benjamin's NGX research watchlist and case studies."""
-WATCHLIST = [
-    "ZENITHBANK", "UBA", "INTENEGINS", "GTCO", "MTNN",
-    "BUACEMENT", "BUAFOODS", "DANGCEM", "DANGREF",
-    "DANGSUGAR", "NASCON", "HBMNG", "NGXGROUP",
-]
-CASE_STUDIES = ["FIRSTHOLDCO", "ZICHIS", "SEPLAT"]
-HOLDINGS = {"ZENITHBANK": 43, "UBA": 117, "INTENEGINS": 3500}
-# INTENEGINS is an exit-watch position: cost 3.20, reminder 4.50,
-# near-break-even reminder 3.35, 2x reference 6.40. No trade automation.
-EXIT_WATCH = {"INTENEGINS": {"cost": 3.20, "remind_above": 4.50,
-                              "remind_below": 3.35, "two_x": 6.40}}
+"""Equity Lens NGX research universe (general sharing, no personal holdings).
 
-# Event awareness: Tony Elumelu assumed Seplat chairmanship on
-# 2027-01-01 after June 2026 succession announcement. Governance/control
-# catalyst only, not a buy signal. He also chairs UBA and Transcorp.
+Diversified sector watchlist for research/education. Inclusion is not a
+recommendation. Personal portfolios, units and exit rules must never be
+added here or to the public dashboard.
+"""
+SECTORS = {
+    "Banks": ["ZENITHBANK", "GTCO", "UBA", "FIRSTHOLDCO", "ACCESSCORP", "FIDELITYBK", "STANBIC", "FCMB"],
+    "Telecoms": ["MTNN", "AIRTELAFRI"],
+    "Cement & industrials": ["DANGCEM", "BUACEMENT", "HBMNG"],
+    "Consumer & food": ["BUAFOODS", "DANGSUGAR", "NASCON", "NESTLE", "NB", "GUINNESS", "UNILEVER", "PZ"],
+    "Energy": ["DANGREF", "SEPLAT", "ARADEL", "OANDO"],
+    "Energy & conglomerate": ["TRANSCORP"],
+    "Insurance": ["INTENEGINS", "AIICO", "MANSARD", "NEM"],
+    "Market infrastructure": ["NGXGROUP"],
+    "Agriculture": ["PRESCO", "OKOMUOIL", "ZICHIS"],
+}
+WATCHLIST = [s for names in SECTORS.values() for s in names]
+CASE_STUDIES = ["FIRSTHOLDCO", "ZICHIS", "SEPLAT"]
+SECTOR_OF = {s: sector for sector, names in SECTORS.items() for s in names}
+
 EVENT_RELATED_TICKERS = {
     "SEPLAT_TOE_CHAIR_2027": ["SEPLAT", "UBA", "TRANSCORP", "TRANSCORPHOTELS"],
 }
 EVENT_NOTES = {
     "SEPLAT": "Watch Heirs stake filings, related-party deals, dividend/capital allocation, oil price and valuation after run.",
-    "UBA": "Elumelu-chaired holding; separate sentiment spillover from bank fundamentals.",
+    "UBA": "Elumelu-chaired bank; separate sentiment spillover from bank fundamentals.",
     "TRANSCORP": "Elumelu-chaired group read-through; watch related-party and capital-allocation links.",
     "TRANSCORPHOTELS": "Group sentiment read-through only; not a direct Seplat beneficiary.",
 }
