@@ -72,6 +72,87 @@ def deterministic_assessment(tech, snapshot, is_ngx, history_days):
             "risk_score": _score(risk_s,5), "overall_rating": _score(overall,5)}
 
 
+def _clean_text(value, fallback="Not available in this run"):
+    """Human-readable memo text: never leak Python None/nan/list/dict reprs."""
+    if value is None:
+        return fallback
+    if isinstance(value, (list, tuple, set)):
+        vals=[_clean_text(v,"") for v in value]
+        vals=[v for v in vals if v]
+        return ", ".join(vals) if vals else fallback
+    if isinstance(value, dict):
+        vals=[f"{k}: {_clean_text(v,'')}" for k,v in value.items() if _clean_text(v,"")]
+        return "; ".join(vals) if vals else fallback
+    text=str(value).strip()
+    text=re.sub(r"(?i)\b(None|nan|NaN|inf|-inf)\b", fallback, text)
+    text=text.replace("[]",fallback).replace("{}",fallback)
+    text=re.sub(r"\s+"," ",text).strip(" ,;")
+    return text or fallback
+
+def _fmt_num(value, suffix="", fallback="not available"):
+    try:
+        if value is None or (isinstance(value,float) and (math.isnan(value) or math.isinf(value))):
+            return fallback
+        return f"{float(value):,.2f}{suffix}"
+    except Exception:
+        return _clean_text(value,fallback)
+
+def _headline_key(item):
+    title=re.sub(r"\s+-\s+[^-]{2,60}$","",str(item.get("title") or ""))
+    title=re.sub(r"[^a-z0-9 ]","",title.lower())
+    title=re.sub(r"\s+"," ",title).strip()
+    return title
+
+def normalize_headlines(items, limit=12):
+    """Always-populated, deduped, newest-first headline records.
+
+    Dedupe by normalised title and canonical link; prefer dated,
+    BusinessDay and linked copies. Undated items sort last."""
+    now=datetime.now(timezone.utc); by_key={}
+    for raw in items or []:
+        if not isinstance(raw,dict) or not str(raw.get("title") or "").strip():
+            continue
+        title=re.sub(r"\s+"," ",str(raw["title"])).strip()
+        source=_clean_text(raw.get("source"),"News")
+        publisher=_clean_text(raw.get("publisher"),"")
+        if source=="Google News" and not publisher and " - " in title:
+            title,publisher=[x.strip() for x in title.rsplit(" - ",1)]
+        link=str(raw.get("link") or "").strip()
+        published=raw.get("published_at") or raw.get("date")
+        dt=raw.get("_dt")
+        if dt is None and published:
+            try:
+                dt=datetime.fromisoformat(str(published).replace("Z","+00:00"))
+            except Exception:
+                try: dt=parsedate_to_datetime(str(published))
+                except Exception: dt=None
+        if dt is not None and dt.tzinfo is None: dt=dt.replace(tzinfo=timezone.utc)
+        age=max(0,(now-dt).days) if dt else raw.get("age_days")
+        try: age=int(age) if age is not None else None
+        except Exception: age=None
+        item={"title":title,"source":source,"publisher":publisher,"link":link,
+              "published_at":dt.isoformat().replace("+00:00","Z") if dt else None,
+              "date":dt.date().isoformat() if dt else None,"age_days":age,
+              "stale":bool(age is not None and age>21)}
+        keys=[_headline_key(item)]
+        if link:
+            keys.append(re.sub(r"[?#].*$","",link).rstrip("/").lower())
+        rank=(1 if dt else 0,1 if source=="BusinessDay" else 0,1 if link else 0,len(title))
+        existing=None
+        for k in keys:
+            if k and k in by_key: existing=by_key[k]; break
+        if existing is None or rank>existing[0]:
+            for k in keys:
+                if k: by_key[k]=(rank,item)
+    unique=[]
+    seen_ids=set()
+    for rank,item in by_key.values():
+        if id(item) not in seen_ids:
+            seen_ids.add(id(item)); unique.append(item)
+    unique.sort(key=lambda x:(x["published_at"] is not None,x["published_at"] or "",x["source"]=="BusinessDay"),reverse=True)
+    return unique[:limit]
+
+
 _LEAK_STRONG = ("<think","</think","<reasoning","chain-of-thought","chain of thought","system prompt","you are an expert narrative","you are a helpful assistant","pipeline_context","deterministic technical metrics (computed in python","must output a final json","final json metadata block","the user wants me","we need to produce","i need to produce","as an ai language model","internal reasoning","hidden reasoning","analysis channel","<|channel|>","assistant to=self")
 _LEAK_LINE = re.compile(r"(?i)^\s*(thinking|reasoning|internal monologue|scratchpad)\s*:|^\s*(system|developer|user|assistant)\s*:\s|```\s*json|\"recommendation\"\s*:|\"overall_rating\"\s*:|entry_range|target_1|target_2|stop_loss")
 _RECO_RE = re.compile(r"(?i)(recommendation|research label|label|verdict|conclusion)\s*[:\-–]?\s*\**\s*(Watch|Research deeper|Entry zone|Avoid|Insufficient data)\b")
@@ -89,7 +170,10 @@ def sanitize_memo(report, deterministic_label):
     if any(m in text.lower() for m in _LEAK_STRONG):
         return "", False
     text = "\n".join(ln for ln in text.splitlines() if not _LEAK_LINE.search(ln)).strip()
-    text = re.sub(r"\n{3,}", "\n\n", text)
+    text = re.sub(r"(?i)\b(None|nan|NaN|inf|-inf)\b", "not available", text)
+    text = text.replace("[]", "not available").replace("{}", "not available")
+    text = re.sub(r"(?im)^.*\b(computed in python|python dict|python list)\b.*$", "", text)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
     if len(text) < 200 or _BUYSELL_RE.search(text):
         return "", False
     norm = {next((L for L in LABELS if L.lower()==m.group(2).lower()), m.group(2))
@@ -99,17 +183,48 @@ def sanitize_memo(report, deterministic_label):
     return text, True
 
 def deterministic_memo(symbol, rec, tech, snapshot, fundamentals, headlines, reason):
-    return f"""## {symbol} research memo (deterministic fallback)
-
-**Label: {rec}.** {reason} Generated from computed evidence only.
-Research/education only, not financial advice.
-
-- Price: {(tech or {}).get('current_price')}; RSI {(tech or {}).get('rsi')}; volatility {(tech or {}).get('volatility')}%
-- Consensus: {(snapshot or {}).get('confidence','n/a')} from {(snapshot or {}).get('sources',[])}; value traded {(snapshot or {}).get('value_traded')}
-- Fundamentals: {fundamentals}
-- Headlines: {headlines}
-- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.
-"""
+    tech=tech or {}; snapshot=snapshot or {}
+    if isinstance(headlines,(list,tuple)):
+        heads=normalize_headlines(headlines,5)
+        headline_lines=[f"- {h['source']}{' · '+h['date'] if h['date'] else ''}: {h['title']}" for h in heads]
+    else:
+        headline_lines=[]
+        for line in str(headlines or "").splitlines():
+            line=_clean_text(line.lstrip("- "),"")
+            if line and "No recent news" not in line:
+                headline_lines.append(f"- {line}")
+        headline_lines=headline_lines[:5]
+    if not headline_lines:
+        headline_lines=["- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment."]
+    fundamental_lines=[]
+    for line in str(fundamentals or "").splitlines():
+        line=_clean_text(line.lstrip("- "),"")
+        if line and not line.startswith(("Stock:","Consensus vendor","Earnings, dividend")):
+            fundamental_lines.append(f"- {line}")
+    if not fundamental_lines:
+        fundamental_lines=["- Filing fundamentals were not in this feed; verify earnings, cash flow, debt and dividend cover in the latest NGX filing."]
+    return "\n".join([
+        f"## {symbol} research memo",
+        "",
+        f"**Research label: {rec}.** {_clean_text(reason)}",
+        "",
+        "Research and education only, not financial advice.",
+        "",
+        "### Technical picture",
+        f"- Latest price in data file: {_fmt_num(tech.get('current_price'))}",
+        f"- RSI-14: {_fmt_num(tech.get('rsi'))}; annualised volatility: {_fmt_num(tech.get('volatility'),'%')}",
+        f"- Vendor consensus: {_clean_text(snapshot.get('confidence'),'not available')} from {_clean_text(snapshot.get('sources'))}; value traded: {_fmt_num(snapshot.get('value_traded'))}",
+        "",
+        "### Fundamental evidence",
+        *fundamental_lines[:6],
+        "",
+        "### Sentiment and headlines",
+        *headline_lines,
+        "",
+        "### Next verification",
+        "- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.",
+        "- Treat missing fields as unknown, never as zero.",
+    ]) + "\n"
 
 
 def clean_nan(obj):
@@ -122,71 +237,6 @@ def clean_nan(obj):
         if math.isnan(obj) or math.isinf(obj):
             return 0.0
     return obj
-
-
-def load_filing_fundamentals(symbol):
-    """Load filing-first fundamentals records if present.
-
-    Expected file: data/fundamentals.json with {"records":[{symbol,
-    period_end, source_url, retrieved_at, revenue, eps,
-    operating_cash_flow, net_income, total_debt, equity,
-    book_value_per_share, dividend_per_share, shares_outstanding,
-    sector_metrics:{}, notes}]}. Missing file/records returns [] and
-    the dashboard shows the checklist as unverified work, never zeros.
-    """
-    paths=[os.path.join("data","fundamentals.json"),
-           os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),"data","fundamentals.json")]
-    for path in paths:
-        try:
-            with open(path,encoding="utf-8") as f: data=json.load(f)
-            records=data.get("records",data) if isinstance(data,dict) else data
-            out=[]
-            for r in records or []:
-                if not isinstance(r,dict) or str(r.get("symbol","")).upper()!=str(symbol).upper(): continue
-                core=[r.get(k) for k in ("revenue","eps","operating_cash_flow","equity","shares_outstanding")]
-                r=dict(r); r["completeness"]=round(sum(v is not None for v in core)/len(core),2)
-                out.append(r)
-            out.sort(key=lambda r:str(r.get("period_end","")),reverse=True)
-            return out[:8]
-        except Exception:
-            continue
-    return []
-
-def write_daily_snapshot(output_folder, summary_items):
-    """Append today's derived snapshot to data/snapshots.json.
-
-    Derived fields only (no raw vendor payloads, no personal holdings).
-    One entry per symbol per UTC date; same-day reruns replace that
-    symbol. History is capped at 365 days. run_pipeline restores the
-    deployed snapshots.json from gh-pages first so history accumulates
-    across ephemeral CI runs.
-    """
-    try:
-        os.makedirs(output_folder,exist_ok=True)
-        path=os.path.join(output_folder,"snapshots.json")
-        data={"generated_at":None,"days":{}}
-        try:
-            with open(path,encoding="utf-8") as f:
-                old=json.load(f)
-                if isinstance(old,dict) and isinstance(old.get("days"),dict): data=old
-        except Exception: pass
-        now=datetime.now(timezone.utc); day=now.date().isoformat()
-        rows={r.get("symbol"):r for r in data["days"].get(day,[]) if isinstance(r,dict)}
-        for i in summary_items:
-            rows[i["symbol"]]={k:i.get(k) for k in ("symbol","name","market","sector","price","change_pct","recommendation","technical_score","fundamental_score","sentiment_score","risk_score","rsi","volatility","confidence","crowd_phase","latest_headline_date","generated_at")}
-        data["days"][day]=sorted(rows.values(),key=lambda r:r.get("symbol") or "")
-        for old_day in sorted(data["days"])[:-365]: del data["days"][old_day]
-        data["generated_at"]=now.isoformat().replace("+00:00","Z")
-        data["note"]="Derived daily snapshots for history/paper validation. Delayed vendor-derived prices; check licence before redistribution or commercial use."
-        tmp=path+".tmp"
-        with open(tmp,"w",encoding="utf-8") as f: json.dump(clean_nan(data),f,indent=2)
-        os.replace(tmp,path)
-        print(f"[SNAPSHOT] {day}: {len(rows)} symbols, {len(data['days'])} day(s) stored")
-        return path
-    except Exception as e:
-        print(f"[WARNING] Could not write daily snapshot: {e}")
-        return None
-
 
 class Orchestrator(BaseAgent):
     """
@@ -268,23 +318,15 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
             feeds+=[f"https://businessday.ng/?s={q}&feed=rss2","https://businessday.ng/markets/feed/"]
         query=f'"{name}" OR {symbol}'+(" NGX OR Nigeria" if is_ngx else " stock")
         feeds.append(f"https://news.google.com/rss/search?q={requests.utils.quote(query)}&hl=en-NG&gl=NG&ceid=NG:en")
-        seen=set(); out=[]; now=datetime.now(timezone.utc)
+        raw=[]
         keys=[symbol.lower(),name.split()[0].lower()] if name else [symbol.lower()]
         for url in feeds:
             for it in self._fetch_feed(url):
                 t=it["title"].lower()
-                if url.endswith("/markets/feed/") and not any(k in t for k in keys): continue
-                norm=re.sub(r"[^a-z0-9 ]","",t); norm=re.sub(r"\s+"," ",norm).strip()
-                key=norm[:90] or it["link"]
-                if key in seen: continue
-                seen.add(key)
-                age=(now-it["_dt"]).days if it["_dt"] else None
-                out.append({k:v for k,v in it.items() if k!="_dt"}|{
-                  "age_days":age,"stale":bool(age is not None and age>21),
-                  "date":it["published_at"][:10] if it["published_at"] else None})
-        out.sort(key=lambda x:x["published_at"] or "",reverse=True)
-        return out[:12]
-
+                if url.endswith("/markets/feed/") and not any(k in t for k in keys):
+                    continue
+                raw.append(it)
+        return normalize_headlines(raw,12)
     def fetch_news_headlines(self, symbol: str, name: str, is_ngx: bool) -> str:
         items=self.fetch_news_items(symbol,name,is_ngx)
         if not items: return "No recent news headlines found."
@@ -393,12 +435,12 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
             if snapshot:
                 return f"""Stock: {symbol} (Nigerian Exchange)
 Consensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):
-- Price: NGN {snapshot.get('price')} (sources {snapshot.get('source_prices')}, spread {snapshot.get('price_spread_pct')}%, confidence {snapshot.get('confidence')})
-- Change: {snapshot.get('change_pct')}% | 7d: {snapshot.get('change_7d_pct')}% | YTD: {snapshot.get('change_ytd_pct')}%
-- Volume (conservative): {snapshot.get('volume')} | Value traded NGN: {snapshot.get('value_traded')}
-- Market cap NGN: {snapshot.get('market_cap')} | Shares outstanding: {snapshot.get('shares_outstanding')}
-- Sector: {snapshot.get('sector')} | 52wk range: {snapshot.get('low_52wk')} - {snapshot.get('high_52wk')}
-- Trade date: {snapshot.get('trade_date')}
+- Price: NGN {_fmt_num(snapshot.get('price'))} (sources {_clean_text(snapshot.get('source_prices'))}, spread {_fmt_num(snapshot.get('price_spread_pct'),'%')}, confidence {_clean_text(snapshot.get('confidence'))})
+- Change: {_fmt_num(snapshot.get('change_pct'),'%')} | 7d: {_fmt_num(snapshot.get('change_7d_pct'),'%')} | YTD: {_fmt_num(snapshot.get('change_ytd_pct'),'%')}
+- Volume (conservative): {_fmt_num(snapshot.get('volume'))} | Value traded NGN: {_fmt_num(snapshot.get('value_traded'))}
+- Market cap NGN: {_fmt_num(snapshot.get('market_cap'))} | Shares outstanding: {_fmt_num(snapshot.get('shares_outstanding'))}
+- Sector: {_clean_text(snapshot.get('sector'))} | 52wk range: {_fmt_num(snapshot.get('low_52wk'))} - {_fmt_num(snapshot.get('high_52wk'))}
+- Trade date: {_clean_text(snapshot.get('trade_date'))}
 Earnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.
 """
             return f"""Stock: {symbol} (Nigerian Exchange - Lagos)
@@ -497,10 +539,7 @@ state that NGX filings must be checked.
             for line in str(fundamental_summary or '').splitlines():
                 if ': ' in line:
                     k,v=line.split(': ',1); us[k]=v
-        filing_records=load_filing_fundamentals(symbol)
-        fundamental={"sector":sector or snap.get('sector'),"filing_records":filing_records,
-          "filing_completeness":(filing_records[0].get("completeness") if filing_records else 0),
-          "filing_status":("filing record loaded; verify period/source before use" if filing_records else "no filing record loaded yet; checklist below is the work queue"),"market_cap":snap.get('market_cap'),
+        fundamental={"sector":sector or snap.get('sector'),"market_cap":snap.get('market_cap'),
           "shares_outstanding":snap.get('shares_outstanding'),"value_traded":snap.get('value_traded'),
           "volume":snap.get('volume'),"change_pct":snap.get('change_pct'),"change_7d_pct":snap.get('change_7d_pct'),
           "change_ytd_pct":snap.get('change_ytd_pct'),"low_52wk":snap.get('low_52wk'),"high_52wk":snap.get('high_52wk'),
@@ -518,12 +557,13 @@ state that NGX filings must be checked.
             ["combined ratio / claims","premium growth","investment income quality","recapitalisation status","dividend cover"] if (sector or snap.get('sector'))=='Insurance' else
             ["revenue & EPS trend","operating cash flow","debt & finance costs","dividend history & cover","governance / related-party flags"]),
           "raw_summary":fundamental_summary}
-        heads=news_items if news_items is not None else []
+        heads=normalize_headlines(news_items,12) if news_items else []
         if not heads:
             for line in str(headlines or '').splitlines():
                 line=line.strip()
                 if line.startswith('- ['):
                     heads.append({"source":line[3:].split(']')[0],"title":line.split('] ',1)[-1]})
+        heads=normalize_headlines(heads,12)
         ytd=num(snap.get('change_ytd_pct')); rsi=num(tech.get('rsi'))
         pos_w=("buy","accumulat","profit","growth","dividend","record","upgrade","expansion","approval","surge")
         neg_w=("sell","loss","decline","suspend","probe","fine","default","downgrade","warning","fall")
@@ -532,7 +572,10 @@ state that NGX filings must be checked.
             t=(h.get('title') or '').lower()
             tone+=sum(w in t for w in pos_w)-sum(w in t for w in neg_w)
         fresh=[h for h in heads if h.get('age_days') is not None and h['age_days']<=21]
-        ins=insider or {"status":"not_checked","note":"Verify director dealings in NGX disclosures."}
+        ins=dict(insider or {"status":"not_checked","note":"Verify director dealings in NGX disclosures."})
+        for _k in ("gross_buy_shares","gross_sell_shares","net_shares","gross_buy_value","gross_sell_value","net_value","preview_rows","total_available","latest","rows","locked"):
+            ins.setdefault(_k, [] if _k=="rows" else False if _k=="locked" else None)
+        ins.setdefault("note","Verify director dealings in NGX disclosures.")
         net=ins.get('net_shares') if isinstance(ins,dict) else None
         phase="insufficient evidence"
         if ytd is not None:
@@ -541,9 +584,9 @@ state that NGX filings must be checked.
             if net is not None and net>0 and ytd<=30: phase="accumulation watch (preview net buying)"
         sentiment={"headlines":heads,"headline_count":len(heads),"fresh_headline_count":len(fresh),
           "latest_headline_date":max([h['date'] for h in heads if h.get('date')],default=None),
-          "stale":bool(heads and not fresh),"tone_score":tone,
+          "stale":bool(heads and not fresh),"stale_headline_count":sum(1 for h in heads if h.get("stale")),"undated_headline_count":sum(1 for h in heads if not h.get("date")),"tone_score":tone,
           "tone_note":"Transparent keyword tone only; read the article and filing, tone is not evidence.",
-          "sources":sorted(set((h.get('source') or '').split()[0] for h in heads if h.get('source'))),
+          "sources":sorted(set(h.get("source") for h in heads if h.get("source"))),"publishers":sorted(set(h.get("publisher") for h in heads if h.get("publisher"))),"source_mix":{src:sum(1 for h in heads if h.get("source")==src) for src in sorted(set(h.get("source") for h in heads if h.get("source")))},
           "crowd_phase":phase,"crowd_evidence":(f"YTD {ytd}%, RSI {rsi:.1f}" if ytd is not None and rsi is not None else f"YTD {ytd}%" if ytd is not None else "No YTD/consensus evidence in feed"),
           "insider":ins,
           "generated_at":datetime.now(timezone.utc).isoformat().replace("+00:00","Z"),
@@ -609,7 +652,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
         else:
             print(f"  [MEMO GUARD] {symbol}: leakage/misalignment/empty; deterministic fallback")
             narrative_report = deterministic_memo(symbol, rec, tech_metrics, snapshot,
-                fundamental_summary, news_headlines,
+                fundamental_summary, news_items,
                 "Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.")
         if rec != "Entry zone":
             json_meta = {**json_meta, "entry_range":"N/A","target_1":"N/A","target_2":"N/A","stop_loss":"N/A"}
@@ -644,7 +687,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             os.makedirs(output_folder, exist_ok=True)
             with open(os.path.join(output_folder,"status.json"),"w",encoding="utf-8") as f:
                 json.dump({"status":status,"analysed":analysed,"total":total,"reason":reason,
-                           "generated_at":datetime.now(timezone.utc).isoformat().replace("+00:00","Z")},f,indent=2)
+                           "generated_at":(now:=datetime.now(timezone.utc).isoformat().replace("+00:00","Z")),"synced_at":now},f,indent=2)
         except Exception as e: print(f"[WARNING] Could not write status.json: {e}")
 
     def batch_process(self, stocks_list: List[Dict[str, Any]], data_folder: str, output_folder: str, ngx_consensus=None):
@@ -727,6 +770,9 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     "stop_loss": stock_result["stop_loss"], "confidence": stock_result.get("confidence"),
                     "sources": stock_result.get("sources", []), "value_traded": stock_result.get("value_traded"),
                     "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00","Z"),
+                    "market_cap": stock_result.get("market_cap"),
+                    "headline_count": (stock_result.get("sentiment") or {}).get("headline_count",0),
+                    "fresh_headline_count": (stock_result.get("sentiment") or {}).get("fresh_headline_count",0),
                     "latest_headline_date": (stock_result.get("sentiment") or {}).get("latest_headline_date"),
                     "crowd_phase": (stock_result.get("sentiment") or {}).get("crowd_phase")
                 })
@@ -793,4 +839,3 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             json.dump(cleaned_summary, f, indent=2)
         os.replace(tmp_filepath, summary_filepath)
         print(f"\n[SUMMARY SAVED] {summary_filepath}")
-        write_daily_snapshot(output_folder, summary_items)
