@@ -2,131 +2,441 @@
   "symbol": "ZENITHBANK",
   "name": "Zenith Bank Plc",
   "market": "NGX",
-  "price": 110.5,
-  "change_pct": NaN,
-  "rsi": 25.225225224164717,
-  "volatility": 38.26993789299379,
-  "recommendation": "Hold",
-  "overall_rating": 5,
+  "sector": "Banks",
+  "price": 111.0,
+  "change_pct": 2.7777777777777777,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 2856409509.0,
+  "market_cap": 4558751130000.0,
+  "rsi": 46.153846152741615,
+  "volatility": 78.8433947753241,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
   "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \n- Price sits at NGN\u202f111, just below the 20\u2011day SMA (NGN\u202f119.5) and flat on the 50\u2011 and 200\u2011day SMAs, indicating a lack of clear trend.  \n- RSI is neutral (46) and MACD lines are flat, offering no momentum bias.  \n- Volatility is very high (\u2248\u202f79% annualized), which widens risk\u2011adjusted return expectations.  \n- Fundamental data are sparse \u2013 market\u2011cap and sector position are clear, but earnings, dividend coverage and book value are missing.  \n- News flow is overwhelmingly positive, highlighting Zenith Bank\u2019s market leadership, strong shareholder returns and high capitalisation.  \n\nGiven solid liquidity and a strong positive narrative but limited fundamental metrics and a technically neutral picture, a deeper dive is warranted before any positioning.\n\n---\n\n### Technical Setup  \n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current price | NGN\u202f111.00 | Near 50\u2011 and 200\u2011day SMAs |\n| 20\u2011day SMA | NGN\u202f119.47 | Price below short\u2011term trend line |\n| 50\u2011day SMA | NGN\u202f111.00 | Price on medium\u2011term average |\n| 200\u2011day SMA | NGN\u202f111.00 | Price on long\u2011term average |\n| RSI (14) | 46.2 | Neutral, no over\u2011bought/oversold pressure |\n| MACD | 0 / 0 | No divergence, flat momentum |\n| 30\u2011day range | NGN\u202f110 \u2013 NGN\u202f129 | Current price near the low end |\n| Annualized volatility | 78.8\u202f% | Very high \u2013 large price swings expected |\n\n**Entry / Target / Stop:** *N/A* \u2013 deterministic metrics do not provide a clear entry, target or stop\u2011loss level at this time.\n\n---\n\n### Fundamental Health vs. Sector  \n- **Market cap:** NGN\u202f4.56\u202ftrillion (\u2248\u202f$10\u202fbn), placing Zenith Bank among Nigeria\u2019s largest financial institutions.  \n- **Sector:** Financial Services \u2013 the bank is a core component of the NGX financial\u2011services index.  \n- **Data gaps:** No disclosed earnings, P/E, dividend yield, or book\u2011value in the supplied feed. These are essential for valuation and risk assessment.  \n\n*Verdict:* The bank enjoys a dominant market position and strong capitalization, but the absence of key profitability and valuation metrics forces a **cautious** stance pending further fundamental verification.\n\n---\n\n### Sentiment & Market Narrative  \nRecent headlines (all positive) emphasize:  \n\n- Zenith Bank being Nigeria\u2019s biggest and most capitalised bank.  \n- Exceptional shareholder returns (\u2248\u202f74\u202f% over 12\u202fmonths).  \n- High\u2011profile endorsements (e.g., presidential congratulations).  \n- Ongoing promotional campaigns and digital\u2011risk audit initiatives.  \n\nThe narrative paints Zenith as a stable, high\u2011growth, and well\u2011governed institution, reinforcing bullish sentiment among investors and media.\n\n---\n\n### Risk Warnings & Guidelines  \n- **Volatility:** 78\u202f% annualized implies large intraday swings; use tight risk controls.  \n- **Fundamental opacity:** Missing earnings/book\u2011value data \u2013 verify the latest NGX filings before committing capital.  \n- **News bias:** All sourced headlines are positive; consider contrarian checks for hidden downside (e.g., regulatory, credit\u2011risk, macro\u2011economic stress).  \n- **Position sizing:** Limit exposure to \u2264\u202f2\u202f% of portfolio equity for a single NGX equity, given volatility and data gaps.  \n- **Execution:** Use limit orders near the current price (NGN\u202f111) and be prepared to adjust quickly if price breaches the 30\u2011day low (NGN\u202f110) or if new fundamental information emerges.\n\n---",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 128.85,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 125.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 124.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 124.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 128.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 128.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 129.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 127.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 124.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 124.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 123.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 120.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 119.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 115.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 110.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 117.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 117.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 114.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 115.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 114.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 113.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 110.5,
-      "Volume": NaN
+      "Close": 110.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 128.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 129.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 127.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 111.0,
+      "Volume": 25733419.0
     }
-  ]
+  ],
+  "technical": {
+    "history_days": 23,
+    "series": [
+      {
+        "date": "2026-01-06",
+        "close": 128.85,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 125.95,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 124.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 124.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 128.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 123.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 120.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 119.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 115.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 110.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 117.8,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 117.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 114.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 115.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 114.95,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 113.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 110.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-08-06",
+        "close": 128.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 129.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 127.0,
+        "volume": 0.0,
+        "sma_20": 120.45750000000001,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 124.5,
+        "volume": 0.0,
+        "sma_20": 120.24000000000001,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-06",
+        "close": 124.5,
+        "volume": 0.0,
+        "sma_20": 120.16749999999999,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-31",
+        "close": 111.0,
+        "volume": 25733419.0,
+        "sma_20": 119.47250000000001,
+        "sma_50": null
+      }
+    ],
+    "current_price": 111.0,
+    "sma_20": 119.47250000000001,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": 46.153846152741615,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 78.8433947753241,
+    "support_90d": 110.0,
+    "resistance_90d": 129.0,
+    "low_30d": 110.0,
+    "high_30d": 129.0,
+    "trend": "below SMA20",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 111.0,
+        "ngn_market": 111.0
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "50+ sessions for SMA50/MACD reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Banks",
+    "market_cap": 4558751130000.0,
+    "shares_outstanding": 41069830000.0,
+    "value_traded": 2856409509.0,
+    "volume": 25733419.0,
+    "change_pct": 2.7777777777777777,
+    "change_7d_pct": 3.06,
+    "change_ytd_pct": null,
+    "low_52wk": 60.0,
+    "high_52wk": 136.9,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: ZENITHBANK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 111.0 (sources {'kobo': 111.0, 'ngn_market': 111.0}, spread 0.0%, confidence Medium)\n- Change: 2.7777777777777777% | 7d: 3.06% | YTD: None%\n- Volume (conservative): 25733419.0 | Value traded NGN: 2856409509.0\n- Market cap NGN: 4558751130000.0 | Shares outstanding: 41069830000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 60.0 - 136.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Thu, 31 Dec 2026 04:22:32 GMT",
+        "title": "Zenith Bank emerges Nigerias biggest financial institution - Proshare"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
+        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
+        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+      },
+      {
+        "source": "Google News Mon, 28 Dec 2026 06:06:39 GMT",
+        "title": "Zenith Bank delivers 74% return to shareholders in 12 months - Blueprint Newspapers"
+      },
+      {
+        "source": "Google News Thu, 05 Nov 2026 08:00:00 GMT",
+        "title": "PRESIDENT TINUBU CONGRATULATES ZENITH BANK FOUNDER JIM OVIA ON HIS 75TH BIRTHDAY - The State House, Abuja"
+      },
+      {
+        "source": "Google News Fri, 25 Dec 2026 09:00:30 GMT",
+        "title": "Zenith Bank Delivers 74% Return To Shareholders In 12 Months - MarketForces Africa"
+      },
+      {
+        "source": "Google News Sun, 27 Dec 2026 00:02:26 GMT",
+        "title": "Assets of Nigeria\u2019s 10 biggest banks rise to N256.88tn - Punch Newspapers"
+      },
+      {
+        "source": "Google News Thu, 03 Sep 2026 20:24:41 GMT",
+        "title": "Zenith International Bank Plc (ZENITHBANK) \u2014 NGX - Dabafinance"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 15:45:47 GMT",
+        "title": "First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics"
+      },
+      {
+        "source": "Google News Sun, 13 Dec 2026 08:00:00 GMT",
+        "title": "Zenith Bank, CBN Stress Stronger Audit Independence As Digital Risks Reshape Banking - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Tue, 15 Dec 2026 08:00:00 GMT",
+        "title": "Zenith Bank announces closed period ahead of FY 2026 financial results - Nigerian NewsDirect"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 10:30:38 GMT",
+        "title": "Zenith Bank Fetes Customers With Massive Giveaways in the \u201cZenith Beta Life Season 3\u201d Promo - Proshare"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
 }

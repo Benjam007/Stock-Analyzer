@@ -2,131 +2,441 @@
   "symbol": "GTCO",
   "name": "Guaranty Trust Holding Co",
   "market": "NGX",
-  "price": 125.55,
-  "change_pct": NaN,
-  "rsi": 38.47850055008005,
-  "volatility": 57.963231264535686,
-  "recommendation": "Hold",
+  "sector": "Banks",
+  "price": 115.0,
+  "change_pct": 0.9657594381035947,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 1830121080.6,
+  "market_cap": 4203276394110.0,
+  "rsi": 39.610894940771125,
+  "volatility": 82.20684157909265,
+  "recommendation": "Research deeper",
   "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
+  "technical_score": 4,
+  "fundamental_score": 6,
   "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nGTCO is a large\u2011cap Nigerian financial services stock trading at NGN\u202f115.00. Recent headlines highlight strong half\u2011year earnings, a modest interim dividend and continued market\u2011cap growth, suggesting positive market sentiment. However, deterministic technical metrics show the price sitting at its 30\u2011day low, below the 20\u2011day SMA and with a sub\u201140 RSI, indicating short\u2011term weakness. Fundamental valuation data (P/E, dividend yield, book value) are absent, limiting a full financial health assessment. The combination of bullish narrative but weak technical positioning and missing valuation metrics warrants deeper analysis before any trade idea.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f115.00  \n- **20\u2011day SMA:** 129.70 (price 11% below)  \n- **50\u2011day SMA / 200\u2011day SMA:** 115.00 (price at these averages)  \n- **RSI\u201114:** 39.6 (near oversold but not extreme)  \n- **MACD:** Lines at 0, histogram flat \u2013 no clear momentum signal.  \n- **30\u2011day range:** Low\u202f=\u202f115.00, High\u202f=\u202f136.00 (price at low).  \n- **Annualized volatility:** 82.2% (high).  \n\n*Interpretation:* The stock is trading at its 30\u2011day low and under the short\u2011term SMA, suggesting bearish pressure. Momentum indicators are neutral. No statistically\u2011supported entry, target, or stop\u2011loss levels can be derived from the available deterministic data. **Entry/Target/Stop:** **N/A**.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.20\u202ftrillion (large\u2011cap within Nigerian financial services).  \n- **Liquidity:** Average daily volume \u2248\u202f16\u202fmillion shares, indicating decent tradability.  \n- **Missing data:** No disclosed earnings multiples, dividend yield, or book\u2011value metrics in the feed; these are essential for valuation relative to peers.  \n- **Sector context:** Nigerian banking sector remains capital\u2011intensive with regulatory emphasis on capital adequacy; GTCO\u2019s inclusion among the \u201c10 most capitalised banks\u201d signals strong balance\u2011sheet positioning, but quantitative confirmation is unavailable.  \n\n*Verdict:* Financially robust in size and market presence, but insufficient quantitative fundamentals to assess valuation or compare to sector peers. **Fundamental rating:** **Moderate \u2013 needs more data**.\n\n---\n\n**Sentiment & Market Narrative**  \n- Consistent positive press: half\u2011year profit of NGN\u202f603\u202fbn, interim dividend of NGN\u202f1 per share, record gross earnings of NGN\u202f1.1\u202ftrn, and capital\u2011market leadership rankings.  \n- Innovation highlight: rollout of Google Pay integration, reinforcing a digital\u2011banking narrative.  \n- Market\u2011cap growth reports (N27.4\u202ftn total for top banks) reinforce sector\u2011wide bullishness.  \n\nOverall sentiment is **optimistic**, with the market rewarding earnings strength and digital initiatives.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Volatility:** 82% annualized implies large price swings; position sizing should be conservative (\u2264\u202f2% of portfolio).  \n- **Technical weakness:** Price at 30\u2011day low and below short\u2011term SMA could trigger further downside on negative news or macro shocks.  \n- **Fundamental opacity:** Absence of key valuation metrics means hidden risks (e.g., earnings quality, asset quality) cannot be quantified.  \n- **Execution:** Use limit orders to manage slippage in a thinly\u2011quoted market; consider staggered entry if technical conditions improve.  \n\n*Recommendation:* Conduct deeper due\u2011diligence\u2014obtain audited financial statements, P/E, dividend yield, and asset quality ratios\u2014before formulating a trade plan.\n\n---",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 136.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 136.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 133.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 135.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 134.7,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 135.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 136.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 136.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 135.95,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 135.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 135.65,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 126.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 129.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 128.35,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 115.55,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 127.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 129.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 129.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 130.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 127.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 127.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 125.55,
-      "Volume": NaN
+      "Close": 125.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 135.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 115.0,
+      "Volume": 16063082.0
     }
-  ]
+  ],
+  "technical": {
+    "history_days": 23,
+    "series": [
+      {
+        "date": "2026-01-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 133.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 135.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 134.7,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 135.65,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 126.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 129.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 128.35,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 115.55,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 127.1,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 129.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 129.8,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 130.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 127.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 127.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 125.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-08-06",
+        "close": 135.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": 130.6225,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 135.95,
+        "volume": 0.0,
+        "sma_20": 130.62,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-06",
+        "close": 135.95,
+        "volume": 0.0,
+        "sma_20": 130.6175,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-31",
+        "close": 115.0,
+        "volume": 16063082.0,
+        "sma_20": 129.6975,
+        "sma_50": null
+      }
+    ],
+    "current_price": 115.0,
+    "sma_20": 129.6975,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": 39.610894940771125,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 82.20684157909265,
+    "support_90d": 115.0,
+    "resistance_90d": 136.0,
+    "low_30d": 115.0,
+    "high_30d": 136.0,
+    "trend": "below SMA20",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 115.0,
+        "ngn_market": 115.0
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "50+ sessions for SMA50/MACD reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Banks",
+    "market_cap": 4203276394110.0,
+    "shares_outstanding": 36550229514.0,
+    "value_traded": 1830121080.6,
+    "volume": 16063082.0,
+    "change_pct": 0.9657594381035947,
+    "change_7d_pct": -0.43,
+    "change_ytd_pct": null,
+    "low_52wk": 90.0,
+    "high_52wk": 156.95,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: GTCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 115.0 (sources {'kobo': 115.0, 'ngn_market': 115.0}, spread 0.0%, confidence Medium)\n- Change: 0.9657594381035947% | 7d: -0.43% | YTD: None%\n- Volume (conservative): 16063082.0 | Value traded NGN: 1830121080.6\n- Market cap NGN: 4203276394110.0 | Shares outstanding: 36550229514.0\n- Sector: FINANCIAL SERVICES | 52wk range: 90.0 - 156.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Fri, 04 Sep 2026 00:09:20 GMT",
+        "title": "Guaranty Trust Holding Company Plc (GTCO) \u2014 NGX - Dabafinance"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
+        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 15:45:47 GMT",
+        "title": "First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics"
+      },
+      {
+        "source": "Google News Tue, 29 Sep 2026 07:00:00 GMT",
+        "title": "GTCO Plc releases 2026 half year audited results \u2026\u2026.. reports profit before tax of N603.03bn, pays interim dividend of N1 - TheCable"
+      },
+      {
+        "source": "Google News Tue, 29 Sep 2026 07:00:00 GMT",
+        "title": "GTCO Records N1.1trn Gross Earnings, to Pay N1 Interim Dividend | - Business Post Nigeria"
+      },
+      {
+        "source": "Google News Fri, 21 Aug 2026 07:00:00 GMT",
+        "title": "GTCO Secures NGX Extension for H1 2026 Results - Punch Newspapers"
+      },
+      {
+        "source": "Google News Tue, 29 Sep 2026 05:27:14 GMT",
+        "title": "Guaranty Trust HoldCo Posts N603bn Half-year Profit, Declares N1 Interim Dividend - LEADERSHIP Newspapers"
+      },
+      {
+        "source": "Google News Thu, 17 Dec 2026 06:40:20 GMT",
+        "title": "GTCO, First HoldCo Attract N9.47bn as Banking Stocks Drive NGX Trading - Investors King"
+      },
+      {
+        "source": "Google News Tue, 07 Apr 2026 07:00:00 GMT",
+        "title": "Guaranty Trust Holding Company Plc (GTCO.ng) 2025 Abridged Report - AfricanFinancials"
+      },
+      {
+        "source": "Google News Sun, 09 Aug 2026 07:00:00 GMT",
+        "title": "First HoldCo, Zenith Bank, GTCO, UBA, Eight Others\u2019 Market Capitalisation Hits N27.4tn in July - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Wed, 28 Oct 2026 07:00:00 GMT",
+        "title": "Guaranty Trust Holding Company Plc (GTCO) Brings Google Pay to Both Sides of the Checkout - The News"
+      },
+      {
+        "source": "Google News Wed, 30 Sep 2026 07:00:00 GMT",
+        "title": "Guaranty Trust Holding Company Plc H1 2026 Unaudited Financial Statements for the Period Ended 30th June, 2026 - Proshare"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
 }

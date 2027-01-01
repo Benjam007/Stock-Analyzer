@@ -2,126 +2,378 @@
   "symbol": "FIDELITYBK",
   "name": "Fidelity Bank Plc",
   "market": "NGX",
-  "price": 18.35,
-  "change_pct": NaN,
-  "rsi": 17.46031745255742,
-  "volatility": 31.503294228672086,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
+  "sector": "Banks",
+  "price": 20.1,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 422932582.20000005,
+  "market_cap": 1269797400000.0,
+  "rsi": 63.82978721502939,
+  "volatility": 58.62430452812374,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 6,
   "sentiment_score": 5,
-  "risk_score": 5,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "## FIDELITYBK research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 20.1; RSI 63.82978721502939; volatility 58.62430452812374%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 422932582.20000005\n- Fundamentals: Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.1 (sources {'kobo': 20.1, 'ngn_market': 20.1}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 1.01% | YTD: None%\n- Volume (conservative): 21041422.0 | Value traded NGN: 422932582.20000005\n- Market cap NGN: 1269797400000.0 | Shares outstanding: 63174000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 17.5 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 20.25,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 21.05,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 20.65,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 20.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 20.7,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 20.6,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 20.4,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 19.9,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 20.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 19.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 19.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 18.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 18.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 18.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 17.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 18.15,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 18.15,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 18.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 18.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 18.35,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 18.35,
-      "Volume": NaN
+      "Close": 18.25,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 20.6,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 20.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 19.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 20.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 20.1,
+      "Volume": 21041422.0
     }
-  ]
+  ],
+  "technical": {
+    "history_days": 22,
+    "series": [
+      {
+        "date": "2026-01-06",
+        "close": 20.25,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 21.05,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 20.65,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 20.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 20.7,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 19.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 19.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 18.8,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 18.2,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 18.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 17.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 18.15,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 18.15,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 18.2,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 18.2,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 18.35,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 18.25,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-08-06",
+        "close": 20.6,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 20.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 19.9,
+        "volume": 0.0,
+        "sma_20": 19.232499999999998,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 20.0,
+        "volume": 0.0,
+        "sma_20": 19.22,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-31",
+        "close": 20.1,
+        "volume": 21041422.0,
+        "sma_20": 19.1725,
+        "sma_50": null
+      }
+    ],
+    "current_price": 20.1,
+    "sma_20": 19.1725,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": 63.82978721502939,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 58.62430452812374,
+    "support_90d": 17.9,
+    "resistance_90d": 21.05,
+    "low_30d": 17.9,
+    "high_30d": 21.05,
+    "trend": "above SMA20",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 20.1,
+        "ngn_market": 20.1
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "50+ sessions for SMA50/MACD reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Banks",
+    "market_cap": 1269797400000.0,
+    "shares_outstanding": 63174000000.0,
+    "value_traded": 422932582.20000005,
+    "volume": 21041422.0,
+    "change_pct": 0.0,
+    "change_7d_pct": 1.01,
+    "change_ytd_pct": null,
+    "low_52wk": 17.5,
+    "high_52wk": 24.95,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.1 (sources {'kobo': 20.1, 'ngn_market': 20.1}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 1.01% | YTD: None%\n- Volume (conservative): 21041422.0 | Value traded NGN: 422932582.20000005\n- Market cap NGN: 1269797400000.0 | Shares outstanding: 63174000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 17.5 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [],
+    "headline_count": 0,
+    "sources": [],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
 }

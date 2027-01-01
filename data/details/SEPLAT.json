@@ -2,131 +2,441 @@
   "symbol": "SEPLAT",
   "name": "Seplat Energy Plc",
   "market": "NGX",
-  "price": 510.0,
-  "change_pct": NaN,
-  "rsi": 35.430463575830444,
-  "volatility": 40.57495496259222,
-  "recommendation": "Hold",
+  "sector": "Energy",
+  "price": 15918.6,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 479199711.5,
+  "market_cap": 9550277488734.6,
+  "rsi": 99.7871942529461,
+  "volatility": 9602.497445677047,
+  "recommendation": "Research deeper",
   "overall_rating": 5,
   "technical_score": 5,
-  "fundamental_score": 5,
+  "fundamental_score": 6,
   "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "## SEPLAT research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 15918.6; RSI 99.7871942529461; volatility 9602.497445677047%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 479199711.5\n- Fundamentals: Stock: SEPLAT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 15918.6 (sources {'kobo': 15918.6, 'ngn_market': 15918.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 31218.0 | Value traded NGN: 479199711.5\n- Market cap NGN: 9550277488734.6 | Shares outstanding: 599944561.0\n- Sector: OIL AND GAS | 52wk range: 5610.0 - 16500.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Fri, 01 Jan 2027 12:04:38 GMT] Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05% - Investors King\n- [Google News Fri, 01 Jan 2027 19:16:12 GMT] Seplat Energy Welcomes Tony Elumelu as New Board Chairman - Business Post Nigeria\n- [Google News Fri, 01 Jan 2027 16:42:00 GMT] Tony Elumelu Assumes Office As Seplat Energy Chairman - TVC News\n- [Google News Fri, 01 Jan 2027 09:22:40 GMT] Elumelu assumes office as Seplat Energy chairman - Punch Newspapers\n- [Google News Fri, 01 Jan 2027 16:30:33 GMT] Tony Elumelu assumes office as Seplat Energy chairman - Peoples Gazette Nigeria\n- [Google News Fri, 01 Jan 2027 15:02:34 GMT] Tony Elumelu assumes role as Seplat Energy Chairman - Nairametrics\n- [Google News Fri, 01 Jan 2027 10:56:53 GMT] Elumelu takes over as Seplat Energy chairman - Vanguard News\n- [Google News Fri, 01 Jan 2027 10:32:50 GMT] Elumelu officially takes over as Seplat Energy chairman - Tribune Online\n- [Google News Sun, 27 Dec 2026 20:32:39 GMT] Seplat Energy 9M 2026 Profit After Tax Rises 142.47% on Higher Oil Prices and Output - Proshare\n- [Google News Thu, 31 Dec 2026 00:58:06 GMT] Seplat Completes $281.6m Sale of 10% Stake in NNPC JV Assets - THISDAYLIVE\n- [Google News Fri, 01 Jan 2027 11:59:13 GMT] Tony Elumelu to take over Africa\u2019s biggest indigenous oil firm, Seplat - Legit.ng\n- [Google News Fri, 01 Jan 2027 01:38:54 GMT] Nigerian tycoon Tony Elumelu to chair oil producer Seplat, where he owns 22.05% - Billionaires.Africa\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 570.04,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 565.07,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 574.02,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 566.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 566.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 568.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 564.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 554.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 550.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 542.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 520.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 534.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 525.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 477.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 488.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 498.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 496.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 500.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 504.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 499.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 500.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 510.0,
-      "Volume": NaN
+      "Close": 514.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 568.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 564.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 554.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 550.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 542.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 15918.6,
+      "Volume": 31218.0
     }
-  ]
+  ],
+  "technical": {
+    "history_days": 23,
+    "series": [
+      {
+        "date": "2026-01-06",
+        "close": 570.04,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 565.07,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 574.02,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 566.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 566.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 520.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 534.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 525.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 477.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 488.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 498.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 496.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 500.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 504.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 499.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 500.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 514.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-08-06",
+        "close": 568.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 564.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 554.0,
+        "volume": 0.0,
+        "sma_20": 529.1814999999999,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 550.0,
+        "volume": 0.0,
+        "sma_20": 528.1795,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-06",
+        "close": 542.0,
+        "volume": 0.0,
+        "sma_20": 527.026,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-31",
+        "close": 15918.6,
+        "volume": 31218.0,
+        "sma_20": 1294.2549999999999,
+        "sma_50": null
+      }
+    ],
+    "current_price": 15918.6,
+    "sma_20": 1294.2549999999999,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": 99.7871942529461,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 9602.497445677047,
+    "support_90d": 477.5,
+    "resistance_90d": 15918.6,
+    "low_30d": 477.5,
+    "high_30d": 15918.6,
+    "trend": "above SMA20",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 15918.6,
+        "ngn_market": 15918.6
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "50+ sessions for SMA50/MACD reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Energy",
+    "market_cap": 9550277488734.6,
+    "shares_outstanding": 599944561.0,
+    "value_traded": 479199711.5,
+    "volume": 31218.0,
+    "change_pct": 0.0,
+    "change_7d_pct": 0.0,
+    "change_ytd_pct": null,
+    "low_52wk": 5610.0,
+    "high_52wk": 16500.0,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: SEPLAT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 15918.6 (sources {'kobo': 15918.6, 'ngn_market': 15918.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 31218.0 | Value traded NGN: 479199711.5\n- Market cap NGN: 9550277488734.6 | Shares outstanding: 599944561.0\n- Sector: OIL AND GAS | 52wk range: 5610.0 - 16500.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Fri, 01 Jan 2027 12:04:38 GMT",
+        "title": "Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05% - Investors King"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 19:16:12 GMT",
+        "title": "Seplat Energy Welcomes Tony Elumelu as New Board Chairman - Business Post Nigeria"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 16:42:00 GMT",
+        "title": "Tony Elumelu Assumes Office As Seplat Energy Chairman - TVC News"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 09:22:40 GMT",
+        "title": "Elumelu assumes office as Seplat Energy chairman - Punch Newspapers"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 16:30:33 GMT",
+        "title": "Tony Elumelu assumes office as Seplat Energy chairman - Peoples Gazette Nigeria"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 15:02:34 GMT",
+        "title": "Tony Elumelu assumes role as Seplat Energy Chairman - Nairametrics"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 10:56:53 GMT",
+        "title": "Elumelu takes over as Seplat Energy chairman - Vanguard News"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 10:32:50 GMT",
+        "title": "Elumelu officially takes over as Seplat Energy chairman - Tribune Online"
+      },
+      {
+        "source": "Google News Sun, 27 Dec 2026 20:32:39 GMT",
+        "title": "Seplat Energy 9M 2026 Profit After Tax Rises 142.47% on Higher Oil Prices and Output - Proshare"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 00:58:06 GMT",
+        "title": "Seplat Completes $281.6m Sale of 10% Stake in NNPC JV Assets - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 11:59:13 GMT",
+        "title": "Tony Elumelu to take over Africa\u2019s biggest indigenous oil firm, Seplat - Legit.ng"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 01:38:54 GMT",
+        "title": "Nigerian tycoon Tony Elumelu to chair oil producer Seplat, where he owns 22.05% - Billionaires.Africa"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
 }

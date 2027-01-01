@@ -1,0 +1,127 @@
+{
+  "symbol": "STANBIC",
+  "name": "Stanbic IBTC Holdings Plc",
+  "market": "NGX",
+  "sector": "Banks",
+  "price": 165.0,
+  "change_pct": 3.7735849056603774,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 1023701324.4,
+  "market_cap": 2623791925590.0,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## STANBIC research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 165.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1023701324.4\n- Fundamentals: Stock: STANBIC (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 165.0 (sources {'kobo': 165.0, 'ngn_market': 165.0}, spread 0.0%, confidence Medium)\n- Change: 3.7735849056603774% | 7d: 3.77% | YTD: None%\n- Volume (conservative): 6214929.0 | Value traded NGN: 1023701324.4\n- Market cap NGN: 2623791925590.0 | Shares outstanding: 15901769246.0\n- Sector: FINANCIAL SERVICES | 52wk range: 96.0 - 188.55\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 165.0,
+      "Volume": 6214929.0
+    }
+  ],
+  "technical": {
+    "history_days": 1,
+    "series": [
+      {
+        "date": "2026-12-31",
+        "close": 165.0,
+        "volume": 6214929.0,
+        "sma_20": null,
+        "sma_50": null
+      }
+    ],
+    "current_price": 165.0,
+    "sma_20": null,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": null,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 0.0,
+    "support_90d": 165.0,
+    "resistance_90d": 165.0,
+    "low_30d": 165.0,
+    "high_30d": 165.0,
+    "trend": "insufficient history",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 165.0,
+        "ngn_market": 165.0
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "20+ sessions for SMA20/RSI reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Banks",
+    "market_cap": 2623791925590.0,
+    "shares_outstanding": 15901769246.0,
+    "value_traded": 1023701324.4,
+    "volume": 6214929.0,
+    "change_pct": 3.7735849056603774,
+    "change_7d_pct": 3.77,
+    "change_ytd_pct": null,
+    "low_52wk": 96.0,
+    "high_52wk": 188.55,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: STANBIC (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 165.0 (sources {'kobo': 165.0, 'ngn_market': 165.0}, spread 0.0%, confidence Medium)\n- Change: 3.7735849056603774% | 7d: 3.77% | YTD: None%\n- Volume (conservative): 6214929.0 | Value traded NGN: 1023701324.4\n- Market cap NGN: 2623791925590.0 | Shares outstanding: 15901769246.0\n- Sector: FINANCIAL SERVICES | 52wk range: 96.0 - 188.55\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [],
+    "headline_count": 0,
+    "sources": [],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
+}

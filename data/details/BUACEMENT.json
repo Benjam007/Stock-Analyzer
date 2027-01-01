@@ -1,0 +1,178 @@
+{
+  "symbol": "BUACEMENT",
+  "name": "BUA Cement Plc",
+  "market": "NGX",
+  "sector": "Cement & industrials",
+  "price": 290.0,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 35124232.8,
+  "market_cap": 9820662677400.0,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Watch",
+  "overall_rating": 5,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 3,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## BUACEMENT research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 290.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 35124232.8\n- Fundamentals: Stock: BUACEMENT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 290.0 (sources {'kobo': 290.0, 'ngn_market': 290.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 7.41% | YTD: None%\n- Volume (conservative): 123707.0 | Value traded NGN: 35124232.8\n- Market cap NGN: 9820662677400.0 | Shares outstanding: 33864354060.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 173.0 - 460.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Tue, 29 Dec 2026 07:46:49 GMT] BUA Cement 9M 2026 Profit After Tax Rises 59.77% as Gross Margin Widens to 57.08% - Proshare\n- [Google News Wed, 30 Dec 2026 12:50:39 GMT] Billionaire Abdul Samad Rabiu's BUA Cement stake gains $476m - Billionaires.Africa\n- [Google News Mon, 14 Dec 2026 08:00:00 GMT] NGX Industrial Goods Index Plunges 8.92% as Dangote Cement, BUA Cement Shares Fall - Investors King\n- [Google News Thu, 03 Sep 2026 01:07:08 GMT] Bua Cement Plc (BUACEMENT) \u2014 NGX - Dabafinance\n- [Google News Thu, 31 Dec 2026 08:47:33 GMT] Tax relief push sets to boost Nigerian stocks - Nairametrics\n- [Google News Wed, 16 Dec 2026 08:00:00 GMT] NGX\u2019s new free-float rule puts Dangote Cement, BUA, others on compliance watch - The Sun Nigeria\n- [Google News Tue, 22 Dec 2026 14:35:00 GMT] Dangote, BUA, Flour Mills sue CBN over FX contracts cancellation, demand N700bn damages - TheCable\n- [Google News Wed, 04 Nov 2026 08:00:00 GMT] 11 Blue-chip Firms Dominate NGX With 75.9% of N165.114tn Market Cap - THISDAYLIVE\n- [Google News Fri, 11 Dec 2026 08:00:00 GMT] Investors count losses as Dangote Cement, GTCO, others face sell-off - Legit.ng\n- [Google News Wed, 16 Dec 2026 08:00:00 GMT] Nigeria\u2019s new free-float rules put $1 billion of BUA shares in focus - CEOWORLD magazine\n- [Google News Wed, 16 Dec 2026 08:00:00 GMT] BUA Cement Unveils N300m Projects in Sokoto Communities - THISDAYLIVE\n- [Google News Fri, 30 Oct 2026 07:00:00 GMT] Dangote Cement, BUA Cement and HBM Nigeria: The cracks beneath the profits - Nairametrics\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 290.0,
+      "Volume": 123707.0
+    }
+  ],
+  "technical": {
+    "history_days": 1,
+    "series": [
+      {
+        "date": "2026-12-31",
+        "close": 290.0,
+        "volume": 123707.0,
+        "sma_20": null,
+        "sma_50": null
+      }
+    ],
+    "current_price": 290.0,
+    "sma_20": null,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": null,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 0.0,
+    "support_90d": 290.0,
+    "resistance_90d": 290.0,
+    "low_30d": 290.0,
+    "high_30d": 290.0,
+    "trend": "insufficient history",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 290.0,
+        "ngn_market": 290.0
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "20+ sessions for SMA20/RSI reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Cement & industrials",
+    "market_cap": 9820662677400.0,
+    "shares_outstanding": 33864354060.0,
+    "value_traded": 35124232.8,
+    "volume": 123707.0,
+    "change_pct": 0.0,
+    "change_7d_pct": 7.41,
+    "change_ytd_pct": null,
+    "low_52wk": 173.0,
+    "high_52wk": 460.0,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: BUACEMENT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 290.0 (sources {'kobo': 290.0, 'ngn_market': 290.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 7.41% | YTD: None%\n- Volume (conservative): 123707.0 | Value traded NGN: 35124232.8\n- Market cap NGN: 9820662677400.0 | Shares outstanding: 33864354060.0\n- Sector: INDUSTRIAL GOODS | 52wk range: 173.0 - 460.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Tue, 29 Dec 2026 07:46:49 GMT",
+        "title": "BUA Cement 9M 2026 Profit After Tax Rises 59.77% as Gross Margin Widens to 57.08% - Proshare"
+      },
+      {
+        "source": "Google News Wed, 30 Dec 2026 12:50:39 GMT",
+        "title": "Billionaire Abdul Samad Rabiu's BUA Cement stake gains $476m - Billionaires.Africa"
+      },
+      {
+        "source": "Google News Mon, 14 Dec 2026 08:00:00 GMT",
+        "title": "NGX Industrial Goods Index Plunges 8.92% as Dangote Cement, BUA Cement Shares Fall - Investors King"
+      },
+      {
+        "source": "Google News Thu, 03 Sep 2026 01:07:08 GMT",
+        "title": "Bua Cement Plc (BUACEMENT) \u2014 NGX - Dabafinance"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 08:47:33 GMT",
+        "title": "Tax relief push sets to boost Nigerian stocks - Nairametrics"
+      },
+      {
+        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
+        "title": "NGX\u2019s new free-float rule puts Dangote Cement, BUA, others on compliance watch - The Sun Nigeria"
+      },
+      {
+        "source": "Google News Tue, 22 Dec 2026 14:35:00 GMT",
+        "title": "Dangote, BUA, Flour Mills sue CBN over FX contracts cancellation, demand N700bn damages - TheCable"
+      },
+      {
+        "source": "Google News Wed, 04 Nov 2026 08:00:00 GMT",
+        "title": "11 Blue-chip Firms Dominate NGX With 75.9% of N165.114tn Market Cap - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Fri, 11 Dec 2026 08:00:00 GMT",
+        "title": "Investors count losses as Dangote Cement, GTCO, others face sell-off - Legit.ng"
+      },
+      {
+        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
+        "title": "Nigeria\u2019s new free-float rules put $1 billion of BUA shares in focus - CEOWORLD magazine"
+      },
+      {
+        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
+        "title": "BUA Cement Unveils N300m Projects in Sokoto Communities - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Fri, 30 Oct 2026 07:00:00 GMT",
+        "title": "Dangote Cement, BUA Cement and HBM Nigeria: The cracks beneath the profits - Nairametrics"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
+}

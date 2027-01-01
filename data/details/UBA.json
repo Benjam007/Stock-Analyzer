@@ -2,131 +2,441 @@
   "symbol": "UBA",
   "name": "United Bank for Africa",
   "market": "NGX",
-  "price": 39.65,
-  "change_pct": NaN,
-  "rsi": 22.834645664256882,
-  "volatility": 21.999327060563857,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
-  "risk_score": 5,
+  "sector": "Banks",
+  "price": 42.05,
+  "change_pct": 2.5609756097560905,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 8965363474.3,
+  "market_cap": 1858449171659.3499,
+  "rsi": 58.37563450946944,
+  "volatility": 46.593255454231084,
+  "recommendation": "Entry zone",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "## UBA research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 42.05; RSI 58.37563450946944; volatility 46.593255454231084%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 8965363474.3\n- Fundamentals: Stock: UBA (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 42.05 (sources {'kobo': 42.05, 'ngn_market': 42.05}, spread 0.0%, confidence Medium)\n- Change: 2.5609756097560905% | 7d: 13.34% | YTD: None%\n- Volume (conservative): 214049711.0 | Value traded NGN: 8965363474.3\n- Market cap NGN: 1858449171659.3499 | Shares outstanding: 44196175307.0\n- Sector: FINANCIAL SERVICES | 52wk range: 35.1 - 55.2\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Fri, 01 Jan 2027 20:38:19 GMT] Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa\n- [Google News Fri, 01 Jan 2027 02:55:00 GMT] UBA Locale: How banks can drive SME growth beyond traditional lending - Tribune Online\n- [Google News Thu, 31 Dec 2026 09:00:28 GMT] Court orders UBA to pay \u20a65M over blind customer ATM rule - TechCabal\n- [Google News Thu, 31 Dec 2026 19:45:50 GMT] First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine\n- [Google News Sat, 19 Dec 2026 22:41:30 GMT] UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night - Premium Times Nigeria\n- [Google News Fri, 04 Dec 2026 08:00:00 GMT] CardinalStone: United Bank for Africa Plc: Heavier Taxes and Impairments Weigh on Earnings - Proshare\n- [Google News Fri, 04 Sep 2026 00:39:24 GMT] United Bank For Africa Plc (UBA) \u2014 NGX - Dabafinance\n- [Google News Wed, 07 Oct 2026 07:00:00 GMT] Africa\u2019s Top 100 Banks 2026: Nigeria bank recap drives West Africa - African Business\n- [Google News Mon, 23 Nov 2026 09:26:25 GMT] United Bank for Africa PLC (UBA.ng) HY2026 Interim Report - AfricanFinancials\n- [Google News Mon, 23 Nov 2026 08:00:00 GMT] How CBN's 10% foreign investment cap stops UBA's expansion into Ethiopia, Angola \u2013 Elumelu - Businessfront\n- [Google News Mon, 19 Oct 2026 07:00:00 GMT] Court hands UBA victory in N156bn debt recovery case - Punch Newspapers\n- [Google News Mon, 23 Nov 2026 08:00:00 GMT] #Video_News :-United Bank for Africa shelved Ethiopia banking expansion over Nigeria\u2019s 10% foreign investment cap\n\nwatch - Facebook\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 44.3,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 44.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 43.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 43.3,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 43.6,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 43.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 43.3,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 43.1,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 41.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 41.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 40.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 39.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 40.05,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 40.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 39.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 39.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 39.85,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 39.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 39.65,
-      "Volume": NaN
+      "Close": 39.05,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 43.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 43.3,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 43.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 42.05,
+      "Volume": 214049711.0
     }
-  ]
+  ],
+  "technical": {
+    "history_days": 23,
+    "series": [
+      {
+        "date": "2026-01-06",
+        "close": 44.3,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 44.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 43.1,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 43.3,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 43.6,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 43.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 41.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 41.2,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 40.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 39.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 40.05,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 40.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 39.8,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 39.1,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 39.85,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 39.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 39.05,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-08-06",
+        "close": 43.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 43.3,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 43.1,
+        "volume": 0.0,
+        "sma_20": 41.5775,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 43.0,
+        "volume": 0.0,
+        "sma_20": 41.5125,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-06",
+        "close": 43.0,
+        "volume": 0.0,
+        "sma_20": 41.4375,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-31",
+        "close": 42.05,
+        "volume": 214049711.0,
+        "sma_20": 41.385000000000005,
+        "sma_50": null
+      }
+    ],
+    "current_price": 42.05,
+    "sma_20": 41.385000000000005,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": 58.37563450946944,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 46.593255454231084,
+    "support_90d": 39.05,
+    "resistance_90d": 44.5,
+    "low_30d": 39.05,
+    "high_30d": 44.5,
+    "trend": "above SMA20",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 42.05,
+        "ngn_market": 42.05
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "50+ sessions for SMA50/MACD reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Banks",
+    "market_cap": 1858449171659.3499,
+    "shares_outstanding": 44196175307.0,
+    "value_traded": 8965363474.3,
+    "volume": 214049711.0,
+    "change_pct": 2.5609756097560905,
+    "change_7d_pct": 13.34,
+    "change_ytd_pct": null,
+    "low_52wk": 35.1,
+    "high_52wk": 55.2,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: UBA (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 42.05 (sources {'kobo': 42.05, 'ngn_market': 42.05}, spread 0.0%, confidence Medium)\n- Change: 2.5609756097560905% | 7d: 13.34% | YTD: None%\n- Volume (conservative): 214049711.0 | Value traded NGN: 8965363474.3\n- Market cap NGN: 1858449171659.3499 | Shares outstanding: 44196175307.0\n- Sector: FINANCIAL SERVICES | 52wk range: 35.1 - 55.2\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
+        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 02:55:00 GMT",
+        "title": "UBA Locale: How banks can drive SME growth beyond traditional lending - Tribune Online"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 09:00:28 GMT",
+        "title": "Court orders UBA to pay \u20a65M over blind customer ATM rule - TechCabal"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
+        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+      },
+      {
+        "source": "Google News Sat, 19 Dec 2026 22:41:30 GMT",
+        "title": "UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night - Premium Times Nigeria"
+      },
+      {
+        "source": "Google News Fri, 04 Dec 2026 08:00:00 GMT",
+        "title": "CardinalStone: United Bank for Africa Plc: Heavier Taxes and Impairments Weigh on Earnings - Proshare"
+      },
+      {
+        "source": "Google News Fri, 04 Sep 2026 00:39:24 GMT",
+        "title": "United Bank For Africa Plc (UBA) \u2014 NGX - Dabafinance"
+      },
+      {
+        "source": "Google News Wed, 07 Oct 2026 07:00:00 GMT",
+        "title": "Africa\u2019s Top 100 Banks 2026: Nigeria bank recap drives West Africa - African Business"
+      },
+      {
+        "source": "Google News Mon, 23 Nov 2026 09:26:25 GMT",
+        "title": "United Bank for Africa PLC (UBA.ng) HY2026 Interim Report - AfricanFinancials"
+      },
+      {
+        "source": "Google News Mon, 23 Nov 2026 08:00:00 GMT",
+        "title": "How CBN's 10% foreign investment cap stops UBA's expansion into Ethiopia, Angola \u2013 Elumelu - Businessfront"
+      },
+      {
+        "source": "Google News Mon, 19 Oct 2026 07:00:00 GMT",
+        "title": "Court hands UBA victory in N156bn debt recovery case - Punch Newspapers"
+      },
+      {
+        "source": "Google News Mon, 23 Nov 2026 08:00:00 GMT",
+        "title": "#Video_News :-United Bank for Africa shelved Ethiopia banking expansion over Nigeria\u2019s 10% foreign investment cap"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
 }

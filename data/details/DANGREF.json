@@ -1,0 +1,178 @@
+{
+  "symbol": "DANGREF",
+  "name": "Dangote Petroleum Refinery & Petrochemicals",
+  "market": "NGX",
+  "sector": "Energy",
+  "price": 560.3,
+  "change_pct": 0.05357142857142046,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 3098115536.1,
+  "market_cap": 70294630579330.3,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## DANGREF research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 560.3; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3098115536.1\n- Fundamentals: Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Thu, 31 Dec 2026 20:24:36 GMT] Stock Market Drops by N362.5bn on Profit-taking in Dangote Refinery - THISDAYLIVE\n- [Google News Fri, 01 Jan 2027 08:33:19 GMT] Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market - Billionaires.Africa\n- [Google News Wed, 23 Dec 2026 08:00:00 GMT] Nigeria's Dangote refinery reviews steps to meet new 10% free float rule - Reuters\n- [Google News Wed, 23 Dec 2026 08:00:00 GMT] Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule - Bloomberg\n- [Google News Mon, 28 Dec 2026 06:05:12 GMT] Dangote Cement, Dangote Refinery Help Drive N6.88 Trillion Christmas Eve Stock Rally - Investors King\n- [Google News Wed, 30 Dec 2026 15:00:00 GMT] Nigeria\u2019s Capital Market Surpasses N220tn as Dangote Listing Boosts Growth - Voice of Nigeria\n- [Google News Tue, 29 Dec 2026 16:30:00 GMT] Dangote Refinery Increasingly Relies on Domestic Nigerian Crude - Crude Oil Prices Today | OilPrice.com\n- [Google News Sun, 06 Dec 2026 08:00:00 GMT] Nigeria\u2019s Dangote Group Eyes New Investments in Egypt - Egypt Oil & Gas\n- [Google News Wed, 23 Dec 2026 09:24:42 GMT] Dangote Petroleum Refinery and Petrochemicals Reviews Measures To Meet Revised NGX Free Float Threshold - TradingView\n- [Google News Thu, 24 Dec 2026 08:00:00 GMT] Dangote refinery notifies NGX of free float status - Punch Newspapers\n- [Google News Wed, 23 Dec 2026 08:00:00 GMT] Dangote Refinery Reviews Free Float Compliance as New NGX Rules Raise Minimum Threshold to 10% - Proshare\n- [Google News Tue, 29 Dec 2026 16:40:43 GMT] Dangote\u2019s $48bn refinery valuation reshapes Nigeria\u2019s stock market - African Insider\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 560.3,
+      "Volume": 5529387.0
+    }
+  ],
+  "technical": {
+    "history_days": 1,
+    "series": [
+      {
+        "date": "2026-12-31",
+        "close": 560.3,
+        "volume": 5529387.0,
+        "sma_20": null,
+        "sma_50": null
+      }
+    ],
+    "current_price": 560.3,
+    "sma_20": null,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": null,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 0.0,
+    "support_90d": 560.3,
+    "resistance_90d": 560.3,
+    "low_30d": 560.3,
+    "high_30d": 560.3,
+    "trend": "insufficient history",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 560.3,
+        "ngn_market": 560.3
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "20+ sessions for SMA20/RSI reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Energy",
+    "market_cap": 70294630579330.3,
+    "shares_outstanding": 125458915901.0,
+    "value_traded": 3098115536.1,
+    "volume": 5529387.0,
+    "change_pct": 0.05357142857142046,
+    "change_7d_pct": -1.7,
+    "change_ytd_pct": null,
+    "low_52wk": 525.7,
+    "high_52wk": 640.0,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Thu, 31 Dec 2026 20:24:36 GMT",
+        "title": "Stock Market Drops by N362.5bn on Profit-taking in Dangote Refinery - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 08:33:19 GMT",
+        "title": "Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market - Billionaires.Africa"
+      },
+      {
+        "source": "Google News Wed, 23 Dec 2026 08:00:00 GMT",
+        "title": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule - Reuters"
+      },
+      {
+        "source": "Google News Wed, 23 Dec 2026 08:00:00 GMT",
+        "title": "Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule - Bloomberg"
+      },
+      {
+        "source": "Google News Mon, 28 Dec 2026 06:05:12 GMT",
+        "title": "Dangote Cement, Dangote Refinery Help Drive N6.88 Trillion Christmas Eve Stock Rally - Investors King"
+      },
+      {
+        "source": "Google News Wed, 30 Dec 2026 15:00:00 GMT",
+        "title": "Nigeria\u2019s Capital Market Surpasses N220tn as Dangote Listing Boosts Growth - Voice of Nigeria"
+      },
+      {
+        "source": "Google News Tue, 29 Dec 2026 16:30:00 GMT",
+        "title": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude - Crude Oil Prices Today | OilPrice.com"
+      },
+      {
+        "source": "Google News Sun, 06 Dec 2026 08:00:00 GMT",
+        "title": "Nigeria\u2019s Dangote Group Eyes New Investments in Egypt - Egypt Oil & Gas"
+      },
+      {
+        "source": "Google News Wed, 23 Dec 2026 09:24:42 GMT",
+        "title": "Dangote Petroleum Refinery and Petrochemicals Reviews Measures To Meet Revised NGX Free Float Threshold - TradingView"
+      },
+      {
+        "source": "Google News Thu, 24 Dec 2026 08:00:00 GMT",
+        "title": "Dangote refinery notifies NGX of free float status - Punch Newspapers"
+      },
+      {
+        "source": "Google News Wed, 23 Dec 2026 08:00:00 GMT",
+        "title": "Dangote Refinery Reviews Free Float Compliance as New NGX Rules Raise Minimum Threshold to 10% - Proshare"
+      },
+      {
+        "source": "Google News Tue, 29 Dec 2026 16:40:43 GMT",
+        "title": "Dangote\u2019s $48bn refinery valuation reshapes Nigeria\u2019s stock market - African Insider"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
+}

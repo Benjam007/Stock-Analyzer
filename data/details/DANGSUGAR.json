@@ -1,0 +1,127 @@
+{
+  "symbol": "DANGSUGAR",
+  "name": "Dangote Sugar Refinery Plc",
+  "market": "NGX",
+  "sector": "Consumer & food",
+  "price": 68.2,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 83915189.60000001,
+  "market_cap": 1380695160037.6,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## DANGSUGAR research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 68.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 83915189.60000001\n- Fundamentals: Stock: DANGSUGAR (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 68.2 (sources {'kobo': 68.2, 'ngn_market': 68.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.07% | YTD: None%\n- Volume (conservative): 1230428.0 | Value traded NGN: 83915189.60000001\n- Market cap NGN: 1380695160037.6 | Shares outstanding: 20244797068.0\n- Sector: CONSUMER GOODS | 52wk range: 58.6 - 95.8\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: Headlines skipped for deterministic tail (LLM budget).\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 68.2,
+      "Volume": 1230428.0
+    }
+  ],
+  "technical": {
+    "history_days": 1,
+    "series": [
+      {
+        "date": "2026-12-31",
+        "close": 68.2,
+        "volume": 1230428.0,
+        "sma_20": null,
+        "sma_50": null
+      }
+    ],
+    "current_price": 68.2,
+    "sma_20": null,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": null,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 0.0,
+    "support_90d": 68.2,
+    "resistance_90d": 68.2,
+    "low_30d": 68.2,
+    "high_30d": 68.2,
+    "trend": "insufficient history",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 68.2,
+        "ngn_market": 68.2
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "20+ sessions for SMA20/RSI reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Consumer & food",
+    "market_cap": 1380695160037.6,
+    "shares_outstanding": 20244797068.0,
+    "value_traded": 83915189.60000001,
+    "volume": 1230428.0,
+    "change_pct": 0.0,
+    "change_7d_pct": 0.07,
+    "change_ytd_pct": null,
+    "low_52wk": 58.6,
+    "high_52wk": 95.8,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: DANGSUGAR (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 68.2 (sources {'kobo': 68.2, 'ngn_market': 68.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.07% | YTD: None%\n- Volume (conservative): 1230428.0 | Value traded NGN: 83915189.60000001\n- Market cap NGN: 1380695160037.6 | Shares outstanding: 20244797068.0\n- Sector: CONSUMER GOODS | 52wk range: 58.6 - 95.8\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [],
+    "headline_count": 0,
+    "sources": [],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
+}

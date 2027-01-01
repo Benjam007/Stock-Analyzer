@@ -1,0 +1,178 @@
+{
+  "symbol": "NGXGROUP",
+  "name": "Nigerian Exchange Group Plc",
+  "market": "NGX",
+  "sector": "Market infrastructure",
+  "price": 176.7,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 137835718.5,
+  "market_cap": 462745710280.8,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## NGXGROUP research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 176.7; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 137835718.5\n- Fundamentals: Stock: NGXGROUP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 176.7 (sources {'kobo': 176.7, 'ngn_market': 176.7}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: -0.45% | YTD: None%\n- Volume (conservative): 780055.0 | Value traded NGN: 137835718.5\n- Market cap NGN: 462745710280.8 | Shares outstanding: 2618821224.0\n- Sector: FINANCIAL SERVICES | 52wk range: 48.86 - 196.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Fri, 01 Jan 2027 06:59:10 GMT] NGX: Investors Gain N131trn In 2026 - LEADERSHIP Newspapers\n- [Google News Fri, 01 Jan 2027 08:58:37 GMT] Stock market gains 52.33% in 2026 as market capitalisation hits N230.24tn - Vanguard News\n- [Google News Fri, 01 Jan 2027 19:11:12 GMT] Two Substantial Abbey Bank Shareholders Offload 1.285 billion Shares | - Business Post Nigeria\n- [Google News Fri, 01 Jan 2027 20:38:19 GMT] Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa\n- [Google News Wed, 30 Dec 2026 17:42:14 GMT] Equities Investors Lose N362bn As Dangote Refinery, NGX Group Dip - MarketForces Africa\n- [Google News Thu, 31 Dec 2026 21:48:44 GMT] NGX closes 2026 at N230.24trn as market cap soars 131.68% - PM News Nigeria\n- [Google News Fri, 01 Jan 2027 02:55:48 GMT] Investors gained N52tr in 2026 - The Nation Newspaper\n- [Google News Fri, 01 Jan 2027 07:44:03 GMT] VFD Group begins Ghana investment exit in portfolio restructuring - Nairametrics\n- [Google News Thu, 31 Dec 2026 16:06:56 GMT] 2026: NGX equities market gains 52.33% as capitalisation hits N230.24trn - Tribune Online\n- [Google News Fri, 01 Jan 2027 06:16:21 GMT] Equities market gains 52.33% in 2026 as cap hits N230.24tn - Daily Trust\n- [Google News Thu, 31 Dec 2026 12:52:00 GMT] Cornerstone completes acquisition of 30.53% stake in AIICO Insurance - TheCable\n- [Google News Wed, 30 Dec 2026 03:13:34 GMT] Nigeria\u2019s capital market records historic growth in 2026 - Punch Newspapers\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 176.7,
+      "Volume": 780055.0
+    }
+  ],
+  "technical": {
+    "history_days": 1,
+    "series": [
+      {
+        "date": "2026-12-31",
+        "close": 176.7,
+        "volume": 780055.0,
+        "sma_20": null,
+        "sma_50": null
+      }
+    ],
+    "current_price": 176.7,
+    "sma_20": null,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": null,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 0.0,
+    "support_90d": 176.7,
+    "resistance_90d": 176.7,
+    "low_30d": 176.7,
+    "high_30d": 176.7,
+    "trend": "insufficient history",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 176.7,
+        "ngn_market": 176.7
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "20+ sessions for SMA20/RSI reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Market infrastructure",
+    "market_cap": 462745710280.8,
+    "shares_outstanding": 2618821224.0,
+    "value_traded": 137835718.5,
+    "volume": 780055.0,
+    "change_pct": 0.0,
+    "change_7d_pct": -0.45,
+    "change_ytd_pct": null,
+    "low_52wk": 48.86,
+    "high_52wk": 196.9,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: NGXGROUP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 176.7 (sources {'kobo': 176.7, 'ngn_market': 176.7}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: -0.45% | YTD: None%\n- Volume (conservative): 780055.0 | Value traded NGN: 137835718.5\n- Market cap NGN: 462745710280.8 | Shares outstanding: 2618821224.0\n- Sector: FINANCIAL SERVICES | 52wk range: 48.86 - 196.9\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Fri, 01 Jan 2027 06:59:10 GMT",
+        "title": "NGX: Investors Gain N131trn In 2026 - LEADERSHIP Newspapers"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 08:58:37 GMT",
+        "title": "Stock market gains 52.33% in 2026 as market capitalisation hits N230.24tn - Vanguard News"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 19:11:12 GMT",
+        "title": "Two Substantial Abbey Bank Shareholders Offload 1.285 billion Shares | - Business Post Nigeria"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
+        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+      },
+      {
+        "source": "Google News Wed, 30 Dec 2026 17:42:14 GMT",
+        "title": "Equities Investors Lose N362bn As Dangote Refinery, NGX Group Dip - MarketForces Africa"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 21:48:44 GMT",
+        "title": "NGX closes 2026 at N230.24trn as market cap soars 131.68% - PM News Nigeria"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 02:55:48 GMT",
+        "title": "Investors gained N52tr in 2026 - The Nation Newspaper"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 07:44:03 GMT",
+        "title": "VFD Group begins Ghana investment exit in portfolio restructuring - Nairametrics"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 16:06:56 GMT",
+        "title": "2026: NGX equities market gains 52.33% as capitalisation hits N230.24trn - Tribune Online"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 06:16:21 GMT",
+        "title": "Equities market gains 52.33% in 2026 as cap hits N230.24tn - Daily Trust"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 12:52:00 GMT",
+        "title": "Cornerstone completes acquisition of 30.53% stake in AIICO Insurance - TheCable"
+      },
+      {
+        "source": "Google News Wed, 30 Dec 2026 03:13:34 GMT",
+        "title": "Nigeria\u2019s capital market records historic growth in 2026 - Punch Newspapers"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
+}

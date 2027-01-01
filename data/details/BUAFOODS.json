@@ -1,0 +1,178 @@
+{
+  "symbol": "BUAFOODS",
+  "name": "BUA Foods Plc",
+  "market": "NGX",
+  "sector": "Consumer & food",
+  "price": 760.6,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 22672093.8,
+  "market_cap": 13690800000000.0,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Watch",
+  "overall_rating": 5,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 3,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "## BUAFOODS research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 760.6; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 22672093.8\n- Fundamentals: Stock: BUAFOODS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 760.6 (sources {'kobo': 760.6, 'ngn_market': 760.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 32340.0 | Value traded NGN: 22672093.8\n- Market cap NGN: 13690800000000.0 | Shares outstanding: 18000000000.0\n- Sector: CONSUMER GOODS | 52wk range: 760.6 - 967.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Tue, 29 Dec 2026 08:18:12 GMT] BUA Foods 9M 2026 Profit After Tax Rises 11.15% as Margins Widen and Revenue Falls 19.35% - Proshare\n- [Google News Thu, 03 Sep 2026 01:06:52 GMT] Bua Foods Plc (BUAFOODS) \u2014 NGX - Dabafinance\n- [Google News Mon, 05 Oct 2026 07:00:00 GMT] Stock Market Drops by N813bn on Profit-taking in BUA Foods - THISDAYLIVE\n- [Google News Thu, 13 Aug 2026 07:00:00 GMT] NGX sheds N1tn on sell-offs in BUA Foods, banking stocks - Punch Newspapers\n- [Google News Thu, 31 Dec 2026 08:47:33 GMT] Tax relief push sets to boost Nigerian stocks - Nairametrics\n- [Google News Thu, 16 Jul 2026 07:00:00 GMT] BUA Foods Faces Repricing Risk As Valuation Outpaces Fundamentals - Independent Newspaper Nigeria\n- [Google News Wed, 16 Dec 2026 08:00:00 GMT] Nigeria\u2019s new free-float rules put $1 billion of BUA shares in focus - CEOWORLD magazine\n- [Google News Thu, 24 Sep 2026 07:00:00 GMT] MAN Kicks As Multiple Levies Raise Unilever, N/Breweries, BUA Foods, Others Tax Burden By 56% - The Whistler Newspaper\n- [Google News Tue, 03 Nov 2026 08:00:00 GMT] BUA Foods expands margin as profit rises to N450bn - Vanguard News\n- [Google News Wed, 22 Jul 2026 07:00:00 GMT] NGX: BUA Foods, Nestl\u00e9 drag market lower as investors lose N800.7bn - Tribune Online\n- [Google News Thu, 16 Jul 2026 07:00:00 GMT] BUA Group ED: Nigeria needs irrigation, cheaper fertilisers to achieve food security - TheCable\n- [Google News Wed, 12 Aug 2026 07:00:00 GMT] BUA Foods, Unilever Selloffs Drag NGX Index, Investors Lose N1.8trn - MarketForces Africa\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 760.6,
+      "Volume": 32340.0
+    }
+  ],
+  "technical": {
+    "history_days": 1,
+    "series": [
+      {
+        "date": "2026-12-31",
+        "close": 760.6,
+        "volume": 32340.0,
+        "sma_20": null,
+        "sma_50": null
+      }
+    ],
+    "current_price": 760.6,
+    "sma_20": null,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": null,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 0.0,
+    "support_90d": 760.6,
+    "resistance_90d": 760.6,
+    "low_30d": 760.6,
+    "high_30d": 760.6,
+    "trend": "insufficient history",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 760.6,
+        "ngn_market": 760.6
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "20+ sessions for SMA20/RSI reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Consumer & food",
+    "market_cap": 13690800000000.0,
+    "shares_outstanding": 18000000000.0,
+    "value_traded": 22672093.8,
+    "volume": 32340.0,
+    "change_pct": 0.0,
+    "change_7d_pct": 0.0,
+    "change_ytd_pct": null,
+    "low_52wk": 760.6,
+    "high_52wk": 967.0,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: BUAFOODS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 760.6 (sources {'kobo': 760.6, 'ngn_market': 760.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 32340.0 | Value traded NGN: 22672093.8\n- Market cap NGN: 13690800000000.0 | Shares outstanding: 18000000000.0\n- Sector: CONSUMER GOODS | 52wk range: 760.6 - 967.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Tue, 29 Dec 2026 08:18:12 GMT",
+        "title": "BUA Foods 9M 2026 Profit After Tax Rises 11.15% as Margins Widen and Revenue Falls 19.35% - Proshare"
+      },
+      {
+        "source": "Google News Thu, 03 Sep 2026 01:06:52 GMT",
+        "title": "Bua Foods Plc (BUAFOODS) \u2014 NGX - Dabafinance"
+      },
+      {
+        "source": "Google News Mon, 05 Oct 2026 07:00:00 GMT",
+        "title": "Stock Market Drops by N813bn on Profit-taking in BUA Foods - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Thu, 13 Aug 2026 07:00:00 GMT",
+        "title": "NGX sheds N1tn on sell-offs in BUA Foods, banking stocks - Punch Newspapers"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 08:47:33 GMT",
+        "title": "Tax relief push sets to boost Nigerian stocks - Nairametrics"
+      },
+      {
+        "source": "Google News Thu, 16 Jul 2026 07:00:00 GMT",
+        "title": "BUA Foods Faces Repricing Risk As Valuation Outpaces Fundamentals - Independent Newspaper Nigeria"
+      },
+      {
+        "source": "Google News Wed, 16 Dec 2026 08:00:00 GMT",
+        "title": "Nigeria\u2019s new free-float rules put $1 billion of BUA shares in focus - CEOWORLD magazine"
+      },
+      {
+        "source": "Google News Thu, 24 Sep 2026 07:00:00 GMT",
+        "title": "MAN Kicks As Multiple Levies Raise Unilever, N/Breweries, BUA Foods, Others Tax Burden By 56% - The Whistler Newspaper"
+      },
+      {
+        "source": "Google News Tue, 03 Nov 2026 08:00:00 GMT",
+        "title": "BUA Foods expands margin as profit rises to N450bn - Vanguard News"
+      },
+      {
+        "source": "Google News Wed, 22 Jul 2026 07:00:00 GMT",
+        "title": "NGX: BUA Foods, Nestl\u00e9 drag market lower as investors lose N800.7bn - Tribune Online"
+      },
+      {
+        "source": "Google News Thu, 16 Jul 2026 07:00:00 GMT",
+        "title": "BUA Group ED: Nigeria needs irrigation, cheaper fertilisers to achieve food security - TheCable"
+      },
+      {
+        "source": "Google News Wed, 12 Aug 2026 07:00:00 GMT",
+        "title": "BUA Foods, Unilever Selloffs Drag NGX Index, Investors Lose N1.8trn - MarketForces Africa"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
+}

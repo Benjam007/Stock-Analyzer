@@ -2,126 +2,429 @@
   "symbol": "ACCESSCORP",
   "name": "Access Holdings Plc",
   "market": "NGX",
-  "price": 22.0,
-  "change_pct": NaN,
-  "rsi": 5.882352938754309,
-  "volatility": 26.61921215014131,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
-  "risk_score": 5,
+  "sector": "Banks",
+  "price": 24.75,
+  "change_pct": -2.1739130434782634,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 1786070162.25,
+  "market_cap": 1345800962335.5,
+  "rsi": 61.90476188825397,
+  "volatility": 48.36849002200811,
+  "recommendation": "Entry zone",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "## ACCESSCORP research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 24.75; RSI 61.90476188825397; volatility 48.36849002200811%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1786070162.25\n- Fundamentals: Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources {'kobo': 24.75, 'ngn_market': 24.75}, spread 0.0%, confidence Medium)\n- Change: -2.1739130434782634% | 7d: 1.43% | YTD: None%\n- Volume (conservative): 72164451.0 | Value traded NGN: 1786070162.25\n- Market cap NGN: 1345800962335.5 | Shares outstanding: 54375796458.0\n- Sector: FINANCIAL SERVICES | 52wk range: 21.0 - 36.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News Mon, 28 Dec 2026 06:49:47 GMT] Access Holdings 9M 2026 Pre-tax Profit Rises 8.29% as Impairments Fall and Q3 Profit Doubles - Proshare\n- [Google News Fri, 01 Jan 2027 20:38:19 GMT] Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa\n- [Google News Tue, 29 Dec 2026 02:28:20 GMT] Access, UBA boost combined balance sheets to N87.56tn - Punch Newspapers\n- [Google News Thu, 31 Dec 2026 19:45:50 GMT] First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine\n- [Google News Fri, 18 Dec 2026 17:57:27 GMT] Access Holdings seeks bigger returns from years of expansion - PressReader\n- [Google News Tue, 22 Dec 2026 08:51:29 GMT] Access Bank Names Aziegbe Executive Director, Gives Him Customer Experience Oversight - Arise News\n- [Google News Mon, 21 Dec 2026 08:00:00 GMT] Stock market: 10 best-performing stocks as investors cash out N684bn - Legit.ng\n- [Google News Sat, 03 Oct 2026 07:00:00 GMT] H1 2026: NGX Grants Access Holdings Filing Extension Deadline - THISDAYLIVE\n- [Google News Thu, 31 Dec 2026 15:45:47 GMT] First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics\n- [Google News Thu, 24 Dec 2026 21:35:44 GMT] Access Bank Appoints Aziegbe As Executive Director - Independent Newspaper Nigeria\n- [Google News Mon, 02 Nov 2026 08:00:00 GMT] Access Holdings Plc (ACCESS.ng) Q32026 Interim Report - AfricanFinancials\n- [Google News Tue, 22 Dec 2026 08:53:32 GMT] Access Bank Appoints Abraham Aziegbe as Executive Director, Global Operations - Investors King\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 24.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 24.7,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 24.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 23.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 23.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 22.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 22.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
       "Close": 22.0,
-      "Volume": NaN
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 24.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 24.7,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 24.75,
+      "Volume": 72164451.0
     }
-  ]
+  ],
+  "technical": {
+    "history_days": 22,
+    "series": [
+      {
+        "date": "2026-01-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 24.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 23.95,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 23.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 23.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 22.8,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 22.8,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 23.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 23.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 23.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 22.95,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 22.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 22.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-08-06",
+        "close": 24.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": 23.64,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 24.7,
+        "volume": 0.0,
+        "sma_20": 23.675,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-31",
+        "close": 24.75,
+        "volume": 72164451.0,
+        "sma_20": 23.7125,
+        "sma_50": null
+      }
+    ],
+    "current_price": 24.75,
+    "sma_20": 23.7125,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": 61.90476188825397,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 48.36849002200811,
+    "support_90d": 22.0,
+    "resistance_90d": 25.0,
+    "low_30d": 22.0,
+    "high_30d": 25.0,
+    "trend": "above SMA20",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 24.75,
+        "ngn_market": 24.75
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "50+ sessions for SMA50/MACD reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Banks",
+    "market_cap": 1345800962335.5,
+    "shares_outstanding": 54375796458.0,
+    "value_traded": 1786070162.25,
+    "volume": 72164451.0,
+    "change_pct": -2.1739130434782634,
+    "change_7d_pct": 1.43,
+    "change_ytd_pct": null,
+    "low_52wk": 21.0,
+    "high_52wk": 36.0,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources {'kobo': 24.75, 'ngn_market': 24.75}, spread 0.0%, confidence Medium)\n- Change: -2.1739130434782634% | 7d: 1.43% | YTD: None%\n- Volume (conservative): 72164451.0 | Value traded NGN: 1786070162.25\n- Market cap NGN: 1345800962335.5 | Shares outstanding: 54375796458.0\n- Sector: FINANCIAL SERVICES | 52wk range: 21.0 - 36.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Mon, 28 Dec 2026 06:49:47 GMT",
+        "title": "Access Holdings 9M 2026 Pre-tax Profit Rises 8.29% as Impairments Fall and Q3 Profit Doubles - Proshare"
+      },
+      {
+        "source": "Google News Fri, 01 Jan 2027 20:38:19 GMT",
+        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn - Billionaires.Africa"
+      },
+      {
+        "source": "Google News Tue, 29 Dec 2026 02:28:20 GMT",
+        "title": "Access, UBA boost combined balance sheets to N87.56tn - Punch Newspapers"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 19:45:50 GMT",
+        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026 - Encomium Magazine"
+      },
+      {
+        "source": "Google News Fri, 18 Dec 2026 17:57:27 GMT",
+        "title": "Access Holdings seeks bigger returns from years of expansion - PressReader"
+      },
+      {
+        "source": "Google News Tue, 22 Dec 2026 08:51:29 GMT",
+        "title": "Access Bank Names Aziegbe Executive Director, Gives Him Customer Experience Oversight - Arise News"
+      },
+      {
+        "source": "Google News Mon, 21 Dec 2026 08:00:00 GMT",
+        "title": "Stock market: 10 best-performing stocks as investors cash out N684bn - Legit.ng"
+      },
+      {
+        "source": "Google News Sat, 03 Oct 2026 07:00:00 GMT",
+        "title": "H1 2026: NGX Grants Access Holdings Filing Extension Deadline - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 15:45:47 GMT",
+        "title": "First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026 - Nairametrics"
+      },
+      {
+        "source": "Google News Thu, 24 Dec 2026 21:35:44 GMT",
+        "title": "Access Bank Appoints Aziegbe As Executive Director - Independent Newspaper Nigeria"
+      },
+      {
+        "source": "Google News Mon, 02 Nov 2026 08:00:00 GMT",
+        "title": "Access Holdings Plc (ACCESS.ng) Q32026 Interim Report - AfricanFinancials"
+      },
+      {
+        "source": "Google News Tue, 22 Dec 2026 08:53:32 GMT",
+        "title": "Access Bank Appoints Abraham Aziegbe as Executive Director, Global Operations - Investors King"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
 }

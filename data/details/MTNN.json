@@ -1,0 +1,178 @@
+{
+  "symbol": "MTNN",
+  "name": "MTN Nigeria Communications Plc",
+  "market": "NGX",
+  "sector": "Telecoms",
+  "price": 779.0,
+  "change_pct": -0.1282051282051282,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 1861746993.7,
+  "market_cap": 16355541320237.0,
+  "rsi": 50.0,
+  "volatility": 0.0,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 6,
+  "fundamental_score": 6,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nMTN Nigeria Communications Plc (MTNN) sits at NGN\u202f779 with flat technical indicators (price equals 20\u2011, 50\u2011, and 200\u2011day SMAs; RSI\u202f50; MACD neutral). The stock\u2019s liquidity is solid (\u22482.4\u202fm shares traded daily) and consensus pricing shows a tight spread. Recent headlines overwhelmingly focus on a massive N754\u202fbn spectrum acquisition and 5G rollout, suggesting a strong growth narrative. However, key fundamentals (earnings, P/E, dividend, book value) are absent from the feed, preventing a robust valuation. Further deep\u2011dive into NGX filings and company financials is required before any positioning.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f779  \n- **20\u2011day SMA / 50\u2011day SMA / 200\u2011day SMA:** NGN\u202f779 (price exactly on all averages)  \n- **RSI (14):** 50\u202f\u2192 neutral  \n- **MACD:** Line\u202f0, Signal\u202f0, Histogram\u202f0 \u2192 no momentum bias  \n- **30\u2011day range:** NGN\u202f779\u202f\u2013\u202f779 (flat)  \n- **Annualized volatility:** 0\u202f% (placeholder)  \n\n*Interpretation:* The deterministic metrics provide no actionable trend, momentum, or volatility signal. **Entry/Target/Stop:** **N/A** until price action diverges from the flat baseline.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f16.36\u202ftrillion (large\u2011cap ICT)  \n- **Shares outstanding:** 20.99\u202fbn  \n- **Sector:** ICT \u2013 Nigeria\u2019s telecom market is expanding, driven by 5G rollout and spectrum scarcity.  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the supplied feed.  \n\n*Verdict:* The company appears financially sizable and operates in a high\u2011growth sector, but the lack of core valuation metrics forces a **cautious** stance. Verify the latest NGX filings for profitability, cash flow, and leverage before forming a valuation view.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive catalysts:** Multiple confirmed reports of a **N754\u202fbn spectrum acquisition** (2.1\u202fGHz & 3.5\u202fGHz bands) and **5G licence extension to 2037**.  \n- **Regulatory support:** NCC approval of the spectrum deal and partnership with Airtel on NATCOM licences.  \n- **Investor reaction:** Market\u2011wide rally on 30\u202fDec\u202f2026 (N2.1\u202ftrillion added in a single session) indicates bullish sentiment toward telecoms and 5G infrastructure.  \n- **Overall tone:** Strongly **optimistic** \u2013 the spectrum purchase is framed as a strategic move to capture future data demand and solidify market leadership.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Data gaps:** Absence of earnings, cash\u2011flow, and balance\u2011sheet details limits assessment of profitability and debt sustainability.  \n- **Regulatory risk:** Spectrum licences are subject to regulatory conditions; any delay or cost overrun could impact margins.  \n- **Execution risk:** Large capital outlay (\u2248$540\u202fm) may strain cash resources if not matched by revenue growth.  \n- **Liquidity:** Daily volume (~2.4\u202fm shares) is adequate for modest positions, but be mindful of market depth on NGX.  \n- **Position sizing:** Limit exposure to **\u22645\u202f% of portfolio** for a speculative play pending deeper fundamental review.  \n- **Stop\u2011loss discipline:** If a price level is established after entry, consider a stop at **10\u202f% below entry** to protect against adverse news or market pull\u2011back.  \n\n---",
+  "price_history": [
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 779.0,
+      "Volume": 2397214.0
+    }
+  ],
+  "technical": {
+    "history_days": 1,
+    "series": [
+      {
+        "date": "2026-12-31",
+        "close": 779.0,
+        "volume": 2397214.0,
+        "sma_20": null,
+        "sma_50": null
+      }
+    ],
+    "current_price": 779.0,
+    "sma_20": null,
+    "sma_50": null,
+    "sma_200": null,
+    "rsi_14": null,
+    "macd": null,
+    "macd_signal": null,
+    "macd_hist": null,
+    "volatility_pct": 0.0,
+    "support_90d": 779.0,
+    "resistance_90d": 779.0,
+    "low_30d": 779.0,
+    "high_30d": 779.0,
+    "trend": "insufficient history",
+    "consensus": {
+      "confidence": "Medium",
+      "sources": [
+        "kobo",
+        "ngn_market"
+      ],
+      "source_prices": {
+        "kobo": 779.0,
+        "ngn_market": 779.0
+      },
+      "spread_pct": 0.0,
+      "trade_date": "2026-12-31"
+    },
+    "ml": {
+      "status": "paper_validation_only",
+      "calibrated": false,
+      "probability": null,
+      "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
+    },
+    "missing": [
+      "20+ sessions for SMA20/RSI reliability"
+    ]
+  },
+  "fundamental": {
+    "sector": "Telecoms",
+    "market_cap": 16355541320237.0,
+    "shares_outstanding": 20995560103.0,
+    "value_traded": 1861746993.7,
+    "volume": 2397214.0,
+    "change_pct": -0.1282051282051282,
+    "change_7d_pct": 4.42,
+    "change_ytd_pct": null,
+    "low_52wk": 508.1,
+    "high_52wk": 915.0,
+    "valuation": {
+      "pe": null,
+      "forward_pe": null,
+      "price_to_book": null,
+      "ev_ebitda": null,
+      "dividend_yield_pct": null,
+      "profit_margin_pct": null,
+      "revenue_growth_pct": null,
+      "debt_to_equity": null
+    },
+    "source": "NGX/company filings first; vendor snapshot for price/market cap only",
+    "missing": [
+      "EPS/P/E",
+      "book value/P/B",
+      "dividend history & cover",
+      "operating cash flow",
+      "debt & finance costs"
+    ],
+    "note": "Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results.",
+    "raw_summary": "Stock: MTNN (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 779.0 (sources {'kobo': 779.0, 'ngn_market': 779.0}, spread 0.0%, confidence Medium)\n- Change: -0.1282051282051282% | 7d: 4.42% | YTD: None%\n- Volume (conservative): 2397214.0 | Value traded NGN: 1861746993.7\n- Market cap NGN: 16355541320237.0 | Shares outstanding: 20995560103.0\n- Sector: ICT | 52wk range: 508.1 - 915.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+  },
+  "sentiment": {
+    "headlines": [
+      {
+        "source": "Google News Mon, 28 Dec 2026 08:27:28 GMT",
+        "title": "MTN to Pay $540 Million for Additional Spectrum in Nigeria - Bloomberg"
+      },
+      {
+        "source": "Google News Tue, 29 Dec 2026 06:37:32 GMT",
+        "title": "MTN Nigeria Secures Final Approval for N754 Billion Mafab Spectrum Acquisition - Investors King"
+      },
+      {
+        "source": "Google News Thu, 31 Dec 2026 23:54:37 GMT",
+        "title": "NCC Approves MTN, Airtel\u2019s Acquisition of NATCOM, Mafab Spectrum Licences - THISDAYLIVE"
+      },
+      {
+        "source": "Google News Thu, 24 Dec 2026 12:16:54 GMT",
+        "title": "MTN Nigeria Communications Plc Market Cap \u2013 NSENG:MTNN - TradingView"
+      },
+      {
+        "source": "Google News Mon, 21 Dec 2026 05:38:15 GMT",
+        "title": "CardinalStone: MTN Nigeria Communications Plc: Growth Normalisation with Fundamentals Sustained - Proshare"
+      },
+      {
+        "source": "Google News Thu, 03 Sep 2026 16:36:51 GMT",
+        "title": "Mtn Nigeria Plc (MTNN) \u2014 NGX - Dabafinance"
+      },
+      {
+        "source": "Google News Mon, 28 Dec 2026 23:01:24 GMT",
+        "title": "MTN Commits \u20a6754bBn to MAFAB Spectrum Deal in Major 5G Expansion Push - Nigeria Communications Week"
+      },
+      {
+        "source": "Google News Tue, 29 Dec 2026 14:08:42 GMT",
+        "title": "MTN Nigeria Communications (NGSE:MTNN) Completes 2.1GHz And 3.5GHz Spectrum Acquisition - Simply Wall St"
+      },
+      {
+        "source": "Google News Mon, 28 Dec 2026 09:35:49 GMT",
+        "title": "MTN to Pay 30% of N754bn Spectrum Cost Before Year End, Balance in 2027 - Business Post Nigeria"
+      },
+      {
+        "source": "Google News Mon, 28 Dec 2026 21:37:00 GMT",
+        "title": "Nigerian tycoon Musbahu Bashir sells 5G airwaves to MTN for $550 million - Billionaires.Africa"
+      },
+      {
+        "source": "Google News Wed, 30 Dec 2026 12:53:15 GMT",
+        "title": "Nigerian Stock Market Closes 2026 On Strong Note As Investors Add N2.1 Trillion In One Session - Brand Communicator"
+      },
+      {
+        "source": "Google News Tue, 29 Dec 2026 08:37:07 GMT",
+        "title": "MTN Nigeria secures N754bn spectrum deal, extends 5G licence to 2037 - The Sun Nigeria"
+      }
+    ],
+    "headline_count": 12,
+    "sources": [
+      "Google"
+    ],
+    "crowd_phase": "insufficient evidence",
+    "crowd_evidence": "No YTD/consensus evidence in feed",
+    "insider": {
+      "status": "not_in_feed",
+      "note": "Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."
+    },
+    "note": "BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."
+  }
+}
