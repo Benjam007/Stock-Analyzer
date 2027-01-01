@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGREF research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 560.3; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3098115536.1\n- Fundamentals: Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] NGX 2026 Return Tops 50%: 5 Things To Watch Before The Election - Brand Spur\n- [Google News 2026-12-22] DANGREF Day 15: Shares Rise 0.38% To \u20a6532, Good News As Christmas Week Opens - Brand Spur\n- [Google News 2026-12-19] DANGREF Day 14: Shares Slip 0.06% To \u20a6530, Flat For The Week - Brand Spur\n- [Google News 2026-12-11] DANGREF Day 8: Shares Drop 4.14% To \u20a6532, Worrying Slide Toward \u20a6525 IPO - Brand Spur\n- [Google News 2026-12-09] DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur\n- [Google News 2026-12-08] DANGREF Day 5: Shares Slip 3.46% To \u20a6580.20 In 1 Tough NGX Session - Brand Spur\n- [Google News 2026-12-04] Dangote refinery to join Anthropic, Saudi Aramco on MSCI global standard indexes\n- [Google News 2026-12-02] Dangote Petroleum Refinery & Petrochemicals FZE (NGSE:DANGREF) Stock Price\n- [Google News 2026-12-02] Nigerian Exchange Index Dips Over Selloffs In Dangote Refineries\n- [Google News 2026-12-02] DANGREF Day 1 In Numbers: Shares Close 19.81% Above IPO\n- [Google News 2026-12-02] Dangote Refinery Lists on Nigeria's Stock Exchange After Strong Demand\n- [Google News 2026-12-02] Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## DANGREF research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 560.3; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3098115536.1\n- Fundamentals: Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] NGX 2026 Return Tops 50%: 5 Things To Watch Before The Election - Brand Spur\n- [Google News 2026-12-22] DANGREF Day 15: Shares Rise 0.38% To \u20a6532, Good News As Christmas Week Opens - Brand Spur\n- [Google News 2026-12-19] DANGREF Day 14: Shares Slip 0.06% To \u20a6530, Flat For The Week - Brand Spur\n- [Google News 2026-12-11] DANGREF Day 8: Shares Drop 4.14% To \u20a6532, Worrying Slide Toward \u20a6525 IPO - Brand Spur\n- [Google News 2026-12-09] DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur\n- [Google News 2026-12-08] DANGREF Day 5: Shares Slip 3.46% To \u20a6580.20 In 1 Tough NGX Session - Brand Spur\n- [Google News 2026-12-02] Dangote Petroleum Refinery & Petrochemicals FZE (NGSE:DANGREF) Stock Price\n- [Google News 2026-12-02] Nigerian Exchange Index Dips Over Selloffs In Dangote Refineries\n- [Google News 2026-12-02] DANGREF Day 1 In Numbers: Shares Close 19.81% Above IPO\n- [Google News 2026-12-02] NGX market cap hits record N229tn after Dangote refinery listing\n- [Google News 2026-12-02] Dangote Refinery Lists on Nigeria's Stock Exchange After Strong Demand\n- [Google News 2026-12-02] Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -207,16 +207,6 @@
         "date": "2026-12-08"
       },
       {
-        "title": "Dangote refinery to join Anthropic, Saudi Aramco on MSCI global standard indexes",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUxMaWtrYVdwWUQyOG4tUVBGS2tUbldUWjh3ZXRPenZ6ZXd6cHBEYWg2NFp3SFYtYXNpZy1keGotaDRrZDZFaFhhWl9RVG1mRFhXOXNXQ08zVVJYOHhETnJLTm5YVkVYYmhfQkdhUUJmbTVCRzlLSnNSOGJNQXBndXRVS1hSX2hTdi1YWHFGa3JSNlJfVS0tcklGUHkwLWZ3bjdaYklXTQ?oc=5",
-        "source": "Google News",
-        "publisher": "TheCable",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "age_days": 28,
-        "stale": true,
-        "date": "2026-12-04"
-      },
-      {
         "title": "Dangote Petroleum Refinery & Petrochemicals FZE (NGSE:DANGREF) Stock Price",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13RGd3Wm1jOHpySFlEQXhpMVVndXFWNVhuUXlXSlZoMERGRi13aHRVTVA2Q0NLdGNxTzBjSXdLRjNNTVlFN1hXNElhMnNHdy1QbVE?oc=5",
         "source": "Google News",
@@ -247,6 +237,16 @@
         "date": "2026-12-02"
       },
       {
+        "title": "NGX market cap hits record N229tn after Dangote refinery listing",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeF9mc2QzZnJ2YUpnNlNSdVZPMHVVR0ROQ2hOYmQtNy11WUQxVVNuNnU2bjhFWHRJb1RSSzdsb3Bmbi11Z296d3dnd2ZRQzRScDhyQ2RtOHpyS2NnbE1sbkhsdmlfRlY1N0Vnc3Ftc2dhajB0cW9QUEY4VElpcVpreWxiX2gtVm0xTmNHTUJKb0NjUnc?oc=5",
+        "source": "Google News",
+        "publisher": "TheCable",
+        "published_at": "2026-12-02T08:00:00+00:00",
+        "age_days": 30,
+        "stale": true,
+        "date": "2026-12-02"
+      },
+      {
         "title": "Dangote Refinery Lists on Nigeria's Stock Exchange After Strong Demand",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9ydFFlWnVkaEoxemxIRThHYWZlVm9HT3VKczdOUnhjVWVndFJMUlpyLXprSkJjbjlCVjJzN2gtYzNoOHZaanB1enNEb1ZkTERFSUE3XzlWU01fUk50ekV2N1JzOW0wSERoNU43ZURHdndWTWM2SWZOSHdoTllXWWVMV1pNT3dfeWxyUWVFRjJCQ2Z1Mngw?oc=5",
         "source": "Google News",
@@ -271,7 +271,7 @@
     "fresh_headline_count": 4,
     "latest_headline_date": "2026-12-28",
     "stale": false,
-    "tone_score": -5,
+    "tone_score": -4,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
@@ -293,7 +293,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:14:21.477716Z",
+    "generated_at": "2027-01-01T23:18:28.678708Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

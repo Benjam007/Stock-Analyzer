@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## SEPLAT research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 15918.6; RSI 99.7871942529461; volatility 9602.497445677047%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 479199711.5\n- Fundamentals: Stock: SEPLAT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 15918.6 (sources {'kobo': 15918.6, 'ngn_market': 15918.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 31218.0 | Value traded NGN: 479199711.5\n- Market cap NGN: 9550277488734.6 | Shares outstanding: 599944561.0\n- Sector: OIL AND GAS | 52wk range: 5610.0 - 16500.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2027-01-01] Seplat Energy Welcomes Tony Elumelu as New Board Chairman\n- [Google News 2027-01-01] Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05%\n- [Google News 2026-12-31] Seplat Completes $281.6m Sale of 10% Stake in NNPC JV Assets\n- [Google News 2026-12-21] Nigeria: NNPC, Seplat Hand Over $6.16m Airstrip, Three Aircraft To Air Force\n- [Google News 2026-12-21] NNPC, Seplat donate $6.16m airstrip, 3 aircraft to Air Force\n- [Google News 2026-12-21] Seplat Led Joint Venture Donates $6.16 Million Eket Airstrip and Three Aircraft to Nigerian Air Force\n- [Google News 2026-12-21] NNPC/Seplat Energy JV donates $6.16m Eket Airstrip, 3 aircraft to Nigerian Air Force\n- [Google News 2026-12-20] NNPC and Seplat donate airstrip, three Beechcraft to Nigerian Air Force\n- [Google News 2026-12-20] NNPC/Seplat JV Donates $6.16m Airstrip, Three Aircraft to Nigerian Air Force\n- [Google News 2026-12-20] NNPC, Seplat donate Eket airstrip, three aircraft to NAF\n- [Google News 2026-12-20] NNPC/Seplat JV donates $6.16m airstrip, three aircraft to NAF\n- [Google News 2026-12-20] NNPC, Seplat donate airstrip, three aircraft worth $6.16m to Air Force\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## SEPLAT research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 15918.6; RSI 99.7871942529461; volatility 9602.497445677047%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 479199711.5\n- Fundamentals: Stock: SEPLAT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 15918.6 (sources {'kobo': 15918.6, 'ngn_market': 15918.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 31218.0 | Value traded NGN: 479199711.5\n- Market cap NGN: 9550277488734.6 | Shares outstanding: 599944561.0\n- Sector: OIL AND GAS | 52wk range: 5610.0 - 16500.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2027-01-01] Tony Elumelu Takes over as Seplat Energy chairman Following Udoma's Retirement\n- [Google News 2027-01-01] Seplat Energy Welcomes Tony Elumelu as New Board Chairman\n- [Google News 2027-01-01] Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05%\n- [Google News 2026-12-31] Seplat Completes $281.6m Sale of 10% Stake in NNPC JV Assets\n- [Google News 2026-12-21] Nigeria: NNPC, Seplat Hand Over $6.16m Airstrip, Three Aircraft To Air Force\n- [Google News 2026-12-21] NNPC, Seplat donate $6.16m airstrip, 3 aircraft to Air Force\n- [Google News 2026-12-21] Seplat Led Joint Venture Donates $6.16 Million Eket Airstrip and Three Aircraft to Nigerian Air Force\n- [Google News 2026-12-21] NNPC/Seplat Energy JV donates $6.16m Eket Airstrip, 3 aircraft to Nigerian Air Force\n- [Google News 2026-12-20] NNPC and Seplat donate airstrip, three Beechcraft to Nigerian Air Force\n- [Google News 2026-12-20] NNPC/Seplat JV Donates $6.16m Airstrip, Three Aircraft to Nigerian Air Force\n- [Google News 2026-12-20] NNPC, Seplat donate Eket airstrip, three aircraft to NAF\n- [Google News 2026-12-20] NNPC/Seplat JV donates $6.16m airstrip, three aircraft to NAF\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -413,6 +413,16 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Tony Elumelu Takes over as Seplat Energy chairman Following Udoma's Retirement",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdi1YXzEtRkdpZjFNRmxBOGRhbERfVEwzcElkQ2twVDJBMEJoRFlUQmd1ejJ2Njg2WDQ4Y0FIQmc1R3dRclJfMjdLUGREZkNYZllwQU02VkxDcTA3czZ0Zm1MT3RLdDdlQUpDTENwa0d2MS1BU2o4U1ppUmtqaTV5Z1p3c0ppWE9mUmJTRFM5TzNOVzIwNmppR0huazFGc29iYU9EMVZ0bkZ4el9Fa1ZncG93R0JQR01lblhfeDNIS1dRanBrb0Q0S0ZqNWZWQQ?oc=5",
+        "source": "Google News",
+        "publisher": "Nigeria Communications Week",
+        "published_at": "2027-01-01T23:17:17+00:00",
+        "age_days": 0,
+        "stale": false,
+        "date": "2027-01-01"
+      },
+      {
         "title": "Seplat Energy Welcomes Tony Elumelu as New Board Chairman",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3d1Z0E3LTVJRTQzcVN0cl9lREJBbWtrcE1TWThlcFhPYWtEc1hrRjY4cnVoS3BHNy1qenRPYTJfandueXYtcTBUWEthRS1OTE10MEYwN2lYMzZ3cWV2TjB2NmhSZU9WU3J0aHQ1amRJUTZyLVk2Nm5TcVAyMnR6UlBaX0pIT2hJVEFzQTZWZXc?oc=5",
         "source": "Google News",
@@ -521,16 +531,6 @@
         "age_days": 12,
         "stale": false,
         "date": "2026-12-20"
-      },
-      {
-        "title": "NNPC, Seplat donate airstrip, three aircraft worth $6.16m to Air Force",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFlPRVlrMzlWNmN3YWhPRk1oMkQzdndkQkxkbDdNU0VBaTJ3cUNiWF9EMG4wZ1I4azBKdWtOd0FjcTh2RF9aS0ppdndOOUYzYlNvX1NkTVR4RW4yZjMyN1ZYX3ZzUDZBS01ycVNRd2hGMGlkRmM0ZUduUEpqblo4aVlFeUs0bFlvRElqMF85RUFtQQ?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2026-12-20T08:00:00+00:00",
-        "age_days": 12,
-        "stale": false,
-        "date": "2026-12-20"
       }
     ],
     "headline_count": 12,
@@ -559,7 +559,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:14:15.724795Z",
+    "generated_at": "2027-01-01T23:18:24.981846Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

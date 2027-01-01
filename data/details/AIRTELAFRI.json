@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AIRTELAFRI research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 6258.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 209724068.6\n- Fundamentals: Stock: AIRTELAFRI (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 6258.2 (sources {'kobo': 6258.2, 'ngn_market': 6258.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 35792.0 | Value traded NGN: 209724068.6\n- Market cap NGN: 23519263742332.8 | Shares outstanding: 3758151504.0\n- Sector: ICT | 52wk range: 2497.0 - 6300.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%\n- [Google News 2026-10-04] Airtel Africa, Dangote Cement, MTN, Eight Others Account for N122.56tn NGX Market Capitalisation\n- [Google News 2026-09-03] Airtel Africa Plc (AIRTELAFRI) \u2014 NGX\n- [Google News 2026-05-23] Airtel Africa Plc announces change of London registered office address\n- [Google News 2025-07-25] Airtel Africa Plc Q4 2025 Audited Financial Statements for the Period Ended March 31st, 20\n- [Google News 2025-06-21] Airtel Africa Plc: Recovery in Nigeria to Support Earnings Outlook\n- [Google News 2024-05-21] Airtel Africa Plc: Repayment of Remaining US$550m Bond Achieving a Zero-Debt Position at HoldCo\n- [Google News 2024-05-09] Airtel suffers $549m FX loss over currency devaluations in Nigeria, Malawi\n- [Google News 2024-03-04] Airtel Africa Plc Notifies of Transaction in Own Shares\n- [Google News 2023-11-06] MBenefit, AirtelAfri, Omatek top list of stocks to watch this week\n- [Google News 2023-05-09] Airtel Africa Plc Renews Its Nigeria 2100 MHz Spectrum Licence\n- [Google News 2023-02-01] Nigeria\u2019s Stock Market Gains N1.08trn in January Amid Election Concerns\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## AIRTELAFRI research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 6258.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 209724068.6\n- Fundamentals: Stock: AIRTELAFRI (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 6258.2 (sources {'kobo': 6258.2, 'ngn_market': 6258.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 35792.0 | Value traded NGN: 209724068.6\n- Market cap NGN: 23519263742332.8 | Shares outstanding: 3758151504.0\n- Sector: ICT | 52wk range: 2497.0 - 6300.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%\n- [Google News 2026-10-04] Airtel Africa, Dangote Cement, MTN, Eight Others Account for N122.56tn NGX Market Capitalisation\n- [Google News 2026-09-03] Airtel Africa Plc (AIRTELAFRI) \u2014 NGX\n- [Google News 2026-05-23] Airtel Africa Plc announces change of London registered office address\n- [Google News 2025-08-03] Airtel Nigeria raises infrastructure spending to $39m\n- [Google News 2025-07-25] Airtel Africa Plc Q4 2025 Audited Financial Statements for the Period Ended March 31st, 20\n- [Google News 2025-06-21] Airtel Africa Plc: Recovery in Nigeria to Support Earnings Outlook\n- [Google News 2024-05-21] Airtel Africa Plc: Repayment of Remaining US$550m Bond Achieving a Zero-Debt Position at HoldCo\n- [Google News 2024-05-09] Airtel suffers $549m FX loss over currency devaluations in Nigeria, Malawi\n- [Google News 2024-03-04] Airtel Africa Plc Notifies of Transaction in Own Shares\n- [Google News 2023-11-06] MBenefit, AirtelAfri, Omatek top list of stocks to watch this week\n- [Google News 2023-05-09] Airtel Africa Plc Renews Its Nigeria 2100 MHz Spectrum Licence\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -187,6 +187,16 @@
         "date": "2026-05-23"
       },
       {
+        "title": "Airtel Nigeria raises infrastructure spending to $39m",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nUEFHOGdNTXJQcHpDRG9hR0wxM2RlVmtrV1pwSVljSFc4dU8tbXpTT2VDVVVZcEYwVVNPRzNuQVhWOG5JcnFubmxac3JHa3NEMml2WlRWUEZremdsNkwwNmtCR1Utd0dIOVUxLVB1eUV3ZlRRc1B3SFdvdVJRUQ?oc=5",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "published_at": "2025-08-03T07:00:00+00:00",
+        "age_days": 516,
+        "stale": true,
+        "date": "2025-08-03"
+      },
+      {
         "title": "Airtel Africa Plc Q4 2025 Audited Financial Statements for the Period Ended March 31st, 20",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXB0RTRaM2RnUXJSOHViYW5rS005V25TQkgwWXJteFdSa09rRUpFdWFuN0JfQ2tBN0g5QVNwNUFDTWxwUUZxRk5JcEM3Y2c1amN0c05wT0hMQ1lTU0xpN1NtTGRSUlRqVXlfdEFpeUNWNW03cFctSGJ1YWZoTXloakFJYTFDc3VsYzNyMTRnVTI3TzZHNTFQbUZrZFgzZGZVQW9za0ZVbVdiQm8wN292VmhRY2lLMWtEUFlSeU9JWQ?oc=5",
         "source": "Google News",
@@ -255,16 +265,6 @@
         "age_days": 1333,
         "stale": true,
         "date": "2023-05-09"
-      },
-      {
-        "title": "Nigeria\u2019s Stock Market Gains N1.08trn in January Amid Election Concerns",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0lWdWZla1RaamdXM3UxWXc2bk5BRGg3Tm9IYk02VHZYZnpIeUhRVFhfaG9fZU9UODVOY2llNHF2SU9OdVBTTnhoNWhVNWtCLTg5MnZwaXhSd0Q1SUJxRDh6cHo1bHBaQVhVWUQyb1l0WGlWcDNDWEFxdEhhbTR2ZWNtMVBnSG1QRk5rZ29FSHRNRVMyMVdr?oc=5",
-        "source": "Google News",
-        "publisher": "Arise News",
-        "published_at": "2023-02-01T08:00:00+00:00",
-        "age_days": 1430,
-        "stale": true,
-        "date": "2023-02-01"
       }
     ],
     "headline_count": 12,
@@ -293,7 +293,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:14:27.102160Z",
+    "generated_at": "2027-01-01T23:18:32.358095Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

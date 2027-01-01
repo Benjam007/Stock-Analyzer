@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIDELITYBK research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 20.1; RSI 63.82978721502939; volatility 58.62430452812374%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 422932582.20000005\n- Fundamentals: Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.1 (sources {'kobo': 20.1, 'ngn_market': 20.1}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 1.01% | YTD: None%\n- Volume (conservative): 21041422.0 | Value traded NGN: 422932582.20000005\n- Market cap NGN: 1269797400000.0 | Shares outstanding: 63174000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 17.5 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-25] Fidelity Bank Plc Appoints Mrs Pamela Shodipo as Executive Director\n- [Google News 2026-12-15] CardinalStone: Fidelity Bank PLC: Earnings Moderation Amid Elevated Funding Costs and Taxes\n- [Google News 2026-12-04] Fidelity Bank wins Fastest Growing Participant Award at 2026 PAPSS COWRY Awards\n- [Google News 2026-11-20] Fidelity Bank announces Stanley Chiedoziem Amuchie as Managing Director/Chief Executive Officer\n- [Google News 2026-10-29] Nigeria\u2019s Investment Push Takes Centre Stage at Fidelity Bank Webinar\n- [Google News 2026-10-28] Fidelity Bank Plc redeems $400m eurobond at maturity\n- [Google News 2026-09-03] Fidelity Bank Plc (FIDELITYBK) \u2014 NGX\n- [Google News 2026-06-30] Fidelity Bank Partners YEIDEP to Empower Nigerian Students\n- [Google News 2026-06-29] FIDELITYBK Forecast \u2014 Price Target \u2014 Prediction for 2028\n- [Google News 2026-05-25] Fidelity Bank Plc appoints new non-executive director\n- [Google News 2026-05-13] Fidelity Bank Plc FY 2025 Audited Financial Statements for the Period Ended December 31st, 2025\n- [Google News 2025-10-28] Fidelity Bank Champions Gymnastics Development in Nigeria\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## FIDELITYBK research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 20.1; RSI 63.82978721502939; volatility 58.62430452812374%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 422932582.20000005\n- Fundamentals: Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.1 (sources {'kobo': 20.1, 'ngn_market': 20.1}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 1.01% | YTD: None%\n- Volume (conservative): 21041422.0 | Value traded NGN: 422932582.20000005\n- Market cap NGN: 1269797400000.0 | Shares outstanding: 63174000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 17.5 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-25] Fidelity Bank Plc Appoints Mrs Pamela Shodipo as Executive Director\n- [Google News 2026-12-15] CardinalStone: Fidelity Bank PLC: Earnings Moderation Amid Elevated Funding Costs and Taxes\n- [Google News 2026-12-14] Fidelity Bank Plc (FIDELI.ng) Q32026 Interim Report\n- [Google News 2026-12-09] Fidelity Bank Plc (FIDELI.ng) HY2026 Interim Report\n- [Google News 2026-12-04] Fidelity Bank wins Fastest Growing Participant Award at 2026 PAPSS COWRY Awards\n- [Google News 2026-11-20] Fidelity Bank announces Stanley Chiedoziem Amuchie as Managing Director/Chief Executive Officer\n- [Google News 2026-10-29] Nigeria\u2019s Investment Push Takes Centre Stage at Fidelity Bank Webinar\n- [Google News 2026-10-28] Fidelity Bank Plc redeems $400m eurobond at maturity\n- [Google News 2026-09-03] Fidelity Bank Plc (FIDELITYBK) \u2014 NGX\n- [Google News 2026-06-30] Fidelity Bank Partners YEIDEP to Empower Nigerian Students\n- [Google News 2026-06-29] FIDELITYBK Forecast \u2014 Price Target \u2014 Prediction for 2028\n- [Google News 2026-05-25] Fidelity Bank Plc appoints new non-executive director\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -421,6 +421,26 @@
         "date": "2026-12-15"
       },
       {
+        "title": "Fidelity Bank Plc (FIDELI.ng) Q32026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSUNqa2dBb3Iwdkc2cEo2X3Qtb1dJM1FzR0RYLXV4eXlBZUt5YVZCTFFTOExTZWZmcFJ1ZEdpc25xTmY0N2pYejhrdU53QklxT1VVX0Zzcko0NlpTRlU1cnFUVXlmbFJwZmRKWg?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-12-14T18:20:05+00:00",
+        "age_days": 18,
+        "stale": false,
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Fidelity Bank Plc (FIDELI.ng) HY2026 Interim Report",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWS1HbVNSUkdSUXAzZzZIU18yQV9sd2pjY25qUnJaa2gtSzA4OGppam0xczVpYmRMclNBenVMTFBiZUpDaVhVc2FRRng1ZjQwYXg1UkEyS24zRVRrZUgybVRocTdkaDhPTVJ0VQ?oc=5",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "published_at": "2026-12-09T08:00:00+00:00",
+        "age_days": 23,
+        "stale": true,
+        "date": "2026-12-09"
+      },
+      {
         "title": "Fidelity Bank wins Fastest Growing Participant Award at 2026 PAPSS COWRY Awards",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVhXbjhQcEIySTRkTmF3WEdqbTB5T0VyekdvWTNWZUxQWXM3ckx1YXN2bi00WGN5Zk5aOUFWd1BUaXg4Z0dlUnBVclJBbjJ6T3ByVzk1VmlKT1R3QkNjV3Q1QXg2RG1ySDFpZkFKT3E2R3FnY1l3VE1mWHFveGtzaDRwOVdLaGhJTkJxYVBfNkhSS2Q1NWF2LU0tV1VQYm43T0o4c09Za2UxbG1x?oc=5",
         "source": "Google News",
@@ -499,30 +519,10 @@
         "age_days": 221,
         "stale": true,
         "date": "2026-05-25"
-      },
-      {
-        "title": "Fidelity Bank Plc FY 2025 Audited Financial Statements for the Period Ended December 31st, 2025",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeGpKbTBJdml2ek9BX3pnNFlrRTJqbVJrV1hJc0J1a0RQNkFkNTFtTlVFVTdrTm9tVkFiMWt6MTNiWnFRel9qd0s2VnhUdVhzaVhsR2JsVldPX3RtN3dPMVhzZThpbHpsYkU3aW9LNDdKNmxVUlZ3a0NzdFFMM3A1ZkFEVmhxQjVYeGZTYzhZazVDWUEwYmdyYmFkcThUWWExQWxWYkZJR2lsWUNJd3ByY3FYenRlTlJJQXNQaUtaWWlNUnpPbDBTUzZiaFBzeXRrWGZGaXlmRlhBVTZxdDJUbEMwbF9zOV9xa3BFT0luZ1VNUmxvSkVaY3NCWVVXOWxQ?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-05-13T07:00:00+00:00",
-        "age_days": 233,
-        "stale": true,
-        "date": "2026-05-13"
-      },
-      {
-        "title": "Fidelity Bank Champions Gymnastics Development in Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWxRMHEwdGw4UWpQREFZRTl1aThVMm9HMVkxdHBmVWpqMjNwckNQU1czbE9qZGw3RkNYOHF0QUFpZ3ZhMkYyT1hVVmx1NV9aVDJMNnVuLWZ6a180V2hGd2p0ZkdKc25wOXhudEJReF94eV8xSUVIci1qUFZLLWtyRHU1Z3dYUTRpSGRCTnJ6VQ?oc=5",
-        "source": "Google News",
-        "publisher": "Fidelity Bank Plc",
-        "published_at": "2025-10-28T07:00:00+00:00",
-        "age_days": 430,
-        "stale": true,
-        "date": "2025-10-28"
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 2,
+    "fresh_headline_count": 3,
     "latest_headline_date": "2026-12-25",
     "stale": false,
     "tone_score": 0,
@@ -568,7 +568,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:14:28.140250Z",
+    "generated_at": "2027-01-01T23:18:33.050878Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

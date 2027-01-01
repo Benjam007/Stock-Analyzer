@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGSUGAR research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 68.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 83915189.60000001\n- Fundamentals: Stock: DANGSUGAR (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 68.2 (sources {'kobo': 68.2, 'ngn_market': 68.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.07% | YTD: None%\n- Volume (conservative): 1230428.0 | Value traded NGN: 83915189.60000001\n- Market cap NGN: 1380695160037.6 | Shares outstanding: 20244797068.0\n- Sector: CONSUMER GOODS | 52wk range: 58.6 - 95.8\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-29] Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis\n- [Google News 2026-12-02] CardinalStone: Dangote Sugar Refinery Plc: A Leaner Balance Sheet, a Long Road to Recovery\n- [Google News 2026-10-09] Dangote Sugar Lists About 8.1 billion New Shares on Stock Market |\n- [Google News 2026-08-14] Dangote Sugar Raises N486bn Rights Issue to Reduce Debt, Strengthen Capital Base\n- [Google News 2026-08-13] Dangote Sugar Refinery Plc H1 2026 Results: Swing to Profit as Gross Margin Recovery and Lower Finance Costs Offset 8.92% Revenue Decline\n- [Google News 2026-07-09] Three listed firms return to profitability, earn N19b in Q1\n- [Google News 2026-06-04] Dangote\u2019s listed firms grow Q1 profit by 52%\n- [Google News 2026-04-26] Dangote Sugar Plans N485.9bn Capital Raise Via Rights Issue\n- [Google News 2026-04-20] Dangote Sugar secures shareholders\u2019 backing for N500bn rights issue\n- [Google News 2026-03-05] Dangote Sugar Refinery Plc cuts losses in 2025 as revenue surges to US$432.6M\n- [Google News 2026-02-04] NASD Admits Dangote Sugar Refinery\u2019s \u20a696.67bn Commercial Paper to OTC Market\n- [Google News 2025-10-31] CardinalStone: Dangote Sugar Refinery PLC: Lower Cost of Sales and FX Gain Support Earnings in 9M\u201925\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## DANGSUGAR research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 68.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 83915189.60000001\n- Fundamentals: Stock: DANGSUGAR (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 68.2 (sources {'kobo': 68.2, 'ngn_market': 68.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.07% | YTD: None%\n- Volume (conservative): 1230428.0 | Value traded NGN: 83915189.60000001\n- Market cap NGN: 1380695160037.6 | Shares outstanding: 20244797068.0\n- Sector: CONSUMER GOODS | 52wk range: 58.6 - 95.8\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-29] Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis\n- [Google News 2026-12-02] CardinalStone: Dangote Sugar Refinery Plc: A Leaner Balance Sheet, a Long Road to Recovery\n- [Google News 2026-10-09] Dangote Sugar Lists About 8.1 billion New Shares on Stock Market |\n- [Google News 2026-09-07] Nigeria's Dangote sugar refinery raises about $368 million in rights issue\n- [Google News 2026-08-14] Dangote Sugar Raises N486bn Rights Issue to Reduce Debt, Strengthen Capital Base\n- [Google News 2026-08-13] Dangote Sugar Refinery Plc H1 2026 Results: Swing to Profit as Gross Margin Recovery and Lower Finance Costs Offset 8.92% Revenue Decline\n- [Google News 2026-07-09] Three listed firms return to profitability, earn N19b in Q1\n- [Google News 2026-06-04] Dangote\u2019s listed firms grow Q1 profit by 52%\n- [Google News 2026-04-26] Dangote Sugar Plans N485.9bn Capital Raise Via Rights Issue\n- [Google News 2026-03-05] Dangote Sugar Refinery Plc cuts losses in 2025 as revenue surges to US$432.6M\n- [Google News 2026-02-04] NASD Admits Dangote Sugar Refinery\u2019s \u20a696.67bn Commercial Paper to OTC Market\n- [Google News 2025-10-31] CardinalStone: Dangote Sugar Refinery PLC: Lower Cost of Sales and FX Gain Support Earnings in 9M\u201925\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -177,6 +177,16 @@
         "date": "2026-10-09"
       },
       {
+        "title": "Nigeria's Dangote sugar refinery raises about $368 million in rights issue",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVl4MkRUNXVOZFQ2UWJKdmQ0RVA2N1JjRXlxTlFUbjN5aHhXSFI2TC1qSGQtQXdZcTY5elUwX1gxdjZoeU9HSmotajZIV2VuQUIyWXdhQmlyYXVncEd3ei0xQmtHekJxd1pCc2RJUnFsbC1GdFFoMnlFTUFMT0c0QmF4UVA4d3lucnVxS0g1bUdvMWkyLUpwOU44T0o1aXlmc1Nmam0zdGdmQTJMZE1LZXB0OU81UUEzSFE?oc=5",
+        "source": "Google News",
+        "publisher": "Reuters",
+        "published_at": "2026-09-07T07:00:00+00:00",
+        "age_days": 116,
+        "stale": true,
+        "date": "2026-09-07"
+      },
+      {
         "title": "Dangote Sugar Raises N486bn Rights Issue to Reduce Debt, Strengthen Capital Base",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1kwN2V3emVaOERtS3FVdnJhdTlTWDJPSExSUVo4cWZsdnNPdHlvSHBKQ2g4TUVvLWJhaWlDdVNmYUlLOWVSNHlrMXhOVVRKanlkbXB5N3NGc0Y3WWNpS2djYThPelBqUkJyRlFWdnNxX3NoY1I1NUpTd1B1RmM0VjB4blNVOTlDRjZpX2VPMHhPb1BHQnhIZnUzc0FpUGNGWWYtREotV0xReWpvbGNMZ0pR?oc=5",
         "source": "Google News",
@@ -227,16 +237,6 @@
         "date": "2026-04-26"
       },
       {
-        "title": "Dangote Sugar secures shareholders\u2019 backing for N500bn rights issue",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTV1S0Jxck9mdi1sdG56RER6OEZKSEZsNS1VOUczMzl1a1hWTi1oZlJjWnoteldQVWtmR3pXVHBBcTRyd0t4WEI4dVJHYlR4TVhiSEQxTVZRLXk4OGNUY05SRkZGVmFvTHJtUjRrOExuRmw3YnFsVGhUMV9ENWVHQ3RCTDA0QUlmcGpWLVNnSnV5YkQ1RTJrN1otcGtWVnQ3ZlBaTkJYUTg?oc=5",
-        "source": "Google News",
-        "publisher": "The Guardian Nigeria News",
-        "published_at": "2026-04-20T07:00:00+00:00",
-        "age_days": 256,
-        "stale": true,
-        "date": "2026-04-20"
-      },
-      {
         "title": "Dangote Sugar Refinery Plc cuts losses in 2025 as revenue surges to US$432.6M",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWml4ZDQ2c1dPbkNScGctNnlzWHU1Q251amlNSDE3SnZZSEpIeTJla0IyaENXQkVlTTF4SE5HbzB6Ny1XMmI0eWZyQXlMZHppbm00WmFrSU9VUm1WUFdqUmJRZ0Z6d3ZxVks3TVEwVE5wNVg1clAxVXhWQmlXdks1Ql9yUFljN3MxYklLNVJ5OHpFWFVSaU9lV3dwM1FQM1JTV1M1NHBaZU42OVRzanc?oc=5",
         "source": "Google News",
@@ -258,7 +258,7 @@
       },
       {
         "title": "CardinalStone: Dangote Sugar Refinery PLC: Lower Cost of Sales and FX Gain Support Earnings in 9M\u201925",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTBrcWhXX2l1bmdydXhTWExKQlBVMVgyaDlyOWtfZFkwWGZhTzVCeUdHb1pfZE5vdDdtRDRHZG1yWHFBSW41T1FkbEF2SGJwdEI5dmN6SHlxR05nZEwyaUNHVUhKRnVQckZ6T05EVTdIZVE0Sk5idFJTVlJJdWRia1Ryb1YwZnJQbk03ZUtkUGxWM0dhMjkzYmxNZ040WUxEbmRDSjhxSTM3ZXo0RksyckpoYy1qUm1ST0ZYWWJ0eWNEUk1sWHZfRExR?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOUI2bGlkaHhiYTBYSkdTMVNGX3plaW9QUWZJU24yamoyZWpmQXkwQVJta0M1U21YSFNPOHRudzJnU1BRaUttTm1uVGQwU0ZUc3UxdDZrckFtM3VnZ255TjhzZWRvanNpYWtvNXBrVlpjYWZLcUVKX3FMS1Q5NnNzTTdnRTVZMVVDcU55Q2xYb2dSa1g2cGx2WEhydW8yWDExX2xISDVQblJ3aWVJQVdFaVptbzVTQVFaajQ1azBwaEc2bExCQ0kxR2kzNjVURkNDS3pnblBVdGZnSEdzY1BBN3g1Mm1VLWROWk5pR1V0ajdPZ0FheGpId2NWLUkzSkoyc08xakV1RkVuNjRXazlhZzRJSQ?oc=5",
         "source": "Google News",
         "publisher": "Proshare",
         "published_at": "2025-10-31T07:00:00+00:00",
@@ -271,7 +271,7 @@
     "fresh_headline_count": 1,
     "latest_headline_date": "2026-12-29",
     "stale": false,
-    "tone_score": -4,
+    "tone_score": -5,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
@@ -314,7 +314,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:14:24.896627Z",
+    "generated_at": "2027-01-01T23:18:30.759587Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

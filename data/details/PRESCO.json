@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## PRESCO research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 1620.7; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 22555878.1\n- Fundamentals: Stock: PRESCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 1620.7 (sources {'kobo': 1620.7, 'ngn_market': 1620.7}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 15463.0 | Value traded NGN: 22555878.1\n- Market cap NGN: 1890816667206.9001 | Shares outstanding: 1166666667.0\n- Sector: AGRICULTURE | 52wk range: 1491.2 - 2315.4\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-23] From Exit to Reclaim: What the PZ Cussons and Presco Deals Reveal About the Economic Trajectory of Nigeria\n- [Google News 2026-12-10] Shetty Is New Presco MD\n- [Google News 2026-12-01] Presco Plc Appoints Gangadhar Shetty As New Managing Director\n- [Google News 2026-11-25] Presco Appoints Shetty MD to Lead the Next Phase of Growth\n- [Google News 2026-11-25] Presco turns to experienced oil palm executive for leadership\n- [Google News 2026-11-25] Presco appoints new MD amid West African expansion\n- [Google News 2026-11-24] Presco Appoints Gangadhar Shetty As New MD\n- [Google News 2026-11-20] Nigeria\u2019s biggest IPOs of the last 30 years: Presco up 33,000%, Seplat 2,720%\n- [Google News 2026-11-05] NGX plunges N3.28 trillion as Dangote Cement, Presco, UACN, HBM Nigeria, Tier 1 banks fall\n- [Google News 2026-11-03] Presco posts N151.5bn profit before tax in nine months\n- [Google News 2026-11-02] Presco\u2019s Revenue Rises 12.7% To N222bn In 9 Months\n- [Google News 2026-10-16] Presco scales up West African agribusiness training\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## PRESCO research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 1620.7; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 22555878.1\n- Fundamentals: Stock: PRESCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 1620.7 (sources {'kobo': 1620.7, 'ngn_market': 1620.7}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 15463.0 | Value traded NGN: 22555878.1\n- Market cap NGN: 1890816667206.9001 | Shares outstanding: 1166666667.0\n- Sector: AGRICULTURE | 52wk range: 1491.2 - 2315.4\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-10] Shetty Is New Presco MD\n- [Google News 2026-12-01] Presco Plc Appoints Gangadhar Shetty As New Managing Director\n- [Google News 2026-11-25] Presco Appoints Shetty MD to Lead the Next Phase of Growth\n- [Google News 2026-11-25] Presco turns to experienced oil palm executive for leadership\n- [Google News 2026-11-25] Presco appoints new MD amid West African expansion\n- [Google News 2026-11-24] Presco Appoints Gangadhar Shetty As New MD\n- [Google News 2026-11-20] Nigeria\u2019s biggest IPOs of the last 30 years: Presco up 33,000%, Seplat 2,720%\n- [Google News 2026-11-05] NGX plunges N3.28 trillion as Dangote Cement, Presco, UACN, HBM Nigeria, Tier 1 banks fall\n- [Google News 2026-11-03] Presco posts N151.5bn profit before tax in nine months\n- [Google News 2026-11-02] Presco\u2019s Revenue Rises 12.7% To N222bn In 9 Months\n- [Google News 2026-10-30] Presco Plc Delivers 8.5% Profit Growth to \u20a6151.5 Billion Despite Global Geopolitical Tensions and Domestic Edible Oil Business Pressures\n- [Google News 2026-10-16] Presco scales up West African agribusiness training\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,16 +147,6 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "From Exit to Reclaim: What the PZ Cussons and Presco Deals Reveal About the Economic Trajectory of Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHVURGdzYzd2VU9XckZwU2ZQQTVMZ3BVRE16aURkUGRmTHpjekJycF9uZjVVU2hoMmhza1NNVG9icWN4bjQxSmVrVm5MNTQxenJWa1FyUWJOUVZBaXdaWFEwc2p6b3o5dVp5cHE3ZkZtNlM3M2tuU0JET1JyXzcyOUExTVozTGtDLWw3bEt2OU1xQk5SbDFvTmhqVUhnd2g4OG1PaFVqM1h4RUNlTWV5NXBoMkhQQ0lVcUc1eGEwa2JuRXpnVVZnNUVsaWxObVZoWUVzMw?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-23T09:32:21+00:00",
-        "age_days": 9,
-        "stale": false,
-        "date": "2026-12-23"
-      },
-      {
         "title": "Shetty Is New Presco MD",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZVQ0M1F6OTNEVjMtYXN5UF9PLXBRdnd0TVJWWl84VDQ2a2NQZWh2NWQzcDY5Vm1JUEYtRXcyMm8teUVPU29INThmNE92Ymx2U0UtbnhHcl9jY3M?oc=5",
         "source": "Google News",
@@ -257,6 +247,16 @@
         "date": "2026-11-02"
       },
       {
+        "title": "Presco Plc Delivers 8.5% Profit Growth to \u20a6151.5 Billion Despite Global Geopolitical Tensions and Domestic Edible Oil Business Pressures",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM2M2OGVzcUwxMHppWWJtd2p5QzFVaDM3UEJndG1ST2VlM2tncWxMRDUtUThHS0RzSlJUdkF1TTFLUXBvWnJMeFNsU3VvVXR5R2p6UUsxWHFGbmg1a1JQTWlQMlZsSzItSUtUcXBDZmphQmZyQ21mUGV6ZXNiWHVzeDg3blVfWEo0WjZmdDR0MWREcVlJUVpJN3hPUjBIVURUVWdwcllJakMzdnE3MU41Z05jT1RuTnBnQnQtb2xacXpIMFlsSkN4UVBmaUpINDA0eENPRWVNc0tnMm5YY2dHTWZrNUhDR1V2cmlobEJkbDRhZWVyT21xZDE3QXNDOW9uQmIxRFgwSU1GZVRF?oc=5",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "published_at": "2026-10-30T07:00:00+00:00",
+        "age_days": 63,
+        "stale": true,
+        "date": "2026-10-30"
+      },
+      {
         "title": "Presco scales up West African agribusiness training",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LOTJIMzVSY3g5ZzFoT3dMNWlNWmVwaE5UV3Y1OFZFc1BpMWN0VDdrd2RRTWRFQWRCcFVyRlV3cVVCb1g0RkJjYktWd3JDQ0Y2V3hHQ2lzaWxKNGhadUY2anBJOTZDVEpjVGFPRkprZ2UwZEJkYUhkZzJXNDg?oc=5",
         "source": "Google News",
@@ -268,10 +268,10 @@
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 1,
-    "latest_headline_date": "2026-12-23",
-    "stale": false,
-    "tone_score": 2,
+    "fresh_headline_count": 0,
+    "latest_headline_date": "2026-12-10",
+    "stale": true,
+    "tone_score": 4,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google"
@@ -293,7 +293,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:14:40.823076Z",
+    "generated_at": "2027-01-01T23:18:41.483638Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
