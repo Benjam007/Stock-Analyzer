@@ -2,61 +2,98 @@ name: Daily Market Analysis & Deployment
 
 on:
   schedule:
-    # Run daily at 22:00 UTC (after US and Nigerian market close)
     - cron: '0 22 * * *'
   workflow_dispatch:
-    # Allow manual execution via GitHub UI
+
+concurrency:
+  group: equity-lens-deploy
+  cancel-in-progress: true
 
 jobs:
   analyze-and-deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
-      # Required by peaceiris/actions-gh-pages to push the gh-pages branch.
-      # The repository default GITHUB_TOKEN permissions are read-only.
       contents: write
-
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v5
-
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           cache: 'pip'
-
       - name: Install Python Dependencies
+        timeout-minutes: 5
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-
       - name: Run Multi-Agent Stock Analysis Pipeline
+        id: pipeline
+        timeout-minutes: 12
+        continue-on-error: true
         env:
-          # User will add this secret to their repo settings
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python src/run_pipeline.py --all --days 730
+      - name: Ensure honest data status fallback
+        if: always() && !cancelled()
+        env:
+          PIPELINE_OUTCOME: ${{ steps.pipeline.outcome }}
         run: |
-          python src/run_pipeline.py --all --days 730
-
+          python3 - << 'PY'
+          import json, os
+          folder="dashboard/public/data"; os.makedirs(folder, exist_ok=True)
+          sp=os.path.join(folder,"summary.json"); stp=os.path.join(folder,"status.json")
+          summary=[]
+          try:
+              data=json.load(open(sp,encoding="utf-8"))
+              if isinstance(data,list): summary=data
+          except Exception: summary=[]
+          if not summary: json.dump([],open(sp,"w",encoding="utf-8"))
+          status={}
+          try: status=json.load(open(stp,encoding="utf-8"))
+          except Exception: status={}
+          if os.environ.get("PIPELINE_OUTCOME")!="success":
+              status={"status":"stale" if summary else "no_data",
+                      "analysed":status.get("analysed",0),"total":status.get("total",0),
+                      "reason":status.get("reason") or ("Fresh analysis did not complete; showing last good research data" if summary else "No research data available yet"),
+                      "generated_at":status.get("generated_at","")}
+              json.dump(status,open(stp,"w",encoding="utf-8"),indent=2)
+          print("Data status:",status,"summary rows:",len(summary))
+          PY
       - name: Set up Node.js
+        if: always() && !cancelled()
         uses: actions/setup-node@v5
         with:
           node-version: '24'
           cache: 'npm'
           cache-dependency-path: 'dashboard/package-lock.json'
-
       - name: Install NPM Dependencies
+        if: always() && !cancelled()
+        timeout-minutes: 5
         run: |
           cd dashboard
           npm install --no-audit --no-fund
-
       - name: Build React Dashboard
+        if: always() && !cancelled()
+        timeout-minutes: 5
         run: |
           cd dashboard
           npm run build
-
-      - name: Deploy to GitHub Pages 🚀
+      - name: Deploy to GitHub Pages
+        if: always() && !cancelled()
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dashboard/dist
+      - name: Report pipeline outcome
+        if: always() && !cancelled()
+        run: |
+          if [ "${{ steps.pipeline.outcome }}" != "success" ]; then
+            echo "::warning::Analysis pipeline did not complete (often LLM 429/503). Equity Lens deployed with last-good/stale data."
+            echo "### Equity Lens deployed with stale data" >> "$GITHUB_STEP_SUMMARY"
+            echo "Pipeline outcome: ${{ steps.pipeline.outcome }}. UI shipped; research data may be stale." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Pipeline succeeded; fresh data deployed." >> "$GITHUB_STEP_SUMMARY"
+          fi
