@@ -9,7 +9,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 60.66529513654874,
-  "volatility": 30.281783713714784,
+  "volatility": 30.28177803529705,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -20,7 +20,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "# MSFT \u2014 Narrative & Portfolio Research Memo\n\n**Research label: Watch**  \n**Current price:** $457.31  \n**Sector / Industry:** Technology / Software \u2014 Infrastructure  \n**Market cap:** ~$3.40T\n\n---\n\n## 1. Executive Summary\n\n**Label: Watch**\n\nMSFT is showing a **constructive but incomplete technical recovery**. The stock trades above its 20-day SMA ($452.28) and 200-day SMA ($450.36), but remains below its 50-day SMA ($489.45), which is the key overhead trend resistance. Momentum is improving \u2014 MACD histogram is positive at +4.14 \u2014 but the MACD line remains negative, and RSI at 60.67 is neutral-to-moderately strong rather than decisive.\n\nFundamentally, Microsoft remains a high-quality mega-cap compounder: **41.2% profit margin**, **47.1% operating margin**, **18.8% YoY revenue growth**, and a forward P/E of **18.84x** with a PEG of **1.45**. Valuation is not distressed, but it is reasonable for a quality software/cloud franchise.\n\nSentiment is mixed. Headlines cite cloud momentum, quality-growth positioning, and bullish long-term targets, but also capex/data-center accounting concerns, a weak 2026 price narrative, and fund liquidation headlines. The Monte Carlo model assigns only a **10.5% probability** of a 15% upside move in 30 days, suggesting near-term upside is not statistically compelling.\n\n**Verdict:** Watch for either a pullback into the $450\u2013$452 support zone or a confirmed breakout above the 50-day SMA near $489.45. Current price is not in the preferred entry zone.\n\n---\n\n## 2. Technical Setup\n\n| Metric | Value | Interpretation |\n|---|---:|---|\n| Current Price | $457.31 | Mid-range, above 20D and 200D SMA |\n| 20-day SMA | $452.28 | Near-term support |\n| 50-day SMA | $489.45 | Overhead resistance / trend hurdle |\n| 200-day SMA | $450.36 | Long-term support |\n| RSI-14 | 60.67 | Neutral-to-bullish, not overbought |\n| MACD Line | -7.0559 | Still negative |\n| MACD Signal | -11.1950 | Below zero, but improving |\n| MACD Histogram | +4.1391 | Positive momentum crossover |\n| Annualized Volatility | 30.28% | Elevated |\n| 30-day Low | $422.28",
+  "report_md": "Let me analyze the evidence carefully.\n\nDeterministic metrics:\n- Current Price: 457.31\n- 20-day SMA: 452.28\n- 50-day SMA: 489.45\n- 200-day SMA: 450.36\n- RSI-14: 60.67 (neutral, slightly above 50)\n- MACD Line: -7.0559, Signal: -11.1950, Histogram: 4.1391 (histogram positive, MACD line above signal? MACD line -7.06 > signal -11.20, so bullish crossover signal, histogram positive)\n- Annualized historical volatility: 30.28%\n- Monte Carlo probability of reaching 15% upside in 30 days: 9.5% (low probability)\n- 30-day Low: 422.28, 30-day High: 507.31\n\nPrice 457.31 is above 20-day SMA (452.28) and above 200-day SMA (450.36), below 50-day SMA (489.45). RSI 60.67 \u2014 moderate, not overbought. MACD histogram positive but MACD line below signal? Actually MACD line -7.06 vs signal -11.20: MACD line is above signal, histogram positive (4.14). That's a bullish MACD configuration (line above signal, histogram rising).\n\nPrice is between 30-day low 422.28 and high 507.31.\n\nFundamentals:\n- Market Cap: ~3.3966e12 = $3.4 trillion\n- P/E trailing 23.87, forward 18.84, PEG 1.45, P/B 7.22, EV/EBITDA 16.85, Beta 1.057\n- Dividend Yield: 86.0 \u2014 that's clearly a data error (probably 0.86% or mis-scaled). I should note it as anomalous. Actually 86% dividend yield is implausible; likely a data glitch. I'll mention it cautiously.\n- Profit margin 41.17%, operating margin 47.10%, revenue growth 18.8%, total debt/equity 28.47 (high leverage), quick ratio 1.068, current ratio 1.225, FCF ~$2.99B.\n\nHeadlines: mixed. \"Beats Expectations, Powered by Cloud Momentum\", \"Top Pick For 2027\", Dan Ives says could be $700 stock, \"Set to End 2026 Lower\", concerns over aggressive data center capex accounting, fund liquidation following concerns over capex accounting, dividend/buyback appeal amid capex.\n\nThe deterministic research label is \"Entry zone\" \u2014 authoritative, use exactly this label.\n\nThe instruction: \"entry/target/stop only if evidence supports them, else N/A.\" But the JSON schema requires strings like \"e.g., $150.00 - $155.00\". We can put \"N/A\" if not supported. But the deterministic label is \"Entry zone\", implying an entry zone exists. Let me think about what's supported:\n\nHmm, but \"Do not invent entry/target/stop prices.\" Using measured levels (SMAs, 30-day high/low) is not inventing. I'll use those.\n\nLet me structure:\n\nTechnical Setup:\n- Price 457.31; above 20-day SMA (452.28) and 200-day SMA (450.36); below 50-day SMA (489.45) \u2192 short-term trend mixed/bearish-to-neutral short term.\n- RSI 60.67: neutral-to-mildly bullish, not overbought.\n- MACD: histogram positive (4.14), MACD line above signal (-7.06 > -11.20) \u2192 bullish momentum bias, though MACD line below zero.\n- Volatility 30.28% annualized; 30-day range 422.28\u2013507.31.\n- Monte Carlo 15% upside in 30 days: 9.5% (low).\n- Price within 30-day range.\n\nFundamental Health vs Sector:\n- Strong: profit margin 41.2%, operating margin 47.1%, revenue growth 18.8%, forward P/E 18.84 (cheaper than trailing), PEG 1.45, net cash? FCF $2.99B, current ratio 1.225, quick ratio 1.068.\n- Concerns: total debt/equity 28.5 (high leverage), dividend yield data anomaly (86% implausible), P/B 7.2.\n- Sector: Technology / Software - Infrastructure; mega-cap, dominant position.\n\nSentiment & Market Narrative:\n- Headlines: \"Beats Expectations, Powered by Cloud Momentum\", \"Top Pick For 2027\", Dan Ives $700 target, \"Set to End 2026 Lower\", concerns over aggressive data center capex accounting, fund liquidation over capex concerns, dividend/buyback appeal amid capex. Mixed: some bullish AI narrative, some caution on capex and 2026 downside.\n\nRisk Warnings & Guidelines:\n- Standardized risk description: e.g., \"High volatility (30.28% annualized); mixed signals; capex concerns; data anomalies",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -29,7 +29,7 @@
     },
     {
       "Date": "2026-12-08T00:00:00",
-      "Close": 490.5570983886719,
+      "Close": 490.55706787109375,
       "Volume": 29001500
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "Date": "2026-08-19T00:00:00",
-      "Close": 482.4679870605469,
+      "Close": 482.46795654296875,
       "Volume": 19961900
     },
     {
