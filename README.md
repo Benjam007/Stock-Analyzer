@@ -1,6 +1,6 @@
-# Stock Analyzer
+# Naija Equity Lens — NGX Research Desk
 
-> **Rebuild in progress:** Stock-Analyzer is being reframed from a penny-stock hunter into a **Nigerian Equity Research Assistant** for research and education only. It is not financial advice and does not guarantee returns. See [docs/REBUILD_PLAN.md](docs/REBUILD_PLAN.md).
+> **Rebuild in progress:** This project, formerly Stock Analyzer, is now **Naija Equity Lens**, a Nigerian equity research desk for research and education only. It is not financial advice and does not guarantee returns. See [docs/REBUILD_PLAN.md](docs/REBUILD_PLAN.md).
 >
 > New direction: fundamental analysis for *what* to buy, technical analysis for *when*, and sentiment / ownership flow for *who* is moving. Outputs will use Watch, Research deeper, Entry zone, Avoid / Too risky, and Insufficient data, with multi-source consensus before scoring.
 >
@@ -13,7 +13,7 @@
    - Runs specialized agents—**Technical**, **Fundamental**, **Sentiment**, and **Risk**—coordinated by an **Orchestrator** agent to produce unified investment memos and structured JSON data in `dashboard/public/data/`.
 2. **Interactive Web Dashboard (`dashboard/`)**
    - A React + Vite + Tailwind CSS + Recharts frontend that displays market summaries, interactive charts, and detailed per-ticker agent reports.
-3. **Standalone Quantitative & Penny Stock Analyzers**
+3. **Legacy standalone quantitative analysers (archive)**
    - `stock_downloader.py`: CLI tool to fetch historical NGX/US price data into `stock_data/`.
    - `Penny V2.py` & `Stock Price Analyzer PRO.py`: Quantitative screening, technical indicator scoring, pattern/support-resistance detection, Monte Carlo simulation, and chart/report generation (`5x_charts/`, `5x_results/`, `stock_analysis/`, `backtests/`).
 4. **Automated Daily Runs (`.github/workflows/daily_analysis.yml`)**
