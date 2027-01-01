@@ -39,3 +39,11 @@ Research and education only. An event below is a reason to research, not a buy o
 - Dividend promises not covered by free cash flow.
 - Oil-price or production deterioration masked by chairman headlines.
 - Price rising mainly on group sentiment while earnings, cash flow or liquidity do not support it.
+
+## 2026-12-30 — Otedola buys more FirstHoldCo (disclosed same day)
+
+- Femi Otedola, through Calvados Global Services Limited, bought 114,820,080 FirstHoldCo shares at ₦109.99 on 30 December 2026, about ₦12.63 billion, taking his reported stake to about 26.95%.
+- Kobo insider preview row matches: buy, 114,820,080 shares, ₦109.99, dealing 2026-12-30, NGX PDF disclosure. Verify stake and route in the NGX filing before using either figure.
+- Classification: strategic accumulation / control catalyst. Raises FIRSTHOLDCO to Research deeper at most; late followers face control-threshold, free-float squeeze and reversal risk. Sentiment cannot override valuation, liquidity or position-size gates.
+- Related tickers: FIRSTHOLDCO direct; other tier-one banks (ZENITHBANK, GTCO, UBA, ACCESSCORP) only as sector read-through.
+- Watch: further filings, price paid vs market, stake distance to control thresholds, free float, dividend/capital policy, bad-loan recovery quality.

@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 import pandas as pd
 import numpy as np
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from typing import Dict, Any, List, Optional
 
 from src.agents.base_agent import BaseAgent, ProviderRateLimitError
@@ -163,46 +164,97 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
         # No per-lens LLM agents: deterministic metrics first, ONE synthesis
         # call per stock (free-tier budget). See docs/LLM_PROVIDERS.md.
         
-    def fetch_news_headlines(self, symbol: str, name: str, is_ngx: bool) -> str:
-        """News context: BusinessDay (Nigerian business press) first for
-        NGX, Google News second. Headlines are sentiment context only;
-        NGX filings remain source of truth for material facts."""
-        print(f"  Fetching news for {symbol}...")
-        feeds = []
+    _feed_cache = {}
+    def _fetch_feed(self, url):
+        if url in self._feed_cache: return self._feed_cache[url]
+        items=[]
+        try:
+            r=requests.get(url,timeout=10,verify=True,headers={"User-Agent":"EquityLens/0.3 (+personal research)"})
+            if r.status_code==200:
+                root=ET.fromstring(r.content)
+                source="BusinessDay" if "businessday.ng" in url else "Google News"
+                for item in root.findall('.//item')[:25]:
+                    def tx(tag):
+                        el=item.find(tag); return (el.text or "").strip() if el is not None else ""
+                    title,link,pub=tx('title'),tx('link'),tx('pubDate')
+                    if not title: continue
+                    # Google News appends " - Publisher"; keep publisher as source detail
+                    pub_src=""
+                    if source=="Google News" and " - " in title:
+                        title,pub_src=title.rsplit(" - ",1)
+                    dt=None
+                    try: dt=parsedate_to_datetime(pub)
+                    except Exception: pass
+                    if dt and dt.tzinfo is None: dt=dt.replace(tzinfo=timezone.utc)
+                    items.append({"title":title.strip(),"link":link,"source":source,
+                      "publisher":pub_src.strip(),"published_at":dt.isoformat() if dt else None,
+                      "_dt":dt})
+        except Exception as e:
+            print(f"  [WARNING] News feed failed ({url[:60]}): {e}")
+        self._feed_cache[url]=items; return items
+
+    def fetch_news_items(self, symbol, name, is_ngx):
+        """Structured headlines: BusinessDay first for NGX, Google second.
+        Dates parsed, duplicates removed by normalised title/link, newest
+        first, stale (>21d) flagged. Filings remain truth."""
+        feeds=[]
         if is_ngx:
-            q = requests.utils.quote(f"{name} {symbol}")
-            feeds += [f"https://businessday.ng/?s={q}&feed=rss2",
-                      "https://businessday.ng/markets/feed/"]
-        query = f"{name} OR {symbol}" + (" NGX OR Nigeria" if is_ngx else " stock")
+            q=requests.utils.quote(name)
+            feeds+=[f"https://businessday.ng/?s={q}&feed=rss2","https://businessday.ng/markets/feed/"]
+        query=f'"{name}" OR {symbol}'+(" NGX OR Nigeria" if is_ngx else " stock")
         feeds.append(f"https://news.google.com/rss/search?q={requests.utils.quote(query)}&hl=en-NG&gl=NG&ceid=NG:en")
-        seen, headlines = set(), []
+        seen=set(); out=[]; now=datetime.now(timezone.utc)
+        keys=[symbol.lower(),name.split()[0].lower()] if name else [symbol.lower()]
         for url in feeds:
-            try:
-                response = requests.get(url, timeout=10, verify=True,
-                                        headers={"User-Agent": "EquityLens/0.2 (+personal research)"})
-                if response.status_code != 200:
-                    continue
-                root = ET.fromstring(response.content)
-                source = "BusinessDay" if "businessday.ng" in url else "Google News"
-                for item in root.findall('.//item')[:15]:
-                    title_el, date_el = item.find('title'), item.find('pubDate')
-                    title = (title_el.text or "").strip() if title_el is not None else ""
-                    if not title or title.lower() in seen:
-                        continue
-                    # Markets feed is broad: keep only name/symbol matches.
-                    if url.endswith("/markets/feed/") and symbol.lower() not in title.lower() \
-                            and name.split()[0].lower() not in title.lower():
-                        continue
-                    seen.add(title.lower())
-                    pub = (date_el.text or "") if date_el is not None else ""
-                    headlines.append(f"- [{source} {pub}] {title}")
-                    if len(headlines) >= 12:
-                        break
-            except Exception as e:
-                print(f"  [WARNING] News feed failed ({url[:60]}): {e}")
-            if len(headlines) >= 8:
-                break
-        return "\n".join(headlines) if headlines else "No recent news headlines found."
+            for it in self._fetch_feed(url):
+                t=it["title"].lower()
+                if url.endswith("/markets/feed/") and not any(k in t for k in keys): continue
+                norm=re.sub(r"[^a-z0-9 ]","",t); norm=re.sub(r"\s+"," ",norm).strip()
+                key=norm[:90] or it["link"]
+                if key in seen: continue
+                seen.add(key)
+                age=(now-it["_dt"]).days if it["_dt"] else None
+                out.append({k:v for k,v in it.items() if k!="_dt"}|{
+                  "age_days":age,"stale":bool(age is not None and age>21),
+                  "date":it["published_at"][:10] if it["published_at"] else None})
+        out.sort(key=lambda x:x["published_at"] or "",reverse=True)
+        return out[:12]
+
+    def fetch_news_headlines(self, symbol: str, name: str, is_ngx: bool) -> str:
+        items=self.fetch_news_items(symbol,name,is_ngx)
+        if not items: return "No recent news headlines found."
+        return "\n".join(f"- [{i['source']} {i['date'] or 'undated'}] {i['title']}" for i in items)
+
+    def fetch_insider_preview(self, symbol, is_ngx):
+        """Kobo Terminal insider-signal free preview (locked, 5 rows).
+        Gross buys/sells/net from preview only; NGX PDF is truth."""
+        if not is_ngx:
+            return {"status":"not_applicable","note":"US insider filings are not in this feed; verify in SEC Form 4."}
+        key=os.getenv("KOBO_TERMINAL_API_KEY")
+        if not key:
+            return {"status":"no_key","note":"KOBO_TERMINAL_API_KEY not set in pipeline env; verify director dealings in NGX disclosures."}
+        try:
+            r=requests.get("https://koboterminal.com/api/ngxdata/insider-signal",
+              params={"symbol":ngx_canonical(symbol),"days":365,"limit":20},
+              headers={"X-API-Key":key,"User-Agent":"EquityLens/0.3"},timeout=12,verify=True)
+            if r.status_code!=200:
+                return {"status":f"http_{r.status_code}","note":"Kobo insider preview unavailable this run; verify in NGX disclosures."}
+            body=r.json(); rows=body.get("data") or []
+            buys=[x for x in rows if str(x.get("transaction_type","")).lower()=="buy"]
+            sells=[x for x in rows if str(x.get("transaction_type","")).lower()=="sell"]
+            def tot(rs,f): return sum(float(x.get(f) or 0) for x in rs)
+            latest=max(rows,key=lambda x:x.get("dealing_date") or "",default=None)
+            return {"status":"preview","locked":bool(body.get("locked")),
+              "preview_rows":len(rows),"total_available":body.get("total_available"),
+              "gross_buy_shares":tot(buys,"volume"),"gross_sell_shares":tot(sells,"volume"),
+              "net_shares":tot(buys,"volume")-tot(sells,"volume"),
+              "gross_buy_value":tot(buys,"total_value"),"gross_sell_value":tot(sells,"total_value"),
+              "net_value":tot(buys,"total_value")-tot(sells,"total_value"),
+              "latest":({k:latest.get(k) for k in ("insider_name","role","transaction_type","volume","price","total_value","dealing_date","disclosure_created_at","pdf_url")} if latest else None),
+              "rows":[{k:x.get(k) for k in ("insider_name","role","transaction_type","volume","price","total_value","dealing_date","pdf_url")} for x in rows[:5]],
+              "note":"Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."}
+        except Exception as e:
+            return {"status":"error","note":f"Kobo insider preview failed ({type(e).__name__}); verify in NGX disclosures."}
 
     def calculate_technical_metrics(self, df: pd.DataFrame) -> Dict[str, Any]:
         """Calculate technical indicators in python."""
@@ -326,7 +378,7 @@ state that NGX filings must be checked.
             return f"Error fetching US fundamental data: {e}"
 
 
-    def build_detail_tabs(self, symbol, name, df, is_ngx, snapshot, sector, tech, fundamental_summary, headlines):
+    def build_detail_tabs(self, symbol, name, df, is_ngx, snapshot, sector, tech, fundamental_summary, headlines, news_items=None, insider=None):
         snap=snapshot or {}; tech=tech or {}
         def num(v):
             try:
@@ -348,7 +400,23 @@ state that NGX filings must be checked.
         support=min(closes[-90:]) if closes else None; resistance=max(closes[-90:]) if closes else None
         cp=num(tech.get('current_price')) or (closes[-1] if closes else num(snap.get('price')))
         sma20=ind('sma_20',20)
-        technical={"history_days":n,"series":hist,"current_price":cp,
+        def ret(days):
+            return round((closes[-1]/closes[-1-days]-1)*100,2) if len(closes)>days and closes[-1-days] else None
+        def dist(v): return round((cp/v-1)*100,2) if cp and v else None
+        vols=[h['volume'] for h in hist if h.get('volume')]
+        atr=None
+        if n>=15 and 'High' in df and 'Low' in df:
+            tr=(df['High']-df['Low']).tail(14); atr=num(tr.mean())
+        rsi_v=ind('rsi',15)
+        ta_read=[]
+        if sma20 and cp: ta_read.append(f"Price is {abs(dist(sma20))}% {'above' if cp>=sma20 else 'below'} SMA20")
+        if rsi_v is not None: ta_read.append("RSI overbought zone (>70): chase risk" if rsi_v>70 else "RSI oversold zone (<30): falling-knife check" if rsi_v<30 else "RSI neutral (30-70)")
+        if support and resistance and cp: ta_read.append(f"Range position: {round((cp-support)/(resistance-support)*100)}% of 90d support-resistance range" if resistance>support else "90d range is flat")
+        technical={"history_days":n,"returns_pct":{"1d":ret(1),"7d":ret(7),"30d":ret(30),"90d":ret(90)},
+          "distance_pct":{"sma_20":dist(sma20),"sma_50":dist(ind('sma_50',50)),"sma_200":dist(ind('sma_200',200)),"support_90d":dist(support),"resistance_90d":dist(resistance)},
+          "atr_14":atr,"volume_latest":vols[-1] if vols else None,
+          "volume_avg_20":round(sum(vols[-20:])/len(vols[-20:])) if vols else None,
+          "drawdown_from_90d_high_pct":dist(resistance),"interpretation":ta_read,"series":hist,"current_price":cp,
           "sma_20":sma20,"sma_50":ind('sma_50',50),
           "sma_200":ind('sma_200',200),"rsi_14":ind('rsi',15),
           "macd":ind('macd',26),"macd_signal":ind('macd_signal',26),
@@ -375,21 +443,43 @@ state that NGX filings must be checked.
           "source":"NGX/company filings first; vendor snapshot for price/market cap only" if is_ngx else "yfinance snapshot; verify in filings",
           "missing":(["EPS/P/E","book value/P/B","dividend history & cover","operating cash flow","debt & finance costs"] if is_ngx else []),
           "note":"Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results." if is_ngx else "Snapshot ratios can be stale; verify in filings.",
+          "derived":{"turnover_pct_of_market_cap":(round(snap['value_traded']/snap['market_cap']*100,3) if snap.get('value_traded') and snap.get('market_cap') else None),
+            "position_in_52wk_pct":(round((cp-snap['low_52wk'])/(snap['high_52wk']-snap['low_52wk'])*100) if cp and snap.get('low_52wk') and snap.get('high_52wk') and snap['high_52wk']>snap['low_52wk'] else None),
+            "liquidity_tier":("deep" if (snap.get('value_traded') or 0)>=500_000_000 else "adequate" if (snap.get('value_traded') or 0)>=50_000_000 else "thin - exit risk" if snap.get('value_traded') else "unknown")},
+          "filing_checklist":(["capital adequacy","NPL ratio","cost-to-income","dividend cover","loan growth vs deposits"] if (sector or snap.get('sector'))=='Banks' else
+            ["combined ratio / claims","premium growth","investment income quality","recapitalisation status","dividend cover"] if (sector or snap.get('sector'))=='Insurance' else
+            ["revenue & EPS trend","operating cash flow","debt & finance costs","dividend history & cover","governance / related-party flags"]),
           "raw_summary":fundamental_summary}
-        heads=[]
-        for line in str(headlines or '').splitlines():
-            line=line.strip()
-            if line.startswith('- ['):
-                heads.append({"source":line[3:].split(']')[0],"title":line.split('] ',1)[-1]})
+        heads=news_items if news_items is not None else []
+        if not heads:
+            for line in str(headlines or '').splitlines():
+                line=line.strip()
+                if line.startswith('- ['):
+                    heads.append({"source":line[3:].split(']')[0],"title":line.split('] ',1)[-1]})
         ytd=num(snap.get('change_ytd_pct')); rsi=num(tech.get('rsi'))
+        pos_w=("buy","accumulat","profit","growth","dividend","record","upgrade","expansion","approval","surge")
+        neg_w=("sell","loss","decline","suspend","probe","fine","default","downgrade","warning","fall")
+        tone=0
+        for h in heads:
+            t=(h.get('title') or '').lower()
+            tone+=sum(w in t for w in pos_w)-sum(w in t for w in neg_w)
+        fresh=[h for h in heads if h.get('age_days') is not None and h['age_days']<=21]
+        ins=insider or {"status":"not_checked","note":"Verify director dealings in NGX disclosures."}
+        net=ins.get('net_shares') if isinstance(ins,dict) else None
         phase="insufficient evidence"
         if ytd is not None:
             phase="popularity / crowding risk" if ytd>100 and (rsi or 0)>65 else "recognition" if ytd>30 else "quiet / neglect" if ytd<0 else "early recognition"
-        sentiment={"headlines":heads,"headline_count":len(heads),
-          "sources":sorted(set(h['source'].split()[0] for h in heads if h.get('source'))),
+            if net is not None and net<0 and ytd>30: phase="distribution risk (preview net selling)"
+            if net is not None and net>0 and ytd<=30: phase="accumulation watch (preview net buying)"
+        sentiment={"headlines":heads,"headline_count":len(heads),"fresh_headline_count":len(fresh),
+          "latest_headline_date":max([h['date'] for h in heads if h.get('date')],default=None),
+          "stale":bool(heads and not fresh),"tone_score":tone,
+          "tone_note":"Transparent keyword tone only; read the article and filing, tone is not evidence.",
+          "sources":sorted(set((h.get('source') or '').split()[0] for h in heads if h.get('source'))),
           "crowd_phase":phase,"crowd_evidence":(f"YTD {ytd}%, RSI {rsi:.1f}" if ytd is not None and rsi is not None else f"YTD {ytd}%" if ytd is not None else "No YTD/consensus evidence in feed"),
-          "insider":{"status":"not_in_feed","note":"Director/significant-shareholder dealings are not in this feed. Verify gross buys, gross sells, net flow and acquisition route in NGX disclosures before scoring accumulation."},
-          "note":"BusinessDay first for NGX, Google News second; headlines are unverified sentiment context, filings are truth."}
+          "insider":ins,
+          "generated_at":datetime.now(timezone.utc).isoformat().replace("+00:00","Z"),
+          "note":"BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."}
         return {"technical":technical,"fundamental":fundamental,"sentiment":sentiment}
 
     def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None, use_llm: bool = True, sector: str = None) -> Dict[str, Any]:
@@ -412,7 +502,9 @@ ML/Monte Carlo: uncalibrated simulation excluded; paper validation only, no prob
 30-day High: {tech_metrics['max_30d']:.2f}
 """
         fundamental_summary = self.fetch_fundamental_data(symbol, is_ngx, snapshot)
-        news_headlines = self.fetch_news_headlines(symbol, name, is_ngx) if use_llm else 'Headlines skipped for deterministic tail (LLM budget).'
+        news_items = self.fetch_news_items(symbol, name, is_ngx)
+        news_headlines = "\n".join(f"- [{i['source']} {i['date'] or 'undated'}] {i['title']}" for i in news_items) or 'No recent news headlines found.'
+        insider = self.fetch_insider_preview(symbol, is_ngx)
         det = deterministic_assessment(tech_metrics, snapshot, is_ngx, len(df))
         # Deterministic evidence pack -> single LLM synthesis call.
         pipeline_context = f"""Stock: {symbol} ({name}), market: {'NGX' if is_ngx else 'US'}
@@ -476,7 +568,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             "stop_loss": json_meta.get("stop_loss", "N/A"),
             "report_md": narrative_report,
             "price_history": df.tail(100)[['Date', 'Close', 'Volume']].to_dict('records'),
-            **self.build_detail_tabs(symbol,name,df,is_ngx,snapshot,sector,tech_metrics,fundamental_summary,news_headlines)
+            **self.build_detail_tabs(symbol,name,df,is_ngx,snapshot,sector,tech_metrics,fundamental_summary,news_headlines,news_items,insider)
         }
         
     def _write_status(self, output_folder, status, analysed, total, reason=""):
@@ -565,7 +657,10 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     "target_1": stock_result["target_1"],
                     "target_2": stock_result["target_2"],
                     "stop_loss": stock_result["stop_loss"], "confidence": stock_result.get("confidence"),
-                    "sources": stock_result.get("sources", []), "value_traded": stock_result.get("value_traded")
+                    "sources": stock_result.get("sources", []), "value_traded": stock_result.get("value_traded"),
+                    "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00","Z"),
+                    "latest_headline_date": (stock_result.get("sentiment") or {}).get("latest_headline_date"),
+                    "crowd_phase": (stock_result.get("sentiment") or {}).get("crowd_phase")
                 })
                 
             except ProviderRateLimitError as e:

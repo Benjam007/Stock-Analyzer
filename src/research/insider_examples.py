@@ -8,6 +8,15 @@ EXAMPLES=[
 
 EVENTS=[
  {
+  "date":"2026-12-30",
+  "symbol":"FIRSTHOLDCO",
+  "event":"Otedola (Calvados) bought 114,820,080 shares at NGN109.99, reported stake about 26.95%",
+  "classification":"strategic accumulation / control catalyst",
+  "signal":"Research deeper at most; not a buy signal",
+  "related_tickers":["FIRSTHOLDCO","ZENITHBANK","GTCO","UBA","ACCESSCORP"],
+  "watch":["further insider filings","stake vs control thresholds","free float / squeeze","valuation after run","dividend and capital policy"],
+ },
+ {
   "date":"2027-01-01",
   "symbol":"SEPLAT",
   "event":"Tony Elumelu assumed Seplat chairmanship",
