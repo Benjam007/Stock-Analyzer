@@ -38,6 +38,7 @@ export default function App(){
   const [query,setQuery]=useState('');
   const [label,setLabel]=useState('ALL');
   const [tab,setTab]=useState('home');
+  const [dataStatus,setDataStatus]=useState(null);
 
   const loadSummary=async()=>{
     setLoading(true); setError('');
@@ -45,6 +46,7 @@ export default function App(){
       const res=await fetch(`${import.meta.env.BASE_URL}data/summary.json`);
       if(!res.ok) throw new Error('Research data not found yet. Run the daily pipeline first.');
       const data=await res.json();
+      try{ const sr=await fetch(`${import.meta.env.BASE_URL}data/status.json`); if(sr.ok) setDataStatus(await sr.json()); }catch{}
       setStocks(Array.isArray(data)?data:[]);
       if(data?.length) setSelected(data[0].symbol);
     }catch(e){ setError(e.message||'Failed to load research data.'); }
@@ -81,6 +83,7 @@ export default function App(){
         <button type="button" className="icon-btn" onClick={loadSummary} disabled={loading} aria-label={loading?'Refreshing data':'Refresh data' }><RefreshCw size={18} className={loading?'spin':''}/></button>
       </header>
 
+      {dataStatus && dataStatus.status && dataStatus.status!=='fresh' && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : `Showing ${dataStatus.status} research data${dataStatus.generated_at?` from ${dataStatus.generated_at}`:''}. ${dataStatus.reason||'Fresh analysis did not complete; do not treat prices or labels as current.'}`}</p></div>}
       <section className="hero">
         <div><span className="pill">Research desk</span><h2>See the crowd before you join it.</h2>
         <p>Fundamentals for <b>what</b>, technicals for <b>when</b>, sentiment and insider flow for <b>who</b>.</p></div>

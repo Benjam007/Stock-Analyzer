@@ -8,7 +8,7 @@ import numpy as np
 from datetime import datetime
 from typing import Dict, Any, List, Optional
 
-from src.agents.base_agent import BaseAgent
+from src.agents.base_agent import BaseAgent, ProviderRateLimitError
 from src.agents.technical_agent import TechnicalAgent
 from src.agents.fundamental_agent import FundamentalAgent
 from src.agents.sentiment_agent import SentimentAgent
@@ -317,6 +317,14 @@ Monte Carlo Probability of reaching 10% upside in 30 days: {tech_metrics['mc_pro
             "price_history": df.tail(100)[['Date', 'Close', 'Volume']].to_dict('records')
         }
         
+    def _write_status(self, output_folder, status, analysed, total, reason=""):
+        try:
+            os.makedirs(output_folder, exist_ok=True)
+            with open(os.path.join(output_folder,"status.json"),"w",encoding="utf-8") as f:
+                json.dump({"status":status,"analysed":analysed,"total":total,"reason":reason,
+                           "generated_at":datetime.utcnow().isoformat()+"Z"},f,indent=2)
+        except Exception as e: print(f"[WARNING] Could not write status.json: {e}")
+
     def batch_process(self, stocks_list: List[Dict[str, Any]], data_folder: str, output_folder: str):
         """Batch process a list of stocks, generating JSON files for the dashboard."""
         os.makedirs(os.path.join(output_folder, "details"), exist_ok=True)
@@ -376,6 +384,15 @@ Monte Carlo Probability of reaching 10% upside in 30 days: {tech_metrics['mc_pro
                     "stop_loss": stock_result["stop_loss"]
                 })
                 
+            except ProviderRateLimitError as e:
+                print(f"[RATE-LIMIT] Aborting batch at {symbol}: {e}")
+                if summary_items:
+                    self._write_status(output_folder,"partial",len(summary_items),len(stocks_list),
+                                       "LLM providers rate-limited mid-run; partial fresh results")
+                    break
+                self._write_status(output_folder,"stale",0,len(stocks_list),
+                                   "LLM providers rate-limited (429/503); showing last good research data")
+                raise
             except Exception as e:
                 print(f"[ERROR] Failed processing {symbol}: {e}")
                 import traceback
@@ -385,6 +402,8 @@ Monte Carlo Probability of reaching 10% upside in 30 days: {tech_metrics['mc_pro
         # Raising here fails the pipeline step, so dashboard build/deploy
         # are skipped instead of silently publishing an empty dashboard.
         if not summary_items:
+            self._write_status(output_folder,"stale",0,len(stocks_list),
+                               "No fresh analysis this run; showing last good research data if available")
             raise RuntimeError(
                 "No stocks analysed successfully; refusing to write empty summary.json "
                 "(check LLM provider keys/models and data downloads above)")
@@ -393,6 +412,9 @@ Monte Carlo Probability of reaching 10% upside in 30 days: {tech_metrics['mc_pro
         if mock:
             raise RuntimeError(f"Mock analysis detected for {mock}; refusing to write summary.json")
         print(f"[SUMMARY GUARD] {len(summary_items)}/{len(stocks_list)} stocks analysed")
+        self._write_status(output_folder,"partial" if len(summary_items)<len(stocks_list) else "fresh",
+                           len(summary_items),len(stocks_list),
+                           "Some stocks could not be analysed this run" if len(summary_items)<len(stocks_list) else "")
 
         # Write summary file
         summary_filepath = os.path.join(output_folder, "summary.json")
