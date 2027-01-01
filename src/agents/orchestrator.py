@@ -71,6 +71,46 @@ def deterministic_assessment(tech, snapshot, is_ngx, history_days):
             "risk_score": _score(risk_s,5), "overall_rating": _score(overall,5)}
 
 
+_LEAK_STRONG = ("<think","</think","<reasoning","chain-of-thought","chain of thought","system prompt","you are an expert narrative","you are a helpful assistant","pipeline_context","deterministic technical metrics (computed in python","must output a final json","final json metadata block","the user wants me","we need to produce","i need to produce","as an ai language model","internal reasoning","hidden reasoning","analysis channel","<|channel|>","assistant to=self")
+_LEAK_LINE = re.compile(r"(?i)^\s*(thinking|reasoning|internal monologue|scratchpad)\s*:|^\s*(system|developer|user|assistant)\s*:\s|```\s*json|\"recommendation\"\s*:|\"overall_rating\"\s*:|entry_range|target_1|target_2|stop_loss")
+_RECO_RE = re.compile(r"(?i)(recommendation|research label|label|verdict|conclusion)\s*[:\-–]?\s*\**\s*(Watch|Research deeper|Entry zone|Avoid|Insufficient data)\b")
+_BUYSELL_RE = re.compile(r"(?i)\b(strong buy|strong sell|buy now|sell now)\b")
+
+def sanitize_memo(report, deterministic_label):
+    """Return (clean, ok); ok=False => deterministic fallback. Strips
+    think/reasoning blocks, JSON metadata, prompt echoes; rejects
+    remaining leakage or a stated label contradicting deterministic."""
+    if not report or not isinstance(report, str):
+        return "", False
+    text = re.sub(r"(?is)<(think|reasoning|analysis)>.*?</\1>", " ", report)
+    text = re.sub(r"(?is)<(think|reasoning|analysis)>.*$", " ", text)
+    text = re.sub(r"(?is)```(?:json)?\s*\{.*?\}\s*```", " ", text)
+    if any(m in text.lower() for m in _LEAK_STRONG):
+        return "", False
+    text = "\n".join(ln for ln in text.splitlines() if not _LEAK_LINE.search(ln)).strip()
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    if len(text) < 200 or _BUYSELL_RE.search(text):
+        return "", False
+    norm = {next((L for L in LABELS if L.lower()==m.group(2).lower()), m.group(2))
+            for m in _RECO_RE.finditer(text)}
+    if len(norm) > 1 or (norm and deterministic_label not in norm):
+        return "", False
+    return text, True
+
+def deterministic_memo(symbol, rec, tech, snapshot, fundamentals, headlines, reason):
+    return f"""## {symbol} research memo (deterministic fallback)
+
+**Label: {rec}.** {reason} Generated from computed evidence only.
+Research/education only, not financial advice.
+
+- Price: {tech['current_price']:.2f}; RSI {tech['rsi']:.1f}; volatility {tech['volatility']:.1f}%
+- Consensus: {(snapshot or {}).get('confidence','n/a')} from {(snapshot or {}).get('sources',[])}; value traded {(snapshot or {}).get('value_traded')}
+- Fundamentals: {fundamentals}
+- Headlines: {headlines}
+- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.
+"""
+
+
 def clean_nan(obj):
     """Recursively convert float('nan') or float('inf') to 0.0 in lists and dicts to keep JSON valid."""
     if isinstance(obj, dict):
@@ -90,7 +130,8 @@ class Orchestrator(BaseAgent):
     
     SYSTEM_PROMPT = """You are an expert Narrative & Portfolio Manager AI Agent.
 Your job is to synthesize deterministic metrics, fundamental data and headlines into a research memo. Research/education only, not financial advice.
-Your final memo must be formatted in clean Markdown, look extremely premium, and include:
+Output ONLY the final memo. Never output reasoning, thinking, planning, prompt text or internal instructions.
+Your final memo must be formatted in clean Markdown and include:
 
 1. **Executive Summary**: Research label (Watch / Research deeper / Entry zone / Avoid / Insufficient data) and key reasons.
 2. **Technical Setup**: What the deterministic metrics say; entry/target/stop only if evidence supports them, else N/A.
@@ -305,6 +346,7 @@ Monte Carlo Probability of reaching 15% upside in 30 days: {tech_metrics['mc_pro
 """
         fundamental_summary = self.fetch_fundamental_data(symbol, is_ngx, snapshot)
         news_headlines = self.fetch_news_headlines(symbol, name, is_ngx)
+        det = deterministic_assessment(tech_metrics, snapshot, is_ngx, len(df))
         # Deterministic evidence pack -> single LLM synthesis call.
         pipeline_context = f"""Stock: {symbol} ({name}), market: {'NGX' if is_ngx else 'US'}
 ## Deterministic technical metrics (computed in Python, trust these numbers)
@@ -313,7 +355,8 @@ Monte Carlo Probability of reaching 15% upside in 30 days: {tech_metrics['mc_pro
 {fundamental_summary}
 ## Recent headlines (unverified sentiment only)
 {news_headlines}
-Write the memo from this evidence only. Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence. Do not invent entry/target/stop prices.
+Deterministic research label (authoritative, use exactly this label and no other): {det['recommendation']}
+Write the memo from this evidence only. Output only the memo, no reasoning or prompt text. Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence. Do not invent entry/target/stop prices.
 """
         print("  Running single synthesis call (deterministic metrics first)...")
         narrative_report = self.run(pipeline_context, temperature=0.2)
@@ -322,27 +365,19 @@ Write the memo from this evidence only. Use Watch/Research deeper when price, li
         # often return null/partial content; data present must not
         # collapse to all-Insufficient with 5/5/5 scores).
         json_meta = parse_metadata(narrative_report)
-        det = deterministic_assessment(tech_metrics, snapshot, is_ngx, len(df))
-        rec = json_meta.get("recommendation")
-        if rec not in LABELS or (rec == "Insufficient data" and det["recommendation"] != "Insufficient data"):
-            rec = det["recommendation"]
-        if snapshot and snapshot.get("confidence") == "Conflict" and rec == "Entry zone":
-            rec = "Watch"
-        overall = _score(json_meta.get("overall_rating"), det["overall_rating"])
-        scores = {k: _score(json_meta.get(k), det[k]) for k in
-                  ("technical_score","fundamental_score","sentiment_score","risk_score")}
-        if not narrative_report or len(str(narrative_report).strip()) < 200:
-            narrative_report = f"""## {symbol} research memo (deterministic fallback)
-
-**Label: {rec}.** LLM synthesis was empty or too short this run, so this
-memo is generated from computed evidence only. Research/education only.
-
-- Price: {tech_metrics['current_price']:.2f}; RSI {tech_metrics['rsi']:.1f}; volatility {tech_metrics['volatility']:.1f}%
-- Consensus: {(snapshot or {}).get('confidence','n/a')} from {(snapshot or {}).get('sources',[])}; value traded {(snapshot or {}).get('value_traded')}
-- Fundamentals: {fundamental_summary}
-- Headlines: {news_headlines}
-- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.
-"""
+        # Deterministic label/scores are authoritative; LLM never overrides.
+        rec = det["recommendation"]; overall = det["overall_rating"]
+        scores = {k: det[k] for k in ("technical_score","fundamental_score","sentiment_score","risk_score")}
+        clean_memo, memo_ok = sanitize_memo(narrative_report, rec)
+        if memo_ok:
+            narrative_report = clean_memo
+        else:
+            print(f"  [MEMO GUARD] {symbol}: leakage/misalignment/empty; deterministic fallback")
+            narrative_report = deterministic_memo(symbol, rec, tech_metrics, snapshot,
+                fundamental_summary, news_headlines,
+                "LLM synthesis was empty, leaked reasoning/prompt text, or contradicted the deterministic label.")
+        if rec != "Entry zone":
+            json_meta = {**json_meta, "entry_range":"N/A","target_1":"N/A","target_2":"N/A","stop_loss":"N/A"}
         # Create standard detail response
         return {
             "symbol": symbol,
