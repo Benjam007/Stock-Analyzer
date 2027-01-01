@@ -5,7 +5,7 @@ import requests
 import xml.etree.ElementTree as ET
 import pandas as pd
 import numpy as np
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Dict, Any, List, Optional
 
 from src.agents.base_agent import BaseAgent, ProviderRateLimitError
@@ -196,7 +196,7 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
             hist_val = float(hist.iloc[-1])
             
         # Volatility
-        pct_change = df['Close'].pct_change().dropna()
+        pct_change = df['Close'].pct_change(fill_method=None).dropna()
         hist_vol = float(pct_change.std() * np.sqrt(252) * 100) if len(pct_change) > 0 else 0.0
         
         # Monte Carlo Simulator (Fast python implementation)
@@ -373,7 +373,7 @@ memo is generated from computed evidence only. Research/education only.
             os.makedirs(output_folder, exist_ok=True)
             with open(os.path.join(output_folder,"status.json"),"w",encoding="utf-8") as f:
                 json.dump({"status":status,"analysed":analysed,"total":total,"reason":reason,
-                           "generated_at":datetime.utcnow().isoformat()+"Z"},f,indent=2)
+                           "generated_at":datetime.now(timezone.utc).isoformat().replace("+00:00","Z")},f,indent=2)
         except Exception as e: print(f"[WARNING] Could not write status.json: {e}")
 
     def batch_process(self, stocks_list: List[Dict[str, Any]], data_folder: str, output_folder: str, ngx_consensus=None):
@@ -401,7 +401,7 @@ memo is generated from computed evidence only. Research/education only.
                 if snapshot:
                     # Append consensus close so NGX names analyse even when
                     # Yahoo/Investing history is missing (the old failure).
-                    row = {'Date': pd.to_datetime(snapshot.get('trade_date') or datetime.utcnow().date()),
+                    row = {'Date': pd.to_datetime(snapshot.get('trade_date') or datetime.now(timezone.utc).date()),
                            'Open': snapshot.get('open') or snapshot['price'],
                            'High': snapshot.get('high') or snapshot['price'],
                            'Low': snapshot.get('low') or snapshot['price'],
@@ -410,7 +410,7 @@ memo is generated from computed evidence only. Research/education only.
                     df = df.drop_duplicates(subset=['Date'], keep='last').sort_values('Date')
                 for col in ('Open','High','Low','Close','Volume'):
                     if col not in df.columns: df[col] = df.get('Close', 0)
-                    df[col] = pd.to_numeric(df[col], errors='coerce').fillna(method='ffill').fillna(0)
+                    df[col] = pd.to_numeric(df[col], errors='coerce').ffill().fillna(0)
 
                 # Run full analysis
                 stock_result = self.run_stock_analysis(symbol, name, df, is_ngx, snapshot)
@@ -484,9 +484,33 @@ memo is generated from computed evidence only. Research/education only.
                            len(summary_items),len(stocks_list),
                            "Some stocks could not be analysed this run" if len(summary_items)<len(stocks_list) else "")
 
-        # Write summary file
+        # Preserve last-good entries: a partial/failed run must never
+        # shrink the dashboard (e.g. 15 stocks reverting to 2). Fresh
+        # results replace their symbol; symbols not analysed this run
+        # keep their previous summary entry and detail file.
         summary_filepath = os.path.join(output_folder, "summary.json")
-        cleaned_summary = clean_nan(summary_items)
-        with open(summary_filepath, 'w', encoding='utf-8') as f:
+        merged = {}
+        try:
+            with open(summary_filepath, encoding='utf-8') as f:
+                for item in json.load(f):
+                    if isinstance(item, dict) and item.get("symbol"):
+                        merged[item["symbol"]] = item
+        except Exception:
+            merged = {}
+        previous_count = len(merged)
+        for item in summary_items:
+            merged[item["symbol"]] = item
+        # Keep requested universe order first, then any preserved extras.
+        order = [s_["symbol"] for s_ in stocks_list]
+        merged_items = [merged[sym] for sym in order if sym in merged]
+        merged_items += [v for k, v in merged.items() if k not in order]
+        if previous_count and len(merged_items) < previous_count:
+            raise RuntimeError("Refusing to shrink last-good summary.json")
+        print(f"[SUMMARY MERGE] fresh={len(summary_items)} "
+              f"previous={previous_count} merged={len(merged_items)}")
+        cleaned_summary = clean_nan(merged_items)
+        tmp_filepath = summary_filepath + ".tmp"
+        with open(tmp_filepath, 'w', encoding='utf-8') as f:
             json.dump(cleaned_summary, f, indent=2)
+        os.replace(tmp_filepath, summary_filepath)
         print(f"\n[SUMMARY SAVED] {summary_filepath}")
