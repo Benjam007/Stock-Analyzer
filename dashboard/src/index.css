@@ -128,3 +128,14 @@ h1,h2,h3,p,span,strong,small,button,input{overflow-wrap:break-word}
 .text-btn.danger{color:#fca5a5}
 .label.hold{background:rgba(34,197,94,.16);color:#86efac}.label.watch-closely{background:rgba(234,179,8,.16);color:#fde68a}.label.trim-into-strength{background:rgba(249,115,22,.16);color:#fdba74}.label.exit-review{background:rgba(239,68,68,.16);color:#fca5a5}
 @media(max-width:640px){.holding-form{grid-template-columns:minmax(0,1fr)}.bottom-nav button{min-width:0;padding-inline:2px}.bottom-nav span{font-size:11px}}
+
+/* Stock detail drawer: opens at top, sticky tabs, Stitch mobile */
+.detail-overlay{position:fixed;inset:0;z-index:60;background:rgba(3,5,10,.72);backdrop-filter:blur(8px);display:flex;justify-content:flex-end}
+.detail-drawer{position:relative;width:min(760px,100vw);height:100dvh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:24px 0 0 24px;margin:0;padding:0 20px 28px;scrollbar-gutter:stable}
+.detail-sticky-head{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:rgba(16,19,29,.96);backdrop-filter:blur(14px);padding:14px 0 10px;border-bottom:1px solid var(--line)}
+.detail-title{grid-column:1/-1;min-width:0}.detail-title h3{margin:2px 0 0;overflow-wrap:anywhere}
+.back-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.05);color:var(--text);font-weight:700;justify-self:start}
+.bottom-back{margin-top:16px}.detail-close{justify-self:end}
+.detail-drawer .detail-tabs{position:sticky;top:132px;z-index:2;display:flex;flex-wrap:nowrap;overflow-x:auto;padding:10px 0;background:rgba(16,19,29,.96);backdrop-filter:blur(14px);scrollbar-width:none}
+.detail-drawer .detail-tabs::-webkit-scrollbar{display:none}.detail-drawer .detail-tabs .chip{flex:0 0 auto;min-height:44px}
+@media(max-width:820px){.detail-overlay{justify-content:stretch}.detail-drawer{width:100vw;border-radius:0;padding:0 16px calc(28px + env(safe-area-inset-bottom))}.detail-sticky-head{padding-top:calc(12px + env(safe-area-inset-top))}.detail-drawer .detail-tabs{top:128px}}
