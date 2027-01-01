@@ -4,6 +4,8 @@
 >
 > New direction: fundamental analysis for *what* to buy, technical analysis for *when*, and sentiment / ownership flow for *who* is moving. Outputs will use Watch, Research deeper, Entry zone, Avoid / Too risky, and Insufficient data, with multi-source consensus before scoring.
 >
+> **General sharing:** Equity Lens is a public research and education desk. It does not publish any person's portfolio, units, cost prices or exit rules. The watchlist is sector-diversified (banks, telecoms, cement, consumer, energy, insurance, agriculture, market infrastructure, plus a small US lane); deterministic analysis covers every name and LLM synthesis is reserved for the top `LLM_TOP_N` names (default 12) to respect free-tier budgets. A Learn section summarises beginner principles from the Nigerian investing guidebook review. Not financial advice; verify at primary sources.
+>
 > The sections below describe the original prototype until later rebuild phases replace them.
 
 ## What It Does
