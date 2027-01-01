@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NASCON research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 159.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 20589387.0\n- Fundamentals: Stock: NASCON (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 159.0 (sources {'kobo': 159.0, 'ngn_market': 159.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.63% | YTD: None%\n- Volume (conservative): 129493.0 | Value traded NGN: 20589387.0\n- Market cap NGN: 429685916214.0 | Shares outstanding: 2702427146.0\n- Sector: CONSUMER GOODS | 52wk range: 107.5 - 222.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-07] Dangote\u2019s NASCON Expands Market Footprint, Unveils New Seasoning Products In Kano\n- [Google News 2026-12-04] Dangote: NASCON Expands Food Market With New Seasoning Products At Kano International Trade Fair\n- [Google News 2026-12-04] Stakeholders Laud Dangote On New Seasoning Products\n- [Google News 2026-11-23] Aradel, Zenith Bank, NASCON top stock pick this week\n- [Google News 2026-11-11] NASCON Excites Consumers With New Seasoning Products\n- [Google News 2026-11-11] Okomu, Nascon, FUGAZ stocks wipe N293.43 billion off NGX\n- [Google News 2026-11-11] NGX sheds 0.2% as Okomu Oil, First HoldCo lead losses\n- [Google News 2026-11-11] NASCON unveils new seasonings as Dangote deepens local production\n- [Google News 2026-11-02] Nascon Allied Industries Plc (NASCON.ng) Q32026 Interim Report\n- [Google News 2026-09-22] Omatek, NASCON, SUNU Assurance Hit 10% Limit as NGX Extends Rally\n- [Google News 2026-09-21] Nascon, Coronation, Jaiz Bank top stock pick this week\n- [Google News 2026-08-04] Nascon Allied Industries Declares \u20a619.60bn PAT in H1 2026 Unaudited Results; (SP: N195)\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## NASCON research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 159.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 20,589,387.00\n\n### Fundamental evidence\n- Price: NGN 159.00 (sources kobo: 159.0; ngn_market: 159.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.63% | YTD: not available\n- Volume (conservative): 129,493.00 | Value traded NGN: 20,589,387.00\n- Market cap NGN: 429,685,916,214.00 | Shares outstanding: 2,702,427,146.00\n- Sector: CONSUMER GOODS | 52wk range: 107.50 - 222.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Stock: NASCON (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 159.0 (sources {'kobo': 159.0, 'ngn_market': 159.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.63% | YTD: None%\n- Volume (conservative): 129493.0 | Value traded NGN: 20589387.0\n- Market cap NGN: 429685916214.0 | Shares outstanding: 2702427146.0\n- Sector: CONSUMER GOODS | 52wk range: 107.5 - 222.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: NASCON (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 159.00 (sources kobo: 159.0; ngn_market: 159.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.63% | YTD: not available\n- Volume (conservative): 129,493.00 | Value traded NGN: 20,589,387.00\n- Market cap NGN: 429,685,916,214.00 | Shares outstanding: 2,702,427,146.00\n- Sector: CONSUMER GOODS | 52wk range: 107.50 - 222.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Dangote\u2019s NASCON Expands Market Footprint, Unveils New Seasoning Products In Kano",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHdDNlFjQUpqay1iS21GbWpaanNMenpNYTdPaVBRNnZxSkNjenB4Qkxkd3Y0MDBMU2d4dWZ1ZERIYmZWV3hONEZOU2RtRHNTV0sybkI3cGlNMnluWVJXMWVfa3d4TXNIOHlkUzdxd1hCS2NITDJydWhndzFrRURWTnYzQk1seGhrd3RpR2hyc09feGJXd01Lem5fNC1tMDBBRGJZWnNDMzRGR2Nw?oc=5",
-        "source": "Google News",
-        "publisher": "New National Star",
-        "published_at": "2026-12-07T08:00:00+00:00",
-        "age_days": 25,
-        "stale": true,
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Dangote: NASCON Expands Food Market With New Seasoning Products At Kano International Trade Fair",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblZHRUF5TEpNTEFVbWwtN3YwLXdZM01uWTM2UjNKd0QxMTFIeC1Hb2JlNlV5VVA0WXVlcF9LUHh4LU5KOXU2dU9BS3RqM19kdHB2NWNjY2ppbk9YR0V4OF82RTBqS0k3QUxDb3Z2ZUtWclFEUFZNV25wcXlqVENvdVdKeHdOT3hSWkdnc0c4eGxtczNkRnhuT0lHdmhrU1QyQWxGMU1SbkNURzZrVmxBa0Y0QlNnVDExZnpN?oc=5",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "age_days": 28,
-        "stale": true,
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Stakeholders Laud Dangote On New Seasoning Products",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZMWR2TG1vNzVNR2ZKenFsMnY1TWo4SnNrZVM3cjFodmlXcURGMzNnOURKNVp1aWp6NzVnREhFQlZiOEkxMzByRVR0cl9tZXdzRXUzU1lBd3Mtak1xOHNSbUdmVFE1NmNXQ1NwcnROQVIxWGY2QURmQXVuOHU?oc=5",
-        "source": "Google News",
-        "publisher": "News Agency of Nigeria",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "age_days": 28,
-        "stale": true,
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Aradel, Zenith Bank, NASCON top stock pick this week",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjhnanQybWM3LVl3S0ZIeTNnM3hJX09YMXVEekR4ZlR5NlJlZ01FYzlzbVF2NHZCQzdGc0FselZ2RkJLT29DSnROWWM2bm1XcnZBM19WS2x5NVVjeEo1SzB5RjJCUnZoZFdpcy1lUjdrbUFlTnd5NWJBQWZGN01yTWlDTC1QNzJBbHRJX09yd0JDTFJmLXRUMFVyY0dvYXdMbHBsWFloX0gzRUtUamNYb1hXTzZNaE0?oc=5",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "published_at": "2026-11-23T08:00:00+00:00",
-        "age_days": 39,
-        "stale": true,
-        "date": "2026-11-23"
-      },
-      {
-        "title": "NASCON Excites Consumers With New Seasoning Products",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYTlmYUtwMXdSRkRiODJIX0lJcE5RZnBON1lVMFRhUWhnbHM4WVduOW1lZnJVYVltdHh6dlUxUXd1dS1sMW9qX09kc3NwSG9lbzB0ZTNUTnVZc0VUblNlQ1lBYzVsaFBCaTkyWTQ3UDlqT2l6Y3B1cmtzdExLemEzUWpKYTdrZVE2VlhpNTFQN0VKZ0ZnUkU1VQ?oc=5",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "published_at": "2026-11-11T08:00:00+00:00",
-        "age_days": 51,
-        "stale": true,
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Okomu, Nascon, FUGAZ stocks wipe N293.43 billion off NGX",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjRQeDB0QmtiOUZVV2YxZjlVVXU2WWdLZTFKcVFFZ2xPanlfcGg4MGVqTnRHWmdwMUE4eW9ELWluYmRRdk9LNzVQUjRfNndfbmZhTGExSnh4aXRjdzJkRmR4WEJ4cUN0NVpQNGRRTm1nZ3pIbWVuQVFPOF9wa1RWbU1faHJGR25lUHFQM1hGS0NXOHpQVlE?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-11-11T08:00:00+00:00",
-        "age_days": 51,
-        "stale": true,
-        "date": "2026-11-11"
-      },
-      {
-        "title": "NGX sheds 0.2% as Okomu Oil, First HoldCo lead losses",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3ByN2FjaWttSUZrTFVNNWoxdC04c0ZxdkNDd3VkR3hueWRFY1RWUENseFJsWW9jX2FBZUlvdkNnTXlUMFpNNGZBYjJhWXZKZUlQd2JIRGYxOFF0dnFPcGFHUGVENFp1OTRrVmsxMTlYYXB5dXpHTm1ONVdWMDVKOWh1dmtHVFE?oc=5",
-        "source": "Google News",
-        "publisher": "Tribune Online",
-        "published_at": "2026-11-11T08:00:00+00:00",
-        "age_days": 51,
-        "stale": true,
-        "date": "2026-11-11"
-      },
-      {
-        "title": "NASCON unveils new seasonings as Dangote deepens local production",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcERNbkh6aWVtdmR4UUw2NnpXLW1yX0FtczRWT2JQdm8zc1hHbk9NS3oxY1p0cTJBT09JZTJOeW54Ml9TMDRVV1VidWhOQ1EtbW50QnhfU1hNdnczLXNmbVNDbWhwcHdSb0Z1T2ctNUFPSllCbmRHVnkxR2t0SkVBZVhPXy1Oc28yWUdfWkljOXg?oc=5",
-        "source": "Google News",
-        "publisher": "Blueprint Newspapers",
-        "published_at": "2026-11-11T08:00:00+00:00",
-        "age_days": 51,
-        "stale": true,
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Nascon Allied Industries Plc (NASCON.ng) Q32026 Interim Report",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vNzVCT2RsaHYwd2FyODFqSm1DY2dCb3Nmd1JJOVBJbVZkNDBjd1dGbGJnYnc1RlBvQXk0WlEyVUpfbXlDTmtXTjVlTmZScF9DZXlEcUUyeUQ5ZkdqdXE0bzJBcnlMRVZtNWk2Qg?oc=5",
-        "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "published_at": "2026-11-02T08:00:00+00:00",
-        "age_days": 60,
-        "stale": true,
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Omatek, NASCON, SUNU Assurance Hit 10% Limit as NGX Extends Rally",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTJ4YjgzcE1ndmJNb2VTajZxU09RdkVPM1VGaFZNTDNWTFBNVGhUWnBKSlFFWWMzYU5vcmRnazhBeGNobUZBM093aW0xUk0wUnpKSzE4QkpPVEVyVTF2aVlMUS1QdFNINnRnTUE0cDY5MndEQ0NIUkQwdllvUzRVMDYtV2lHakVfQmp5TllMSVBhZi1BaVBXeXBNRDJDSzR3V0HSAacBQVVfeXFMUER6S29WVGctMEM4aWdIUlNkYkl1V21PT3o0Y3ZJRjg3bFgxdnlTQ29qbzVxcDFVMkhkcWNDOXNzQXQ1bjhPWUxVT1ZUNTBDYjZnQ0ZIWVJHQnVIRXN1X1FrWkJxXzY0M01Kd1lfRXc0TTl3dHZvX05DZDR1M3pVVXgtOTl3SVZfN2VqNm14RTA0VjBqTEJJeDNtQURvWUFqR1N1NlQ2STQ?oc=5",
-        "source": "Google News",
-        "publisher": "Investors King",
-        "published_at": "2026-09-22T07:00:00+00:00",
-        "age_days": 101,
-        "stale": true,
-        "date": "2026-09-22"
-      },
-      {
-        "title": "Nascon, Coronation, Jaiz Bank top stock pick this week",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNEYyN3VZeFMtS3lsd0Vrc296VnF2ZDdUUGVRYlhWclBReDY0UWNJN01Cdk1LTGdrR202ZEM0U1J5aWNELXJqdm1FTDFNTDYxdExWU3EtcTZzWkZ1R2VqdEFHdHZvcUFMeC1QSXdXVDNCSzZ3eVVVREtDcWRrNUUxVUVkMHlXMzBnZlB6RGx4YWo0ZVVZOXp0cVQ4VWx1TnNWR0pwNTBabnpScXh4SGlLRk91bjZaOE5tclE?oc=5",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "published_at": "2026-09-21T07:00:00+00:00",
-        "age_days": 102,
-        "stale": true,
-        "date": "2026-09-21"
-      },
-      {
-        "title": "Nascon Allied Industries Declares \u20a619.60bn PAT in H1 2026 Unaudited Results; (SP: N195)",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRktLeGF3QnRDZGJIYXdCd01XYTkyb2xwbWJWUWZZNVhUUFJ2T1ktdGZDUkdmT3kwQUpwT0ItS0tjVU4xSVlfUEljM2JmZEM2YkFORFlwRExSQnlIV1hwN3lNVDVWdkJRQjZMSlUwVTkwM1Bfdm03c0duMF9hbnZnY09EU3NWOVNsb01WdnhwZ3RuaEU4TmlTODA3U3U0Ry1EaV9XVUFkUkV5dFlSZlZPUlJDMXR4UUc4NUN6VVRMX25McEJOVnhWaXFWd0RKMV9jdVZnNlRTNmc1dFA1U2JmS3hFR2FUZ3Z2TnBz?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-08-04T07:00:00+00:00",
-        "age_days": 150,
-        "stale": true,
-        "date": "2026-08-04"
-      }
-    ],
-    "headline_count": 12,
+    "headlines": [],
+    "headline_count": 0,
     "fresh_headline_count": 0,
-    "latest_headline_date": "2026-12-07",
-    "stale": true,
-    "tone_score": -1,
+    "latest_headline_date": null,
+    "stale": false,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -324,7 +205,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:31.507150Z",
+    "generated_at": "2027-01-01T23:39:07.948064Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

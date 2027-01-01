@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## OANDO research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 61.5; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 5562102865.05\n- Fundamentals: Stock: OANDO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 61.5 (sources {'kobo': 61.5, 'ngn_market': 61.5}, spread 0.0%, confidence Medium)\n- Change: 9.9195710455764% | 7d: 18.27% | YTD: None%\n- Volume (conservative): 95183163.0 | Value traded NGN: 5562102865.05\n- Market cap NGN: 764531867581.5 | Shares outstanding: 12431412481.0\n- Sector: OIL AND GAS | 52wk range: 31.0 - 61.5\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-26] Oando Completes $783m Nigerian Agip Oil Company Acquisition Deal\n- [Google News 2026-12-25] Oando Plc: Appointments of Non-Executive Directors\n- [Google News 2026-12-22] NNPC, Oando seal 430MW power deal, target $2.1bn revenue\n- [Google News 2026-12-21] Nigeria: NNPC-Oando secures $2.1 billion power sales deal for Okpai plant\n- [Google News 2026-12-15] Nigeria: Oando launches rights issue\n- [Google News 2026-12-15] Oando Records N1.65bn Share Transactions as N203.81bn Rights Issue Continues\n- [Google News 2026-12-09] Oando Seeks \u20a6203.8bn From Shareholders To Fund Oil, Gas Expansion\n- [Google News 2026-12-08] Oando launches \u20a6203.8bn rights issue in Nigeria, South Africa\n- [Google News 2026-12-07] Oando Plc Rights Issue: Recapitalisation, Growth and the Shareholder Decision\n- [Google News 2026-12-06] Oando Soars 25.31% To N621 Billion In Pre-Rights Issue Bets\n- [Google News 2026-12-02] Oando finalises N203.8 billion rights issue, sets N50 price per share\n- [Google News 2026-12-02] Oando Finalises \u20a6203.8bn Rights Issue at N50 Per Share, Opens Acceptance on December 7\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## OANDO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 61.50\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 5,562,102,865.05\n\n### Fundamental evidence\n- Price: NGN 61.50 (sources kobo: 61.5; ngn_market: 61.5, spread 0.00%, confidence Medium)\n- Change: 9.92% | 7d: 18.27% | YTD: not available\n- Volume (conservative): 95,183,163.00 | Value traded NGN: 5,562,102,865.05\n- Market cap NGN: 764,531,867,581.50 | Shares outstanding: 12,431,412,481.00\n- Sector: OIL AND GAS | 52wk range: 31.00 - 61.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Stock: OANDO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 61.5 (sources {'kobo': 61.5, 'ngn_market': 61.5}, spread 0.0%, confidence Medium)\n- Change: 9.9195710455764% | 7d: 18.27% | YTD: None%\n- Volume (conservative): 95183163.0 | Value traded NGN: 5562102865.05\n- Market cap NGN: 764531867581.5 | Shares outstanding: 12431412481.0\n- Sector: OIL AND GAS | 52wk range: 31.0 - 61.5\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: OANDO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 61.50 (sources kobo: 61.5; ngn_market: 61.5, spread 0.00%, confidence Medium)\n- Change: 9.92% | 7d: 18.27% | YTD: not available\n- Volume (conservative): 95,183,163.00 | Value traded NGN: 5,562,102,865.05\n- Market cap NGN: 764,531,867,581.50 | Shares outstanding: 12,431,412,481.00\n- Sector: OIL AND GAS | 52wk range: 31.00 - 61.50\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Oando Completes $783m Nigerian Agip Oil Company Acquisition Deal",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlZ1cGRqOFZPVmtSbi1DTlR5YjUzVjUwYXM2UVpyZmZjRVpfajAyNkpVaWV3MDlteV9NbENhQ3NNaXh4Q1BBczlfUXBBZTh5QXZYempCdFZscFRLYUpxTTlxeWoyVkhId3Fod1dvZmpEaVZ4UHJBSG44V3BXZlNrUWlSLW9KNm82UnREN0FmSnFxTFM0SFVWNzJSN2I?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-26T19:59:28+00:00",
-        "age_days": 6,
-        "stale": false,
-        "date": "2026-12-26"
-      },
-      {
-        "title": "Oando Plc: Appointments of Non-Executive Directors",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2ZrQmN0OUppZ3hYNWl6ZzdDaWVrd3dON2QzYVdBRnVya1JidkJTandEdVRCY243bkEtV2dUN1VOV0tyR0Q3Z0dLdHdxQXdLY1RSa0RvQ3pQNzBiSWpGT25oTzJ1VkRNODJ4QUFQWlRJUC0ycnVTWmViQWE0TjZwaTJUdWN6NlhDcy13SmlIak91UEhaMzFJbkFXNkxHeFhYQ3RrT3NCLTgxbVFwMEJ2VFplMERJRFlGR1E?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-25T15:54:35+00:00",
-        "age_days": 7,
-        "stale": false,
-        "date": "2026-12-25"
-      },
-      {
-        "title": "NNPC, Oando seal 430MW power deal, target $2.1bn revenue",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWbGdCa0xUalA3aW9OOUtOWTY0Uko2U3YydXpFVm5ha1N3OEFjdHZsNU5zelB2clYteEJIWTVyYlhnMmVrOUNYWGhXMmFTUVFhM0NFdEZQRy00cGZxRDFyMzRodWNXczZuemgzVExLMFVpTUFBVXNDVkY5Vk8?oc=5",
-        "source": "Google News",
-        "publisher": "The Sun Nigeria",
-        "published_at": "2026-12-22T07:23:00+00:00",
-        "age_days": 10,
-        "stale": false,
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Nigeria: NNPC-Oando secures $2.1 billion power sales deal for Okpai plant",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcnlSbXpnUVFHdGdfZlc4bEZFaEVQMEpXVlRWWjVxYTVXUngyX2NnelN1Qm51QkhKME9Sb0laTWJfNGN6QnZ1NTVXbDVVMENMYUk3aDlrRnozM3RTRWdWeUtpaEdBNm5vUDh2TnI1cGpTMWtlLXRVWTNsTkRPQmJjbWs0UEc5Njl6Ni12SzdQQlg?oc=5",
-        "source": "Google News",
-        "publisher": "Businessfront",
-        "published_at": "2026-12-21T08:00:00+00:00",
-        "age_days": 11,
-        "stale": false,
-        "date": "2026-12-21"
-      },
-      {
-        "title": "Nigeria: Oando launches rights issue",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0NyWGM2eDUzR2p5WjZqekhfZ3ZNZHFwdHJuYzgyUmIya2liaUhPcFdVTkI2VzR5dVJtXzBRRUVBN1NQM3JpM0R1TVQ3MHFvR3hRQTZkblZEZEF6dzRUN29TSURkM28zczkyVVF6WmRxdmxRemJJYV9LbGV4R2NaeWRvc2JPUHlTMU9lal9n?oc=5",
-        "source": "Google News",
-        "publisher": "African Energy",
-        "published_at": "2026-12-15T12:12:46+00:00",
-        "age_days": 17,
-        "stale": false,
-        "date": "2026-12-15"
-      },
-      {
-        "title": "Oando Records N1.65bn Share Transactions as N203.81bn Rights Issue Continues",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEpmTUk2VGFUank1SExXUUxhY2xzcDFoMFVteTBGVVRweXlDNEFlQ1I3T1NWSm9Yc3NfN01NbjhMc0dOUEFfd0NHOXBMclpCcVRZYmlSUlBleXNjck9NekFQYV9oY0xxdklJdjJ2OU91TkFQRlV0QWhzOXZqZlFYckpmRTRyRGQzVXA4Z1FtSUl4cEo0X1Z0Q09CSUlQN2lITWFmbHVoSFVUNEg3SWFWcVhfYXjSAboBQVVfeXFMUFBBOGMtdkZHelpqUGltdjU0Y2tMamVNcC1HZmlsaVIzcUJVaGtjMC1WUzJob2ViTnNjMHRqTm5mV182N2FxQkluNnAwNkxXc1U0ZzVnQUsxYVNoYzBXTXFqUUhnS0NUQ01qRDB5eDNiNGhvY0tyYU9SN3VnZHc2VkVUZWZhMzcwZHQxVk1KZFdFS01Sd2ctajBWQmo2NHVMTlc0U1dqMzl0RXhHS2RabzZDS3R1NzFRVTdn?oc=5",
-        "source": "Google News",
-        "publisher": "Investors King",
-        "published_at": "2026-12-15T07:54:45+00:00",
-        "age_days": 17,
-        "stale": false,
-        "date": "2026-12-15"
-      },
-      {
-        "title": "Oando Seeks \u20a6203.8bn From Shareholders To Fund Oil, Gas Expansion",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWktBUXlTM1VBNWl4OE5qVnR3NW9RX0FpV085U21DWXN2cW5WQm9CSjNIempWTDNHNWhfUGlhOUZ5RV91V0trdnd0V1ZUTzFKdjRSb2JQRVduOFc2WlZwNEtyMEM4N3lCVzgxUXR4QWpFcmRnVFlRUDg4VnNCUWxXWjFfM1cxaHEydVo3SnpRMHA3MTVvaXR1YVRfT0w?oc=5",
-        "source": "Google News",
-        "publisher": "TVC News",
-        "published_at": "2026-12-09T08:00:00+00:00",
-        "age_days": 23,
-        "stale": true,
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Oando launches \u20a6203.8bn rights issue in Nigeria, South Africa",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTZtem9GTElTSVY0d3pnamtiWEdEdVFPS0FLUVdHNHBYdmE1ZHlwQl8ya1pTb05ic0RpRDV0UW1sVll2dE1LWkp5Q3dFdnlJYW5MRkVRVFliWVZ3bkhQSGdTMmxDYTQ2UFpLWkpGazUweWl3dE0zY2ZXUUc3dV9EVFZmR1ZlNGVTSEV3TXV4NjZBSWFSdlppaXpOeW1nUTQxa3JrbHZ0VTB6dw?oc=5",
-        "source": "Google News",
-        "publisher": "Africa Business Communities",
-        "published_at": "2026-12-08T09:02:34+00:00",
-        "age_days": 24,
-        "stale": true,
-        "date": "2026-12-08"
-      },
-      {
-        "title": "Oando Plc Rights Issue: Recapitalisation, Growth and the Shareholder Decision",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNzNJM051RXhWekVqR09fQThMd1VqY0lBamtQMl94Umlyd0YtdFhmREpCZVpYbEhFcFFOcEx2d0hpbVltLUp3SFBXRnAxQTlLRlNiWnNfeExwMHdva3lNVE53ZkxCMDZNUzh5VWM5VWNscTBVaVlEVzkxcHlwVnFnVWVNSkpWaTEyMHZFeXR0TzFIU2FrNjQxNDFBU0JDaFluQU1XeEY0TkVOczA3?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-07T08:00:00+00:00",
-        "age_days": 25,
-        "stale": true,
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Oando Soars 25.31% To N621 Billion In Pre-Rights Issue Bets",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWWF3MXQ0d1hoQjFMclFlTzZDT0dpQWVHeXd3b0dOejJ1UVV5d1lkMy1Ca3lLZWYtRmFYWm9VM0tUd2hBWmJDbVVUa0VUdGJMWS1HancwTlN6ckMyMUdKN0RRUXktOUZQNEh6dnRzOEtseTlUeERqSkJRNVlzcW9JY0J0WTdhd3V3ZWZNejZn?oc=5",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "published_at": "2026-12-06T08:00:00+00:00",
-        "age_days": 26,
-        "stale": true,
-        "date": "2026-12-06"
-      },
-      {
-        "title": "Oando finalises N203.8 billion rights issue, sets N50 price per share",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkcweGpfMmdvY0xqZzdET3Y4aFBSODhmOGV6M3JqMjNKOG90X3ZiN1ZlSDhsV0MzZEdXNGxidmJ5LU1kQnBrdlRUSy03Q3lDTi1yMjdGXzJVRFRwT252ZWVpazRkYWRKOHo2ZEtNMjlrM3lyT3FXdVN3WmdJUUhiN1l5aFIwRnFLNGp4ejNieHNGNi10YTVqdFdsUjNEcllWcXViZmFJWGY?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-12-02T08:00:00+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Oando Finalises \u20a6203.8bn Rights Issue at N50 Per Share, Opens Acceptance on December 7",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0lScC1fazRBdzJOQ3pCUFBNQnUxbktFSmVCbWVVZGNqVkZ0c1R4M05vVXYzc0Q4T1RfcG9YUFdYOTAtT3RsaUxiRm9UOWRmS1g4cFQ1OG5od25fRmVEUDlrMFY5enRKTDFRb1hSVWU3V3RNUWR6dXR5Y0trWndqaGw4MERhamZNc2N3aE5odC1zNmEyQTNvRzNWbzBYWUhyYXpfQkZLUE5LdUZ0OWNYNnRVZXowOE5OWGk0dk9MX0hnOFI2QS1OVmF3Rlp0SzdsRHMtLXAyTEpVTW9GS3ZfY1VxWGFLX2JEUkp2QVNmRVVCeHBpS1pkVGVUOFBUemNjZ0xR?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-02T08:00:00+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 6,
-    "latest_headline_date": "2026-12-26",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": 3,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -293,7 +174,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:36.862537Z",
+    "generated_at": "2027-01-01T23:40:08.978126Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

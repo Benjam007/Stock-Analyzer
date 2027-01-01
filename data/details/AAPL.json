@@ -10,7 +10,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 45.259014642589314,
-  "volatility": 29.11750047554267,
+  "volatility": 29.117505193179085,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 5,
@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AAPL research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 337.3299865722656; RSI 45.259014642589314; volatility 29.11750047554267%\n- Consensus: n/a from []; value traded None\n- Fundamentals: Long Name: Apple Inc.\nSector: Technology\nIndustry: Consumer Electronics\nMarket Cap: 4902140510208\nP/E Ratio (Trailing): 37.564587\nP/E Ratio (Forward): 31.905031\nPEG Ratio: 3.81\nPrice-to-Book (P/B): 43.735252\nEV/EBITDA: 28.806\nBeta: 1.071\nDividend Yield: 32.0\nProfit Margin: 27.604\nOperating Margin: 33.009997\nRevenue Growth (YoY): 11.700000000000001\nTotal Debt/Equity: 84.286\nQuick Ratio: 0.827\nCurrent Ratio: 1.023\nFree Cash Flow: 105658376192\n- Headlines: - [Google News 2027-01-01] Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning\n- [Google News 2027-01-01] Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money\n- [Google News 2027-01-01] Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money - TalkMarkets\n- [Google News 2027-01-01] Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down\n- [Google News 2027-01-01] Does a stock chart show everything Apple holders earned for NASDAQ:AAPL by chanceuponatrade\n- [Google News 2027-01-01] Does Apple stock beat the S&P 500 every year for NASDAQ:AAPL by chanceuponatrade\n- [Google News 2027-01-01] Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 \u2014 But Warns of a Rocky Q1\n- [Google News 2027-01-01] Did Apple's stock split make shareholders richer for NASDAQ:AAPL by chanceuponatrade\n- [Google News 2027-01-01] AAPL Jan 2027 322.500 put (AAPL270104P00322500) Stock Price, News, Quote & History\n- [Google News 2027-01-01] AAPL Jan 2027 297.500 put (AAPL270104P00297500) Stock Price, News, Quote & History\n- [Google News 2027-01-01] AAPL Jan 2027 285.000 call (AAPL270104C00285000) Stock Price, News, Quote & History\n- [Google News 2027-01-01] AAPL Jan 2027 307.500 put (AAPL270104P00307500) Stock Price, News, Quote & History\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## AAPL research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 337.33\n- RSI-14: 45.26; annualised volatility: 29.12%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Apple Inc.\n- Sector: Technology\n- Industry: Consumer Electronics\n- Market Cap: 4902140510208\n- P/E Ratio (Trailing): 37.564587\n- P/E Ratio (Forward): 31.905031\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -558,14 +558,14 @@
       },
       {
         "date": "2026-04-17",
-        "close": 269.5438232421875,
+        "close": 269.5437927246094,
         "volume": 61436200.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-20",
-        "close": 272.35662841796875,
+        "close": 272.3566589355469,
         "volume": 36590200.0,
         "sma_20": null,
         "sma_50": null
@@ -586,7 +586,7 @@
       },
       {
         "date": "2026-04-23",
-        "close": 272.7356872558594,
+        "close": 272.73565673828125,
         "volume": 33399600.0,
         "sma_20": null,
         "sma_50": null
@@ -614,7 +614,7 @@
       },
       {
         "date": "2026-04-29",
-        "close": 269.4839782714844,
+        "close": 269.48394775390625,
         "volume": 30047900.0,
         "sma_20": null,
         "sma_50": null
@@ -635,7 +635,7 @@
       },
       {
         "date": "2026-04-05",
-        "close": 276.12701416015625,
+        "close": 276.1270446777344,
         "volume": 46668400.0,
         "sma_20": null,
         "sma_50": null
@@ -656,7 +656,7 @@
       },
       {
         "date": "2026-07-05",
-        "close": 286.7100830078125,
+        "close": 286.7101135253906,
         "volume": 45224300.0,
         "sma_20": null,
         "sma_50": null
@@ -700,7 +700,7 @@
         "date": "2026-05-15",
         "close": 299.7435607910156,
         "volume": 54862800.0,
-        "sma_20": 280.89979553222656,
+        "sma_20": 280.8997970581055,
         "sma_50": null
       },
       {
@@ -728,70 +728,70 @@
         "date": "2026-05-21",
         "close": 304.4958190917969,
         "volume": 42965100.0,
-        "sma_20": 286.85160675048826,
+        "sma_20": 286.8516082763672,
         "sma_50": null
       },
       {
         "date": "2026-05-22",
         "close": 308.31964111328125,
         "volume": 43670200.0,
-        "sma_20": 288.7490036010742,
+        "sma_20": 288.74900512695314,
         "sma_50": null
       },
       {
         "date": "2026-05-26",
         "close": 307.8304138183594,
         "volume": 48000500.0,
-        "sma_20": 290.79400329589845,
+        "sma_20": 290.7940048217773,
         "sma_50": null
       },
       {
         "date": "2026-05-27",
         "close": 310.3463134765625,
         "volume": 50430900.0,
-        "sma_20": 292.81018981933596,
+        "sma_20": 292.81019134521483,
         "sma_50": null
       },
       {
         "date": "2026-05-28",
         "close": 312.003662109375,
         "volume": 48220400.0,
-        "sma_20": 294.9361740112305,
+        "sma_20": 294.9361770629883,
         "sma_50": null
       },
       {
         "date": "2026-05-29",
         "close": 311.5543518066406,
         "volume": 70026800.0,
-        "sma_20": 296.98084259033203,
+        "sma_20": 296.98084564208983,
         "sma_50": null
       },
       {
         "date": "2026-01-06",
         "close": 305.81365966796875,
         "volume": 48849900.0,
-        "sma_20": 298.30009307861326,
+        "sma_20": 298.3000961303711,
         "sma_50": null
       },
       {
         "date": "2026-02-06",
         "close": 314.6893005371094,
         "volume": 44534700.0,
-        "sma_20": 300.22820739746095,
+        "sma_20": 300.2282089233398,
         "sma_50": null
       },
       {
         "date": "2026-03-06",
         "close": 309.7572937011719,
         "volume": 50836700.0,
-        "sma_20": 301.5431533813477,
+        "sma_20": 301.54315490722655,
         "sma_50": null
       },
       {
         "date": "2026-04-06",
         "close": 310.7257385253906,
         "volume": 44869100.0,
-        "sma_20": 302.74044342041014,
+        "sma_20": 302.7404449462891,
         "sma_50": null
       },
       {
@@ -911,7 +911,7 @@
         "close": 288.8911437988281,
         "volume": 65100200.0,
         "sma_20": 295.4455169677734,
-        "sma_50": 291.6974670410156
+        "sma_50": 291.69746765136716
       },
       {
         "date": "2026-01-07",
@@ -939,70 +939,70 @@
         "close": 310.1566467285156,
         "volume": 42490000.0,
         "sma_20": 294.5619491577148,
-        "sma_50": 294.5230700683594
+        "sma_50": 294.52307067871095
       },
       {
         "date": "2026-08-07",
         "close": 312.8822326660156,
         "volume": 41323500.0,
         "sma_20": 295.1534896850586,
-        "sma_50": 295.37328063964844
+        "sma_50": 295.37328125
       },
       {
         "date": "2026-09-07",
         "close": 315.7076416015625,
         "volume": 48124500.0,
         "sma_20": 296.434912109375,
-        "sma_50": 296.3488250732422
+        "sma_50": 296.34882568359376
       },
       {
         "date": "2026-10-07",
         "close": 314.80908203125,
         "volume": 34132300.0,
         "sma_20": 297.6199890136719,
-        "sma_50": 297.24455505371094
+        "sma_50": 297.2445556640625
       },
       {
         "date": "2026-07-13",
         "close": 316.7958679199219,
         "volume": 43257800.0,
         "sma_20": 298.70223236083984,
-        "sma_50": 298.1907928466797
+        "sma_50": 298.1907940673828
       },
       {
         "date": "2026-07-14",
         "close": 314.3498229980469,
         "volume": 36336800.0,
         "sma_20": 299.88680877685545,
-        "sma_50": 299.06456970214845
+        "sma_50": 299.06457092285154
       },
       {
         "date": "2026-07-15",
         "close": 326.9693603515625,
         "volume": 60957600.0,
         "sma_20": 301.43829040527345,
-        "sma_50": 300.0153839111328
+        "sma_50": 300.01538513183596
       },
       {
         "date": "2026-07-16",
         "close": 332.72003173828125,
         "volume": 62970600.0,
         "sma_20": 303.13653564453125,
-        "sma_50": 301.1472442626953
+        "sma_50": 301.1472448730469
       },
       {
         "date": "2026-07-17",
         "close": 333.1992492675781,
         "volume": 63407100.0,
         "sma_20": 305.0229736328125,
-        "sma_50": 302.1420617675781
+        "sma_50": 302.1420623779297
       },
       {
         "date": "2026-07-20",
         "close": 326.0608215332031,
         "volume": 53468000.0,
         "sma_20": 306.4496566772461,
-        "sma_50": 302.92767944335935
+        "sma_50": 302.92768005371096
       },
       {
         "date": "2026-07-21",
@@ -1815,10 +1815,10 @@
     "sma_50": 345.5360382080078,
     "sma_200": 313.70667053222655,
     "rsi_14": 45.259014642589314,
-    "macd": -1.5421982631414153,
-    "macd_signal": -1.8315915490244212,
-    "macd_hist": 0.28939328588300595,
-    "volatility_pct": 29.11750047554267,
+    "macd": -1.5421982631489186,
+    "macd_signal": -1.8315915490354582,
+    "macd_hist": 0.28939328588653956,
+    "volatility_pct": 29.117505193179085,
     "support_90d": 309.6647033691406,
     "resistance_90d": 358.5400085449219,
     "low_30d": 326.57000732421875,
@@ -1878,144 +1878,36 @@
     "raw_summary": "Long Name: Apple Inc.\nSector: Technology\nIndustry: Consumer Electronics\nMarket Cap: 4902140510208\nP/E Ratio (Trailing): 37.564587\nP/E Ratio (Forward): 31.905031\nPEG Ratio: 3.81\nPrice-to-Book (P/B): 43.735252\nEV/EBITDA: 28.806\nBeta: 1.071\nDividend Yield: 32.0\nProfit Margin: 27.604\nOperating Margin: 33.009997\nRevenue Growth (YoY): 11.700000000000001\nTotal Debt/Equity: 84.286\nQuick Ratio: 0.827\nCurrent Ratio: 1.023\nFree Cash Flow: 105658376192"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0V6cGl3dkFpbWJmdFpWeFpEUlczUm1lLVNGMzlhU2VWbVZfZ1Q2MkJEcDFSTG9sV0lXa3RqTURuTHUxRzB3Vm1QeUpQaE5FbktzR1E3aG5rd3ZHRDJ0aHMtQktYNHFTdjNYc1YyWUQwZ3dtVTMtSVNJZ1VwMm4ya3J3YjZpSDF5VFA1QTNMMUd6cjFi?oc=5",
-        "source": "Google News",
-        "publisher": "Yahoo Finance",
-        "published_at": "2027-01-01T21:06:45+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm9JYk5xT0QxNTJVRHloNDhaMGtSa3VYMlFTOUt4RWNid19OLUdVX2hoQURrUGxVc3RCZVNoSmFuMi1XaDFLeTAwYVFIRThDSjk3aE1ONzV2SnBBazRJek0wZ3p6WlFac09va0ZBT3dPaFAzcWFxSDZzbGdmc05seVcyVHkyTnZ6ODdkd1dMbGk1WGxEd0cyckF1TDJ0RGhNMEZKNE1NWjl6U3hvcTg2Tl9JeWFodw?oc=5",
-        "source": "Google News",
-        "publisher": "Barchart.com",
-        "published_at": "2027-01-01T17:29:44+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money - TalkMarkets",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UZWp4MjFRR2JVX0FuR1pQXzNZSXU3b0tpaFN3SERNb3g5dk1EZkdkUzdXTGFWTlJZaDdn?oc=5",
-        "source": "Google News",
-        "publisher": "Howl.Link",
-        "published_at": "2027-01-01T17:29:00+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR01mRmx3bnBnWU9BNlQ2TGpsTmZnMVZiUmxxOGo1dzF2cXFpeUZPUGprLXA5OVJkaTNSSTZIb1VaVHc1azJ2Wnd3YTVrMVJoSjk3Vjd2eGgwaDZkdG5VWmZCeHI3MjVEX05TaEN0SE5GWFJqdU90a0VMZWZuaC1QVzRSd1RGWHRrSXJjUmd0cmhBaUR1QUZmMjk5SEM0UHhpaUJlOFJyR0dKb2NMY1o5RHFFd1Z4V0N5MGc?oc=5",
-        "source": "Google News",
-        "publisher": "24/7 Wall St.",
-        "published_at": "2027-01-01T15:12:00+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Does a stock chart show everything Apple holders earned for NASDAQ:AAPL by chanceuponatrade",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlo5NV9kbWxGMkNRajhvSkhjZWVUOEJzaHJmeVdnOTI2R0lxMlQyVy0wRGpXZDNGa1FtNTV0S25ySDZjSHR6RWJkcFhxcE1Cd0dCekl5RVVUMHlKM3M3UFpFd09yU1JkQUpvak0ya3JhTTNMTFZxNjRkT2ltcERodm5GTTJOeXoyU0ZJWk1laU1uWW1zWldJN2cwRmZQU2s2NlY3LTVMVQ?oc=5",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "published_at": "2027-01-01T13:29:47+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Does Apple stock beat the S&P 500 every year for NASDAQ:AAPL by chanceuponatrade",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFN4eWF5MDZwd0FmWmN2bF9ESnJXd3JzTndqNHJ3eHBKeHF5ZDJMaHptdVozNUpCLTlqY1ROaW9IdU9tM2YyMjBDaGdFX01VaEh0MXRWU0JxZzFQek1RSHREUmliVjU1c09UQnFIUWRXY3B0V1NCd1ZwamRNMW9PYXFFQ0pXS05WT0tMb0k1NVBLNmJnWlJhYg?oc=5",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "published_at": "2027-01-01T10:30:50+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 \u2014 But Warns of a Rocky Q1",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2lFLXhwanBaQzJkTy1mSEx1SHRjSjJuMzVvNm9sSkNoSzZoMlUwZmJmaGZiaS15WHFfSS1RNTdQR3VlNWxFcUlySVBSVlloVVdoWktJdnJZRGMwTklrcF9ZVXFoaFRpS2d2dEowd2xVd1ZEYXcyZEhNTE1VMXJvcHBsV3pPeTNzbXpJZ1JKaGNNSFRpX0VnOG5HV3M5d21BU09yc3J6UFB3RHBReDk2XzFtOXpIWU5aR0VSb2VTWFhkeUdnRlowLXZWOWgxNDhlZVFzWVozTkZ3QlVwUEh2Z0Etd0tFbE9aenhn?oc=5",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "published_at": "2027-01-01T06:57:00+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Did Apple's stock split make shareholders richer for NASDAQ:AAPL by chanceuponatrade",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTm5MdWd0cVltaHNGZXRoUjN1ejFyYmRVRU1jclVpNW5jZU1kelVJamJxSXBsaTJ0M0F5MVpoUVZoQ0FQaFBVU1JGSUswbWM2Vzlsd1poWE8tREpYSU5ydXh2OUItUVE4TXl4eEpMNnptWXU1TGJkMHNRQTF5d1BtdTIyMVM5c0dJeHI1RkQ4bm1YSm0ybkZfZlVScDA4QQ?oc=5",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "published_at": "2027-01-01T05:30:14+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "AAPL Jan 2027 322.500 put (AAPL270104P00322500) Stock Price, News, Quote & History",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNmNna1NvM28wT1puR2YyXy01QmNQWDJqTURXVkNFUnV5Wm1DM25FeXpaZThPVXNaWmhiekZ0Tm9zdDladUEzbzlrVGNzc244amwxYVVHOVFhRFdrdi1pdkw0WXhtdw?oc=5",
-        "source": "Google News",
-        "publisher": "Yahoo! Finance Canada",
-        "published_at": "2027-01-01T00:50:03+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "AAPL Jan 2027 297.500 put (AAPL270104P00297500) Stock Price, News, Quote & History",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wd1JoUkdZamJpazRzMXc4ejN3Rm9yV2dJaTU0Z0o0STJwSUFCYjdtYXpWV2Z4OFR6Zms2ZFY0Z05DZ0JGckdvMnVOY2xIZWZjdzFHSFRJSUVFZzA2d1VXT1FvLTJMdw?oc=5",
-        "source": "Google News",
-        "publisher": "Yahoo! Finance Canada",
-        "published_at": "2027-01-01T00:42:21+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "AAPL Jan 2027 285.000 call (AAPL270104C00285000) Stock Price, News, Quote & History",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPaTVVejlOSnJxd1pSYXMtZElncnJ0anFaR2dOR3VTOTlFNjZ1Z3RiQ0ZmSmwydWZLNzN3T0R0cVc4a0hTVFdscGE3SlB3Q19jMlBzQUpzX3laOWppODRHMTI4X1paUQ?oc=5",
-        "source": "Google News",
-        "publisher": "Yahoo! Finance Canada",
-        "published_at": "2027-01-01T00:40:39+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "AAPL Jan 2027 307.500 put (AAPL270104P00307500) Stock Price, News, Quote & History",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41TUV3emoyMDJTeWF2eFltanU4Z2l0ZTNKQkkzek4yTWxnWmNwNmlmZUVDa18wNXJwLTJNNE5PU1hpQmhGMldkY2ItT1hxZ3BoQW5OOWh0Y3RmOGVDT2F0U2pMM1Ezdw?oc=5",
-        "source": "Google News",
-        "publisher": "Yahoo! Finance Canada",
-        "published_at": "2027-01-01T00:40:38+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": -1,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
       "status": "not_applicable",
-      "note": "US insider filings are not in this feed; verify in SEC Form 4."
+      "note": "US insider filings are not in this feed; verify in SEC Form 4.",
+      "gross_buy_shares": null,
+      "gross_sell_shares": null,
+      "net_shares": null,
+      "gross_buy_value": null,
+      "gross_sell_value": null,
+      "net_value": null,
+      "preview_rows": null,
+      "total_available": null,
+      "latest": null,
+      "rows": [],
+      "locked": false
     },
-    "generated_at": "2027-01-01T23:18:46.384694Z",
+    "generated_at": "2027-01-01T23:41:53.807003Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

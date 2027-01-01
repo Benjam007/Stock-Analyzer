@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## ZICHIS research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 14.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 5460140.0\n- Fundamentals: Stock: ZICHIS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 14.0 (sources {'kobo': 14.0, 'ngn_market': 14.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 390010.0 | Value traded NGN: 5460140.0\n- Market cap NGN: 16800000000.0 | Shares outstanding: 1200000000.0\n- Sector: AGRICULTURE | 52wk range: 1.0 - 42.5\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2027-01-01] Zichis and SCOA Nigeria lead NGX stock performance rankings\n- [Google News 2026-12-17] Zichis jumps 784% in 10 volatile months on NGX as profit nearly triples\n- [Google News 2026-11-29] Zichis CEO seeks local supply chains to curb Nigeria\u2019s animal feed costs\n- [Google News 2026-11-28] Zichis targets N700 million monthly revenue as Nigeria\u2019s poultry supply gap widens\n- [Google News 2026-10-29] Zichis\u2019 9M 2026 pre-tax profit jumps 179% to N561.32 million as revenue hits N1.22 billion\n- [Google News 2026-10-27] Zichis to acquire 221-hectare oil palm plantation from Amandel\n- [Google News 2026-10-16] Multi-Trex, Zichis Lead Gainers' Chart as NGX Gains 0.01% |\n- [Google News 2026-10-06] Chilla Entertainment Injects N2bn into Zichis Agro Allied Industries |\n- [Google News 2026-09-25] Nigerian equity market closes flat at N163.66 trillion as Zichis Agro, R.T. Briscoe rally\n- [Google News 2026-09-11] Futureview Asset Management Acquires 10.45% Stake in Zichis\n- [Google News 2026-09-08] International Breweries, Zichis Agro top gainers in mixed trading\n- [Google News 2026-05-26] Feed capacity expansion planned at Zichis Agro-Allied of Nigeria\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## ZICHIS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 14.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 5,460,140.00\n\n### Fundamental evidence\n- Price: NGN 14.00 (sources kobo: 14.0; ngn_market: 14.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 390,010.00 | Value traded NGN: 5,460,140.00\n- Market cap NGN: 16,800,000,000.00 | Shares outstanding: 1,200,000,000.00\n- Sector: AGRICULTURE | 52wk range: 1.00 - 42.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Stock: ZICHIS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 14.0 (sources {'kobo': 14.0, 'ngn_market': 14.0}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 390010.0 | Value traded NGN: 5460140.0\n- Market cap NGN: 16800000000.0 | Shares outstanding: 1200000000.0\n- Sector: AGRICULTURE | 52wk range: 1.0 - 42.5\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: ZICHIS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 14.00 (sources kobo: 14.0; ngn_market: 14.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 390,010.00 | Value traded NGN: 5,460,140.00\n- Market cap NGN: 16,800,000,000.00 | Shares outstanding: 1,200,000,000.00\n- Sector: AGRICULTURE | 52wk range: 1.00 - 42.50\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Zichis and SCOA Nigeria lead NGX stock performance rankings",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2tYSU9pRnZrS245Zi04YVdhcnl5ZGlQRTBMZWFhcFZwMlZ4eWlaOUx0bi12VmNtNVNYR2VGTlBybzc0ckxvSU1qOWxHUkxVY2pwc3Y2bHJOMkNPSVo5Q2pxdmFoTzVuMFRHc1pxcmJEMEhTTDhUdkJsMUpkWGJna0lzTnBUcXpUNm5KNUFnamozUW1CSFhV?oc=5",
-        "source": "Google News",
-        "publisher": "Traders Union",
-        "published_at": "2027-01-01T12:24:40+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "Zichis jumps 784% in 10 volatile months on NGX as profit nearly triples",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbk9YYkFvWGF1LUV2RXdWRldkeDg0TXBzQWNIaTE0Nk14RkpRb09ieHluYlUzVFpTek44cm1aTGdoNjZMWi1ETFViWUlDMVlMRm84SzNCSm92RGVXdjE4M2pVUVNNMXBGbF9BTDRyd3c2SHhnTnRXcVBMVWpxVUZkYXpId3pnamZNelM3Nll2eGpZQl93eEdtVFpmYjFOcVdReXFGOUVnQlRxbzg?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-12-17T08:00:00+00:00",
-        "age_days": 15,
-        "stale": false,
-        "date": "2026-12-17"
-      },
-      {
-        "title": "Zichis CEO seeks local supply chains to curb Nigeria\u2019s animal feed costs",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVRtRjlZMzJESkh2dC1EVjhVX2hMN05GNXFLMk1JNGxwLUNTd0dpd2RFZUcyVU5pa3JidGFnVXhDWGFteUNQUHN2Rzc3TGFiSG5MWVZSNWlBMHNCbkVYYXRrSWNmNm5CZFUxTU41UENHMmUzZy03LXRVZURwZ21wMmlSQ1FEYlNpTGF0NGRXSGZLTlBURUN4dW1RZDlZaTRYTmdxX1AwQ05OdmZO?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-11-29T08:00:00+00:00",
-        "age_days": 33,
-        "stale": true,
-        "date": "2026-11-29"
-      },
-      {
-        "title": "Zichis targets N700 million monthly revenue as Nigeria\u2019s poultry supply gap widens",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUdGcWM5MDBybm1FYktacnJ4NXh0NmRHcFNmU2s0cEZvZmNheFlQQXliMGtPakRQMmNBdWNneHRLUEhfMnB0MkloanNmdXhPeUhmQzFuOVJTLTdFXzNVMTJOVncxRHNEdURlc2hJRmRxTVVkbjIwNzBtNUJJOWFBdXdYWXlwM3Z2ZWZVOUVPMzFEWVBrT0RxZVdvQWtacXZmV2ZlYWtqSGgwSDJhZURFRjc5dFdoeHVzVXc?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-11-28T08:00:00+00:00",
-        "age_days": 34,
-        "stale": true,
-        "date": "2026-11-28"
-      },
-      {
-        "title": "Zichis\u2019 9M 2026 pre-tax profit jumps 179% to N561.32 million as revenue hits N1.22 billion",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQUNZVXRWU3RwOTJKbWxjcUFDdHA3RkE0MVZ3QnFRbEZ1aDVyUm13c3I4VlJkdEh5cHJBbENkcWlsSDc1X09WVWlfd0kya1VVeTRLbUprLXVaZTk3TVhxZnc0NWRFckJKNFNiOEpUbFZZNnRZTm9DOEZ0YlloMHRwYkpWRnZqdlVmSlltR19GbkdSUENjeWZ2ZUxXamN5aW5CX2xFcGxkTmFTZTNjNDhWVFdMVWZIVmQyZDFMLW9vclIyd2c?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "age_days": 64,
-        "stale": true,
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Zichis to acquire 221-hectare oil palm plantation from Amandel",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZkY2WC1HM09NN2d2TUZjX19uRDV1OTA0VXZMMjZWdDg2R0xsTDRjN2h3bzBJeTZSMHF0OGJaZ2M5cThyVVFzb0lVTGxwaFZNSTZ5WEVfU241M3ZQRVRucTJlanl6enJSLVZ3Q0ltRWVfaUtzRDdYRzF5dDFtdzZFeDR6am10NXBQeEctTTVqUldnTXVycm5wT3VPdE9FUm01?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "age_days": 66,
-        "stale": true,
-        "date": "2026-10-27"
-      },
-      {
-        "title": "Multi-Trex, Zichis Lead Gainers' Chart as NGX Gains 0.01% |",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRJdkZVSVhPbWpYTnpiMXdvR0FqeEJ1c3RoWXJoS0lSSkNJRHRENVdSX3QxdnhHMV9sNDhHaEZYZF9uc29FY2E3Q0hDckl5dV8tM0dNYThfMWZHRWU0eEI0OHFLeFFWb19yYWVyTW5WaW9Pb0w1dUJrTE1ObkdELVF2UjVldHhUZlppanFaTkE?oc=5",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "published_at": "2026-10-16T07:00:00+00:00",
-        "age_days": 77,
-        "stale": true,
-        "date": "2026-10-16"
-      },
-      {
-        "title": "Chilla Entertainment Injects N2bn into Zichis Agro Allied Industries |",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON191Ny1jZm8tblJIYnRUTDJka3dEOW5WVU9qNEZBbzdhUFNndnl3dWhxWlhEcEgyYlVNdEVxcWJQMXhTMmkxQ1pLQnhnZUx4ZTJzM3BoMWEtUFBjNmVEMS0xRjEwQXB5SU9UTUJYR0JDTFZlYUVLZWRqSkN3ekRZbFc1TVRxbE45WlVmam8yWlpxWHlQRzZOc1RzMmU1ZHBHZWdR?oc=5",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "published_at": "2026-10-06T07:00:00+00:00",
-        "age_days": 87,
-        "stale": true,
-        "date": "2026-10-06"
-      },
-      {
-        "title": "Nigerian equity market closes flat at N163.66 trillion as Zichis Agro, R.T. Briscoe rally",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVFkU0NkT2xDNTRhbzVYQTFWR2EtMGRCOEpJbEc1SW9EWEg2NWlHLVVEclh3SDBqWjM3MjkxZlFWSXpHUVdDVXVyWG56NndPTTA2Mk1ja2k0ZG13dTdJRDNzZGRIT0xtVTBucFlNbUYzd0tRc0liZEotYXVDT0RDWUhUTVlWUE1lTlFwTTJYVXQ0ekgtRlZGb09lMlZEclVrRE51ZXA0ZlR6NW5Hc00yYWpHQ0t2eUlmWERETmR6WjRuUQ?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-09-25T07:00:00+00:00",
-        "age_days": 98,
-        "stale": true,
-        "date": "2026-09-25"
-      },
-      {
-        "title": "Futureview Asset Management Acquires 10.45% Stake in Zichis",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1E0NjM4OGJVUi1aZTNoMEVZZUQzYXU4OGZLbi1sSzctcU5xSDlnTDBpZE41WG4wdGw5UXJCX1FfejRBeWdxb05hLVBwMUdDZjU3WTZiTm9xRDZBQmRoejNQYmdrWm8zbHdnZzFFV3o1NWRfNTlFQjZNQXpLUW50Qng0eFNXXzY0THRqQlZSNGRnMkNVVmc?oc=5",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "published_at": "2026-09-11T07:00:00+00:00",
-        "age_days": 112,
-        "stale": true,
-        "date": "2026-09-11"
-      },
-      {
-        "title": "International Breweries, Zichis Agro top gainers in mixed trading",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0wyRTFXWS1mNFVhSVpwMWw4UTJuT2dQcHhRTU8yYXpCcl9RYVNkcTA3U0diZElDVkhfV2Rha2pWck1SRnU3c0x4U0pwVHVONjk2X0t1Q3ZIcU1RMlJtQWN1OWpkalJYZTFreWJMb2JfMGt5THNaSl9rMjc5SWxZaVNxWkZqVmNIb19HWHVR?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2026-09-08T07:00:00+00:00",
-        "age_days": 115,
-        "stale": true,
-        "date": "2026-09-08"
-      },
-      {
-        "title": "Feed capacity expansion planned at Zichis Agro-Allied of Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHhnUS0wa3hpMThWamlvbGhQR3U4QVAtZnktdnViejNlTXdZYzBzX2cwYThiTGhwLXYtNFVWV2lpYTZxVHNWTFpNYm8tZmRrWkRZUjBoZXN6cWFlMWNnMkdFUVpseHJzdjM0QW1seGFSNkJxd0w1M2s3emsyRUJEb3RMalFKSmd4VTh6UnVvaEhXNVhlNlVXcHhFU0k1cUdsQlRfQ0Zrek9BSDlYbGhpMkxPY0hlT3UyYk9pNlhlNGlIME5pZ1pJ?oc=5",
-        "source": "Google News",
-        "publisher": "Feed Strategy",
-        "published_at": "2026-05-26T07:00:00+00:00",
-        "age_days": 220,
-        "stale": true,
-        "date": "2026-05-26"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 2,
-    "latest_headline_date": "2027-01-01",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": 3,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -354,7 +235,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:45.586496Z",
+    "generated_at": "2027-01-01T23:41:44.462461Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

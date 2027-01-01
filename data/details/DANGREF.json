@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGREF research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 560.3; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3098115536.1\n- Fundamentals: Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] NGX 2026 Return Tops 50%: 5 Things To Watch Before The Election - Brand Spur\n- [Google News 2026-12-22] DANGREF Day 15: Shares Rise 0.38% To \u20a6532, Good News As Christmas Week Opens - Brand Spur\n- [Google News 2026-12-19] DANGREF Day 14: Shares Slip 0.06% To \u20a6530, Flat For The Week - Brand Spur\n- [Google News 2026-12-11] DANGREF Day 8: Shares Drop 4.14% To \u20a6532, Worrying Slide Toward \u20a6525 IPO - Brand Spur\n- [Google News 2026-12-09] DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur\n- [Google News 2026-12-08] DANGREF Day 5: Shares Slip 3.46% To \u20a6580.20 In 1 Tough NGX Session - Brand Spur\n- [Google News 2026-12-02] Dangote Petroleum Refinery & Petrochemicals FZE (NGSE:DANGREF) Stock Price\n- [Google News 2026-12-02] Nigerian Exchange Index Dips Over Selloffs In Dangote Refineries\n- [Google News 2026-12-02] DANGREF Day 1 In Numbers: Shares Close 19.81% Above IPO\n- [Google News 2026-12-02] NGX market cap hits record N229tn after Dangote refinery listing\n- [Google News 2026-12-02] Dangote Refinery Lists on Nigeria's Stock Exchange After Strong Demand\n- [Google News 2026-12-02] Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## DANGREF research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 560.30\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 3,098,115,536.10\n\n### Fundamental evidence\n- Price: NGN 560.30 (sources kobo: 560.3; ngn_market: 560.3, spread 0.00%, confidence Medium)\n- Change: 0.05% | 7d: -1.70% | YTD: not available\n- Volume (conservative): 5,529,387.00 | Value traded NGN: 3,098,115,536.10\n- Market cap NGN: 70,294,630,579,330.30 | Shares outstanding: 125,458,915,901.00\n- Sector: OIL AND GAS | 52wk range: 525.70 - 640.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.3 (sources {'kobo': 560.3, 'ngn_market': 560.3}, spread 0.0%, confidence Medium)\n- Change: 0.05357142857142046% | 7d: -1.7% | YTD: None%\n- Volume (conservative): 5529387.0 | Value traded NGN: 3098115536.1\n- Market cap NGN: 70294630579330.3 | Shares outstanding: 125458915901.0\n- Sector: OIL AND GAS | 52wk range: 525.7 - 640.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: DANGREF (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 560.30 (sources kobo: 560.3; ngn_market: 560.3, spread 0.00%, confidence Medium)\n- Change: 0.05% | 7d: -1.70% | YTD: not available\n- Volume (conservative): 5,529,387.00 | Value traded NGN: 3,098,115,536.10\n- Market cap NGN: 70,294,630,579,330.30 | Shares outstanding: 125,458,915,901.00\n- Sector: OIL AND GAS | 52wk range: 525.70 - 640.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "NGX 2026 Return Tops 50%: 5 Things To Watch Before The Election - Brand Spur",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rQnBCYkdZTkdfUUhZSDJvNWZmbFkwaWcyZmdSSWRPY0ctcTFHUEVJMWozS0phN0M3NVVoR2xHYnRrbEhXa25JWFFQVlRtSGI1S096bkhmRE40WHVBVmdEOFl6RXFwaE1TbVBONlF2bzV5bEXSAXhBVV95cUxQY29iX0hGOE5xMElqT0o5VVNZNzdBZEI2a05pckJZbmlKR2RKeU8tSmJDdVFwMThZUC1hYk9iaEZYVG92eHZMLWVNdVEwV3FsRlF1T2JISUxqSzFDT1ZROTZUdmpGSGFFdWw3aS0tT1hYYWFFbjd0WDQ?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Spur",
-        "published_at": "2026-12-28T14:13:36+00:00",
-        "age_days": 4,
-        "stale": false,
-        "date": "2026-12-28"
-      },
-      {
-        "title": "DANGREF Day 15: Shares Rise 0.38% To \u20a6532, Good News As Christmas Week Opens - Brand Spur",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CaTNHVzNBZ2Y3Qnl2V2JvMGhfV2F4aEM3ZkFOUXljcFd0NVhqb3lPQy10WVRhZVNFdm83bV8tNVJKWnAybDN5UHFzMEotX0pWNU8teWtVSVFCWmUxNWF0LWJza1I1a2lpZlJQRDJn0gFzQVVfeXFMTi1NLWRhVnBmN2ZjRy1aSXNOdUxSOFN2QTZEYjF1R1NIZ2h2OXhtcFFubFNRUms0MUJpdnRiNzJINXcwQlk3SXdsSDBaNWlCNGhpX2RQTWVtVF9wNlZzVFZwMnBLdy14UGYtanVVRlNXOGFxUQ?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Spur",
-        "published_at": "2026-12-22T01:32:56+00:00",
-        "age_days": 10,
-        "stale": false,
-        "date": "2026-12-22"
-      },
-      {
-        "title": "DANGREF Day 14: Shares Slip 0.06% To \u20a6530, Flat For The Week - Brand Spur",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCQUhuMmNHNnh1U0lFT0VmalpaYVBtUkVlcmduWV9FVWo2bHUtaXZuenktN3FwcjA4aFNNcEYtNTd2UEtIR0FHWk5jaUlHZ2QtYXR1TDdlMWNwWlB5bFBuc21yVUNTcGdjX0RCXzln0gFzQVVfeXFMTU1ibmhUejh6enZPbjRQN0pBVXNCcDZESF9iMkVUQ2VKVjM2NFE5RUZKdmhoQ29mMENXNjJLeFh1RDRjbXlQUzdiV3duWGhSdFFUTWg3T0RhbnFBZ0pkVlJ5UHJXODBWbUQxZDhrbjN2VkpTQQ?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Spur",
-        "published_at": "2026-12-19T00:21:29+00:00",
-        "age_days": 13,
-        "stale": false,
-        "date": "2026-12-19"
-      },
-      {
-        "title": "DANGREF Day 8: Shares Drop 4.14% To \u20a6532, Worrying Slide Toward \u20a6525 IPO - Brand Spur",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMkh5QllDVmhQbEdwaTY4Z09JR2swNGxGY2dhTy16eFdDd0dWc1VfX0NTSkV2azdkWmgtcVRzWFJOT3VyaV9hRWtEUEpIQ2JhM1hRWW5ROE9rQ3lmT1ROdlFzWjBweUI4RE1EOdIBckFVX3lxTE9rTjF0cTJkSzg2c2JnQmlMVWNWNFVNc2NDSkVWNDk3ZWpfMTRGMjN2SmQyRjB2N19FTll5clROU0JPNDFkX1RwWHhWM1E4b0lhYjE1QW8wRGx1RVBBUDJSOEZRQmZvR3QtTDg2ZGlabHd0UQ?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Spur",
-        "published_at": "2026-12-11T08:00:00+00:00",
-        "age_days": 21,
-        "stale": false,
-        "date": "2026-12-11"
-      },
-      {
-        "title": "DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YN1pQMHB6TnVwejhFRE9FZXlUemFMemJON2NWZjh2Tm1GdGs0UTFOU0pEbkVtWlJ3YnhpQ01iWEpmSzhfTkVQOVhDaGkwS3dQTGRKZnByZjI5WFVFRTBmN2U3bmIzdkJIR3hKNtIBckFVX3lxTE14WmlJRVZDZlhrakg5aHhJSDlickRyVDNlRFdRMUg1a1VKY3Y3Z2FlT2hLbGpMTGlnQkNDcWtSVFZqMWFnVEtmdlNvQnM5Tm4tdHRuMTRNUGRrRTd0RXZKR1p4WllROWVHX3Bibjk3WG4wQQ?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Spur",
-        "published_at": "2026-12-09T08:00:00+00:00",
-        "age_days": 23,
-        "stale": true,
-        "date": "2026-12-09"
-      },
-      {
-        "title": "DANGREF Day 5: Shares Slip 3.46% To \u20a6580.20 In 1 Tough NGX Session - Brand Spur",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seGF4ZlVQRnE1QTE0bHJYdTBEUXRhb1Q5dy1tRFV5d2poS1lQd2o5R3g3anZ0U25lMWtJaG5ZT2V6RFlTdlhQWjB6UWFhdkJ4RXRkNXFsLUk1SkhGSlBXb05pY3BXZWhWZEVVTNIBckFVX3lxTE1KSmVUV01FaTFoVnhfeThZRXJDQ3ktYmZTVEpFeW9ONG1sY1pEbFlqaEhDZFlFRW5oMmJzX2tnMGM4TmQwaTBFN3F1R2Jiby04MFdZd1JMOXNFZ1laZXdpaC1fTl9CS2E2VEQzTXNrTjRIUQ?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Spur",
-        "published_at": "2026-12-08T00:29:43+00:00",
-        "age_days": 24,
-        "stale": true,
-        "date": "2026-12-08"
-      },
-      {
-        "title": "Dangote Petroleum Refinery & Petrochemicals FZE (NGSE:DANGREF) Stock Price",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13RGd3Wm1jOHpySFlEQXhpMVVndXFWNVhuUXlXSlZoMERGRi13aHRVTVA2Q0NLdGNxTzBjSXdLRjNNTVlFN1hXNElhMnNHdy1QbVE?oc=5",
-        "source": "Google News",
-        "publisher": "Simply Wall St",
-        "published_at": "2026-12-02T23:59:32+00:00",
-        "age_days": 29,
-        "stale": true,
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Nigerian Exchange Index Dips Over Selloffs In Dangote Refineries",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDEySjNmdUFvVUxMc3lzNk82NGREY1RCMXBZMEtrSldBbU1fQnBIMklIWFJxY3VkZWhEUTktdVF2eDVpZ1FobWt5cFNmLU93a1hydGNlaVp1QjU3NXpQZHV1UVJFVXdhWWZkTGdLcmljdmtDalhiU1JjNkdzMEc3eE1ZUkYxeVAyZUhaNHFkRUt1eTNsTGc?oc=5",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "published_at": "2026-12-02T18:10:15+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      },
-      {
-        "title": "DANGREF Day 1 In Numbers: Shares Close 19.81% Above IPO",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zMTBORW05V1J2d29saU5IcGx4RlQ3aDhpOVVVSGdmcFpiX1o4c2YtNklBUmdjeHRIMndFVjZvVkZkMzVpNDR5UlJhaHpPRFpZUGxrUnBELUdJRm9pWERuZHA0NW1wSDBmZ0Yxa9IBckFVX3lxTFBKYWFLMGZWeW1ZOTYzdzBORUh3WTVYT1preERvQW9NaXJWSVIxWHBtZVpmREU4eGJCZGVHbl94VmF2SXlnWlVSaHFmblFQakRaT1FjbVFSR3kyTE9uWGpOeGN1TmMzbi1XZzl6aVQxd0R6dw?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Spur",
-        "published_at": "2026-12-02T09:53:51+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      },
-      {
-        "title": "NGX market cap hits record N229tn after Dangote refinery listing",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeF9mc2QzZnJ2YUpnNlNSdVZPMHVVR0ROQ2hOYmQtNy11WUQxVVNuNnU2bjhFWHRJb1RSSzdsb3Bmbi11Z296d3dnd2ZRQzRScDhyQ2RtOHpyS2NnbE1sbkhsdmlfRlY1N0Vnc3Ftc2dhajB0cW9QUEY4VElpcVpreWxiX2gtVm0xTmNHTUJKb0NjUnc?oc=5",
-        "source": "Google News",
-        "publisher": "TheCable",
-        "published_at": "2026-12-02T08:00:00+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Dangote Refinery Lists on Nigeria's Stock Exchange After Strong Demand",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9ydFFlWnVkaEoxemxIRThHYWZlVm9HT3VKczdOUnhjVWVndFJMUlpyLXprSkJjbjlCVjJzN2gtYzNoOHZaanB1enNEb1ZkTERFSUE3XzlWU01fUk50ekV2N1JzOW0wSERoNU43ZURHdndWTWM2SWZOSHdoTllXWWVMV1pNT3dfeWxyUWVFRjJCQ2Z1Mngw?oc=5",
-        "source": "Google News",
-        "publisher": "energynews.pro",
-        "published_at": "2026-12-02T08:00:00+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Dangote Refinery soars N104/share on NGX debut, eyes N5tr dividend for shareholders",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkhnSWlXZ2JHMzRrMmZRNDZGV2gwMmZtajFQMXppakd5YTBuSXRJZkdsb2tadzIxT2FyNG5Ld3I1THJHVVUzUzQwR1ROOHB2aWg1RVJrZXJXaV9la21yc2U3Y0tuN21RVE51N1FURF9faXg1OG9Vc2VsMWJMcDJEajgzcWNWRWE2M082aWltOHVoMmFVYXpKakpVek1VTXJSbEFGMWluVmlzS2gydmpRQk52UWJaVnU4U083MlR3?oc=5",
-        "source": "Google News",
-        "publisher": "The Guardian Nigeria News",
-        "published_at": "2026-12-02T08:00:00+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 4,
-    "latest_headline_date": "2026-12-28",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": -4,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -293,7 +174,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:28.678708Z",
+    "generated_at": "2027-01-01T23:38:35.831264Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

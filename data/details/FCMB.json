@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FCMB research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 13.45; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 709066751.8\n- Fundamentals: Stock: FCMB (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 13.45 (sources {'kobo': 13.45, 'ngn_market': 13.45}, spread 0.0%, confidence Medium)\n- Change: 7.171314741035845% | 7d: 8.91% | YTD: None%\n- Volume (conservative): 54505189.0 | Value traded NGN: 709066751.8\n- Market cap NGN: 887089279535.2999 | Shares outstanding: 65954593274.0\n- Sector: FINANCIAL SERVICES | 52wk range: 9.05 - 14.5\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-25] FCMB Announces Change in AGM Venue\n- [Google News 2026-12-24] FCMB supports Nigeria\u2019s palm oil production with N7bn financing for JB Farms\n- [Google News 2026-12-21] Nigeria's FCMB seeks shareholder approval for Finbank deal\n- [Google News 2026-12-21] FCMB Group 9M 2026 Pre-tax Profit Doubles on Stronger Net Interest Margin Despite Loan Book Contraction\n- [Google News 2026-12-12] FCMB, World Bank Sign $40m Deal to Expand Loans to Nigerian MSMEs and Farmers\n- [Google News 2026-12-11] FCMB Leads NGX Trading With 142.14 Million Shares Following $40m IFC Financing Deal\n- [Google News 2026-12-11] World Bank Partners FCMB to Support MSMEs with $40M Financing\n- [Google News 2026-12-09] FCMB lands $40M IFC facility to double small-business lending in Nigeria\n- [Google News 2026-12-09] FCMB, IFC sign $40m deal to expand MSME lending\n- [Google News 2026-12-03] Wema, Stanbic IBTC and FCMB pair cost discipline with superior returns\n- [Google News 2026-12-02] FCMB Outperforms Nigeria\u2019s Top Banks on Returns\n- [Google News 2026-11-30] FCMB, First Holdco, Fidelity Bank Account for 54.22% of NGX Weekly Trading Volume\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## FCMB research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 13.45\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 709,066,751.80\n\n### Fundamental evidence\n- Price: NGN 13.45 (sources kobo: 13.45; ngn_market: 13.45, spread 0.00%, confidence Medium)\n- Change: 7.17% | 7d: 8.91% | YTD: not available\n- Volume (conservative): 54,505,189.00 | Value traded NGN: 709,066,751.80\n- Market cap NGN: 887,089,279,535.30 | Shares outstanding: 65,954,593,274.00\n- Sector: FINANCIAL SERVICES | 52wk range: 9.05 - 14.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend cover",
       "loan growth vs deposits"
     ],
-    "raw_summary": "Stock: FCMB (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 13.45 (sources {'kobo': 13.45, 'ngn_market': 13.45}, spread 0.0%, confidence Medium)\n- Change: 7.171314741035845% | 7d: 8.91% | YTD: None%\n- Volume (conservative): 54505189.0 | Value traded NGN: 709066751.8\n- Market cap NGN: 887089279535.2999 | Shares outstanding: 65954593274.0\n- Sector: FINANCIAL SERVICES | 52wk range: 9.05 - 14.5\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: FCMB (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 13.45 (sources kobo: 13.45; ngn_market: 13.45, spread 0.00%, confidence Medium)\n- Change: 7.17% | 7d: 8.91% | YTD: not available\n- Volume (conservative): 54,505,189.00 | Value traded NGN: 709,066,751.80\n- Market cap NGN: 887,089,279,535.30 | Shares outstanding: 65,954,593,274.00\n- Sector: FINANCIAL SERVICES | 52wk range: 9.05 - 14.50\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "FCMB Announces Change in AGM Venue",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sNER2VXZyYTlIOHpFZExHSE1XVWZrOUVsa05BdzJ6RUtQcU9RLVVVR2NXVjhsT2FNbExBNWxzOHMxYTdWVGx6R2JnTUxEN09tb09EdVZIa0J4cXM0WjFtWmpUZnpUYnR4dmlXNHpPeXctWm1Udmc?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-25T07:32:27+00:00",
-        "age_days": 7,
-        "stale": false,
-        "date": "2026-12-25"
-      },
-      {
-        "title": "FCMB supports Nigeria\u2019s palm oil production with N7bn financing for JB Farms",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMngyRGtZWDRabHdSQld1S2xEd1E4MDlfdlpqM3hWZTRGRFpXM2VVWDNyTGFsd2RvUHpDTjRUUjJ0ckpwMTE3QzJGcy1IVGl2SnM4TFpaX2hHNG9mNVV5dXNWel90bS1DM1ZGRXY5cG96WkhhaU8zRTQzbXpENFByaEVkSF9NaHp0UkdQVG1OR3NQLWU1ck1KcExLSWtDNzhmaUlSLUpiN0VYbUZabnNKNTJ4Zkt5WVM5?oc=5",
-        "source": "Google News",
-        "publisher": "Business News Nigeria",
-        "published_at": "2026-12-24T15:01:09+00:00",
-        "age_days": 8,
-        "stale": false,
-        "date": "2026-12-24"
-      },
-      {
-        "title": "Nigeria's FCMB seeks shareholder approval for Finbank deal",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzVEcDBTdTN5bDViYS0wUWdGeVF4LU10UHdjMFJucGFxVFpfeEdLTnRJeDJSSnFTclZvVjFwaUU2amZEVjlPMzQzV2VDcUlocXF3WlQ1Y3l6SGtManVJN041UGNmTEV6ME5WNXpWazVLejV1dUd2ZkNORFQ1WVFmZFJFSWthblk5bFJLbW1vZktJWkht?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-21T08:00:00+00:00",
-        "age_days": 11,
-        "stale": false,
-        "date": "2026-12-21"
-      },
-      {
-        "title": "FCMB Group 9M 2026 Pre-tax Profit Doubles on Stronger Net Interest Margin Despite Loan Book Contraction",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlBLTkdQeFhQWkFqTGo2MW9odkk5M1hBWUNIbzhzLUg4ZnF3OUgyNWpROVVfYlUtaVk4dG1JMFBJaHEtOGdoUUN0WHJxQV9tLUdadDVWNi1ZTnVHQTVPT2pHVE1lQUFQNWZJdkdWVmM0RkZhaDYwNExsbF9xRHZZSlJHc0dwMVRuVzdEaXdxV2padnBoQm5ldTYyM2Z1RkZ3Z3BBNEs4UVV3eVJUSWtWWFBxNExXVElGdzJZTk12M0F0bi02SDFvVlM0T2wtcUJXNVE?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-21T08:00:00+00:00",
-        "age_days": 11,
-        "stale": false,
-        "date": "2026-12-21"
-      },
-      {
-        "title": "FCMB, World Bank Sign $40m Deal to Expand Loans to Nigerian MSMEs and Farmers",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjItTFIxQk1IZHRSeTk5NUg2dWEwUVJYczFVSnZnazlxTW9GZTBTR3ZqN1pVdzdSV1dnMnhuYlFwSW9tck5qMnZ1cjJ2dzFib2M2OXpSUFB4NWdDMzdVT1F6Z09DWUpvdGh0MzBxdzhVWmJYbjJseVBuUTA3T1h1QXNubnRSLTQwNTh5VVRWTVM5Sl9peHhWZlFpQUU3bHRZN1Z2VDZkY0M?oc=5",
-        "source": "Google News",
-        "publisher": "MSME Africa",
-        "published_at": "2026-12-12T08:00:00+00:00",
-        "age_days": 20,
-        "stale": false,
-        "date": "2026-12-12"
-      },
-      {
-        "title": "FCMB Leads NGX Trading With 142.14 Million Shares Following $40m IFC Financing Deal",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0pjTzczRVdPQ1FjVi1KWmlfQ0FSMTMxMjRtRHR5eUh1S182RkJxRnFKZHRCUWNyYThJcktILTZzTEdJM0dpYTJEbjdGdGQzTUlmMXBEN3YtVmNyOWd1WVNldGNBeGdBZzZKYXNxZ3NOdXJZYXY2TUlhSlQtSU1mZkhCXzUzZmoyZUVhWE9qUFlkWmJCa2pzUnlQQ29LUEtqTGxWLU9GNkdkUzVZUnJVVURhMmNBYXl3S0ZiYdIBwgFBVV95cUxPNDItbmVENlpEaWxnNVlvVjlnLTc0V1hTVWVsTlJaN0xqTVpmM2hlWFgzdVFNWklESUlxQmlNOGVSQkVVMGJtYVduRHc2MDBRaFZyMjY0a1RzQmY3SFpBX1I5SzZYOTFBM3l6TlVUd2stamtNb3RRQ0tqcVlpZUplanpjbHpybHhJZjY3eElkYWhvMnlpUER2c0hscksyOVpkN3Z0Qkw0RVBnaml5ZjJiY2pPVU9md1cxUVU4djZOT1RKZw?oc=5",
-        "source": "Google News",
-        "publisher": "Investors King",
-        "published_at": "2026-12-11T08:00:00+00:00",
-        "age_days": 21,
-        "stale": false,
-        "date": "2026-12-11"
-      },
-      {
-        "title": "World Bank Partners FCMB to Support MSMEs with $40M Financing",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFRGY0dlM0ZneDdqZWlQVmFiWGFYN0lkeGRFTjl5YkFONTFGSm5rZloxQ01wS2JucUZXaml1UE9xQTVhVUJ0VFFudDhOX1d0cHVBUTh6RExsVXJudkF2RGlhY25FUzdIQTJSWVd3c1ZlSnVMVkxXQWJ1SmhpMkFNSG1kYTBwNDdwak9vWk8zdFJteGdkdVk4X1phSUo2b2hjWnc?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2026-12-11T08:00:00+00:00",
-        "age_days": 21,
-        "stale": false,
-        "date": "2026-12-11"
-      },
-      {
-        "title": "FCMB lands $40M IFC facility to double small-business lending in Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2cyZUsxcEdTUUhxcjRBWm5zdDRjOUtBRE5mWXY4dWVZbkFseWtPUnA5Rko3OHRHeDhQLW9LdW9IMWJaVEhjMWJnMHhWU3ZlcWFqazhVaFFCaFBndV9XNHlXckEwUFZYaTB2dlFzSko3V29tUlhqVUlyZXpZcU5ZaUpmOHZpQVRTSWhuZmZjRksxWWk0ejZvRVZLa1VCQ2NHS3RYckVSZU0?oc=5",
-        "source": "Google News",
-        "publisher": "Dealroom",
-        "published_at": "2026-12-09T21:03:00+00:00",
-        "age_days": 23,
-        "stale": true,
-        "date": "2026-12-09"
-      },
-      {
-        "title": "FCMB, IFC sign $40m deal to expand MSME lending",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRVGpLZVJPSXBkYUZXdTJDUXN4eHdGaUpsdk40QWR1U2ZYbHlHbGlHbllvQWIxYzJ5bFp6aFVDX1BkaGp5Z1FHSjFHUTU0X2hvSEJqWk0wc2J4MnpnUWpJcno3VmlJMlBOV1JCLW52R3BrZzc2?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2026-12-09T08:00:00+00:00",
-        "age_days": 23,
-        "stale": true,
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Wema, Stanbic IBTC and FCMB pair cost discipline with superior returns",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHh1Zllvc2tDcFdKRVRYX3JUNTFlblEtWjFOc1puT19QOW1WX1AtanBaVUJaWnBfR3VWUlI4aUlkeVNhc2pFMVJVSkNvdnBCRkY2R05peTNWOGVJMXVNMW5ORFRNZUJ5d21hRGwzcnJ2RHdWUDhYbXVGRlZ1NUlNeGZKZTVXeWZOWFM0cmRzZjFoU1pNZ20tU1J3?oc=5",
-        "source": "Google News",
-        "publisher": "TheCable",
-        "published_at": "2026-12-03T08:00:00+00:00",
-        "age_days": 29,
-        "stale": true,
-        "date": "2026-12-03"
-      },
-      {
-        "title": "FCMB Outperforms Nigeria\u2019s Top Banks on Returns",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVFsc1VEaUJ3Mlk0bkhJdnBhR1RjcjZKQ2hIaFlfRXJzcEIwckNJS0tBQjBvWU5seHd0Z21ENGVoaGY2M0dhRWdlck1fV3M0WFZlR3N3WnVCMlRROFMzSWN4RWpIdE51UFJfejNQaDdEUWNtME5nQS1WMnFVLXFGYXN0UlNKQ09zQkVjRWhROA?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2026-12-02T08:00:00+00:00",
-        "age_days": 30,
-        "stale": true,
-        "date": "2026-12-02"
-      },
-      {
-        "title": "FCMB, First Holdco, Fidelity Bank Account for 54.22% of NGX Weekly Trading Volume",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV05qek9qMlc4bUtKQ1B2OGdVcUtqVVBZdkNyR25Ocm9PZGRQb05tMnUyLVY2SDI5TnpHb0VIdW56TXlSOVFvRnYyUzJYZDdJSFRXWjdhY1BieEdtTW93YU5Wa3FzTWdqckNDa3ZNc0YtY3VISnBpdTdpN0VpRG9fNW8xVlYwWk1xNlJFclpPalA4ZnVBVndhcXc1SkZyMUpxbzlzUm9vRThTYzJYaDQxNQ?oc=5",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "published_at": "2026-11-30T08:00:00+00:00",
-        "age_days": 32,
-        "stale": true,
-        "date": "2026-11-30"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 7,
-    "latest_headline_date": "2026-12-25",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": 2,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -293,7 +174,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:34.643687Z",
+    "generated_at": "2027-01-01T23:39:43.032512Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

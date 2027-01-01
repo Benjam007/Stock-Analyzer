@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## MANSARD research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 11.6; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 3463957.1999999997\n- Fundamentals: Stock: MANSARD (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 11.6 (sources {'kobo': 11.6, 'ngn_market': 11.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 10.48% | YTD: None%\n- Volume (conservative): 298617.0 | Value traded NGN: 3463957.1999999997\n- Market cap NGN: 104400000000.0 | Shares outstanding: 9000000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 10.25 - 18.7\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-24] Kunle Ahmed Of AXA Mansard Leads, Akinjide Orimolade, Gboyega Lesi & Olamide Olajolo Follow As P+ Names Nigeria\u2019s Most Reputable Insurance CEOs\n- [Google News 2026-12-07] AXA Mansard forecasts Q1 2027 profit for Nigeria insurance operations\n- [Google News 2026-12-04] AXA Mansard, DSVA partner to tackle child abuse through school awareness campaign\n- [Google News 2026-11-16] AXA Mansard Extends Two-Week Rally as Shares Climb Another 16% to N13.70\n- [Google News 2026-11-03] AXA Mansard Health Wins Outstanding Health Insurance Company Award\n- [Google News 2026-10-12] AXA Mansard seeks N18.3bn to strengthen capital base\n- [Google News 2026-10-07] AXA Mansard launches campaign to deepen insurance penetration in Nigeria\n- [Google News 2026-09-21] AXA Mansard: Nigeria\u2019s insurance gap leaves economy exposed to shocks\n- [Google News 2026-09-20] \u2018Insurance penetration in Nigeria below 1% of GDP\u2019\n- [Google News 2026-09-14] Transcorp, AXA Mansard, GTCO top stock pick this week\n- [Google News 2026-08-31] Zenith Bank, MTN Nigeria, AXA Mansard top stock pick this week\n- [Google News 2026-08-20] AXA Mansard Health Int\u2019l Health Plan Covers Cancer, Other Chronic Health Conditions\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## MANSARD research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 11.60\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 3,463,957.20\n\n### Fundamental evidence\n- Price: NGN 11.60 (sources kobo: 11.6; ngn_market: 11.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 10.48% | YTD: not available\n- Volume (conservative): 298,617.00 | Value traded NGN: 3,463,957.20\n- Market cap NGN: 104,400,000,000.00 | Shares outstanding: 9,000,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 10.25 - 18.70\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "recapitalisation status",
       "dividend cover"
     ],
-    "raw_summary": "Stock: MANSARD (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 11.6 (sources {'kobo': 11.6, 'ngn_market': 11.6}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 10.48% | YTD: None%\n- Volume (conservative): 298617.0 | Value traded NGN: 3463957.1999999997\n- Market cap NGN: 104400000000.0 | Shares outstanding: 9000000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 10.25 - 18.7\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: MANSARD (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 11.60 (sources kobo: 11.6; ngn_market: 11.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 10.48% | YTD: not available\n- Volume (conservative): 298,617.00 | Value traded NGN: 3,463,957.20\n- Market cap NGN: 104,400,000,000.00 | Shares outstanding: 9,000,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 10.25 - 18.70\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Kunle Ahmed Of AXA Mansard Leads, Akinjide Orimolade, Gboyega Lesi & Olamide Olajolo Follow As P+ Names Nigeria\u2019s Most Reputable Insurance CEOs",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2FicW91UE5wejZ0VERqeGprUmpNb1ltNTAyYTl6RndJSnMzVmFNR3NqYmI2bFZmckVvQWdwcjFGT1J5VFk2el9lSnpGOXd5YWs5T0Q5STBTS2t2Mzg4TlZFRXpBMEZlTlUyVFo2ZUljS0wtel9xQ1RyRll3RWE1dWFqa0hVTWN4YjNoeHBWSlplbTRuaWxESUYxQ2VsTHdlMmVMN2lrYmJtdG1KZ3A3S19hQU1UYUNKYVRuVW1SLUdyMXh0eUlqM21HYWRzb1k3LVRuTkRXTVhnMUhaa0t4Q3cxTmFVUHpnSHc?oc=5",
-        "source": "Google News",
-        "publisher": "Brand Communicator",
-        "published_at": "2026-12-24T18:27:46+00:00",
-        "age_days": 8,
-        "stale": false,
-        "date": "2026-12-24"
-      },
-      {
-        "title": "AXA Mansard forecasts Q1 2027 profit for Nigeria insurance operations",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTNSQWFzU1lKSE1HWWpHSXFwdUF4eGtIX1BkLUxicHZXWDZqOWVhS2o3ZENFM1dmWkw1Z3JLMHNkUkp1NjE5WUMxZzlYdnRHZFl3WUVKR1hzN1FTbVJtbDhsZUtvcWdHVmNoSi1zN1lTcFczclEtRzJRZVhFeU9iNUtFc1RFajJsZ2pmMjlXVTctdw?oc=5",
-        "source": "Google News",
-        "publisher": "Traders Union",
-        "published_at": "2026-12-07T22:09:49+00:00",
-        "age_days": 25,
-        "stale": true,
-        "date": "2026-12-07"
-      },
-      {
-        "title": "AXA Mansard, DSVA partner to tackle child abuse through school awareness campaign",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYnlwaWpEcGJHS2pqekdlRzJLTUFrWTZKRUozNk93ckF2OFVHXy04ajUwcURuMHBtOUF5Mmtlb3lQQmNDdGY0NEQyeHZCVU5MWG9OYmxRZkdDaXZlWUFFSkYwRUtGcUgyTjlXM19lRTVxalItYkNTVEtaamRWTDdNSHdnR3ZwNUNRNzZlY2hWUExibEJ5X1ZwdUtIWUFRWUNVQXo4TWxsZnAtdw?oc=5",
-        "source": "Google News",
-        "publisher": "The Guardian Nigeria News",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "age_days": 28,
-        "stale": true,
-        "date": "2026-12-04"
-      },
-      {
-        "title": "AXA Mansard Extends Two-Week Rally as Shares Climb Another 16% to N13.70",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUpUR2drNEVoWC1CS2JqSGtseGVPMTF3cnhyQ2duUzZxZTFnZWt1Ni1uclNKSFdtT3RDRDd1ZHRYeG1IT2o4NjhJcWNIRzZFZzczNlJRV2VxTTkwUjVtaVA4MU1UaW9URXU3X3pKSkdhTHRGeF9lQUFmSXoxYllidlFnekNGN01OcHFyYVUxT0FTMk1LRzY5ZVo3ZVJUZkQ5SUd3Q3cwRlBaZDJFWHfSAbMBQVVfeXFMTjZVMTNKTGUtR1djbTRza3U3SnV0UnhNZ0FXN1c4ZllQMlNCUEtnNDAtZFZtc1RlM001dGpBVWM1eUJJNllySlk3QVVBeFF0Zk04RXNzcXBkbWRsT3FXa3NnZU9YUTJFWG9Td0xPM1djQndVTlVKRVBmSDVBWnRuODRjS1hQQmNpaUs5QVpTNEFlSlVPT3lhM2FCOVotcEgwcmJfNWVhX25QYnNfVnVYN2UwLWs?oc=5",
-        "source": "Google News",
-        "publisher": "Investors King",
-        "published_at": "2026-11-16T08:00:00+00:00",
-        "age_days": 46,
-        "stale": true,
-        "date": "2026-11-16"
-      },
-      {
-        "title": "AXA Mansard Health Wins Outstanding Health Insurance Company Award",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHdMS29McWotYTBsbzdtbE84ZE1GaGxRVV8tdHVOVjE0U0pfYXFMODVRNDF3WHE3MnkxdmhfNk1Ldy1PLXdtWGVFcTEwcGVNZC1idHpfQUpYOHJpcmJDNDZsdVZ2OXQ0R2diS2xuYTNXQmtnSkhlMzFnSkVSY09HM3prS2RvMjM4eW9WUXY2Mmo0V0RZWG8w?oc=5",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "published_at": "2026-11-03T08:00:00+00:00",
-        "age_days": 59,
-        "stale": true,
-        "date": "2026-11-03"
-      },
-      {
-        "title": "AXA Mansard seeks N18.3bn to strengthen capital base",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15TzdnM2xXNF9ReTE3SzJ1UmRjcnNLV09KdTBDOFJzNjVMd1kwVU11ekFMdG5sQTdNT3R3a0syd0h1Ym1TV2xzdWVSSlVhemcxLUVpbmhhc0pzaGJRQzRTTDRkR3AtcV9aaW5WdkEtU0NQWlRyRHd4ME5RaVlXQQ?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2026-10-12T07:00:00+00:00",
-        "age_days": 81,
-        "stale": true,
-        "date": "2026-10-12"
-      },
-      {
-        "title": "AXA Mansard launches campaign to deepen insurance penetration in Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkNlRWY4UE5RZW5kaFVHTml3Q3U1VzlaSGhPUmdoSjNXbEtfdXl4QzhuZ0k0NjRwNUEzWDdqVU00M2VGRklQZGxxWnc5eDdXOG5jMWphaTRSQjI4WDlpaHJmSnZzMFZkbWF3eEk2S0pFMXU3M1AtY29rTmR4andJRDBZanA5TFBCelNJTy1OUm5KQ09Gd3lZR1VEbEhQeURlNXd6ZWVB0gGrAUFVX3lxTFBsMTZTelZxQlp5RERrVE9hdUo5YTFQNzRjR0lwOHFpQjd5WDdFaUk3bVNZTW11T2ZIVVR1anJnelEyVVZWd05LZkdIb1pQRUVPTU1KOXhKQU1qT19UcS05WDZJY2hJczVDa2NGVWIxb0NrSnRYVjdMaEN3WWRIclczaG9PSXpJaUJzY01oM1ltd2xnSXpGM1ZYcEFhOXZZNXdjVUkxVWtjcVdjaw?oc=5",
-        "source": "Google News",
-        "publisher": "The Nation Newspaper",
-        "published_at": "2026-10-07T07:00:00+00:00",
-        "age_days": 86,
-        "stale": true,
-        "date": "2026-10-07"
-      },
-      {
-        "title": "AXA Mansard: Nigeria\u2019s insurance gap leaves economy exposed to shocks",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY0xVWVNZVXdsT1FaZV9HQkFURDd5S3V1VWNPbWRjLUNSQjRLVmMxTjBtVWlsTkt1SDNLZUJKOTZtcWh3TEdpRmRlZ3kzcEtURkJ5cDVHOWlQRWV6ZFF1b1B6ZnQ4M3JsMm53aklSRm1wSm9USldrQWpMQUt4dFlWX21ROVF0bXg4WERxWWk5enZ1dw?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2026-09-21T07:00:00+00:00",
-        "age_days": 102,
-        "stale": true,
-        "date": "2026-09-21"
-      },
-      {
-        "title": "\u2018Insurance penetration in Nigeria below 1% of GDP\u2019",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaEdZRUVJX2dTblBmOFB4MzVvN3Q3TnJPYUthMnU1ckFaek5Xc0t4LU9zNDk1ampDYlluUVJmZ0F3SUFYZ19ZSDgzMnJXQU8tUjZuU0VrdTcxbGpzZGVYUWNJNWk0YTQ1OTNCNGxpcFEzcndhYkRGcFhncktENmlYWklhVU3SAYoBQVVfeXFMT3c5V3l6bXAyempJZWc5c2MxeERySktnd1FtdTUwNThydUkwdTgtbmpOVzRIbXJUNi15SWkyRjJvbFFFUnJSYUI2ZUhtcVRqYWJ2dEJ1czFyYm54djZUay1RVl92aU1Bc3dPS25SODhSZS11YnJnUm1scnNQMGlBNGRXdUF1eDAxbHZR?oc=5",
-        "source": "Google News",
-        "publisher": "The Nation Newspaper",
-        "published_at": "2026-09-20T07:00:00+00:00",
-        "age_days": 103,
-        "stale": true,
-        "date": "2026-09-20"
-      },
-      {
-        "title": "Transcorp, AXA Mansard, GTCO top stock pick this week",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmpWbzhnZ0FST1lNYkVPUHlxYmF4NEpkdEljTFFKYm9GX1ZScVIyd3hEbFE3dnRjeDF0SUlCNXF6czBHUlZmMnhvcGZPc1JmWnYzODlUQ1V4WTlFU2cxeFVlaWo2ekdiRUVXckJiYmNsZkxGRVg4bHZ1VnVSaVhYaU4wR24tVUZoajdVbEJWa2REV3NvaHhOdktYb1FGZzdkOHZnSkU5WXhLYS13Unc?oc=5",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "published_at": "2026-09-14T07:00:00+00:00",
-        "age_days": 109,
-        "stale": true,
-        "date": "2026-09-14"
-      },
-      {
-        "title": "Zenith Bank, MTN Nigeria, AXA Mansard top stock pick this week",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkRZWDZwbURzdTN6aWdrX0syX0tFOVBYc1R2QWZIN0dIbG1qVHA4bUpMd2FPS0pud1ZiUkQxdFdvZ0VHQ2N4a05KMjdWa3Zyc0ZraHRUSElXQWpYUEEtWnlxbGhnN3ZldDZQMEg3cEo2YWZoeU5CRHdselNWQ1VNYVFVTVplVkE3WlBNUGtYOEVXTnZMY0M0Nk5LNG1Ed2wtd2tPUjNiYmU4SHF2dkJvbDJCZVowVi1V?oc=5",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "published_at": "2026-08-31T07:00:00+00:00",
-        "age_days": 123,
-        "stale": true,
-        "date": "2026-08-31"
-      },
-      {
-        "title": "AXA Mansard Health Int\u2019l Health Plan Covers Cancer, Other Chronic Health Conditions",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenlNYlZFalVWbTlSTG5RTEZObWJ6SnQyLW5DLXY4b19mdl9DcWExSmtjRkNlWjJ1bDBNVXRIaWpOOS1EWVFORTJ5Rkc2VVdEcUVjdUtxRXBLZlpPTUZPbWlvc0xxbVo3NHlNNDdwaERpNzRhT1BSUlJHTHMzLUVsRGhoZkg0SDhCcmRYSlZjcDBHb0xSYXFZMUFuaThHSlh5WEgxM2lSZERvekRvd2hBWXlQZmtrQjZ1SEY1RF93?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2026-08-20T07:00:00+00:00",
-        "age_days": 134,
-        "stale": true,
-        "date": "2026-08-20"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 1,
-    "latest_headline_date": "2026-12-24",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": 1,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -314,7 +195,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:44.066664Z",
+    "generated_at": "2027-01-01T23:41:26.915136Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

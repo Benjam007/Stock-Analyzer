@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## ACCESSCORP research memo (deterministic fallback)\n\n**Label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 24.75; RSI 61.90476188825397; volatility 48.36849002200811%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1786070162.25\n- Fundamentals: Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources {'kobo': 24.75, 'ngn_market': 24.75}, spread 0.0%, confidence Medium)\n- Change: -2.1739130434782634% | 7d: 1.43% | YTD: None%\n- Volume (conservative): 72164451.0 | Value traded NGN: 1786070162.25\n- Market cap NGN: 1345800962335.5 | Shares outstanding: 54375796458.0\n- Sector: FINANCIAL SERVICES | 52wk range: 21.0 - 36.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-26] Access Holdings (NGSE:ACCESSCORP) - Stock Analysis\n- [Google News 2026-12-24] Access Holdings Plc (ACCESS.ng)\n- [Google News 2026-11-08] Access Holdings Plc\n- [Google News 2026-11-02] Access Holdings Plc (ACCESS.ng) Q32026 Interim Report\n- [Google News 2026-11-02] Access Holdings Plc (ACCESS.ng) HY2026 Interim Report\n- [Google News 2026-09-25] Tinubu Eulogises Chairman of Access Holdings Plc, Aigboje Aig-Imoukhuede, at 60\n- [Google News 2026-09-24] A Review Of The Judgment Delivered In Citilink Accesscorp Limited vs. MTN Nigeria Communications Limited And The Registrar Of Trademarks, Patent And Designs\n- [Google News 2026-09-10] Seplat, AccessCorp, Transcorp lift NGX as market rebounds marginally\n- [Google News 2026-09-03] Access Holdings Plc (ACCESSCORP) \u2014 NGX\n- [Google News 2026-08-31] Access Holdings Board Approves H1 2026 Financials\n- [Google News 2026-08-18] Access Holdings secures NGX approval to delay H1 audited results until September 30\n- [Google News 2026-05-15] CardinalStone: Access Holdings Plc: Upward Revision in TP on Improved Funding Outlook\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "**Executive Summary**  \n**Research label:** **Entry zone**  \n- Price is trading at its 20\u2011day SMA (NGN\u202f24.75) and exactly matches the 50\u2011 and 200\u2011day SMAs, indicating a neutral\u2011to\u2011slightly\u2011bullish technical stance.  \n- RSI\u202f61.9 suggests modest upward momentum without being overbought.  \n- MACD lines are flat, implying no strong trend acceleration.  \n- Volatility is elevated (\u224848% annualized), and there is solid daily volume (~72\u202fM shares).  \n- No recent news or analyst commentary; fundamentals are thin (no earnings, dividend, or book\u2011value data available).  \n- Given the price\u2019s proximity to the 30\u2011day high and the lack of contrary sentiment, the stock sits in an **entry\u2011zone** for traders comfortable with higher volatility and limited fundamental visibility.\n\n---\n\n**Technical Setup**  \n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current price | NGN\u202f24.75 | At 20\u2011day SMA; neutral |\n| 20\u2011day SMA | NGN\u202f23.71 | Price above, modest bullish bias |\n| 50\u2011day SMA | NGN\u202f24.75 | Price equals SMA |\n| 200\u2011day SMA | NGN\u202f24.75 | Price equals SMA |\n| RSI (14) | 61.9 | Momentum positive, not overbought |\n| MACD (Line/Signal) | 0 / 0 | No clear trend divergence |\n| 30\u2011day low / high | NGN\u202f22.00 / NGN\u202f25.00 | Current price near high |\n| Annualized HV | 48.37% | High volatility, larger price swings |\n\n*Entry / target / stop*: **N/A** \u2013 deterministic metrics do not provide a clear breakout or support level beyond the 30\u2011day range.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f1.35\u202ftrillion (large\u2011cap within Nigerian Financial Services).  \n- **Liquidity:** ~72\u202fM shares traded daily, indicating good market depth.  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the feed; these must be sourced from NGX filings before any capital allocation.  \n- **Sector context:** Financial services in Nigeria remain growth\u2011oriented, but the lack of earnings visibility adds uncertainty to valuation.\n\n*Verdict:* **Neutral\u2011to\u2011cautious** \u2013 strong size and liquidity but insufficient earnings data to assess profitability or valuation.\n\n---\n\n**Sentiment & Market Narrative**  \n- No recent headlines or analyst notes were found.  \n- Absence of news suggests a quiet market environment; price action is likely driven by technical factors and routine trading rather than macro or company\u2011specific catalysts.  \n\n*Narrative:* **Neutral** \u2013 the stock is trading in a low\u2011information environment, making technical cues the primary driver.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Volatility:** Annualized ~48% \u2192 expect wide intraday swings; position sizing should be conservative.  \n- **Fundamental opacity:** Lack of earnings/book\u2011value data increases valuation risk; monitor NGX filings for upcoming releases.  \n- **Liquidity risk:** While volume is solid, the market can be thin outside regular trading hours; use limit orders.  \n- **Suggested exposure:** \u2264\u202f2\u202f% of total portfolio capital per trade, with a predefined risk limit (e.g., 1\u202f% of capital per position).  \n- **Stop\u2011loss consideration:** If price breaches the 30\u2011day low (NGN\u202f22.00) or shows a sharp RSI decline below 40, consider exiting.  \n- **Take\u2011profit:** In the absence of explicit targets, consider scaling out near the recent high (NGN\u202f25.00) or on a clear breakout above NGN\u202f26.00 with confirming volume.\n\n---",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -396,140 +396,21 @@
       "dividend cover",
       "loan growth vs deposits"
     ],
-    "raw_summary": "Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources {'kobo': 24.75, 'ngn_market': 24.75}, spread 0.0%, confidence Medium)\n- Change: -2.1739130434782634% | 7d: 1.43% | YTD: None%\n- Volume (conservative): 72164451.0 | Value traded NGN: 1786070162.25\n- Market cap NGN: 1345800962335.5 | Shares outstanding: 54375796458.0\n- Sector: FINANCIAL SERVICES | 52wk range: 21.0 - 36.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: ACCESSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 24.75 (sources kobo: 24.75; ngn_market: 24.75, spread 0.00%, confidence Medium)\n- Change: -2.17% | 7d: 1.43% | YTD: not available\n- Volume (conservative): 72,164,451.00 | Value traded NGN: 1,786,070,162.25\n- Market cap NGN: 1,345,800,962,335.50 | Shares outstanding: 54,375,796,458.00\n- Sector: FINANCIAL SERVICES | 52wk range: 21.00 - 36.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Access Holdings (NGSE:ACCESSCORP) - Stock Analysis",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFZWYkx4LVQ3bUYtQzNWa3VKWjNQbGRZeHB0MFdEYjZreFIxT0lnOGdGZU0tREFaMjlWOENadDhMdGRmWWdkNlhFcmFfdWNrQW96WGtkdTJYMVlxR1VmUVJhRWk5dFoyU1pycnV4LUdtNkJGV2VFVkd1cWlBYTB1MWhB?oc=5",
-        "source": "Google News",
-        "publisher": "Simply Wall St",
-        "published_at": "2026-12-26T08:00:00+00:00",
-        "age_days": 6,
-        "stale": false,
-        "date": "2026-12-26"
-      },
-      {
-        "title": "Access Holdings Plc (ACCESS.ng)",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnaVJxeWRIVjczRG9WQzZBeXZrZ3Vha0lIa05JNkFJRnlkUm9QZnVqaE9DX01ob2t0eWlvbmpoRUY0T2IyZXd3MjExM3JsT083MHp3Y3dmT25WaVgy?oc=5",
-        "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "published_at": "2026-12-24T08:00:00+00:00",
-        "age_days": 8,
-        "stale": false,
-        "date": "2026-12-24"
-      },
-      {
-        "title": "Access Holdings Plc",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTzUtS2ZxRlZUN0F1MmtQTUJrTGZxSnZpLXBWRGlJYm93dFZDTkkxTlNaTmJ5aUdKVUpPVjg1MXNkUE5QWS13clVzZ09rRXNBQl9WTjJn?oc=5",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "published_at": "2026-11-08T08:00:00+00:00",
-        "age_days": 54,
-        "stale": true,
-        "date": "2026-11-08"
-      },
-      {
-        "title": "Access Holdings Plc (ACCESS.ng) Q32026 Interim Report",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lMHFBVWplS2dhS3gzRFE3UUZUZnF0TFpNYzhBd3Q3eHVuLVROaXBZbDBXVzByMndwbTd3b0pBTFZsbm5ETGZHSWpoZGhFSjdCNmFLMkpGdWlmVGlqbF9tNUc3OVlCdEUzZ2dXcQ?oc=5",
-        "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "published_at": "2026-11-02T08:00:00+00:00",
-        "age_days": 60,
-        "stale": true,
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Access Holdings Plc (ACCESS.ng) HY2026 Interim Report",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBZzZ5b0czQm9hLWlXc0Q1TmVOVFd5UTlHODdqVkpsc3locTV4SWhsUVE1b0xUZGs0N0lvTEFlMXZhQ0VZZnVUUUd2SFRpWWhiVy1tdG9tU0Y3cXcxY3VRSzJLYWhFcVZsMEdTWg?oc=5",
-        "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "published_at": "2026-11-02T08:00:00+00:00",
-        "age_days": 60,
-        "stale": true,
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Tinubu Eulogises Chairman of Access Holdings Plc, Aigboje Aig-Imoukhuede, at 60",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME5JZjhfLWxLYzV1cnM0ZTc4RnRqd0hwTmpvVjBmRDRVNFdxNlNTUU03TktwSkhlY1hkNVhrNzh3bkpNUlJ3N0RvM1M4cXFmZFhKUktQYW9aYTNYNmV4d3kxZUNLck1rN1cyR1RxSVAwdy15TGp4cW5KUWhtVTBxelgtY1g4Z1l4UkFwRlVrUUs4YXEwQ1JkQzRqWG95SW8xZlFoeDcyN3JqbnlNbXNfcGxYUWtQQXdY?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2026-09-25T07:00:00+00:00",
-        "age_days": 98,
-        "stale": true,
-        "date": "2026-09-25"
-      },
-      {
-        "title": "A Review Of The Judgment Delivered In Citilink Accesscorp Limited vs. MTN Nigeria Communications Limited And The Registrar Of Trademarks, Patent And Designs",
-        "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPZUI0VkNOT0hkbXphbmxqX20wemVjM0lsUWd1UU1HT3B3UVFBaGlERktoa1JzV29tamlQaXprUEFMbDJOQ0p1aEl0dWRoVkdFOFluTmJXU01qei0zMXRBUzQyT3pyOXRmZmU3Y0hCOVJOMDQ1R2luMnZ1WkoxcUFnNXJkNGI1OS1tSDkzYkJTcndXbXBPbDJIOE03b1JiZnZaNTdHSHBNUW5ZU1lSMkZYbjE5Zm9Ia2hQVVB1MWY0d3ZkWHo5akViUFloSkFTaHdFWnZCMjFuWnljTXZhM3ZJSTRLdFlHdnpKQkJiYXgwdy11NlU0VlY1UXZwT3pSb1FPNEJGejJPU29BZ013b25ReGxia08wcDdqZngzQklNSzNBUWdVZjRlNjlEcHJUY1kxVm9OeHZQQ2Nnd1lmczg0eW1mOTY?oc=5",
-        "source": "Google News",
-        "publisher": "Legal 500",
-        "published_at": "2026-09-24T22:02:40+00:00",
-        "age_days": 99,
-        "stale": true,
-        "date": "2026-09-24"
-      },
-      {
-        "title": "Seplat, AccessCorp, Transcorp lift NGX as market rebounds marginally",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMU9vWTJEUFZJUnZPZjMzN000U3F3eHI0THBvLU1yZkhac0t5U3haN014Si14dGN3aHgyS09ZOWVRV1NCbkU4YkFhNk9DX1pSTEd4c3ZyWGZRQTZPU2NoUmUzR3VWM2FCMjc5QVZEV0w1NmdqUWNxWjF1Nk5yeW5BSXhjblU4OU5EdXVfVWJ2WjZtRlRRdWJrNmJ0NNIBoAFBVV95cUxQOE1mMVVDR0lhZTJpY3NwVmZSbFZNVmdoUDB5bm14dElYY056cjlhOXNZX3A4ejZ5Y3VjLUFjNi11dkM4aTk4NjEteTBDYkMxcGFmOWZmck5rdVhxMWxvcUVFMXlCSllyUV9IX1FtR0ZQbDA0T0YxR1VVcFZhaE0zREQ0bnpValBRQXROTWpiSHdwUk9sU0xQODB4RWYxLXhy?oc=5",
-        "source": "Google News",
-        "publisher": "Tribune Online",
-        "published_at": "2026-09-10T07:00:00+00:00",
-        "age_days": 113,
-        "stale": true,
-        "date": "2026-09-10"
-      },
-      {
-        "title": "Access Holdings Plc (ACCESSCORP) \u2014 NGX",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1obnBnZVZHc1lwVDdGSm1XQm1UWUdWRnVPNmF1NEdxNk1ad21HNHdPcmVJdzhHSTBEWTNSMEhZa2RiNXhjeUd1NTZNdWc3VW51ZVRGRWxKUThXOGxiTFVEYkt0TkRPR28?oc=5",
-        "source": "Google News",
-        "publisher": "Dabafinance",
-        "published_at": "2026-09-03T01:07:12+00:00",
-        "age_days": 120,
-        "stale": true,
-        "date": "2026-09-03"
-      },
-      {
-        "title": "Access Holdings Board Approves H1 2026 Financials",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yQU9PaGlqT3NPc3hpNmd3ZS13UXBCdktlaTZWMHlzdGsxNlA0YnVfamVRZWJZaUxvUVBMekRkaFE0aUZrdzhUV3RpajdLRlBDSi14d0c5c1A3eUJoLUhJYmx5YkE3VDBGb0pNdlBaNjl0NEFuc3V4OGZR?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2026-08-31T07:00:00+00:00",
-        "age_days": 123,
-        "stale": true,
-        "date": "2026-08-31"
-      },
-      {
-        "title": "Access Holdings secures NGX approval to delay H1 audited results until September 30",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVhsX2xUSnJlZDRHbzcycHpwOUs0aERweDZBT3Y5dEN2bTZlSkJIRUwtMEF3bmU0UzJCMmhsY2lLcnJKUnBfVzZjY2J0LTdGNFV4blR3bmY1ZVZvcXAwQi1MWTdEZUtqNkw4QTluRUY3WTloeElVbWJta1paa3MwcTdvNWRGNnNMX0w0Y0dZcW1lOXE4Y19hM1Z0ckk5YkQxakpyeEpBUWE4MGlyelM0STI5cjlWY2ptRUJKaQ?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-08-18T07:00:00+00:00",
-        "age_days": 136,
-        "stale": true,
-        "date": "2026-08-18"
-      },
-      {
-        "title": "CardinalStone: Access Holdings Plc: Upward Revision in TP on Improved Funding Outlook",
-        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd29NelN3OUxkcUpVcWJPekt2VGtOX1Y2S2ZRU3ZmR0pGM0hHVmo1dDdtZklVdm80ZXF0c2h0Sk80dGFELTlKTXBLQVhyMENLdXJ5R0hlbU9HOWZ1bkc5ZGJqM2dWdG5KVExkVU1wa0FhRE5iTEhCOGVPQm9ZVTRBT19TMmRYTTJVcnZSbEJQS0JLYVZBVHFHNFBIcm9LMEthMmZJc3ZuelBzenNPZmI1aGhEbWhud1psOWRST09iMFJKTXdhSlRDdGZ0OGppS1BUVGtiSWhPNmNPekZUSHpnSGxTM2ZTUDFzZEdFNnljM3ZTVzBkZXZ1TktRRzJYU3lkVy1FUkdISGdzbEV3T1dPUWJnOA?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-05-15T11:19:20+00:00",
-        "age_days": 231,
-        "stale": true,
-        "date": "2026-05-15"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 2,
-    "latest_headline_date": "2026-12-26",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": 1,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -608,7 +489,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:27.281797Z",
+    "generated_at": "2027-01-01T23:38:23.968545Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

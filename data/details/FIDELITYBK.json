@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIDELITYBK research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 20.1; RSI 63.82978721502939; volatility 58.62430452812374%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 422932582.20000005\n- Fundamentals: Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.1 (sources {'kobo': 20.1, 'ngn_market': 20.1}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 1.01% | YTD: None%\n- Volume (conservative): 21041422.0 | Value traded NGN: 422932582.20000005\n- Market cap NGN: 1269797400000.0 | Shares outstanding: 63174000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 17.5 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-25] Fidelity Bank Plc Appoints Mrs Pamela Shodipo as Executive Director\n- [Google News 2026-12-15] CardinalStone: Fidelity Bank PLC: Earnings Moderation Amid Elevated Funding Costs and Taxes\n- [Google News 2026-12-14] Fidelity Bank Plc (FIDELI.ng) Q32026 Interim Report\n- [Google News 2026-12-09] Fidelity Bank Plc (FIDELI.ng) HY2026 Interim Report\n- [Google News 2026-12-04] Fidelity Bank wins Fastest Growing Participant Award at 2026 PAPSS COWRY Awards\n- [Google News 2026-11-20] Fidelity Bank announces Stanley Chiedoziem Amuchie as Managing Director/Chief Executive Officer\n- [Google News 2026-10-29] Nigeria\u2019s Investment Push Takes Centre Stage at Fidelity Bank Webinar\n- [Google News 2026-10-28] Fidelity Bank Plc redeems $400m eurobond at maturity\n- [Google News 2026-09-03] Fidelity Bank Plc (FIDELITYBK) \u2014 NGX\n- [Google News 2026-06-30] Fidelity Bank Partners YEIDEP to Empower Nigerian Students\n- [Google News 2026-06-29] FIDELITYBK Forecast \u2014 Price Target \u2014 Prediction for 2028\n- [Google News 2026-05-25] Fidelity Bank Plc appoints new non-executive director\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## FIDELITYBK research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 20.10\n- RSI-14: 63.83; annualised volatility: 58.62%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 422,932,582.20\n\n### Fundamental evidence\n- Price: NGN 20.10 (sources kobo: 20.1; ngn_market: 20.1, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 1.01% | YTD: not available\n- Volume (conservative): 21,041,422.00 | Value traded NGN: 422,932,582.20\n- Market cap NGN: 1,269,797,400,000.00 | Shares outstanding: 63,174,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 17.50 - 24.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -396,140 +396,21 @@
       "dividend cover",
       "loan growth vs deposits"
     ],
-    "raw_summary": "Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.1 (sources {'kobo': 20.1, 'ngn_market': 20.1}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 1.01% | YTD: None%\n- Volume (conservative): 21041422.0 | Value traded NGN: 422932582.20000005\n- Market cap NGN: 1269797400000.0 | Shares outstanding: 63174000000.0\n- Sector: FINANCIAL SERVICES | 52wk range: 17.5 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: FIDELITYBK (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 20.10 (sources kobo: 20.1; ngn_market: 20.1, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 1.01% | YTD: not available\n- Volume (conservative): 21,041,422.00 | Value traded NGN: 422,932,582.20\n- Market cap NGN: 1,269,797,400,000.00 | Shares outstanding: 63,174,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 17.50 - 24.95\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Fidelity Bank Plc Appoints Mrs Pamela Shodipo as Executive Director",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2UzUWhxUlNuUVVZTlVjU3ZZQjlTNU9sQTBJTlpQN09OQzVsdXVxWUlXcVBVQWJ2VTBsTTdjYlpTdU5uWXo4aHI4bERNdTlNeEYwTEd2WnJaV3ZPV2lwbTQybTRMbG9NSE9LdTZ1YkczVU5MSS1PSmZOd1FvQXZfVmVfTHk5UXNQWUlFbUd0aXp3dFpXTEx3bk92ZTJMLW1LdUE?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-25T18:34:12+00:00",
-        "age_days": 7,
-        "stale": false,
-        "date": "2026-12-25"
-      },
-      {
-        "title": "CardinalStone: Fidelity Bank PLC: Earnings Moderation Amid Elevated Funding Costs and Taxes",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmtjY1I1RjZVT192MlVKc0VKS05XTFBsVVpkeDRlSm0tNUUtY2dNazl3UF9LckVyMUktN01DaF81bDdleFdMNkVOTnhqS0taS0g3YTBDVlZFeEhSUjJaMUJDSFZmWVdQVW1XdTVac0N2RjFod1VRN1RUaW9DQUlvQTY0QkZHTFpfTFJVQXlQSmQ5cHdGdG5jSjVvbXNSeEItalpPZl9oc3d2R2lOemZ6Rm0xdFVQSE04OXc?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-15T08:00:00+00:00",
-        "age_days": 17,
-        "stale": false,
-        "date": "2026-12-15"
-      },
-      {
-        "title": "Fidelity Bank Plc (FIDELI.ng) Q32026 Interim Report",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSUNqa2dBb3Iwdkc2cEo2X3Qtb1dJM1FzR0RYLXV4eXlBZUt5YVZCTFFTOExTZWZmcFJ1ZEdpc25xTmY0N2pYejhrdU53QklxT1VVX0Zzcko0NlpTRlU1cnFUVXlmbFJwZmRKWg?oc=5",
-        "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "published_at": "2026-12-14T18:20:05+00:00",
-        "age_days": 18,
-        "stale": false,
-        "date": "2026-12-14"
-      },
-      {
-        "title": "Fidelity Bank Plc (FIDELI.ng) HY2026 Interim Report",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWS1HbVNSUkdSUXAzZzZIU18yQV9sd2pjY25qUnJaa2gtSzA4OGppam0xczVpYmRMclNBenVMTFBiZUpDaVhVc2FRRng1ZjQwYXg1UkEyS24zRVRrZUgybVRocTdkaDhPTVJ0VQ?oc=5",
-        "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "published_at": "2026-12-09T08:00:00+00:00",
-        "age_days": 23,
-        "stale": true,
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Fidelity Bank wins Fastest Growing Participant Award at 2026 PAPSS COWRY Awards",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVhXbjhQcEIySTRkTmF3WEdqbTB5T0VyekdvWTNWZUxQWXM3ckx1YXN2bi00WGN5Zk5aOUFWd1BUaXg4Z0dlUnBVclJBbjJ6T3ByVzk1VmlKT1R3QkNjV3Q1QXg2RG1ySDFpZkFKT3E2R3FnY1l3VE1mWHFveGtzaDRwOVdLaGhJTkJxYVBfNkhSS2Q1NWF2LU0tV1VQYm43T0o4c09Za2UxbG1x?oc=5",
-        "source": "Google News",
-        "publisher": "Fidelity Bank Plc",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "age_days": 28,
-        "stale": true,
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Fidelity Bank announces Stanley Chiedoziem Amuchie as Managing Director/Chief Executive Officer",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnZScGJ1RVdxQTlaU0NUaXVzVER4WTh3dEJSR0ppTzR1ODJjSGdzcm83WmQ5eEZTeV9TcGNuOUN6WjNsQjdLNENkdzhmdzBNblJRUDkydW9KNUVqSTQ4WVVRN0QxTGp3SzEwNzZMMnBzS3NJeUttc2tSMVZkRHJ4alo2RDFFZk5Ib1k2X3NlWmNXWHZ0MTF4WWpsdFBHeGVGMnlBMEdIYVg1VVhWX0dhLThlelJRdThIUUR4YUxFS0p2MUhMM3NDV0M0Zm0?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-11-20T08:00:00+00:00",
-        "age_days": 42,
-        "stale": true,
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Nigeria\u2019s Investment Push Takes Centre Stage at Fidelity Bank Webinar",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOW93NnNFREk5d0hua1I4U0NYbUt1OUktajNwWkQzdjlEcHRBN2N4WFc4bzZvVm5mUUtPUVhVWWtjY0tPTTBoMktVUExEZnVwcW9heDdELWRlR2k3b3FsRFpWWDc5blBDVlNFS2RrSFJxWTNJQmt1dHBlNHpydHl6dzlPcUJRUkpyRUZ6Tm5DNXN4VlFBcGlrQ21JMl9Tdw?oc=5",
-        "source": "Google News",
-        "publisher": "Fidelity Bank Plc",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "age_days": 64,
-        "stale": true,
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Fidelity Bank Plc redeems $400m eurobond at maturity",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSDVBOWdPUmxEX1lBYTJqNUw0eHVwM1B6ck1rVTlUTE1GR0h1M1lpd1FISHlGWGtjZktvbkVrMEhST0MwOFk2aVppSHpYN3hrTVVlNWJZNXJXSDhGd2pWMTE4Z0VPbkNtYWROYnd2eUpoQVdsS3Z3NWNOd1N1Zl8tYU5TNlJ6X2JBUE9EZHV3LW9jWHpjWG9WSVp5cDNZODZTY2otcWJKRE1zRk1vRlF3UnFZem9RRkRS?oc=5",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "published_at": "2026-10-28T07:00:00+00:00",
-        "age_days": 65,
-        "stale": true,
-        "date": "2026-10-28"
-      },
-      {
-        "title": "Fidelity Bank Plc (FIDELITYBK) \u2014 NGX",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUVnB5UnF5dkVJbVhhbEVtaUplVlhBb0c3czdQLUU3aXlpMVNwMzl3c0tpcl80Z25aQ0NKRUVFLWpzVjdEOE5TTlBjZmJ3ZWdBLUt5Nkk5S3l2cnpmdGJQTHlaQ3hEMTQ?oc=5",
-        "source": "Google News",
-        "publisher": "Dabafinance",
-        "published_at": "2026-09-03T01:07:11+00:00",
-        "age_days": 120,
-        "stale": true,
-        "date": "2026-09-03"
-      },
-      {
-        "title": "Fidelity Bank Partners YEIDEP to Empower Nigerian Students",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUjRqTDVQYUpFVFdfREVmZnRIU0stMDZXYmNBR1pKSnk2T1FGUjI3TWRMTVpkcS1DMk5wWHVYZ3VhRWRLaWtfSTR6QWVhd0YwbTdtbk5PcVZkWWw5QnRBQ2tfLUpuR081Ui1vOUEwaGJGb3hHamlVcHJ1emlHaWZMVnNNWVhiaTVhOTNrNzNIdUk?oc=5",
-        "source": "Google News",
-        "publisher": "Fidelity Bank Plc",
-        "published_at": "2026-06-30T07:00:00+00:00",
-        "age_days": 185,
-        "stale": true,
-        "date": "2026-06-30"
-      },
-      {
-        "title": "FIDELITYBK Forecast \u2014 Price Target \u2014 Prediction for 2028",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaVlMZFZnYWZWSzU0TURISFVvYnJ0ZDNtZGpkQlNpLVgzNzRYWFduNHFQem1mUWhEeWJvbUhQRlFzLW94QkhGcGpIalJQYlZIazdnZ1JTa0hHV2tLdk1oYWxDV25NRTJJV3dRcm96bkJQczN2VzVGSEJSN0pPYjBmSg?oc=5",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "published_at": "2026-06-29T19:45:01+00:00",
-        "age_days": 186,
-        "stale": true,
-        "date": "2026-06-29"
-      },
-      {
-        "title": "Fidelity Bank Plc appoints new non-executive director",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdzc5MzllM2p2ektZSklPTlFSdnI2UmNTNlcxbHZ4RXNzTkF1Y1VhOUxValYtREQyYnZrUXMxQi1pdzB4eDIyUUI2NjlzSzdaVVZWcGxIM0ItTFhqa3duaDJrTlk2RE55SHlESU1kQmNjOEdYMXhXdzdjMVpPbnF1OGU1am1QdGxkTEUtX3o0ODhnTmN4bU50OEh4eGdqNUZFQlV3ZVp1V21xQkxGOENFMHVKNkNoYjI3UzRr?oc=5",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "published_at": "2026-05-25T07:00:00+00:00",
-        "age_days": 221,
-        "stale": true,
-        "date": "2026-05-25"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 3,
-    "latest_headline_date": "2026-12-25",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
     "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -568,7 +449,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:33.050878Z",
+    "generated_at": "2027-01-01T23:39:28.722308Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

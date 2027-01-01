@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIRSTHOLDCO research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 108.0; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 1211596834.1\n- Fundamentals: Stock: FIRSTHOLDCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 108.0 (sources {'kobo': 108.0, 'ngn_market': 108.0}, spread 0.0%, confidence Medium)\n- Change: 6.824925816023746% | 7d: 4.85% | YTD: None%\n- Volume (conservative): 11576251.0 | Value traded NGN: 1211596834.1\n- Market cap NGN: 4911302989116.0 | Shares outstanding: 45475027677.0\n- Sector: FINANCIAL SERVICES | 52wk range: 40.6 - 165.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-01] First Holdco Lists New 2.575 billion Shares from Private Placement on NGX\n- [Google News 2026-11-08] FirstHoldco Loses N2.50trn In Market Value As Euphoria Fades\n- [Google News 2026-10-31] FirstHoldCo share sale gains momentum as investors absorb 5.2bn units\n- [Google News 2026-10-30] FirstHoldCo, RCIM share disposal gets robust investor demand\n- [Google News 2026-10-30] NGX All Share Index Rises, FirstHoldco Drives Trading Volume\n- [Google News 2026-10-23] Dangote, FirstHoldCo Halt NGX Downtrend, Investors Gain N1.47trn\n- [Google News 2026-10-21] FirstHoldco, Zenith Bank Drag NGX Index, Investors Lose N516bn\n- [Google News 2026-09-08] FirstHoldCo, MTN Nigeria, Dangote Cement, GTCO, Two Others Lead, as Six Nigerian Companies Secure Spot in FTSE Frontier 50 Index \u2013 THISDAYLIVE\n- [Google News 2026-09-08] MTNN, FirstHoldco Drag NGX Index, Investors Lose N1.88trn\n- [Google News 2026-09-03] FTSE Russell Names Dangote Cement, FirstHoldCo, GTCO, MTN Nigeria and Zenith Bank Among 10 Newly Eligible Nigerian Stocks\n- [Google News 2026-09-03] First Holdco Plc (FIRSTHOLDCO) \u2014 NGX\n- [Google News 2026-08-30] Femi Otedola\u2019s FirstHoldCo Bet and the Test of Sustained Value\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \n*Key reasons:* The deterministic technical indicators are flat (price equals all SMAs, RSI neutral, MACD zero) and provide no actionable trend. Fundamental data is limited to price, volume, and market\u2011cap; critical metrics such as earnings, P/E, dividend yield, and book value are missing. There are no recent news items to shape market sentiment. Consequently, a deeper dive into NGX filings, analyst reports, and macro\u2011financial context is required before any positioning decision.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f108.00  \n- **20\u2011day / 50\u2011day / 200\u2011day SMA:** NGN\u202f108.00 (identical to price)  \n- **RSI (14):** 50.0\u202f\u2192\u202fneutral, no over\u2011bought/over\u2011sold signal  \n- **MACD:** Line\u202f=\u202f0, Signal\u202f=\u202f0, Histogram\u202f=\u202f0 \u2192 no momentum divergence  \n- **30\u2011day range:** Low\u202f=\u202fHigh\u202f=\u202fNGN\u202f108.00 (no price movement captured)  \n- **Annualized volatility:** 0\u202f% (data placeholder)  \n\n*Interpretation:* The technical picture is indeterminate; there is no clear entry, target, or stop\u2011loss level supported by the metrics. **Entry/Target/Stop:** **N/A**\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.91\u202ftrillion (large\u2011cap within Financial Services)  \n- **Shares outstanding:** 45.48\u202fbillion  \n- **52\u2011week range:** NGN\u202f40.60\u202f\u2013\u202fNGN\u202f165.00 (current price sits near the upper half)  \n- **Missing data:** No earnings, P/E, dividend cover, or book\u2011value information is available in the feed.  \n\n*Verdict:* While the company is sizable and operates in the broad Financial Services sector, the absence of core profitability and valuation metrics prevents any meaningful assessment of financial strength or relative valuation. A deeper review of NGX filings and analyst coverage is essential.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Headline flow:** not available identified.  \n- **Public sentiment:** Neutral/unknown due to lack of news.  \n\n*Interpretation:* With no recent coverage, market participants likely have limited information, leading to low sentiment signals. Any future catalyst (regulatory change, earnings release, macro\u2011financial event) could materially shift perception.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Data limitation risk:** Critical fundamentals are missing; reliance on price/volume alone is insufficient.  \n- **Liquidity risk:** Average daily volume (~11.6\u202fm shares) suggests reasonable liquidity, but price impact could be higher in thinly traded periods.  \n- **Volatility risk:** Reported volatility is a placeholder; real market volatility may be higher, especially in emerging\u2011market equities.  \n- **Execution guideline:** If proceeding after deeper research, consider a modest allocation (\u2264\u202f2\u202f% of portfolio) and use tight, adaptive stop\u2011losses once a clear technical entry is identified.  \n- **Monitoring:** Track upcoming NGX quarterly filings, any regulatory announcements affecting Financial Services, and macro\u2011economic data (interest rates, Naira exchange movements).\n\n---",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend cover",
       "loan growth vs deposits"
     ],
-    "raw_summary": "Stock: FIRSTHOLDCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 108.0 (sources {'kobo': 108.0, 'ngn_market': 108.0}, spread 0.0%, confidence Medium)\n- Change: 6.824925816023746% | 7d: 4.85% | YTD: None%\n- Volume (conservative): 11576251.0 | Value traded NGN: 1211596834.1\n- Market cap NGN: 4911302989116.0 | Shares outstanding: 45475027677.0\n- Sector: FINANCIAL SERVICES | 52wk range: 40.6 - 165.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: FIRSTHOLDCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 108.00 (sources kobo: 108.0; ngn_market: 108.0, spread 0.00%, confidence Medium)\n- Change: 6.82% | 7d: 4.85% | YTD: not available\n- Volume (conservative): 11,576,251.00 | Value traded NGN: 1,211,596,834.10\n- Market cap NGN: 4,911,302,989,116.00 | Shares outstanding: 45,475,027,677.00\n- Sector: FINANCIAL SERVICES | 52wk range: 40.60 - 165.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "First Holdco Lists New 2.575 billion Shares from Private Placement on NGX",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnhrVXJjdHRoamlDdC1UcFl6UWVvY0dSVnQtRFJ2SGZSSDJ5VHF6LUc1ZVdBUi04RTFmc1k5dDllT09iTFdIQVZXVHo1aXNCcjEyV3FvWGN2cnJtaG5CcEdnekQwSDFGVS1WcE44dVhrUDNHU19URnpRb0FROFFfXzQ1bjFJMUl0ck03bnE4dnowc09kc3dXbDhkM3FGMWVLNFRQVUV6LXlfdw?oc=5",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "published_at": "2026-12-01T08:00:00+00:00",
-        "age_days": 31,
-        "stale": true,
-        "date": "2026-12-01"
-      },
-      {
-        "title": "FirstHoldco Loses N2.50trn In Market Value As Euphoria Fades",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMU5XM3k1RFBQc1RIcFQ4aXVKd2s5Rnl3ajRmWm53UlZtYkVwRjJZYXJXUjQwVTctak0wclMwOTltbUxrY0hibGtCSXhZdzRtQmNUZlN2YUdxV3RHTGJKSjBhbS0zbU5pQ3RpcndqR1JkbjcxU1hMR2syRmZ2alBJbFNuZUdQVkJUNFA0Q01waDY?oc=5",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "published_at": "2026-11-08T08:00:00+00:00",
-        "age_days": 54,
-        "stale": true,
-        "date": "2026-11-08"
-      },
-      {
-        "title": "FirstHoldCo share sale gains momentum as investors absorb 5.2bn units",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejJ0ME9tYUozeDVYd3dxTl9LTEJTRF9vU2xxVE1xc1JMc2hBcWMzZUxXR0V1b2hRZjZnM2h4azNsRXcyWHdOa1RzNjlGSVZEZG54SHVvdjl5Ti1SZTQwWFQ5WjRFNURjT3otNXJJSWJzQkNBSGNOZl9CdlhvVU9TNjZFLXZjaHNZZ3gyZmk0a0VOR2cyVDR1SnR4SldaQmtZeHVJcXlzSlk3N28?oc=5",
-        "source": "Google News",
-        "publisher": "PM News Nigeria",
-        "published_at": "2026-10-31T07:00:00+00:00",
-        "age_days": 62,
-        "stale": true,
-        "date": "2026-10-31"
-      },
-      {
-        "title": "FirstHoldCo, RCIM share disposal gets robust investor demand",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1g2Y1FVYk1IWXpaTERFZTBqVWdjS0NDdWJuaDNqenAteWg4UXc5WkEyaWJseWNmQnhmU1BMY1RLeW4zR0tFQWNtZjBjMlk1a01DZ2sxbjhQa1lfQTQ3bGRvTEpsRkF2RDNnUmVaWV9OT0RxeFd6dWhGeUt5b20xVFZSS2tPMjFlalJzUGdoMTE3MVps0gGaAUFVX3lxTE1IaE9Gc04tdk03NXNlVHZORVVPZmFPdDhTNDh1Yi1fU1hLa1d6bXNKMzZYaEMzX3o5M3hYdzZBeWRsR0xMOEZsYTBjWTZVdlFiMHh3V3dOSGtxeHJHRHpfTG41ZG01SWtUT3RZaUQyZ1IwMlVkbG5kMC1LcjJvdW5XdVU5bFk4bFBfaXBKZU4tN0loTGEtWTFVREE?oc=5",
-        "source": "Google News",
-        "publisher": "The Nation Newspaper",
-        "published_at": "2026-10-30T07:00:00+00:00",
-        "age_days": 63,
-        "stale": true,
-        "date": "2026-10-30"
-      },
-      {
-        "title": "NGX All Share Index Rises, FirstHoldco Drives Trading Volume",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHA4dWN1dHpUX0lKcVptSlQtUERxNVJYTjdfWFdfSzRZN1RweEJwREZLeGNZTHJCdlVyTVBwYzI1YmkxQW1ETndKMlNJdGlGTEwtcWJjSGh6Z25JM29Oamh5MGRpTlFySDg2bWtkOHVjVmtubTB0X05lN252dWJERXBoS2dPR0RFOW9jOXZzbw?oc=5",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "published_at": "2026-10-30T07:00:00+00:00",
-        "age_days": 63,
-        "stale": true,
-        "date": "2026-10-30"
-      },
-      {
-        "title": "Dangote, FirstHoldCo Halt NGX Downtrend, Investors Gain N1.47trn",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3B5U0h2VWVISVpXaXVJMTFELXdPSUZvRGN6WFp1XzF0M1pPUXdGdS0xSXcwQkhFUEQyMEhKSEFDdVBjY0xMQ0NtVzM4RXBPQ0pQRTNGdXVoOVdicFhBbDJtUUdiS0VaNUJEREpDOC1zNGhaV25GUjBEVUVJWS1GQkVvQmd5aTBVVHY2c3VXc1F2Vms?oc=5",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "published_at": "2026-10-23T07:00:00+00:00",
-        "age_days": 70,
-        "stale": true,
-        "date": "2026-10-23"
-      },
-      {
-        "title": "FirstHoldco, Zenith Bank Drag NGX Index, Investors Lose N516bn",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeEVPaHJldWdKNVphTnRCRjVTc0dFZEgyd19IelhYcG05Y1JZNmlaaG5oNHV5QXdUSkJnbDdPTnlSMGtSU1M0b0hRN3RMeXRkdGdsUXhWc3dGVDU5YUVVOEtVRW5DcDM3Y3EzcnZpVWd0SC10SktibTNXZkI2X3o3Zk9TejNFN1NxSmFJQXpLUnM?oc=5",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "published_at": "2026-10-21T07:00:00+00:00",
-        "age_days": 72,
-        "stale": true,
-        "date": "2026-10-21"
-      },
-      {
-        "title": "FirstHoldCo, MTN Nigeria, Dangote Cement, GTCO, Two Others Lead, as Six Nigerian Companies Secure Spot in FTSE Frontier 50 Index \u2013 THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzJ4bUVFVDdGR0hmTGROWWVVVkhWZVJKVlducjB6Qmhpc19neDVGVmlxTWNiM1FJdzVDNEF1VVZtZzdwRU1aU3VVMTdZUEtVQ3JKbk1ieThDTnJ3R0JyWVRsMUJtS3BFNFRXWjd4STZWd2MzZHlNSEJrbVhSc3c1TjU0YTJyR2dlaFgwRHlfVVZ1djRzNzN3eExrX3FNcEsyZ19zM19lWmg2cVI0c3FKdWlpRm1nX0JXMFZEcGs4MlczM3lqeGdObTZpNWwzaDUwakEzNm5kNzRpWHlkLUZSd0daaUd5MjlESTl6YWsyaGREQjBmcGc?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2026-09-08T07:00:00+00:00",
-        "age_days": 115,
-        "stale": true,
-        "date": "2026-09-08"
-      },
-      {
-        "title": "MTNN, FirstHoldco Drag NGX Index, Investors Lose N1.88trn",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGJySTdZQlB0dHQ1aWlvMEktNmkxYXQ1OGJEeW0zNGw3bHdjM3MycURWdHBXRDNNRGFrTWFSZ2Yzdk1wcEJGaXc4Njk2b0ZDdjE2UmUzV0t6UTUzbFpBQTBJZzZuVXFXVGlqSVl5QWhvS3JGRHkwSE9ZU25JY2t0MllJMzFJd1lub2c?oc=5",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "published_at": "2026-09-08T07:00:00+00:00",
-        "age_days": 115,
-        "stale": true,
-        "date": "2026-09-08"
-      },
-      {
-        "title": "FTSE Russell Names Dangote Cement, FirstHoldCo, GTCO, MTN Nigeria and Zenith Bank Among 10 Newly Eligible Nigerian Stocks",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOV9tem5TWnJySEJsR2lsQlltSXZDWEhkRDFpb2VOMm14bEF0TVlNOXNXc2R3Y3dvVFgxZ3BnbmowLU9RT1pRcGMyNzY1WGZoSnk1S3VTcXBNdnhYbGI5OFlnWUo1VmVyODJ4TDVLeGRqMW5qMXpOR191dFlEWTBjcUdVMDVoRWhTNEJFeUNyTWpGUDllNDZUbFc0LWdTSXVaX2VFbk90LU1LTlJvc3RlaHY3dWZyNnc3UnlLUThid3NQc2E0dlJKdFNVNDhFcXFGY1NzaUFZaWFzYlRiTnBnYVRCRFd3Zw?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "age_days": 120,
-        "stale": true,
-        "date": "2026-09-03"
-      },
-      {
-        "title": "First Holdco Plc (FIRSTHOLDCO) \u2014 NGX",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxaUlneDRkalltMHYtdEJJeUVCVmtwaTJMbWpfZ21kb3dUYWN1M3Y0bUh0a2lUWWFWaDlHRHFCQ2hNOVpIbDZfRXZfNWl1MmFrU1ZRUk8wa0FzN083WDFkOFZENWtlTHI4?oc=5",
-        "source": "Google News",
-        "publisher": "Dabafinance",
-        "published_at": "2026-09-03T01:07:12+00:00",
-        "age_days": 120,
-        "stale": true,
-        "date": "2026-09-03"
-      },
-      {
-        "title": "Femi Otedola\u2019s FirstHoldCo Bet and the Test of Sustained Value",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGpYdjREMXdCNnY3alpmcmh5MVI4eUtBSVRpS2VDX3JURFMxVGdnOXlXVVJWWENmQ1hvcDBJc2FTRGVVamJIaWJtNnVXaHJ5WDVjeWxQV0NZMWY3NmpXWDk1TkRNMzZwNnZhUlJkYU9rTzM5UEpxUm9keGk1NTBxZzBLYzdzRnpZQUZXbDcyRmtPU1kxMVdYcTZB?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-08-30T07:00:00+00:00",
-        "age_days": 124,
-        "stale": true,
-        "date": "2026-08-30"
-      }
-    ],
-    "headline_count": 12,
+    "headlines": [],
+    "headline_count": 0,
     "fresh_headline_count": 0,
-    "latest_headline_date": "2026-12-01",
-    "stale": true,
-    "tone_score": -1,
+    "latest_headline_date": null,
+    "stale": false,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -354,7 +235,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:26.460917Z",
+    "generated_at": "2027-01-01T23:38:15.081896Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

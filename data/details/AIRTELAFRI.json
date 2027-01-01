@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AIRTELAFRI research memo (deterministic fallback)\n\n**Label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 6258.2; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 209724068.6\n- Fundamentals: Stock: AIRTELAFRI (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 6258.2 (sources {'kobo': 6258.2, 'ngn_market': 6258.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 35792.0 | Value traded NGN: 209724068.6\n- Market cap NGN: 23519263742332.8 | Shares outstanding: 3758151504.0\n- Sector: ICT | 52wk range: 2497.0 - 6300.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2026-12-28] Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%\n- [Google News 2026-10-04] Airtel Africa, Dangote Cement, MTN, Eight Others Account for N122.56tn NGX Market Capitalisation\n- [Google News 2026-09-03] Airtel Africa Plc (AIRTELAFRI) \u2014 NGX\n- [Google News 2026-05-23] Airtel Africa Plc announces change of London registered office address\n- [Google News 2025-08-03] Airtel Nigeria raises infrastructure spending to $39m\n- [Google News 2025-07-25] Airtel Africa Plc Q4 2025 Audited Financial Statements for the Period Ended March 31st, 20\n- [Google News 2025-06-21] Airtel Africa Plc: Recovery in Nigeria to Support Earnings Outlook\n- [Google News 2024-05-21] Airtel Africa Plc: Repayment of Remaining US$550m Bond Achieving a Zero-Debt Position at HoldCo\n- [Google News 2024-05-09] Airtel suffers $549m FX loss over currency devaluations in Nigeria, Malawi\n- [Google News 2024-03-04] Airtel Africa Plc Notifies of Transaction in Own Shares\n- [Google News 2023-11-06] MBenefit, AirtelAfri, Omatek top list of stocks to watch this week\n- [Google News 2023-05-09] Airtel Africa Plc Renews Its Nigeria 2100 MHz Spectrum Licence\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## AIRTELAFRI research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 6,258.20\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 209,724,068.60\n\n### Fundamental evidence\n- Price: NGN 6,258.20 (sources kobo: 6258.2; ngn_market: 6258.2, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 35,792.00 | Value traded NGN: 209,724,068.60\n- Market cap NGN: 23,519,263,742,332.80 | Shares outstanding: 3,758,151,504.00\n- Sector: ICT | 52wk range: 2,497.00 - 6,300.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Stock: AIRTELAFRI (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 6258.2 (sources {'kobo': 6258.2, 'ngn_market': 6258.2}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 35792.0 | Value traded NGN: 209724068.6\n- Market cap NGN: 23519263742332.8 | Shares outstanding: 3758151504.0\n- Sector: ICT | 52wk range: 2497.0 - 6300.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: AIRTELAFRI (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 6,258.20 (sources kobo: 6258.2; ngn_market: 6258.2, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 35,792.00 | Value traded NGN: 209,724,068.60\n- Market cap NGN: 23,519,263,742,332.80 | Shares outstanding: 3,758,151,504.00\n- Sector: ICT | 52wk range: 2,497.00 - 6,300.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdHBZYlltNVpDT01TVldVWVJpSGU1THJvRlI5MTB1bm05TzBUak5hdHRWbDU2TG5BQlFNUDZqcmdiLXlFMUlZSmNoU2hnSVlTeGpqUXlfUjJ0MU1qRC1TSlVGRWtuSkktNWdjNll2ZVgxRzExc0V2am5Na2JhRXJKSVFOZW5YMUlpNUd0b0F3Rkg3eUI5WGJCdkVuMTVLVUZUMk52ZWJMWWQ2SUFUTlZobXdNVlBaUQ?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-28T19:11:12+00:00",
-        "age_days": 4,
-        "stale": false,
-        "date": "2026-12-28"
-      },
-      {
-        "title": "Airtel Africa, Dangote Cement, MTN, Eight Others Account for N122.56tn NGX Market Capitalisation",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQTRrRWNHMFVSeUVPdFM1U09TUXg4U0pOakYwMy1fejctbE1rSmJ0REppMlJvMUNPZVU4UXVQMUZGMkZnbjIwMjEtLUthMW53MG9hQ1VIZnF6U0dnR0FVRDBSVkVIRlFMcjk3UGJBMHBpc2NMSUpxVGZuX01faUMwamFBaVN0TDdMb0RiaDFJb2hENWVPTGtXTU5pNjVFQzducHlpNEU2QmdXam1DTV9ZZ1k5YWlVUWZVSHEtbHFkUVhVTVhHVC1iNTFaR0hiZw?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2026-10-04T07:00:00+00:00",
-        "age_days": 89,
-        "stale": true,
-        "date": "2026-10-04"
-      },
-      {
-        "title": "Airtel Africa Plc (AIRTELAFRI) \u2014 NGX",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YVjkxa2d3d0loRmZpRTFXNHF6TlB1eFc0bTlOeTItYXRvSWZ3ZFpvQTRUbC1TXzFSZ0w3NkN1OFZ4QTNJc2V5UFZnZl9IM0hfaVlKNEhIcGlWSjdybURRRmkzbVBNT0U?oc=5",
-        "source": "Google News",
-        "publisher": "Dabafinance",
-        "published_at": "2026-09-03T01:06:16+00:00",
-        "age_days": 120,
-        "stale": true,
-        "date": "2026-09-03"
-      },
-      {
-        "title": "Airtel Africa Plc announces change of London registered office address",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTF9VcXpES0Z3WWxqZkdJWEFwQ1lqcHJDSTJwa05JNVgxYzVybU1BWVNfaGdyT0dzOHFKSWV4cTF0QjlHVkFLdG9TcUpGX3RmMnl0MHE3b3F2ejN4V2JOeEhuWVhFaG5oTVFRTURYMy03ZEhyVjJPM0FyalNPWnNJSW8zS0tTQWhDbGJaOWVHMHpyU1UzQUFITWcycmU2MmFjRG5vWkdiWngxdzQ2UUlCV0hLYXF1akpCQ0x2aS1MSVpTaGZCbUNRb2R3bXQzMDVMcHc?oc=5",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "published_at": "2026-05-23T07:00:00+00:00",
-        "age_days": 223,
-        "stale": true,
-        "date": "2026-05-23"
-      },
-      {
-        "title": "Airtel Nigeria raises infrastructure spending to $39m",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nUEFHOGdNTXJQcHpDRG9hR0wxM2RlVmtrV1pwSVljSFc4dU8tbXpTT2VDVVVZcEYwVVNPRzNuQVhWOG5JcnFubmxac3JHa3NEMml2WlRWUEZremdsNkwwNmtCR1Utd0dIOVUxLVB1eUV3ZlRRc1B3SFdvdVJRUQ?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2025-08-03T07:00:00+00:00",
-        "age_days": 516,
-        "stale": true,
-        "date": "2025-08-03"
-      },
-      {
-        "title": "Airtel Africa Plc Q4 2025 Audited Financial Statements for the Period Ended March 31st, 20",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXB0RTRaM2RnUXJSOHViYW5rS005V25TQkgwWXJteFdSa09rRUpFdWFuN0JfQ2tBN0g5QVNwNUFDTWxwUUZxRk5JcEM3Y2c1amN0c05wT0hMQ1lTU0xpN1NtTGRSUlRqVXlfdEFpeUNWNW03cFctSGJ1YWZoTXloakFJYTFDc3VsYzNyMTRnVTI3TzZHNTFQbUZrZFgzZGZVQW9za0ZVbVdiQm8wN292VmhRY2lLMWtEUFlSeU9JWQ?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2025-07-25T07:00:00+00:00",
-        "age_days": 525,
-        "stale": true,
-        "date": "2025-07-25"
-      },
-      {
-        "title": "Airtel Africa Plc: Recovery in Nigeria to Support Earnings Outlook",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtVQUVNQmVYQ1V2aUtSSVdBZU95WjBmWnJSSkVlY1ZKNFZKS19YM25OSEY5Ty02ajlDamxZSkdCSWlsX2Vud1hJTUdVOVlXRUd5NVVFMlo4NklGaFJXVGpBWWxpQzdYSDhFV1JhckJUVjNOMWFSU2U2bjQzYkt1SmJXRnN2bllkc0tuYnRyVklGbXQtX0gwR1pfczJKVjQ?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2025-06-21T07:00:00+00:00",
-        "age_days": 559,
-        "stale": true,
-        "date": "2025-06-21"
-      },
-      {
-        "title": "Airtel Africa Plc: Repayment of Remaining US$550m Bond Achieving a Zero-Debt Position at HoldCo",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmtFak5laUZYWW0xZ25OQ3l0MTJLRTVCbHVDSVB1QldqTUxkWWliQ0RBV3ZaNUx1azhYYnUwTmFZVVVZc1VqR0VzQmRJV0h3bWREV1pMOThlRlFnYUFnNXpSNnhFUlB5dHN3YlhsZExHaVQxdExpaTNtNFh3MzU4bTNaWThfM0NjUjB4bFN0U0ktNkhqb1VHSl9kYXAtYlVyLW9WQ0pManQxSFFpdmJZdXZjczdNZjBubGZJOTlpSGRUeFhS?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2024-05-21T07:00:00+00:00",
-        "age_days": 955,
-        "stale": true,
-        "date": "2024-05-21"
-      },
-      {
-        "title": "Airtel suffers $549m FX loss over currency devaluations in Nigeria, Malawi",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0NJbTF2aVFrd3FTbWNEdjJUcUgtMUdmR19GaEZoaWlNZ0FKVExRak9xaGVRUllNNEdZVnkyZ2FTSGIzTENoajBxUl9ScWtKbWwzcWJaODl3WTVkVDNnMkRvTnpPdTgwTVhpWnE3WDgxMzBoaF85WFdBVFRtR2FDZ2JiaFJvaEtzampyaDlzMXhiV1RFdzJBUQ?oc=5",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "published_at": "2024-05-09T07:00:00+00:00",
-        "age_days": 967,
-        "stale": true,
-        "date": "2024-05-09"
-      },
-      {
-        "title": "Airtel Africa Plc Notifies of Transaction in Own Shares",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalcxdlE2MG1FS08yREVyamRGSWgtOFNtNDNnamVSTWplRVNuazB3S3dSZl9EQWtBV3VaUnYtaTcwdENHek96Q0tTMGUwWkc3LWJqRFBaa281M3oxRXlpM05MTDZpYzdaRHhQXzhkTlVORmtKMEtMZWh3bjN6OEhITlBrYWkxa25RenFQQlZYQXV5UQ?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2024-03-04T08:00:00+00:00",
-        "age_days": 1033,
-        "stale": true,
-        "date": "2024-03-04"
-      },
-      {
-        "title": "MBenefit, AirtelAfri, Omatek top list of stocks to watch this week",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0JKWUk0Mk5lSzk4U0l6UzdRSTF6QXdvOFBrSnhzcUdLczl1WF9KclV6OFEwUVIwMVNScmhCODJ0Qm11Sk4wN196OTBILWVLUmVjRkMxWG9IUFlzaFJXRUFaWE9uTWQ1T1dES2VMMzFoQVZpbXM3bXVJc002RGctcjNxX3dvMk1LNGx0MGVsQVhGdFRtTTl6X25mWTI?oc=5",
-        "source": "Google News",
-        "publisher": "Ripples Nigeria",
-        "published_at": "2023-11-06T08:00:00+00:00",
-        "age_days": 1152,
-        "stale": true,
-        "date": "2023-11-06"
-      },
-      {
-        "title": "Airtel Africa Plc Renews Its Nigeria 2100 MHz Spectrum Licence",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQQnFLVmNqZmdfcHFLcTlFV0czRFBIVldlR043WlR0a01acDB1dm53ZGJxaHNQZkltV29NVF9EaV9QNGFmd09xODlfRUNQbkVqNmptY2ZYV1UwTHBaalVvVGlqNjdPZ3QtR2tMbVQyS2ZJMFZTQ0RjRkpmQ2JTTE56dnFpMjhOZF9hdUpsRUU5MVRESEJlSngwZE9uMUNoUllIam1FTmRPT2dLQ2E1Zmp6RmVxdnE5NFZHREhMbjVZMDFyaW9JTXRrRVV5N0huWEFOdjRRTi16UlhSbVE5X3ctRk1DUHhZbGhuY3EyeUxIeDdkMElwMkdja3VNVVdRR2tZRTVySW13MXNodmVVaV9QVW5JZGMyWHlwck5ueVg1OF9QbVlGOGI3eXcwSnNtSnA3WFJ0NFpzOFQ5Xzhrd2VPbXgwZ2JweXBxYTNQdUJELUxZV3R6b2c?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2023-05-09T07:00:00+00:00",
-        "age_days": 1333,
-        "stale": true,
-        "date": "2023-05-09"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 1,
-    "latest_headline_date": "2026-12-28",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": -1,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -293,7 +174,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:32.358095Z",
+    "generated_at": "2027-01-01T23:39:18.416970Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

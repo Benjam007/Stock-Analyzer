@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## GUINNESS research memo (deterministic fallback)\n\n**Label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label. Generated from computed evidence only.\nResearch/education only, not financial advice.\n\n- Price: 399.9; RSI 50.0; volatility 0.0%\n- Consensus: Medium from ['kobo', 'ngn_market']; value traded 44834659.6\n- Fundamentals: Stock: GUINNESS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 399.9 (sources {'kobo': 399.9, 'ngn_market': 399.9}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 121602.0 | Value traded NGN: 44834659.6\n- Market cap NGN: 875934089318.1 | Shares outstanding: 2190382819.0\n- Sector: CONSUMER GOODS | 52wk range: 315.0 - 499.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\n- Headlines: - [Google News 2027-01-01] Amokachi, Ikpeba, Add Excitements to Guinness\u2019s Biggest-ever Match-day Viewing Experience in Lagos\n- [Google News 2026-12-30] FRSC, Guinness Launch Campaign Against Overloading, Drunk-Driving\n- [Google News 2026-12-28] Nigerian Breweries, Guinness Shares Decline Despite Christmas Season\n- [Google News 2026-12-26] Diageo Plc Announces Intention to Increase Equity Stake in Guinness Nigeria Plc to 70%\n- [Google News 2026-12-23] Guinness Nigeria PLC Market Cap \u2013 NSENG:GUINNESS\n- [Google News 2026-12-22] Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle\n- [Google News 2026-12-22] Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director\n- [Google News 2026-12-22] Guinness Nigeria Reshuffles Board, Appoints Todi Finance, Strategy Director\n- [Google News 2026-12-21] Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director, Succeeding Mayank Kabra\n- [Google News 2026-12-21] Guinness Nigeria Appoints Prakash Todi as Finance Director After 53% Profit Growth\n- [Google News 2026-12-15] Lagos Hosts Pet Carnival in Guinness World Record Bid\n- [Google News 2026-12-14] In pictures: Lagos holds pet carnival in bid for Guinness World Record\n- Next verification: latest NGX filing/results, dividend cover, insider dealings and closing-price consensus before any decision.\n",
+  "report_md": "## GUINNESS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 399.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 44,834,659.60\n\n### Fundamental evidence\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -142,140 +142,21 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Stock: GUINNESS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 399.9 (sources {'kobo': 399.9, 'ngn_market': 399.9}, spread 0.0%, confidence Medium)\n- Change: 0.0% | 7d: 0.0% | YTD: None%\n- Volume (conservative): 121602.0 | Value traded NGN: 44834659.6\n- Market cap NGN: 875934089318.1 | Shares outstanding: 2190382819.0\n- Sector: CONSUMER GOODS | 52wk range: 315.0 - 499.0\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
+    "raw_summary": "Stock: GUINNESS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [
-      {
-        "title": "Amokachi, Ikpeba, Add Excitements to Guinness\u2019s Biggest-ever Match-day Viewing Experience in Lagos",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMV8taHJEcGFrbEdKMkRQNTB1SjdfUmhWeVlHZzFLWHI0b2dUb3dKNHB6UXpMeHpaaXNFS3I0bVI0cGdNRm85YVplVkRzX1BrWkJsYXI5QTJRZ1NSbXhhX0F0cFluT2ZmMDAtU0s1RHdHa1l1bGVRc2Q2ZlltVi11MVhuVzRsZy01NG5KTE9QZDl6U0NmOXMzaXhVeG1oUjVLUVNsLTRMSHVVaWRsNUY4WG5DNVhCRlhpYWJSQ0FIT2VnS3h1NjFBMnI3Y1FjeXQ0?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2027-01-01T03:19:04+00:00",
-        "age_days": 0,
-        "stale": false,
-        "date": "2027-01-01"
-      },
-      {
-        "title": "FRSC, Guinness Launch Campaign Against Overloading, Drunk-Driving",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU19ocXhrY1ZDZk9WM09odVVmajlhTjN5WU1KZW5RdlY1OF9fTEtkeHpEcnVpSUh0WHdKWm9BYzNISEx1b2Q1MERZaTFQc1ozZjNGVE56c3NYNzFkNEhvTlEzUDVXY3lIYzlFbTJrNHJFcW0tYmxuRkhHbzhkZ3F0YjZfM0QyWlV5QXJ3MjQzYw?oc=5",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "published_at": "2026-12-30T17:03:06+00:00",
-        "age_days": 2,
-        "stale": false,
-        "date": "2026-12-30"
-      },
-      {
-        "title": "Nigerian Breweries, Guinness Shares Decline Despite Christmas Season",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWtfdUFvbzg4T3p0WnlWQ3l4Vy1rX3FMb2M3Ym9hUGo0cC1mbHRBeG9SU0ZOZHlVcUR1dGwxMFV5NTNyRXhKREpmWHFHQk53UGQ2RkZjSVdFelZHcW4tLWpkNHQ4YjdrdVZnZnI3SklrR1lDVERJTHZVeS1SdFNSWmJ5dGR3ekxkVFVXMlFYQVlIUEVBamhQUlBJNGE1Q1liZnBIbG1TWGHSAa4BQVVfeXFMUGFvWU9IbTlCRmlnVkxTT3dyeGs1NXJXR0lyZ1FwdXd4VWZNYWhDSFJ6bFNhWlB2ekFVTFZISExiN0lEaTY1V04xQmo3am1IQXFaS0JEaXRsbGl1VFdULUFIaVREQWVGTkt6WW1MTGE3RllRc0VxMF9LV1l6TWlzMnc3RlpqMDNIQ3RYVV85ZGRUUWpIZnhzNUxsSWNFN2FXQU94TVljMVI1N1o4Mk93?oc=5",
-        "source": "Google News",
-        "publisher": "Investors King",
-        "published_at": "2026-12-28T06:17:38+00:00",
-        "age_days": 4,
-        "stale": false,
-        "date": "2026-12-28"
-      },
-      {
-        "title": "Diageo Plc Announces Intention to Increase Equity Stake in Guinness Nigeria Plc to 70%",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0toTUxwN1B3Wkp3cnRndmFSSURiVUVOVXFmbk41YXVoajJhRlNIS3FVeXVKMExwTlpzQVl3ZllRck5XUEpGSEd6Z0xncFBJMzJ4XzRMbEFwc3p3M0owcGZpWHl2OThVNlE3S3JqZkdleEJQZ2h1V0tJQmJDMWhIVFNMbWl1dThoaUpCOUllNTJwTlNwWlR1RlljLWcxQnlkSFJmQjZFemRQY0k1Y0hiUjlWLTZBdU1jaHc?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-26T12:13:48+00:00",
-        "age_days": 6,
-        "stale": false,
-        "date": "2026-12-26"
-      },
-      {
-        "title": "Guinness Nigeria PLC Market Cap \u2013 NSENG:GUINNESS",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UcVJpTmszOWI5dGxlX0hlNnVxOU1UQWQwbjI4a3BIWmZDaDFockRUX21GdzA3UklGSWpfZnVVTUpiTENlMTJrbXFfS3ZvbWdkdldwaXlRWlhnU0xHdXZyS0RPa1NMSTVad0NWdWg5YjB5em5peFBRR3g5SGRRZw?oc=5",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "published_at": "2026-12-23T23:42:35+00:00",
-        "age_days": 8,
-        "stale": false,
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV3ZjZGxaVmF0Q1pIZTd6alZOVERtX0FfM1NrMUZ6LWVPcWZYOTZDYVZjcEdWM2VNNlV1TF9DUVd6N01JOFdIQmlUMncwZm1XaUoxQkdQMlVZbmpGVmpMUXlyc3d1SzJJWGIyd3lnSng0VWdwNU9PdDZFQlYtTW56Tm8zZ2tWYWVXNVg3N0lCSUFXdmJJaW5QUWNrSjZEQjNTSDlOQlprU05EN0sycFdWTE9sUmZnbEZMTk93VmJWV2U?oc=5",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "published_at": "2026-12-22T12:08:38+00:00",
-        "age_days": 10,
-        "stale": false,
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW1OMlVKMmFOU0J2cGxBN2RvMDBwVXlyNHM5T2VfR1dRM2VmOFlNdjREOFdXX1pTTXBBV3Bmb0ZDUUF3ZFJ4THZHcjdQdHhMVjJRSDluRUhZLVVjTXI3QkY1d3g0alZFUEtzQnY1anZOVGtTLVZRMVFGbEF6eEtHdUxKSjdRaTZJSFZHdjd1TmlMcWxsQ01xYlJsQWZRN2NJTU9WaklKWVlBQnlZd3FEYg?oc=5",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "published_at": "2026-12-22T07:26:41+00:00",
-        "age_days": 10,
-        "stale": false,
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Guinness Nigeria Reshuffles Board, Appoints Todi Finance, Strategy Director",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbURBMDVaWjhyUkhtU3hvLVAycm50U2gyRzRNSEgwOS05d3B1U0NmZmpCRC1UWGpFQWV1YzRGdTdJMjhnenNyOV9Ka3E4S3RmeVVwM0dBQ3hJbENZZmR4UnNzbTI0dmNOS0RxMDFiOFZ5RzlDVFpXYUlnWEcxZjZRYmdiWGVzVldBZXFvaGtXdUQzenZrazVvbEdnQ0g4dw?oc=5",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "published_at": "2026-12-22T06:26:19+00:00",
-        "age_days": 10,
-        "stale": false,
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director, Succeeding Mayank Kabra",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOHBBdGZ0aXQ2RTVETl9vMFVhaEcweDViZHNBMkt6ZDRNWGxsMk5tNnJ5cFFwUVV6aEFxc3daN2FhYUZIQnlhSjZ1ZnN1cE1hVmlibDc1NVNvZmNoTmYwc2xOOHNCejFldnctUDRra09Ubkd5d3BxT3BuTEoyOURFZk9pdVh5Yk0zYzQ3RFVqMjltSlZXZHYzTk00a2lGbWJmcFE4VExNWnJCVDBNVFNJZUJNQlBVUzhYM0ZrSmVtUThkQQ?oc=5",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "published_at": "2026-12-21T21:48:53+00:00",
-        "age_days": 11,
-        "stale": false,
-        "date": "2026-12-21"
-      },
-      {
-        "title": "Guinness Nigeria Appoints Prakash Todi as Finance Director After 53% Profit Growth",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFFHSERJenJlNFc1RWNpY1pfRnRjSlRjaG5CNm1iQ2FXRmZodWdUWUxRVEpGbDVnV0RqNFhtSmVCVU5ydm1NUFFqcHVsem5KV3ZYaVdRNmMtNk1GLWZtbElLOVMxMG9lbWVOa2UybVNsUThYUlFaTVo2S0lsdy1PQzJmcHY?oc=5",
-        "source": "Google News",
-        "publisher": "Techeconomy",
-        "published_at": "2026-12-21T08:00:00+00:00",
-        "age_days": 11,
-        "stale": false,
-        "date": "2026-12-21"
-      },
-      {
-        "title": "Lagos Hosts Pet Carnival in Guinness World Record Bid",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EczRrVF8wWldLNkJqTThRTDYwY2pXbDRreUhnZk1nMG5ISmU3VWNxWFp6WUR0b1ZuS1pTaVBuU1BpRHJKY01lclZwbmZWbjk1eldfczRIS1Fkb05tZERzM1NVREtxT05ZMDRTNFdJU3ExM1duWnJWMERLeGVfQQ?oc=5",
-        "source": "Google News",
-        "publisher": "Voice of Nigeria",
-        "published_at": "2026-12-15T08:00:00+00:00",
-        "age_days": 17,
-        "stale": false,
-        "date": "2026-12-15"
-      },
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GTG51VUYyVExRT255MnljSXNuSk5SYnUtV1lSWkt6N2FZaTR1UWFtNV9uZXZWUU1XVXJ0UGZBZm5EdzFsU01UYWc5dTREREdBa3luakFRSWxQdzQ?oc=5",
-        "source": "Google News",
-        "publisher": "BBC",
-        "published_at": "2026-12-14T08:00:00+00:00",
-        "age_days": 18,
-        "stale": false,
-        "date": "2026-12-14"
-      }
-    ],
-    "headline_count": 12,
-    "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "headlines": [],
+    "headline_count": 0,
+    "fresh_headline_count": 0,
+    "latest_headline_date": null,
     "stale": false,
-    "tone_score": 4,
+    "stale_headline_count": 0,
+    "undated_headline_count": 0,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [
-      "Google"
-    ],
+    "sources": [],
+    "publishers": [],
+    "source_mix": {},
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -354,7 +235,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:18:39.152277Z",
+    "generated_at": "2027-01-01T23:40:32.603281Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
