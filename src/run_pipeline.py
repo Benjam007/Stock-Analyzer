@@ -11,25 +11,52 @@ from src.agents.orchestrator import Orchestrator
 from src.research.data_sources import fetch_ngx_consensus, canonical as ngx_canonical
 
 # Default stocks list
+# Diversified general watchlist. Order = LLM priority: deterministic
+# analysis covers every name; LLM synthesis is spent on the top
+# LLM_TOP_N (default 12) so free-tier budget survives expansion.
 DEFAULT_STOCKS = [
-    # US Stocks
-    {"symbol": "AAPL", "name": "Apple Inc.", "is_ngx": False},
-    {"symbol": "MSFT", "name": "Microsoft Corp.", "is_ngx": False},
-    {"symbol": "NVDA", "name": "NVIDIA Corp.", "is_ngx": False},
-    {"symbol": "TSLA", "name": "Tesla Inc.", "is_ngx": False},
-    {"symbol": "AMD", "name": "Advanced Micro Devices", "is_ngx": False},
-    
-    # Nigerian Stocks
-    {"symbol": "DANGCEM", "name": "Dangote Cement Plc", "is_ngx": True},
-    {"symbol": "ZENITHBANK", "name": "Zenith Bank Plc", "is_ngx": True},
-    {"symbol": "GTCO", "name": "Guaranty Trust Holding Co", "is_ngx": True},
-    {"symbol": "UBA", "name": "United Bank for Africa", "is_ngx": True},
-    {"symbol": "FIRSTHOLDCO", "name": "First HoldCo Plc", "is_ngx": True},
-    {"symbol": "ACCESSCORP", "name": "Access Holdings Plc", "is_ngx": True},
-    {"symbol": "HBMNG", "name": "HBM Nigeria Plc", "is_ngx": True},
-    {"symbol": "TRANSCORP", "name": "Transnational Corporation", "is_ngx": True},
-    {"symbol": "FIDELITYBK", "name": "Fidelity Bank Plc", "is_ngx": True},
-    {"symbol": "SEPLAT", "name": "Seplat Energy Plc", "is_ngx": True}
+    # NGX core / LLM priority
+    {"symbol": "ZENITHBANK", "name": "Zenith Bank Plc", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "GTCO", "name": "Guaranty Trust Holding Co", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "MTNN", "name": "MTN Nigeria Communications Plc", "is_ngx": True, "sector": "Telecoms"},
+    {"symbol": "DANGCEM", "name": "Dangote Cement Plc", "is_ngx": True, "sector": "Cement & industrials"},
+    {"symbol": "BUACEMENT", "name": "BUA Cement Plc", "is_ngx": True, "sector": "Cement & industrials"},
+    {"symbol": "SEPLAT", "name": "Seplat Energy Plc", "is_ngx": True, "sector": "Energy"},
+    {"symbol": "UBA", "name": "United Bank for Africa", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "FIRSTHOLDCO", "name": "First HoldCo Plc", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "ACCESSCORP", "name": "Access Holdings Plc", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "BUAFOODS", "name": "BUA Foods Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "DANGREF", "name": "Dangote Petroleum Refinery & Petrochemicals", "is_ngx": True, "sector": "Energy"},
+    {"symbol": "NGXGROUP", "name": "Nigerian Exchange Group Plc", "is_ngx": True, "sector": "Market infrastructure"},
+    # NGX diversified tail: deterministic-first
+    {"symbol": "HBMNG", "name": "HBM Nigeria Plc", "is_ngx": True, "sector": "Cement & industrials"},
+    {"symbol": "DANGSUGAR", "name": "Dangote Sugar Refinery Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "NASCON", "name": "NASCON Allied Industries Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "AIRTELAFRI", "name": "Airtel Africa Plc", "is_ngx": True, "sector": "Telecoms"},
+    {"symbol": "FIDELITYBK", "name": "Fidelity Bank Plc", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "STANBIC", "name": "Stanbic IBTC Holdings Plc", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "FCMB", "name": "FCMB Group Plc", "is_ngx": True, "sector": "Banks"},
+    {"symbol": "TRANSCORP", "name": "Transnational Corporation Plc", "is_ngx": True, "sector": "Energy & conglomerate"},
+    {"symbol": "ARADEL", "name": "Aradel Holdings Plc", "is_ngx": True, "sector": "Energy"},
+    {"symbol": "OANDO", "name": "Oando Plc", "is_ngx": True, "sector": "Energy"},
+    {"symbol": "NESTLE", "name": "Nestle Nigeria Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "NB", "name": "Nigerian Breweries Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "GUINNESS", "name": "Guinness Nigeria Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "UNILEVER", "name": "Unilever Nigeria Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "PZ", "name": "PZ Cussons Nigeria Plc", "is_ngx": True, "sector": "Consumer & food"},
+    {"symbol": "PRESCO", "name": "Presco Plc", "is_ngx": True, "sector": "Agriculture"},
+    {"symbol": "OKOMUOIL", "name": "Okomu Oil Palm Plc", "is_ngx": True, "sector": "Agriculture"},
+    {"symbol": "INTENEGINS", "name": "International Energy Insurance Plc", "is_ngx": True, "sector": "Insurance"},
+    {"symbol": "AIICO", "name": "AIICO Insurance Plc", "is_ngx": True, "sector": "Insurance"},
+    {"symbol": "MANSARD", "name": "AXA Mansard Insurance Plc", "is_ngx": True, "sector": "Insurance"},
+    {"symbol": "NEM", "name": "NEM Insurance Plc", "is_ngx": True, "sector": "Insurance"},
+    {"symbol": "ZICHIS", "name": "Zichis Agro Allied Industries Plc", "is_ngx": True, "sector": "Agriculture"},
+    # US future lane: deterministic tail until NGX desk is proven
+    {"symbol": "AAPL", "name": "Apple Inc.", "is_ngx": False, "sector": "US tech"},
+    {"symbol": "MSFT", "name": "Microsoft Corp.", "is_ngx": False, "sector": "US tech"},
+    {"symbol": "NVDA", "name": "NVIDIA Corp.", "is_ngx": False, "sector": "US tech"},
+    {"symbol": "TSLA", "name": "Tesla Inc.", "is_ngx": False, "sector": "US tech"},
+    {"symbol": "AMD", "name": "Advanced Micro Devices", "is_ngx": False, "sector": "US tech"},
 ]
 
 def parse_stocks_arg(stocks_str: str) -> List[Dict[str, Any]]:
