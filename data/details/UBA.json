@@ -2,131 +2,143 @@
   "symbol": "UBA",
   "name": "United Bank for Africa",
   "market": "NGX",
-  "price": 39.65,
-  "change_pct": NaN,
-  "rsi": 22.834645664256882,
-  "volatility": 21.999327060563857,
-  "recommendation": "Hold",
-  "overall_rating": 5,
+  "price": 42.05,
+  "change_pct": 2.5609756097560905,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 8965363474.3,
+  "market_cap": 1858449171659.3499,
+  "rsi": 58.37563450946944,
+  "volatility": 46.593255454231084,
+  "recommendation": "Watch",
+  "overall_rating": 6,
   "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
-  "risk_score": 5,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 8,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "**Executive Summary**  \n**Watch** \u2013 The stock has sufficient price, liquidity and consensus data to merit monitoring. Technical indicators are neutral (price near moving averages, modest RSI, no clear MACD momentum) while fundamental data are incomplete (earnings, dividend cover, book value missing). The risk profile is elevated due to volatility and regulatory constraints.\n\n---\n\n### Technical Setup  \n- **Current Price:** NGN\u202f42.05  \n- **20\u2011day SMA:** NGN\u202f41.39 (price slightly above)  \n- **50\u2011day SMA:** NGN\u202f42.05 (price equals)  \n- **200\u2011day SMA:** NGN\u202f42.05 (price equals)  \n- **RSI\u201114:** 58.38 (moderately neutral)  \n- **MACD:** 0.0000 (no discernible trend)  \n- **Annualized Volatility:** 46.59\u202f% (high)  \n- **Monte Carlo 15% upside (30\u202fd):** 9.5\u202f% (low probability)  \n\n*Entry / Target / Stop:* **N/A** \u2013 No clear technical signal supports a defined entry range, price target, or stop\u2011loss level at this time.\n\n---\n\n### Fundamental Health vs. Sector  \n- **Market Capitalisation:** ~NGN\u202f1.86\u202ftrillion (large\u2011cap financial services)  \n- **Share Count:** ~44.2\u202fbillion shares, indicating high liquidity  \n- **Sector:** Financial Services (core Nigerian banking)  \n- **Valuation:** No P/E, dividend yield, or book\u2011value metrics available; reliance on price\u2011to\u2011book or earnings multiples is premature.  \n\n*Verdict:* **Fundamental health is ambiguous** \u2013 the balance sheet appears solid given the size, but missing earnings and dividend coverage prevents a confident assessment.\n\n---\n\n### Sentiment & Market Narrative  \n- **Positive Signals:**  \n  - Coverage highlighting UBA\u2019s role in SME growth and its position as one of the most capitalised banks.  \n  - Recent successful legal outcomes (debt recovery, interim order in petroleum dispute) suggesting operational resilience.  \n  - Expansion of physical presence (new locale in Lagos) indicating growth momentum.  \n\n- **Negative Signals:**  \n  - Court order to pay \u20a65\u202fmillion over ATM accessibility for blind customers (regulatory/ reputational risk).  \n  - Media reports on heavier taxes and impairment weighing on earnings.  \n  - Regulatory foreign\u2011investment cap limiting expansion into Ethiopia and Angola, curbing growth upside.  \n\n*Overall Narrative:* **Mixed sentiment** \u2013 market participants view UBA as a stable, large\u2011cap bank with growth potential, yet legal and regulatory headwinds introduce caution.\n\n---\n\n### Risk Warnings & Guidelines  \n- **Standardized Risk Description:** The stock exhibits **high price volatility** (46\u202f% annualized) and **elevated legal/regulatory risk** due to ongoing court matters and foreign\u2011investment restrictions. Liquidity is adequate, but price swings can be sharp.  \n- **Size & Execution Guidelines:**  \n  - **Position Size:** Keep exposure modest (\u2264\u202f5\u202f% of portfolio) given volatility.  \n  - **Execution:** Use limit orders near the 20\u2011day SMA (\u2248\u202fNGN\u202f41.40) to mitigate slippage; avoid market orders during high\u2011volume periods.  \n  - **Stop\u2011Loss Consideration:** Given the lack of a defined technical target, a stop\u2011loss should be set conservatively, e.g., below the 30\u2011day low (NGN\u202f39.05) or at a level reflecting your risk tolerance.  \n\n---\n\n**JSON Metadata**  \n```json\n{\n  \"recommendation\": \"Watch\",\n  \"technical_score\": 5,\n  \"fundamental_score\": 6,\n  \"sentiment_score\": 6,\n  \"risk_score\": 8,\n  \"overall_rating\": 6,\n  \"entry_range\": \"N/A\",\n  \"target_1\": \"N/A\",\n  \"target_2\": \"N/A\",\n  \"stop_loss\": \"N/A\"\n}\n```",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 44.3,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 44.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 43.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 43.3,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 43.6,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 43.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 43.3,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 43.1,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 43.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 41.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 41.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 40.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 39.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 40.05,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 40.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 39.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 39.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 39.85,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 39.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 39.65,
-      "Volume": NaN
+      "Close": 39.05,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 43.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 43.3,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 43.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 42.05,
+      "Volume": 214049711.0
     }
   ]
 }

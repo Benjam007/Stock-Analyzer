@@ -2,131 +2,143 @@
   "symbol": "ZENITHBANK",
   "name": "Zenith Bank Plc",
   "market": "NGX",
-  "price": 110.5,
-  "change_pct": NaN,
-  "rsi": 25.225225224164717,
-  "volatility": 38.26993789299379,
-  "recommendation": "Hold",
-  "overall_rating": 5,
+  "price": 111.0,
+  "change_pct": 2.7777777777777777,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 2856409509.0,
+  "market_cap": 4558751130000.0,
+  "rsi": 46.153846152741615,
+  "volatility": 78.8433947753241,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
   "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "Let me analyze the evidence carefully.\n\nStock: ZENITHBANK (Zenith Bank Plc), market: NGX\nCurrent Price: 111.00\n20-day SMA: 119.47\n50-day SMA: 111.00\n200-day SMA: 111.00\nRSI-14: 46.15\nMACD: 0.0000 (line, signal, histogram all zero)\nAnnualized historical volatility: 78.84%\nMonte Carlo probability of reaching 15% upside in 30 days: 7.0%\n30-day low: 110.00, 30-day high: 129.00\n\nFundamental data:\n- Price: NGN 111.0 (kobo, ngn_market agree, spread 0%, confidence Medium)\n- Change: 2.78% | 7d: 3.06% | YTD: None%\n- Volume: 25,733,419; Value traded NGN: 2,856,409,509\n- Market cap: NGN 4,558,751,130,000 (~4.56 trillion NGN)\n- Shares outstanding: 41,069,830,000\n- Sector: FINANCIAL SERVICES; 52wk range: 60.0 - 136.9\n- Earnings, dividend cover, book value NOT available \u2014 must verify in NGX filings before entry decision.\n\nHeadlines (unverified sentiment):\n- Zenith Bank emerges Nigeria's biggest financial institution\n- First HoldCo leads Nigeria's 10 most capitalised banks in 2026\n- Zenith Bank delivers 74% return to shareholders in 12 months\n- President Tinubu congratulates founder Jim Ovia on 75th birthday\n- Court rejects $4.5bn fraud request to access ex-Zenith MD's statement\n- CBN stress stronger audit independence as digital risks reshape banking\n- Zenith Bank announces closed period ahead of FY 2026 financial results\n- Ikenwa Obele joins bank executives at branch opening\n\nTechnical analysis:\n- Price 111.00 vs 20-day SMA 119.47: price below 20-day SMA (weak short-term trend, price under the 20d SMA).\n- 50-day SMA = 111.00 = current price: price at/below 50-day SMA.\n- 200-day SMA = 111.00 = current price: price at/below 200-day SMA.\n- RSI 46.15: neutral, below 50, not overbought/oversold.\n- MACD all zeros: no momentum signal (flat).\n- Volatility 78.84% annualized: very high.\n- 30-day range: 110.00 - 129.00. Current 111.00 near the low of the 30-day range.\n- Monte Carlo probability of reaching 15% upside in 30 days: 7.0% \u2014 very low probability.\n- Price below 20-day SMA suggests short-term bearish/weakness bias; price at the low of the 30-day range suggests weakness.\n\nInterpretation: Price sits at the lower end of the 30-day range, below the 20-day SMA, RSI neutral (46.15), MACD flat, extremely high volatility, and only 7% chance of 15% upside in 30 days. This suggests weak momentum, consolidation in a downtrend/weak tape. Entry/target/stop only if evidence supports; here evidence does not support a clear entry zone. Recommendation likely \"Watch\" or \"Research deeper\". The instructions: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\"\n\nPrice, liquidity (volume present), consensus data present (price from two sources, spread 0%). So not insufficient data. Between Watch and Research deeper: fundamentals missing (earnings, P/E, yield not available) \u2014 so we cannot judge fundamental health vs sector. But the recommendation label options: Watch / Research deeper / Entry zone / Avoid / Insufficient data. Since fundamentals are missing, we should probably say \"Research deeper\" because we need to verify NGX filings for earnings/dividend/book value before any entry decision. Also technical picture is weak (price below 20d SMA, at low of range, low Monte Carlo upside probability). So \"Watch\" might be more apt? Let's think.\n\nThe guidance: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" So since data present, we choose between Watch and Research deeper. The memo should include technical setup: entry/target/stop only if evidence supports them, else N/A. Here, no clear support for entry/target/stop because price below 20d SMA, MACD flat, RSI neutral, Monte Carlo 7% for 15% upside. So entry_range, target_1, target_2, stop_loss should be... The JSON requires entry_range, target_1, target_2, stop_loss fields. If not supported, we can put \"N/A\". The example shows \"e.g., $150.00 - $155.00\". We can set them to \"N/A\" since evidence doesn't support entry/target/stop.\n\nRecommendation: I'd lean \"Watch\" because the setup is weak (price below 20d SMA, at lower end of 30-day range, MACD flat, low probability of upside) and fundamentals are unverified (earnings missing). But \"Research deeper\" might be more appropriate because fundamentals are missing and we need to verify filings. Hmm.\n\nLet's parse: \"Research/education only, not financial advice.\" The recommendation label: Watch / Research deeper / Entry zone / Avoid / Insufficient data. Since price, liquidity, consensus data are present, we don't use Insufficient data. Between Watch and Research deeper: The technical picture suggests no clear entry; fundamentals unknown. I think \"Watch\" is appropriate: the stock is in a weak technical posture (below 20d SMA, at the low of the 30-day range, flat MACD, RSI neutral, very low probability of 15% upside in 30 days) and fundamentals are unverified. But the memo should say \"Research deeper\" maybe because we lack fundamental health vs sector verdict. The instruction: \"3. Fundamental Health vs. Sector: Brief verdict on financial strength and valuation.\" Since earnings/dividend/book value not in feed, we cannot give a verdict; we should say \"Insufficient data for fundamental assessment; verify NGX filings.\" But the recommendation label must be one of the five. Given the guidance \"Use Watch/Research deeper when price, liquidity and consensus data are present\", and given that the technical evidence is weak and no entry is supported, I'd choose \"Watch\". However, the lack of fundamental data might push toward \"Research deeper\". Let's consider typical patterns in these tasks: When data present but incomplete (fundamentals missing), often \"Research deeper\" is chosen because you need more info. But the guidance explicitly says reserve Insufficient data for genuinely missing evidence. Here, the evidence for price/liquidity/consensus is present; fundamentals missing is a gap but not \"genuinely missing evidence\" for the overall? Hmm.\n\nLet's examine: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" This suggests: if price/liquidity/consensus present, then choose among Watch/Research deeper/Entry zone/Avoid. Since fundamentals are not available, we cannot compute fundamental score; but the recommendation could still be Watch or Research deeper. I think the safest: Recommendation = \"Watch\" because the deterministic technical metrics show no actionable setup (price below 20d SMA, flat MACD, RSI neutral, price at low of 30-day range, Monte Carlo upside probability 7% for 15% upside), and fundamentals are unverified so no entry. But \"Research deeper\" also plausible. Let's decide based on the overall: The memo should have \"Research label (Watch / Research deeper / Entry zone / Avoid / Insufficient data) and key reasons.\" I'll pick \"Watch\" with reasons: price below 20-day SMA, at lower bound of 30-day range, MACD flat, RSI neutral, extremely high volatility (78.84%), Monte Carlo 15% upside probability only 7% in 30 days; fundamentals unavailable (earnings/dividend/book value not provided) so no fundamental verdict; need NGX filings. Alternatively \"Research deeper\" because fundamentals missing. Hmm.\n\nLook at the JSON: overall_rating 1-10, technical_score, fundamental_score, sentiment_score, risk_score. If fundamental data missing, fundamental_score might be low or \"N/A\"? But JSON requires numbers 1-10. We can assign a score like 2 or 3 reflecting missing data",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 128.85,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 125.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 124.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 124.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 128.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 128.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 129.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 127.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 124.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 124.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 123.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 120.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 119.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 115.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 110.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 117.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 117.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 114.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 115.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 114.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 113.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 110.5,
-      "Volume": NaN
+      "Close": 110.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 128.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 129.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 127.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 111.0,
+      "Volume": 25733419.0
     }
   ]
 }

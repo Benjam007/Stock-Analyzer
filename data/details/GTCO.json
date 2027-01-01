@@ -2,131 +2,143 @@
   "symbol": "GTCO",
   "name": "Guaranty Trust Holding Co",
   "market": "NGX",
-  "price": 125.55,
-  "change_pct": NaN,
-  "rsi": 38.47850055008005,
-  "volatility": 57.963231264535686,
-  "recommendation": "Hold",
+  "price": 115.0,
+  "change_pct": 0.9657594381035947,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 1830121080.6,
+  "market_cap": 4203276394110.0,
+  "rsi": 39.610894940771125,
+  "volatility": 82.20684157909265,
+  "recommendation": "Research deeper",
   "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
+  "technical_score": 4,
+  "fundamental_score": 6,
   "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "Let me analyze the evidence carefully.\n\nStock: GTCO (Guaranty Trust Holding Co), market: NGX.\n\nDeterministic technical metrics:\n- Current Price: 115.00\n- 20-day SMA: 129.70\n- 50-day SMA: 115.00\n- 200-day SMA: 115.00\n- RSI-14: 39.61 (neutral, below 50, not oversold since >30)\n- MACD: 0.0000 line, 0.0000 signal, 0.0000 histogram (flat/neutral)\n- Annualized historical volatility: 82.21% (very high)\n- Monte Carlo probability of reaching 15% upside in 30 days: 11.5% (low probability)\n- 30-day Low: 115.00, 30-day High: 136.00\n\nCurrent price 115.00 equals 50-day SMA and 200-day SMA. Price below 20-day SMA (129.70). Price at 30-day low (115.00). RSI 39.61 \u2014 neutral-below. MACD flat at zero.\n\nFundamental data:\n- Price NGN 115.0, sources agree (kobo, ngn_market), spread 0.0%, confidence Medium.\n- Change: 0.9657% | 7d: -0.43% | YTD: None%\n- Volume: 16,063,082; Value traded NGN: 1,830,121,080.6\n- Market cap NGN: 4,203,276,394,110 (~4.2 trillion NGN)\n- Shares outstanding: 36,550,229,514\n- Sector: FINANCIAL SERVICES; 52wk range: 90.0 - 156.95\n- Earnings, dividend cover, book value NOT in feed \u2014 must verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\nHeadlines (unverified sentiment):\n- GTCO \u2014 NGX (Dabafinance)\n- First HoldCo Leads Nigeria's 10 Most Capitalised Banks in 2026 (Encomium, Nairametrics)\n- GTCO Plc releases 2026 half year audited results \u2026 reports profit before tax of N603.03bn, pays interim dividend of N1 (TheCable, Business Post, LEADERSHIP)\n- GTCO Secures NGX Extension for H1 2026 Results (Punch)\n- GTCO, First HoldCo Attract N9.47bn as Banking Stocks Drive NGX Trading (Investors King)\n- GTCO 2025 Abridged Report (AfricanFinancials)\n- First HoldCo, Zenith Bank, GTCO, UBA, Eight Others' Market Capitalisation Hits N27.4tn in July (THISDAYLIVE)\n- GTCO Brings Google Pay to Both Sides of the Checkout (The News)\n- GTCO H1 2026 Unaudited Financial Statements (Proshare)\n\nNote: dates are weird (2026 dates) but we treat as given.\n\nInterpretation:\n- Price at 30-day low, at 50/200-day SMA, below 20-day SMA \u2192 bearish/neutral technical posture. RSI 39.61 neutral-below (not oversold). MACD flat. High volatility 82.21%. Monte Carlo 15% upside in 30 days only 11.5% \u2192 weak evidence for upside. 30-day high 136 suggests some room but price at low.\n- Fundamentals: price data present, consensus, market cap ~4.2tn NGN, sector financial services. But earnings/dividend cover/book value missing \u2192 fundamental health cannot be fully assessed; must verify NGX filings. So fundamental score should reflect \"insufficient data\" for P/E/yield but we can assess from available: market cap, sector, price consensus. The instruction: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" Price, liquidity (volume present), consensus present. So recommendation should be Watch or Research deeper.\n\nWhich one? Technicals: price below 20-day SMA, at 50/200 SMA, RSI neutral, MACD flat, high vol, Monte Carlo upside low (11.5%). Fundamentals: strong headlines (H1 2026 profit N603bn, interim dividend N1, top-10 capitalization, extension for results). But missing earnings/dividend cover/book value. Mixed. The presence of strong fundamental news but weak technical momentum suggests \"Watch\" perhaps. Let's think.\n\nRecommendation options: Watch / Research deeper / Entry zone / Avoid / Insufficient data.\n\nEvidence: price data present, liquidity present (volume 16M, value traded ~1.83bn NGN), consensus present (spread 0%). So not Insufficient data. Fundamentals: financial strength \u2014 we have market cap, sector, but no P/E/yield/book value; the feed says verify in NGX filings before any entry decision. So fundamental health is partially assessable: we can say \"financial strength cannot be fully determined; available data shows large market cap (~NGN 4.2tn), price consensus tight, sector financial services; earnings/dividend cover/book value missing.\"\n\nTechnical: price at 30-day low, below 20-day SMA, flat MACD, RSI 39.6 (neutral-below), high volatility, Monte Carlo upside 11.5% (low). This suggests weak bullish setup; no clear entry. Entry zone? \"Do not invent entry/target/stop prices.\" Entry range in JSON: \"e.g., $150.00 - $155.00\" \u2014 we should only provide if evidence supports. Since price at low and 50/200 SMA at 115, 20-day SMA at 129.70 acts resistance. 30-day high 136. Could target 136? But \"Do not invent entry/target/stop prices.\" Hmm. The JSON requires entry_range, target_1, target_2, stop_loss fields. We need to fill with something. If evidence doesn't support, maybe use N/A? The example shows prices. The instruction: \"entry/target/stop only if evidence supports them, else N/A.\" So in the memo, Technical Setup: entry/target/stop only if evidence supports, else N/A. For JSON, entry_range etc. could be \"N/A\" if not supported. But the schema example shows strings like \"$150.00 - $155.00\". I think safest: provide values only where evidence supports; otherwise \"N/A\". Let's see what evidence supports:\n\n- Support: 50-day SMA = 115.00 = current price; 200-day SMA = 115.00. 30-day low = 115.00. These coincide at 115. So price is at the 50/200-day SMA and 30-day low. That could be a support reference but not an entry zone.\n- Resistance: 20-day SMA 129.70; 30-day high 136.00.\n- Entry zone: none clearly; price below 20-day SMA, MACD flat, no signal. So no entry zone.\n- Target: 15% upside Monte Carlo 11.5% low; 30-day high 136. Could set target_1 = 136.00 (30-day high) if we consider it? But \"Do not invent\" \u2014 30-day high is given data, not invented. Target could be the 30-day high 136.00 as resistance. Stop loss: below 30-day low 115? Price already at low. Hmm.\n\nBetter approach: Since evidence doesn't support a clear entry/target/stop, mark them N/A in JSON? But the JSON keys require strings; \"N/A\" is acceptable as a string. The instruction says \"entry/target/stop only if evidence supports them, else N/A.\" So I'll output \"N/A\" for entry_range, target_1, target_2, stop_loss if not supported. But maybe we can support target via 30-day high? Let's think: The memo says \"Technical Setup: What the deterministic metrics say; entry/target/stop only if evidence supports them, else N/A.\"\n\nDeterministic metrics say: price 115.00, below 20-day SMA (129.70), at 50/200 SMA (115.00), RSI 39.61 (neutral-below, not oversold), MACD flat at zero (no momentum), annualized vol 82.21% (very high), Monte Carlo 15% upside in 30 days 11.5% (low), 30-day range 115.00\u2013136.00.\n\nEvidence for entry: price at 30-day low and at 50/200 SMA \u2014 could",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 136.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 136.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 133.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 135.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 134.7,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 135.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 136.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 136.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 135.95,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 135.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 135.65,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 126.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 129.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 128.35,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 115.55,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 127.1,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 129.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 129.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 130.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 127.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 127.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 125.55,
-      "Volume": NaN
+      "Close": 125.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 135.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 115.0,
+      "Volume": 16063082.0
     }
   ]
 }

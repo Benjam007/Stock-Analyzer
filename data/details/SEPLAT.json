@@ -2,131 +2,143 @@
   "symbol": "SEPLAT",
   "name": "Seplat Energy Plc",
   "market": "NGX",
-  "price": 510.0,
-  "change_pct": NaN,
-  "rsi": 35.430463575830444,
-  "volatility": 40.57495496259222,
-  "recommendation": "Hold",
+  "price": 15918.6,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 479199711.5,
+  "market_cap": 9550277488734.6,
+  "rsi": 99.7871942529461,
+  "volatility": 9602.497445677047,
+  "recommendation": "Research deeper",
   "overall_rating": 5,
   "technical_score": 5,
-  "fundamental_score": 5,
+  "fundamental_score": 6,
   "sentiment_score": 5,
   "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "Let me analyze the evidence carefully.\n\nStock: SEPLAT (Seplat Energy Plc), market: NGX.\n\nDeterministic technical metrics:\n- Current Price: 15918.60\n- 20-day SMA: 1294.25\n- 50-day SMA: 15918.60\n- 200-day SMA: 15918.60\n- RSI-14: 99.79 (overbought)\n- MACD: 0.0000, signal 0.0000, histogram 0.0000 (flat)\n- Annualized historical volatility: 9602.50% (absurdly high \u2014 likely data artifact)\n- Monte Carlo probability of reaching 15% upside in 30 days: 0.0%\n- 30-day Low: 477.50, 30-day High: 15918.60\n\nFundamental data:\n- Price NGN 15918.6, spread 0%, confidence Medium\n- Change 0%, volume 31218, value traded NGN 479,199,711.5\n- Market cap NGN 9,550,277,488,734.6 (~9.55 trillion NGN)\n- Shares outstanding: 599,944,561\n- Sector: OIL AND GAS, 52wk range 5610 - 16500\n- Earnings/dividend cover/book value NOT available \u2014 must verify in NGX filings.\n\nHeadlines:\n- Tony Elumelu assumes office as Seplat Energy chairman (multiple sources), owns ~21-22% stake.\n- Seplat 9M 2026 Profit After Tax Rises 142.47% on Higher Oil Prices and Output (unverified).\n\nObservations:\n- Price 15918.60 equals 50-day and 200-day SMA, and equals 30-day high. Price is at the upper boundary of the 52-week range (16500). RSI 99.79 = overbought. MACD flat at 0. 20-day SMA (1294.25) is far below price \u2014 price massively above short-term average, indicating strong short-term momentum but overbought.\n- 30-day low 477.50 vs current 15918.60 \u2014 huge range; price near high.\n- Monte Carlo 15% upside in 30 days: 0.0% \u2014 no statistical support for upside; effectively says don't expect +15% in 30 days.\n- Volatility annualized 9602.50% is clearly a data artifact (implausible), so treat with caution.\n- Fundamental data: price at market cap ~9.55e12 NGN; shares 599.9M; price per share ~15918.6; value traded ~479M NGN with volume 31218 \u2014 low liquidity? Volume 31,218 shares vs 599.9M shares outstanding \u2014 very low volume, thin liquidity.\n- Change 0%, 7d 0%, YTD None \u2014 no price movement data.\n- Consensus confidence Medium.\n\nRecommendation logic: The evidence: overbought RSI (99.79), price pinned at 52-week high and 30-day high, MACD flat/zero, Monte Carlo says 0% probability of +15% upside in 30 days, extreme volatility figure (artifact), low volume, missing fundamentals (earnings not available). This suggests overbought/extended, no clear upside path, and insufficient fundamental data. The instruction: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\"\n\nPrice, liquidity (volume data present), consensus (price sources present) are present. So recommendation should be Watch or Research deeper. Given overbought signals and no upside probability, and missing fundamental financials (earnings not in feed), I'd say \"Watch\" with research deeper needed. Actually the guidance: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" So since data present, not Insufficient. Between Watch and Research deeper: The technical picture is overbought with no upside signal (Monte Carlo 0%), price at resistance (52wk high, 30-day high), RSI extreme. Fundamentals unavailable (earnings missing). So the prudent label: \"Watch\" \u2014 wait, but \"Research deeper\" might be more apt because fundamentals are missing and we need to verify filings. Hmm.\n\nLet me think: The recommendation options: Watch / Research deeper / Entry zone / Avoid / Insufficient data. Entry zone requires evidence-supported entry. Avoid would be if data clearly bad. Here: overbought technical, no upside probability, missing earnings. I think \"Watch\" is safest: monitor, don't act. But \"Research deeper\" could reflect that we need more fundamental data (earnings, P/E) before deciding. The memo structure says: \"Research/education only, not financial advice.\"\n\nI'll choose \"Watch\" as the recommendation label, with key reasons: overbought (RSI 99.79), price at upper range (52wk high 16500, current 15918.6 near high; 30-day high = current), MACD flat, Monte Carlo 0% for +15% upside in 30 days, extreme volatility figure likely artifact, liquidity thin (volume 31k vs 600M shares), fundamentals missing (earnings not provided). Also note Elumelu chairmanship headlines (unverified sentiment) \u2014 positive governance news but unverified.\n\nActually, maybe \"Research deeper\" is better because fundamentals are missing and we must verify in NGX filings. The instruction says reserve Insufficient data for genuinely missing evidence. Fundamentals missing is a data gap but the deterministic metrics and price/liquidity/consensus are present. Hmm. The recommendation label choices: Watch / Research deeper / Entry zone / Avoid / Insufficient data. Since we have price, liquidity, consensus data present, we shouldn't say Insufficient. Between Watch and Research deeper: The technicals scream overbought/no upside; fundamentals unknown. I think \"Watch\" fits: no evidence to enter, no evidence to avoid; just observe. But \"Research deeper\" implies we need more research before concluding. Given missing earnings (explicitly flagged: \"verify in NGX filings before any entry decision\"), the memo should say: insufficient fundamental data to judge financial health; recommendation Watch pending filings.\n\nI'll go with \"Watch\". Hmm, but let me reconsider: The prompt says \"Use Watch/Research deeper when price, liquidity and consensus data are present\". That suggests when those are present, choose between Watch and Research deeper. Since fundamentals are missing, \"Research deeper\" might be the label because we need to dig into NGX filings. But the label \"Research deeper\" seems to indicate the analyst should research deeper. Given the memo itself will say fundamentals missing, I think \"Watch\" is the recommendation with research deeper needed for fundamentals. Hmm.\n\nLet me decide: The evidence: overbought technical, price pinned at resistance (30-day high = current price; 52wk high 16500 > current), RSI 99.79, MACD zero, Monte Carlo 0% upside, absurd volatility. This is a \"do not buy\" signal \u2014 short-term overbought. Also fundamentals unavailable. I'd label \"Watch\" \u2014 no clear entry, no clear avoidance. Alternatively \"Avoid\" because overbought with no upside and missing data? Avoid usually means clear negative. I'll go \"Watch\".\n\nActually, let me weigh: The presence of extreme overbought readings (RSI 99.79) with price at the 30-day high and 52-week range top, plus Monte Carlo 0% for +15% upside, suggests the short-term momentum is exhausted; a \"Watch\" with no trade. I'll set recommendation \"Watch\".\n\nEntry/target/stop: \"entry/target/stop only if evidence supports them, else N/A.\" Evidence: price at 30-day high and near 52wk high; resistance at 16500 (52wk high) and 15918.60 (current). Support: 20-day SMA 1294.25 is far below (price way above), 30-day low 477.50 far below. There's no clear support level near current price. Given overbought and no upside probability, no entry. Target: 52wk high 16500 is a ceiling; but no upside probability in 30 days. I should output N/A for entry, target, stop? The JSON requires entry_range, target_1, target_2, stop_loss fields. The instruction: \"entry/target/stop only if evidence supports them, else N/A.\" So in JSON, set them to \"N/A\" or similar? The example shows \"e.g., $150.00 - $155.00\". I'll put \"N/A\" for entry_range, target_1, target_2, stop_loss since no",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 570.04,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 565.07,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 574.02,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 566.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 566.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 568.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 564.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 554.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 550.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 542.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 520.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 534.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 525.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 477.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 488.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 498.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 496.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 500.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 504.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 499.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 500.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 510.0,
-      "Volume": NaN
+      "Close": 514.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 568.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 564.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 554.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 550.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 542.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 15918.6,
+      "Volume": 31218.0
     }
   ]
 }

@@ -2,126 +2,138 @@
   "symbol": "ACCESSCORP",
   "name": "Access Holdings Plc",
   "market": "NGX",
-  "price": 22.0,
-  "change_pct": NaN,
-  "rsi": 5.882352938754309,
-  "volatility": 26.61921215014131,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
-  "sentiment_score": 5,
-  "risk_score": 5,
+  "price": 24.75,
+  "change_pct": -2.1739130434782634,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 1786070162.25,
+  "market_cap": 1345800962335.5,
+  "rsi": 61.90476188825397,
+  "volatility": 48.36849002200811,
+  "recommendation": "Entry zone",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 6,
+  "sentiment_score": 6,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "# ACCESSCORP (Access Holdings Plc) \u2014 Research Memo  \n**Market:** NGX | **Currency:** NGN | **As of:** 2026-12-31  \n\n---\n\n## 1. Executive Summary  \n**Research Label: Watch**  \n\n**Key Reasons**  \n- **Technical:** Price (24.75) sits above the 20-day SMA (23.71) but exactly at the 50- and 200-day SMAs (24.75), indicating a neutral-to-mildly-bullish short-term bias with no clear long-term trend. RSI at 61.9 shows modest momentum without overbought conditions. MACD is flat (all zeros), offering no directional conviction.  \n- **Fundamental:** 9M 2026 pre-tax profit rose 8.3% YoY with Q3 profit doubling; combined balance sheet with UBA reaches NGN 87.6T. However, **critical valuation metrics (P/E, dividend yield, book value, dividend cover) are absent from the feed** and must be verified in NGX filings before any entry decision.  \n- **Sentiment:** Headlines are predominantly positive\u2014profit growth, balance-sheet strength, executive appointments, and recognition as Nigeria\u2019s most capitalised HoldCo. A filing extension for H1 2026 introduces a minor compliance overhang.  \n- **Risk:** High annualised volatility (48.4%), low Monte Carlo 15% upside probability (28% in 30 days), and emerging-market liquidity/currency risks warrant caution.  \n\n**Verdict:** Monitor for a decisive break above 25.00 (30-day high) or a pullback toward 23.70 (20-day SMA) while obtaining full fundamental data.\n\n---\n\n## 2. Technical Setup  \n\n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current Price | 24.75 | \u2014 |\n| 20-day SMA | 23.71 | Price > SMA \u2192 short-term bullish |\n| 50-day SMA | 24.75 | Price = SMA \u2192 neutral intermediate |\n| 200-day SMA | 24.75 | Price = SMA \u2192 neutral long-term |\n| RSI (14) | 61.90 | Mild bullish momentum, not overbought |\n| MACD Line / Signal / Histogram | 0.00 / 0.00 / 0.00 | No momentum signal |\n| Annualised Volatility | 48.37% | High \u2014 wide daily swings expected |\n| Monte Carlo 15%\u2191 (30d) | 28% | Low statistical upside probability |\n| 30-day Range | 22.00 \u2013 25.00 | Trading near upper bound |\n\n**Entry / Target / Stop:** **N/A** \u2014 Evidence does not support high-conviction levels. A break above 25.00 on volume could signal continuation; a drop below 23.70 would negate the short-term bullish bias.\n\n---\n\n## 3. Fundamental Health vs. Sector  \n\n| Item | Detail |\n|------|--------|\n| **Market Cap** | NGN 1.35 T (large-cap) |\n| **Shares",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 24.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 24.5,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 25.0,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 24.7,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 24.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 23.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 23.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 22.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 23.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 22.95,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 22.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
       "Close": 22.0,
-      "Volume": NaN
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 24.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 24.7,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 24.75,
+      "Volume": 72164451.0
     }
   ]
 }

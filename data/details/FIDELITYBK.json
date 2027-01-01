@@ -2,126 +2,138 @@
   "symbol": "FIDELITYBK",
   "name": "Fidelity Bank Plc",
   "market": "NGX",
-  "price": 18.35,
-  "change_pct": NaN,
-  "rsi": 17.46031745255742,
-  "volatility": 31.503294228672086,
-  "recommendation": "Hold",
-  "overall_rating": 5,
-  "technical_score": 5,
-  "fundamental_score": 5,
+  "price": 20.1,
+  "change_pct": 0.0,
+  "confidence": "Medium",
+  "sources": [
+    "kobo",
+    "ngn_market"
+  ],
+  "value_traded": 422932582.20000005,
+  "market_cap": 1269797400000.0,
+  "rsi": 63.82978721502939,
+  "volatility": 58.62430452812374,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 7,
+  "fundamental_score": 6,
   "sentiment_score": 5,
-  "risk_score": 5,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
+  "report_md": "Let me analyze the evidence carefully.\n\nStock: FIDELITYBK (Fidelity Bank Plc), market: NGX.\n\nDeterministic technical metrics:\n- Current Price: 20.10\n- 20-day SMA: 19.17\n- 50-day SMA: 20.10\n- 200-day SMA: 20.10\n- RSI-14: 63.83 (strong momentum, overbought territory >70? No, 63.83 is moderately overbought, between 50-70)\n- MACD Line: 0.0000, Signal: 0.0000, Histogram: 0.0000 (flat, no momentum signal)\n- Annualized Historical Volatility: 58.62% (very high)\n- Monte Carlo Probability of reaching 15% upside in 30 days: 22.5% (low probability)\n- 30-day Low: 17.90, 30-day High: 21.05\n\nPrice 20.10 equals 50-day and 200-day SMA. Price above 20-day SMA (19.17). RSI 63.83 suggests overbought but not extreme. MACD flat at zero \u2014 no trend signal. High volatility 58.62%. Monte Carlo upside probability only 22.5% \u2014 low.\n\nFundamental data:\n- Price NGN 20.1, sources consistent (kobo, ngn_market), spread 0.0%, confidence Medium.\n- Change 0.0%, 7d: 1.01%, YTD: None.\n- Volume 21,041,422; value traded NGN 422,932,582.\n- Market cap NGN 1,269,797,400,000 (~NGN 1.27 trillion).\n- Shares outstanding 63,174,000,000.\n- Sector: FINANCIAL SERVICES; 52wk range 17.5 - 24.95.\n- Earnings, dividend cover, book value NOT available \u2014 must verify in NGX filings. Do not invent P/E or yield.\n\nHeadlines: controversy around Peter Obi's asset declaration / bank account number authenticity. Fidelity Bank confirms authenticity of account number in Peter Obi's asset declaration forms; Peter Obi counters with Fidelity Bank letter; new MD/CEO (Amuchie assumes duty); shares rise amid controversy; also a charity home power restoration story (irrelevant). Sentiment: mixed \u2014 some headlines suggest shares rising amid controversy, but the controversy itself is a risk. Unverified sentiment only.\n\nRecommendation label: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\"\n\nPrice, liquidity (volume present), consensus (price sources present) are present. So we should use Watch or Research deeper. The evidence: technicals are weak (flat MACD, high volatility, low Monte Carlo upside probability, price pinned at SMA). Fundamentals incomplete (no earnings/dividend/book value). Sentiment is driven by a controversy. So \"Research deeper\" seems appropriate. But also \"Watch\" could be. Let's think: The deterministic metrics show no clear trend (MACD flat, price at 50/200 SMA, RSI 63.8 not overbought strongly, high volatility, low probability of 15% upside in 30 days = 22.5%). Fundamental data incomplete (no earnings etc.). Headlines are noise/controversy. So recommendation: \"Research deeper\" seems best because data is present but insufficient for entry. Actually the instruction: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" So since data present, we choose between Watch and Research deeper. Given weak technicals and missing fundamentals, \"Research deeper\" is the label. Hmm, but \"Watch\" might also fit. Let me decide: The technical picture: price at 50/200 SMA, MACD flat, RSI 63.8 (approaching overbought), volatility 58.6% (huge), Monte Carlo upside 22.5% (low). No clear signal. Fundamentals incomplete. Sentiment: controversy-driven, unclear. I'd say \"Research deeper\" because we lack fundamental completeness and the technicals don't support an entry. Actually \"Watch\" might be more apt if we just monitor. The label options: Watch / Research deeper / Entry zone / Avoid / Insufficient data. Since fundamentals are missing (earnings etc. not in feed), we cannot assess financial strength \u2014 but the instruction says reserve Insufficient data for genuinely missing evidence. The fundamental data available is partial; the memo should note that earnings/dividend/book value must be verified in NGX filings. Is that \"genuinely missing evidence\"? The feed explicitly says \"Earnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision.\" So for fundamental health we lack that data. But the recommendation label should be based on whether we can determine. I think \"Research deeper\" is the safest: we have price/liquidity/consensus, but technicals are weak and fundamentals incomplete, so we need more research (filings) before any entry. Alternatively \"Watch\". Let me weigh.\n\nThe prompt: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" This implies: when price/liquidity/consensus present \u2192 use Watch or Research deeper (not Insufficient data). So we must pick Watch or Research deeper. Given the weak technicals (flat MACD, high vol, low upside probability) and missing fundamental metrics (earnings etc.), I lean \"Research deeper\" because we need to verify fundamentals via NGX filings and the technical picture doesn't support a trade. But \"Watch\" could be if we just observe. Hmm.\n\nLet me think about typical framing: If data present but inconclusive \u2192 \"Watch\". If there's a clear setup (e.g., buy zone, target) \u2192 \"Entry zone\". Here no clear entry. Fundamental health can't be judged due to missing earnings. Sentiment is driven by a controversy (Peter Obi account). I'd choose \"Research deeper\" because the memo must direct to verify filings and further data, and the technicals are not supportive. Actually, let me consider: The presence of price, liquidity, consensus data means we are not \"Insufficient data\". Between Watch and Research deeper: \"Research deeper\" suggests we need more research before deciding. Given missing earnings/dividend/book value and unclear narrative, \"Research deeper\" fits. I'll go with \"Research deeper\".\n\nHmm, but maybe \"Watch\" is more neutral. Let me look at the JSON: recommendation must be one of the five. I'll pick \"Research deeper\".\n\nWait, reconsider: The memo should include Technical Setup: \"What the deterministic metrics say; entry/target/stop only if evidence supports them, else N/A.\" So entry/target/stop likely N/A because no evidence supports them. The JSON entry_range, target_1, target_2, stop_loss \u2014 if N/A, what to put? The example shows values. Since we must not invent, we should put \"N/A\" or similar. The instruction: \"Do not invent entry/target/stop prices.\" So in JSON, entry_range etc. should be \"N/A\" (or null?). The schema says strings like \"e.g., $150.00 - $155.00\". I'll put \"N/A\" for each. But maybe they expect actual numbers only if supported. I'll put \"N/A\".\n\nNow compute scores:\n- technical_score: 1-10. Deterministic metrics: price 20.10, 20SMA 19.17 (price above short SMA), 50/200 SMA equal to price (flat long-term), RSI 63.83 (neutral-bullish, not overbought), MACD all zeros (no momentum), volatility 58.62% (very high), Monte Carlo upside 22.5% (low). Overall technical picture: neutral to weak, no trend, high volatility. Score maybe 4 or 5. Let's think: price above 20-day SMA (bullish short), RSI 63.8 (bullish momentum but not overbought), but MACD flat (no trend), price at long SMAs (neutral), high vol. I'd give technical_score 4/10. Maybe 5? Let's be consistent: The presence of some bullish signals (price > 20SMA, RSI>50) but flat MACD and high volatility and low upside probability. I'll say 4.\n\n- fundamental_score: fundamentals incomplete (no earnings, P/E, yield, book value). Sector FINANCIAL SERVICES. Market cap large (NGN 1.27T). But missing profitability metrics. Score low, maybe 3. Since we cannot assess, but data present partially. I'd give 3.\n\n-",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 20.25,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 21.05,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 20.65,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 20.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 20.7,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 20.6,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 20.4,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 19.9,
-      "Volume": NaN
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 20.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 19.5,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 19.4,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 18.8,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 18.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 18.0,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 17.9,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 18.15,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 18.15,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 18.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 18.2,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 18.35,
-      "Volume": NaN
+      "Volume": 0.0
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 18.35,
-      "Volume": NaN
+      "Close": 18.25,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 20.6,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 20.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 19.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 20.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-31T00:00:00",
+      "Close": 20.1,
+      "Volume": 21041422.0
     }
   ]
 }

@@ -2,521 +2,525 @@
   "symbol": "AAPL",
   "name": "Apple Inc.",
   "market": "US",
-  "price": 281.739990234375,
+  "price": 337.3299865722656,
   "change_pct": 0.0,
-  "rsi": 35.34635132980358,
-  "volatility": 28.20238518684785,
-  "recommendation": "Strong Sell",
-  "overall_rating": 4,
-  "technical_score": 2,
-  "fundamental_score": 7,
-  "sentiment_score": 4,
-  "risk_score": 3,
-  "entry_range": "$274.00 - $275.00",
-  "target_1": "$269.35",
-  "target_2": "$262.00",
-  "stop_loss": "$278.00",
-  "report_md": "# Investment Memo: Apple Inc. (AAPL)\n\n**Date:** October 26, 2023\n\n---\n\n## 1. Executive Summary\n\n**Core Thesis: Strong Sell (for Long Positions) / Short Opportunity**\n\nApple Inc. (AAPL) presents a compelling short opportunity in the short-to-medium term, driven by a confluence of bearish technical signals, negative market sentiment, and significant valuation concerns. While Apple's fundamental health remains stellar, its premium valuation leaves it vulnerable to corrections amidst current headwinds. Investors holding long positions are advised to consider reducing exposure, while aggressive traders may explore short positions.\n\n**Key Reasons:**\n\n*   **Technical Breakdown:** AAPL is exhibiting a strong bearish bias, trading significantly below its short-to-medium term moving averages with unequivocally bearish momentum indicators. A Monte Carlo simulation indicates a very low probability of significant near-term upside.\n*   **Negative Sentiment & Headwinds:** Recent news highlights quadrupling component costs, Apple passing AI-driven chip costs to consumers (leading to a 6% stock drop), and a key executive defection from the Vision Pro division. This narrative is creating substantial short-term pressure.\n*   **Elevated Valuation:** Despite robust financial health, AAPL's valuation multiples (P/E, P/B, PEG) are significantly elevated, suggesting the stock is overvalued and priced for perfection, increasing downside risk in a challenging environment.\n\n---\n\n## 2. Technical Setup & Action Plan\n\n**Verdict:** Strong Bearish Bias \u2013 Initiate Short Position\n\nAAPL's price action and momentum indicators strongly suggest further downside in the immediate term. A confirmed breakdown below key support levels would validate a short entry.\n\n*   **Recommended Entry Range (Short):** **$274.00 - $275.00**\n    *   *Action:* Enter on a confirmed break below the 30-day low of $275.15, signaling a continuation of the downtrend.\n*   **Target Price 1:** **$269.35**\n    *   *Rationale:* This level represents the critical 200-day Simple Moving Average, a significant long-term support.\n*   **Target Price 2:** **$262.00**\n    *   *Rationale:* A potential extension of the downside if the 200-day SMA fails to hold, considering the stock's historical volatility.\n*   **Stop-Loss Level:** **$278.00**\n    *   *Rationale:* Place just above the previous 30-day low. A reclaim of this level would invalidate the short thesis and suggest a potential reversal.\n\n---\n\n## 3. Fundamental Health vs. Sector\n\n**Verdict:** Stellar Financial Health, but Significantly Overvalued\n\nApple Inc. demonstrates exceptional financial strength, profitability, and cash generation, solidifying its position as a market leader.\n\n*   **Financial Strength:** The company boasts outstanding profitability (27.15% Profit Margin, 32.28% Operating Margin) and robust revenue growth (16.6% YoY) for its scale. Its Free Cash Flow of $101.09 billion is unparalleled, providing immense financial flexibility. While liquidity ratios (Quick Ratio 0.91, Current Ratio 1.07) appear tight, Apple's rapid inventory turnover and cash conversion mitigate these concerns. Total Debt/Equity at 79.55% is manageable given its cash generation.\n*   **Valuation Concerns:** Despite its fundamental prowess, AAPL is significantly overvalued based on traditional metrics. Its Trailing P/E of 34.15, Forward P/E of 29.32, Price-to-Book of 38.81, and PEG Ratio of 2.29 are all elevated compared to the broader market and many peers, indicating a substantial premium that may not be sustainable in the current environment.\n*   **Data Anomaly:** The reported Dividend Yield of 38.0% is highly anomalous and has been disregarded in this analysis as it is inconsistent with Apple's historical payouts and financial profile.\n\n---\n\n## 4. Sentiment & Market Narrative\n\n**Verdict:** Predominantly Bearish\n\nCurrent market sentiment surrounding Apple is predominantly negative, overshadowing long-term optimism.\n\n*   **Immediate Headwinds:** News flows are dominated by reports of quadrupling component costs, Apple's decision to pass AI-driven chip costs onto consumers (contributing to a recent 6% stock drop), and the defection of a key executive from the Vision Pro and Smart Glasses division to OpenAI. These factors are fueling concerns about profitability, competitive positioning in AI/AR/VR, and immediate stock performance.\n*   **Valuation Scrutiny:** Valuation concerns are amplified by the current negative news, with sources like GuruFocus explicitly stating the stock is overvalued.\n*   **Mixed Long-Term Signals:** While there are positive long-term indicators such as future product innovations (foldable iPhone, camera-equipped AirPods for 2027) and some institutional buying, these are currently outweighed by the immediate negative catalysts and trimming of positions by other large investors. Analyst bullishness post-WWDC26 is noted but not enough to counter the prevailing bearish sentiment.\n\n---\n\n## 5. Risk Warnings & Guidelines\n\n**Risk Score:** 3/10 (Blue-chip with current headwinds and valuation concerns)\n\n**Primary Risk Factors:**\n\n*   **Valuation Risk:** Apple's elevated valuation multiples leave it susceptible to significant corrections if growth expectations are not met or if market sentiment shifts away from high-multiple stocks.\n*   **Sentiment & Headwind Risk:** The current negative narrative surrounding cost pressures, competitive challenges, and executive talent could lead to sustained downward pressure or increased volatility.\n*   **Market Volatility:** While a mega-cap, AAPL's annualized historical volatility of 28.20% and Beta of 1.086 indicate it can experience significant price swings, amplifying overall market movements.\n\n**Risk Mitigation Guidelines (for Short Position):**\n\n1.  **Position Sizing:** Given the inherent risks of shorting, especially a fundamentally strong blue-chip, employ a conservative position size (e.g., 1-2% of portfolio capital) to manage exposure to potential rapid reversals or short squeezes.\n2.  **Entry Strategy:** Execute the short only on a confirmed breakdown below the specified entry range ($274.00 - $275.00) to minimize false signals and ensure momentum is on your side.\n3.  **Strict Stop-Loss Orders:** Adhere rigorously to the defined stop-loss level ($278.00). Short positions carry theoretically unlimited upside risk, making a disciplined stop-loss crucial for capital preservation.\n4.  **Limit Orders:** Utilize limit orders for both entry and exit to ensure trades are executed at your desired prices, providing greater control despite AAPL's exceptional liquidity.\n5.  **Continuous Monitoring:** Closely track Apple's upcoming earnings, product announcements, and news regarding component costs, competitive landscape, and AI strategy. Be prepared to adjust or exit the position if sentiment or technicals show signs of a bullish reversal.\n6.  **Diversification:** Ensure this short position is part of a well-diversified portfolio to mitigate company-specific risks.\n\n---\n\n```json\n{\n  \"recommendation\": \"Strong Sell\",\n  \"technical_score\": 2,\n  \"fundamental_score\": 7,\n  \"sentiment_score\": 4,\n  \"risk_score\": 3,\n  \"overall_rating\": 4,\n  \"entry_range\": \"$274.00 - $275.00\",\n  \"target_1\": \"$269.35\",\n  \"target_2\": \"$262.00\",\n  \"stop_loss\": \"$278.00\"\n}\n```",
+  "confidence": null,
+  "sources": [],
+  "value_traded": null,
+  "market_cap": null,
+  "rsi": 45.259014642589314,
+  "volatility": 29.11749189153693,
+  "recommendation": "Research deeper",
+  "overall_rating": 6,
+  "technical_score": 5,
+  "fundamental_score": 5,
+  "sentiment_score": 5,
+  "risk_score": 7,
+  "entry_range": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "stop_loss": "N/A",
+  "report_md": "We need to produce a research memo in clean Markdown, with sections: Executive Summary, Technical Setup, Fundamental Health vs. Sector, Sentiment & Market Narrative, Risk Warnings & Guidelines. Also output final JSON metadata block.\n\nGiven data:\n\n- Stock: AAPL (Apple Inc.), market US.\n- Deterministic technical metrics:\n  - Current Price: 337.33\n  - 20-day SMA: 340.91\n  - 50-day SMA: 345.54\n  - 200-day SMA: 313.71\n  - RSI-14: 45.26 (below 30? Actually 45 is neutral, not oversold)\n  - MACD Line: -1.5422\n  - MACD Signal Line: -1.8316\n  - MACD Histogram: 0.2894 (positive small)\n  - Annualized Historical Volatility: 29.12%\n  - Monte Carlo Probability of reaching 15% upside in 30 days: 9.0%\n  - 30-day Low: 326.57\n  - 30-day High: 358.54\n\n- Fundamental data:\n  - Long Name: Apple Inc.\n  - Sector: Technology\n  - Industry: Consumer Electronics\n  - Market Cap: 4902140510208 (that's ~4.902 trillion? Wait that seems off; maybe it's in millions? Let's parse: 4,902,140,510,208? That would be huge. Possibly they wrote \"Market Cap: 4902140510208\" meaning $4.902 trillion? But Apple's market cap is around $5 trillion? Actually as of 2023, Apple market cap ~$2.7 trillion. In 2026 maybe higher. We'll treat as given.)\n  - P/E Ratio (Trailing): 37.564587\n  - P/E Forward: 31.905031\n  - PEG Ratio: 3.81\n  - Price-to-Book (P/B): 43.735252\n  - EV/EBITDA: 28.806\n  - Beta: 1.071\n  - Dividend Yield: 32.0 (very high)\n  - Profit Margin: 27.604%\n  - Operating Margin: 33.009997%\n  - Revenue Growth YoY: 11.70%\n  - Total Debt/Equity: 84.286 (high leverage)\n  - Quick Ratio: 0.827\n  - Current Ratio: 1.023\n  - Free Cash Flow: 105658376192 (~$105.66 billion)\n  \n- Recent headlines (unverified sentiment):\n  List many items about Apple stock holdings boosted by wealth management, Q4 earnings loom, trending stock, UBS expects fall, etc. Many positive and some negative.\n\nWe need to synthesize into memo.\n\nKey points for analysis:\n\nTechnical: \n- Current price 337.33 is below 20-day SMA (340.91) but above 50-day SMA (345.54)? Actually 20-day SMA > current? No, 20-day SMA = 340.91 > current 337.33, so price is below short-term SMA. It's also below 50-day SMA (345.54). However above 200-day SMA (313.71). So price is between 20 and 50 day moving averages, indicating possible downtrend or consolidation. The MACD histogram is positive (0.2894), but MACD line is -1.5422 and signal -1.8316, meaning MACD is below signal, which suggests bearish momentum? Usually if MACD line < signal line, it's bearish. Here MACD line -1.5422, signal -1.8316 => MACD line is higher than signal? Actually -1.5422 > -1.8316 (less negative), so MACD line is above signal line? Wait typical MACD histogram = MACD line - signal line. If histogram positive, then MACD line > signal line. Here histogram is 0.2894 positive, meaning MACD line (-1.5422) minus signal (-1.8316) = 0.2894. So MACD line is indeed above the signal line (since less negative). That indicates bullish crossover recently. But historically, when MACD line crosses above signal, it's a bullish sign. However currently MACD line is still negative, but above signal line. Not sure.\n\nRSI 45.26 is neutral, not overbought (>70) nor oversold (<30).\n\nVolatility 29.12% annualized.\n\nProbability of 15% upside in 30 days: 9% chance (low probability). So modest upside potential.\n\n30-day low 326.57, high 358.54. Current 337.33 near middle.\n\nFundamental health:\n- Market cap large.\n- P/E trailing 37.56, forward 31.90. Higher trailing P/E may indicate growth expectations, but forward lower suggests expected decline? Typically forward P/E more accurate for future. P/E ratio high relative to sector? For tech, average P/E maybe ~20-25. So 31.9 forward is elevated.\n- PEG ratio 3.81 > 1 indicates growth not fully priced.\n- Price-to-book 43.7 extremely high, suggesting overvaluation on book value.\n- EV/EBITDA 28.8 moderate.\n- Dividend yield 32% very high, unusual; Apple has dividend yield around 0.5% typically. 32% suggests perhaps a mistake or special yield? Could be a typo. Might be 3.2%? But we must use given numbers.\n- Beta 1.07 slightly above market, meaning more volatile.\n- Debt/Equity 84.286 high leverage, concerning.\n- Quick ratio 0.827 < 1, liquidity somewhat tight.\n- Current ratio 1.023 just above 1.\n- Free cash flow $105.66B strong.\n- Revenue growth 11.7% YoY moderate.\n- Profit margins high (~27%).\n\nSector: Technology, consumer electronics. Apple is leader.\n\nSentiment from headlines: Mixed. Some positive: \"Apple Rises 24% YTD\", \"Apple Closes In On World's Most Valuable Company Crown \u2014 iPhone Duo Preorders, China AI Rollout\". Others: \"UBS Expects Apple Stock Price to Fall in 2027\", \"Apple Inc. is Attracting Investor Attention\". Also \"Apple Rises 25% in a Year: Buy, Sell or Hold?\" etc. So overall positive sentiment about Apple's product launches and AI. But also caution about valuation, high debt, and potential price drop per UBS.\n\nRisk warnings: high leverage, quick ratio below 1, volatility moderate-high, beta >1, P/E high, PEG >1, dividend yield unusually high (maybe risk of cut?), macroeconomic factors.\n\nNow we need to decide recommendation label: Watch / Research deeper / Entry zone / Avoid / Insufficient data.\n\nGiven we have deterministic metrics showing price below key moving averages, MACD positive but still negative, RSI neutral, low probability of big upside, high debt, high P/B, high PEG, and mixed news. I'd lean \"Research deeper\" or \"Watch\". Since there is enough data to form a view but not enough to give clear entry/target/stop. The prompt says: \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" We have price, moving averages, RSI, MACD, volatility, probability, fundamentals, headlines. So we can produce a watch/recommendation.\n\nLet's evaluate each component:\n\nTechnical: Price 337.33, 20-day SMA 340.91 (price below), 50-day SMA 345.54 (price below), 200-day SMA 313.71 (price above). This suggests medium-term trend up (above 200-day) but short-term down. Could be a bounce. RSI 45 suggests no overbought/oversold. MACD histogram positive small. Probability of 15% upside in 30 days only 9%, so modest. So technicals suggest slight recovery potential but uncertain.\n\nFundamentals: Strong profit margins, free cash flow, revenue growth moderate, high dividend yield (suspicious). Leverage high (debt/equity 84).",
   "price_history": [
     {
-      "Date": "2026-04-02T00:00:00",
-      "Close": 275.97723388671875,
-      "Volume": 90545700
+      "Date": "2026-11-08T00:00:00",
+      "Close": 304.6784973144531,
+      "Volume": 37476700
     },
     {
-      "Date": "2026-05-02T00:00:00",
-      "Close": 275.3983459472656,
-      "Volume": 52977400
+      "Date": "2026-12-08T00:00:00",
+      "Close": 302.0205078125,
+      "Volume": 41657800
     },
     {
-      "Date": "2026-06-02T00:00:00",
-      "Close": 277.6042175292969,
-      "Volume": 50453400
+      "Date": "2026-08-13T00:00:00",
+      "Close": 305.0282287597656,
+      "Volume": 40349300
     },
     {
-      "Date": "2026-09-02T00:00:00",
-      "Close": 274.3672180175781,
-      "Volume": 44623400
+      "Date": "2026-08-14T00:00:00",
+      "Close": 305.6977233886719,
+      "Volume": 28229400
     },
     {
-      "Date": "2026-10-02T00:00:00",
-      "Close": 273.4280700683594,
-      "Volume": 34376900
+      "Date": "2026-08-17T00:00:00",
+      "Close": 305.35797119140625,
+      "Volume": 38169300
     },
     {
-      "Date": "2026-11-02T00:00:00",
-      "Close": 275.24639892578125,
-      "Volume": 51931300
+      "Date": "2026-08-18T00:00:00",
+      "Close": 309.79461669921875,
+      "Volume": 53424500
     },
     {
-      "Date": "2026-12-02T00:00:00",
-      "Close": 261.4891052246094,
-      "Volume": 81077200
+      "Date": "2026-08-19T00:00:00",
+      "Close": 316.5894470214844,
+      "Volume": 50505600
     },
     {
-      "Date": "2026-02-13T00:00:00",
-      "Close": 255.5445556640625,
-      "Volume": 56290700
+      "Date": "2026-08-20T00:00:00",
+      "Close": 311.0636291503906,
+      "Volume": 40959200
     },
     {
-      "Date": "2026-02-17T00:00:00",
-      "Close": 263.6371154785156,
-      "Volume": 58469100
+      "Date": "2026-08-21T00:00:00",
+      "Close": 309.1151428222656,
+      "Volume": 46876800
     },
     {
-      "Date": "2026-02-18T00:00:00",
-      "Close": 264.106689453125,
-      "Volume": 34203300
+      "Date": "2026-08-24T00:00:00",
+      "Close": 310.1043701171875,
+      "Volume": 34673600
     },
     {
-      "Date": "2026-02-19T00:00:00",
-      "Close": 260.3401184082031,
-      "Volume": 30845300
+      "Date": "2026-08-25T00:00:00",
+      "Close": 309.6647033691406,
+      "Volume": 25869800
     },
     {
-      "Date": "2026-02-20T00:00:00",
-      "Close": 264.3364562988281,
-      "Volume": 42070500
+      "Date": "2026-08-26T00:00:00",
+      "Close": 313.2120361328125,
+      "Volume": 34024500
     },
     {
-      "Date": "2026-02-23T00:00:00",
-      "Close": 265.9349670410156,
-      "Volume": 37308200
+      "Date": "2026-08-27T00:00:00",
+      "Close": 314.3411560058594,
+      "Volume": 32419200
     },
     {
-      "Date": "2026-02-24T00:00:00",
-      "Close": 271.8895263671875,
-      "Volume": 47014600
+      "Date": "2026-08-28T00:00:00",
+      "Close": 319.457275390625,
+      "Volume": 38649400
     },
     {
-      "Date": "2026-02-25T00:00:00",
-      "Close": 273.97760009765625,
-      "Volume": 33714300
+      "Date": "2026-08-31T00:00:00",
+      "Close": 316.60943603515625,
+      "Volume": 41242700
     },
     {
-      "Date": "2026-02-26T00:00:00",
-      "Close": 272.6987609863281,
-      "Volume": 32345100
+      "Date": "2026-01-09T00:00:00",
+      "Close": 324.8831481933594,
+      "Volume": 53167400
     },
     {
-      "Date": "2026-02-27T00:00:00",
-      "Close": 263.93682861328125,
-      "Volume": 72366500
+      "Date": "2026-02-09T00:00:00",
+      "Close": 324.7132568359375,
+      "Volume": 33776400
     },
     {
-      "Date": "2026-02-03T00:00:00",
-      "Close": 264.476318359375,
-      "Volume": 41827900
+      "Date": "2026-03-09T00:00:00",
+      "Close": 327.9607849121094,
+      "Volume": 37225800
     },
     {
-      "Date": "2026-03-03T00:00:00",
-      "Close": 263.5072326660156,
-      "Volume": 38568900
+      "Date": "2026-04-09T00:00:00",
+      "Close": 319.72705078125,
+      "Volume": 39606900
     },
     {
-      "Date": "2026-04-03T00:00:00",
-      "Close": 262.2783508300781,
-      "Volume": 39803100
+      "Date": "2026-08-09T00:00:00",
+      "Close": 315.97991943359375,
+      "Volume": 35477100
     },
     {
-      "Date": "2026-05-03T00:00:00",
-      "Close": 260.0504150390625,
-      "Volume": 49658600
+      "Date": "2026-09-09T00:00:00",
+      "Close": 315.1005859375,
+      "Volume": 65640000
     },
     {
-      "Date": "2026-06-03T00:00:00",
-      "Close": 257.2229919433594,
-      "Volume": 41120000
+      "Date": "2026-10-09T00:00:00",
+      "Close": 326.3220520019531,
+      "Volume": 70011900
     },
     {
-      "Date": "2026-09-03T00:00:00",
-      "Close": 259.6407775878906,
-      "Volume": 38218500
+      "Date": "2026-11-09T00:00:00",
+      "Close": 332.0177001953125,
+      "Volume": 50716900
     },
     {
-      "Date": "2026-10-03T00:00:00",
-      "Close": 260.58990478515625,
-      "Volume": 30590800
+      "Date": "2026-09-14T00:00:00",
+      "Close": 332.82708740234375,
+      "Volume": 39269100
     },
     {
-      "Date": "2026-11-03T00:00:00",
-      "Close": 260.5699157714844,
-      "Volume": 26218900
+      "Date": "2026-09-15T00:00:00",
+      "Close": 331.08843994140625,
+      "Volume": 31748200
     },
     {
-      "Date": "2026-12-03T00:00:00",
-      "Close": 255.52456665039065,
-      "Volume": 40794000
+      "Date": "2026-09-16T00:00:00",
+      "Close": 332.1576232910156,
+      "Volume": 35981000
     },
     {
-      "Date": "2026-03-13T00:00:00",
-      "Close": 249.8897705078125,
-      "Volume": 36930000
+      "Date": "2026-09-17T00:00:00",
+      "Close": 336.744140625,
+      "Volume": 36700200
     },
     {
-      "Date": "2026-03-16T00:00:00",
-      "Close": 252.58729553222656,
-      "Volume": 32074200
+      "Date": "2026-09-18T00:00:00",
+      "Close": 335.8747863769531,
+      "Volume": 86588200
     },
     {
-      "Date": "2026-03-17T00:00:00",
-      "Close": 253.99598693847656,
-      "Volume": 32361600
+      "Date": "2026-09-21T00:00:00",
+      "Close": 338.72265625,
+      "Volume": 34999200
     },
     {
-      "Date": "2026-03-18T00:00:00",
-      "Close": 249.7099456787109,
-      "Volume": 35757900
+      "Date": "2026-09-22T00:00:00",
+      "Close": 339.4920349121094,
+      "Volume": 40711800
     },
     {
-      "Date": "2026-03-19T00:00:00",
-      "Close": 248.73085021972656,
-      "Volume": 34864100
+      "Date": "2026-09-23T00:00:00",
+      "Close": 336.76409912109375,
+      "Volume": 31658800
     },
     {
-      "Date": "2026-03-20T00:00:00",
-      "Close": 247.76173400878903,
-      "Volume": 88331100
+      "Date": "2026-09-24T00:00:00",
+      "Close": 335.66497802734375,
+      "Volume": 24733100
     },
     {
-      "Date": "2026-03-23T00:00:00",
-      "Close": 251.25851440429688,
-      "Volume": 40546100
+      "Date": "2026-09-25T00:00:00",
+      "Close": 340.8110656738281,
+      "Volume": 30002500
     },
     {
-      "Date": "2026-03-24T00:00:00",
-      "Close": 251.4083709716797,
-      "Volume": 45152300
+      "Date": "2026-09-28T00:00:00",
+      "Close": 338.14306640625,
+      "Volume": 32820800
     },
     {
-      "Date": "2026-03-25T00:00:00",
-      "Close": 252.3874664306641,
-      "Volume": 28476700
+      "Date": "2026-09-29T00:00:00",
+      "Close": 329.14990234375,
+      "Volume": 38478000
     },
     {
-      "Date": "2026-03-26T00:00:00",
-      "Close": 252.6572265625,
-      "Volume": 41796700
+      "Date": "2026-09-30T00:00:00",
+      "Close": 332.76715087890625,
+      "Volume": 49988600
     },
     {
-      "Date": "2026-03-27T00:00:00",
-      "Close": 248.57098388671875,
-      "Volume": 47900000
+      "Date": "2026-01-10T00:00:00",
+      "Close": 330.0692138671875,
+      "Volume": 36306300
     },
     {
-      "Date": "2026-03-30T00:00:00",
-      "Close": 246.40298461914065,
-      "Volume": 39446200
+      "Date": "2026-02-10T00:00:00",
+      "Close": 333.4366455078125,
+      "Volume": 33278600
     },
     {
-      "Date": "2026-03-31T00:00:00",
-      "Close": 253.55638122558597,
-      "Volume": 49598100
+      "Date": "2026-05-10T00:00:00",
+      "Close": 332.63726806640625,
+      "Volume": 34400900
     },
     {
-      "Date": "2026-01-04T00:00:00",
-      "Close": 255.3946990966797,
-      "Volume": 40059400
+      "Date": "2026-06-10T00:00:00",
+      "Close": 333.376708984375,
+      "Volume": 30449000
     },
     {
-      "Date": "2026-02-04T00:00:00",
-      "Close": 255.68443298339844,
-      "Volume": 31289400
+      "Date": "2026-07-10T00:00:00",
+      "Close": 336.4143981933594,
+      "Volume": 34147900
     },
     {
-      "Date": "2026-06-04T00:00:00",
-      "Close": 258.6217041015625,
-      "Volume": 29329900
+      "Date": "2026-08-10T00:00:00",
+      "Close": 340.16156005859375,
+      "Volume": 35332400
     },
     {
-      "Date": "2026-07-04T00:00:00",
-      "Close": 253.26666259765625,
-      "Volume": 62148000
+      "Date": "2026-09-10T00:00:00",
+      "Close": 336.3844299316406,
+      "Volume": 37881200
     },
     {
-      "Date": "2026-08-04T00:00:00",
-      "Close": 258.66168212890625,
-      "Volume": 41032800
+      "Date": "2026-12-10T00:00:00",
+      "Close": 340.71112060546875,
+      "Volume": 25900600
     },
     {
-      "Date": "2026-09-04T00:00:00",
-      "Close": 260.2502136230469,
-      "Volume": 28121600
+      "Date": "2026-10-13T00:00:00",
+      "Close": 341.0108947753906,
+      "Volume": 38983800
     },
     {
-      "Date": "2026-10-04T00:00:00",
-      "Close": 260.240234375,
-      "Volume": 31291500
+      "Date": "2026-10-14T00:00:00",
+      "Close": 342.6996154785156,
+      "Volume": 50061100
     },
     {
-      "Date": "2026-04-13T00:00:00",
-      "Close": 258.96142578125,
-      "Volume": 36234700
+      "Date": "2026-10-15T00:00:00",
+      "Close": 341.7403259277344,
+      "Volume": 39767300
     },
     {
-      "Date": "2026-04-14T00:00:00",
-      "Close": 258.5917358398437,
-      "Volume": 48370700
+      "Date": "2026-10-16T00:00:00",
+      "Close": 343.19921875,
+      "Volume": 59946400
     },
     {
-      "Date": "2026-04-15T00:00:00",
-      "Close": 266.18475341796875,
-      "Volume": 49913500
+      "Date": "2026-10-19T00:00:00",
+      "Close": 342.67962646484375,
+      "Volume": 34573200
     },
     {
-      "Date": "2026-04-16T00:00:00",
-      "Close": 263.15753173828125,
-      "Volume": 43323100
+      "Date": "2026-10-20T00:00:00",
+      "Close": 339.24224853515625,
+      "Volume": 35851400
     },
     {
-      "Date": "2026-04-17T00:00:00",
-      "Close": 269.98126220703125,
-      "Volume": 61436200
+      "Date": "2026-10-21T00:00:00",
+      "Close": 343.72882080078125,
+      "Volume": 35614100
     },
     {
-      "Date": "2026-04-20T00:00:00",
-      "Close": 272.79864501953125,
-      "Volume": 36590200
+      "Date": "2026-10-22T00:00:00",
+      "Close": 347.95562744140625,
+      "Volume": 46898900
     },
     {
-      "Date": "2026-04-21T00:00:00",
-      "Close": 265.9250183105469,
-      "Volume": 50209800
+      "Date": "2026-10-23T00:00:00",
+      "Close": 347.46600341796875,
+      "Volume": 39539700
     },
     {
-      "Date": "2026-04-22T00:00:00",
-      "Close": 272.9185791015625,
-      "Volume": 43249200
+      "Date": "2026-10-26T00:00:00",
+      "Close": 343.6488952636719,
+      "Volume": 42743600
     },
     {
-      "Date": "2026-04-23T00:00:00",
-      "Close": 273.1783142089844,
-      "Volume": 33399600
+      "Date": "2026-10-27T00:00:00",
+      "Close": 346.83648681640625,
+      "Volume": 39984400
     },
     {
-      "Date": "2026-04-24T00:00:00",
-      "Close": 270.8104858398437,
-      "Volume": 38157100
+      "Date": "2026-10-28T00:00:00",
+      "Close": 343.5689392089844,
+      "Volume": 35714300
     },
     {
-      "Date": "2026-04-27T00:00:00",
-      "Close": 267.3636474609375,
-      "Volume": 41466800
+      "Date": "2026-10-29T00:00:00",
+      "Close": 348.6451110839844,
+      "Volume": 42582100
     },
     {
-      "Date": "2026-04-28T00:00:00",
-      "Close": 270.4608154296875,
-      "Volume": 40018900
+      "Date": "2026-10-30T00:00:00",
+      "Close": 344.36834716796875,
+      "Volume": 67841600
     },
     {
-      "Date": "2026-04-29T00:00:00",
-      "Close": 269.9213256835937,
-      "Volume": 30047900
+      "Date": "2026-02-11T00:00:00",
+      "Close": 338.0631408691406,
+      "Volume": 64757700
     },
     {
-      "Date": "2026-04-30T00:00:00",
-      "Close": 271.1002502441406,
-      "Volume": 91848200
+      "Date": "2026-03-11T00:00:00",
+      "Close": 331.64801025390625,
+      "Volume": 63160000
     },
     {
-      "Date": "2026-01-05T00:00:00",
-      "Close": 279.88214111328125,
-      "Volume": 79915400
+      "Date": "2026-04-11T00:00:00",
+      "Close": 349.2446594238281,
+      "Volume": 89637700
     },
     {
-      "Date": "2026-04-05T00:00:00",
-      "Close": 276.5751647949219,
-      "Volume": 46668400
+      "Date": "2026-05-11T00:00:00",
+      "Close": 343.90869140625,
+      "Volume": 75678900
     },
     {
-      "Date": "2026-05-05T00:00:00",
-      "Close": 283.9184265136719,
-      "Volume": 49311700
+      "Date": "2026-06-11T00:00:00",
+      "Close": 342.11004638671875,
+      "Volume": 44703800
     },
     {
-      "Date": "2026-06-05T00:00:00",
-      "Close": 287.245361328125,
-      "Volume": 58336100
+      "Date": "2026-09-11T00:00:00",
+      "Close": 350.4237365722656,
+      "Volume": 48753100
     },
     {
-      "Date": "2026-07-05T00:00:00",
-      "Close": 287.1754150390625,
-      "Volume": 45224300
+      "Date": "2026-10-11T00:00:00",
+      "Close": 348.2453918457031,
+      "Volume": 29756100
     },
     {
-      "Date": "2026-08-05T00:00:00",
-      "Close": 293.0500183105469,
-      "Volume": 52692800
+      "Date": "2026-11-11T00:00:00",
+      "Close": 355.3599853515625,
+      "Volume": 34453500
     },
     {
-      "Date": "2026-11-05T00:00:00",
-      "Close": 292.67999267578125,
-      "Volume": 42247300
+      "Date": "2026-12-11T00:00:00",
+      "Close": 354.8800048828125,
+      "Volume": 31875000
     },
     {
-      "Date": "2026-12-05T00:00:00",
-      "Close": 294.79998779296875,
-      "Volume": 45748100
+      "Date": "2026-11-13T00:00:00",
+      "Close": 356.2699890136719,
+      "Volume": 40027500
     },
     {
-      "Date": "2026-05-13T00:00:00",
-      "Close": 298.8699951171875,
-      "Volume": 52684300
+      "Date": "2026-11-16T00:00:00",
+      "Close": 352.7799987792969,
+      "Volume": 50292200
     },
     {
-      "Date": "2026-05-14T00:00:00",
-      "Close": 298.2099914550781,
-      "Volume": 35324900
+      "Date": "2026-11-17T00:00:00",
+      "Close": 351.9100036621094,
+      "Volume": 37407500
     },
     {
-      "Date": "2026-05-15T00:00:00",
-      "Close": 300.2300109863281,
-      "Volume": 54862800
+      "Date": "2026-11-18T00:00:00",
+      "Close": 352.45001220703125,
+      "Volume": 34209900
     },
     {
-      "Date": "2026-05-18T00:00:00",
-      "Close": 297.8399963378906,
-      "Volume": 34483000
+      "Date": "2026-11-19T00:00:00",
+      "Close": 349.2099914550781,
+      "Volume": 40906900
     },
     {
-      "Date": "2026-05-19T00:00:00",
-      "Close": 298.9700012207031,
-      "Volume": 42243600
+      "Date": "2026-11-20T00:00:00",
+      "Close": 342.55999755859375,
+      "Volume": 80692500
     },
     {
-      "Date": "2026-05-20T00:00:00",
-      "Close": 302.25,
-      "Volume": 38229800
+      "Date": "2026-11-23T00:00:00",
+      "Close": 349.0799865722656,
+      "Volume": 58588700
     },
     {
-      "Date": "2026-05-21T00:00:00",
-      "Close": 304.989990234375,
-      "Volume": 42965100
+      "Date": "2026-11-24T00:00:00",
+      "Close": 354.07000732421875,
+      "Volume": 41270400
     },
     {
-      "Date": "2026-05-22T00:00:00",
-      "Close": 308.82000732421875,
-      "Volume": 43670200
+      "Date": "2026-11-25T00:00:00",
+      "Close": 355.5799865722656,
+      "Volume": 54285300
     },
     {
-      "Date": "2026-05-26T00:00:00",
-      "Close": 308.3299865722656,
-      "Volume": 48000500
+      "Date": "2026-11-27T00:00:00",
+      "Close": 358.5400085449219,
+      "Volume": 22683900
     },
     {
-      "Date": "2026-05-27T00:00:00",
-      "Close": 310.8500061035156,
-      "Volume": 50430900
+      "Date": "2026-11-30T00:00:00",
+      "Close": 354.0,
+      "Volume": 62214900
     },
     {
-      "Date": "2026-05-28T00:00:00",
-      "Close": 312.510009765625,
-      "Volume": 48220400
+      "Date": "2026-01-12T00:00:00",
+      "Close": 351.19000244140625,
+      "Volume": 38480700
     },
     {
-      "Date": "2026-05-29T00:00:00",
-      "Close": 312.0599975585937,
-      "Volume": 70026800
+      "Date": "2026-02-12T00:00:00",
+      "Close": 350.95001220703125,
+      "Volume": 30797300
     },
     {
-      "Date": "2026-01-06T00:00:00",
-      "Close": 306.3099975585937,
-      "Volume": 48849900
+      "Date": "2026-03-12T00:00:00",
+      "Close": 346.8500061035156,
+      "Volume": 33543900
     },
     {
-      "Date": "2026-02-06T00:00:00",
-      "Close": 315.20001220703125,
-      "Volume": 44534700
+      "Date": "2026-04-12T00:00:00",
+      "Close": 345.8699951171875,
+      "Volume": 34402400
     },
     {
-      "Date": "2026-03-06T00:00:00",
-      "Close": 310.260009765625,
-      "Volume": 50836700
+      "Date": "2026-07-12T00:00:00",
+      "Close": 349.4599914550781,
+      "Volume": 30014900
     },
     {
-      "Date": "2026-04-06T00:00:00",
-      "Close": 311.2300109863281,
-      "Volume": 44869100
+      "Date": "2026-08-12T00:00:00",
+      "Close": 354.04998779296875,
+      "Volume": 38081400
     },
     {
-      "Date": "2026-05-06T00:00:00",
-      "Close": 307.3399963378906,
-      "Volume": 65310500
+      "Date": "2026-09-12T00:00:00",
+      "Close": 352.2699890136719,
+      "Volume": 31704400
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 301.5400085449219,
-      "Volume": 77949100
+      "Date": "2026-10-12T00:00:00",
+      "Close": 341.42999267578125,
+      "Volume": 40286200
     },
     {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 290.54998779296875,
-      "Volume": 70108800
+      "Date": "2026-11-12T00:00:00",
+      "Close": 338.6499938964844,
+      "Volume": 41327100
     },
     {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 291.5799865722656,
-      "Volume": 52793300
+      "Date": "2026-12-14T00:00:00",
+      "Close": 332.6700134277344,
+      "Volume": 46795800
     },
     {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 295.6300048828125,
-      "Volume": 42572500
+      "Date": "2026-12-15T00:00:00",
+      "Close": 327.67999267578125,
+      "Volume": 39987700
     },
     {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 291.1300048828125,
-      "Volume": 38742100
+      "Date": "2026-12-16T00:00:00",
+      "Close": 326.57000732421875,
+      "Volume": 55215800
     },
     {
-      "Date": "2026-06-15T00:00:00",
-      "Close": 296.4200134277344,
-      "Volume": 45732600
+      "Date": "2026-12-17T00:00:00",
+      "Close": 328.7300109863281,
+      "Volume": 62630900
     },
     {
-      "Date": "2026-06-16T00:00:00",
-      "Close": 299.239990234375,
-      "Volume": 39874400
+      "Date": "2026-12-18T00:00:00",
+      "Close": 337.760009765625,
+      "Volume": 146206200
     },
     {
-      "Date": "2026-06-17T00:00:00",
-      "Close": 295.95001220703125,
-      "Volume": 42745100
+      "Date": "2026-12-21T00:00:00",
+      "Close": 342.010009765625,
+      "Volume": 39083800
     },
     {
-      "Date": "2026-06-18T00:00:00",
-      "Close": 298.010009765625,
-      "Volume": 85962200
+      "Date": "2026-12-22T00:00:00",
+      "Close": 341.5400085449219,
+      "Volume": 32541400
     },
     {
-      "Date": "2026-06-22T00:00:00",
-      "Close": 297.010009765625,
-      "Volume": 44879900
+      "Date": "2026-12-23T00:00:00",
+      "Close": 342.42999267578125,
+      "Volume": 24436300
     },
     {
-      "Date": "2026-06-23T00:00:00",
-      "Close": 294.29998779296875,
-      "Volume": 52010900
+      "Date": "2026-12-24T00:00:00",
+      "Close": 345.6700134277344,
+      "Volume": 12929900
     },
     {
-      "Date": "2026-06-24T00:00:00",
-      "Close": 293.0799865722656,
-      "Volume": 53081900
+      "Date": "2026-12-28T00:00:00",
+      "Close": 343.760009765625,
+      "Volume": 22996200
     },
     {
-      "Date": "2026-06-25T00:00:00",
-      "Close": 275.1499938964844,
-      "Volume": 107013700
+      "Date": "2026-12-29T00:00:00",
+      "Close": 343.3999938964844,
+      "Volume": 20693500
     },
     {
-      "Date": "2026-06-26T00:00:00",
-      "Close": 283.7799987792969,
-      "Volume": 261775500
+      "Date": "2026-12-30T00:00:00",
+      "Close": 339.9800109863281,
+      "Volume": 27779700
     },
     {
-      "Date": "2026-06-29T00:00:00",
-      "Close": 281.739990234375,
-      "Volume": 66368400
+      "Date": "2026-12-31T00:00:00",
+      "Close": 337.3299865722656,
+      "Volume": 26279100
     }
   ]
 }
