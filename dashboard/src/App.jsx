@@ -215,7 +215,7 @@ export default function App(){
       </header>
 
       {dataStatus && dataStatus.status && (dataStatus.status!=='fresh' || true) && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : dataStatus.status==='fresh' ? `Data fresh • Last synced ${dataStatus.generated_at?new Date(dataStatus.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'unknown'} • ${dataStatus.analysed??''}/${dataStatus.total??''} analysed. Prices are delayed; NGX trade date is in each stock detail.` : `Research data may be stale${dataStatus.generated_at?` • Last synced ${new Date(dataStatus.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`:''}. ${dataStatus.reason||'Do not treat prices or labels as current.'}`}</p></div>}
-      {tab!=='learn' && <section className="hero">
+      {tab!=='learn' && tab!=='holding' && <section className="hero">
         <div><span className="pill">Research desk</span><h2>See the crowd before you join it.</h2>
         <p>Fundamentals for <b>what</b>, technicals for <b>when</b>, sentiment and insider flow for <b>who</b>.</p></div>
         <div className="hero-stats">
@@ -225,12 +225,12 @@ export default function App(){
         </div>
       </section>}
 
-      {tab!=='learn' && <section className="index-strip" aria-label="Market overview">
+      {tab!=='learn' && tab!=='holding' && <section className="index-strip" aria-label="Market overview">
         {['NGX All-Share','Market breadth','Value traded','Data consensus'].map((x,i)=>
           <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
       </section>}
 
-      {(tab==='home'||tab==='holding') && <HoldingAnalyser stocks={stocks}/>}
+      {tab==='holding' && <HoldingAnalyser stocks={stocks}/>}
 
       {tab==='learn' && <section className="panel learn-panel" aria-label="Learn">
         <div className="panel-head"><div><h3>Learn</h3><p className="muted">Beginner principles from the Nigerian investing guidebook, organised by topic.</p></div><span>Separate from the research dashboard</span></div>
