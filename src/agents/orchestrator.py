@@ -9,10 +9,6 @@ from datetime import datetime
 from typing import Dict, Any, List, Optional
 
 from src.agents.base_agent import BaseAgent, ProviderRateLimitError
-from src.agents.technical_agent import TechnicalAgent
-from src.agents.fundamental_agent import FundamentalAgent
-from src.agents.sentiment_agent import SentimentAgent
-from src.agents.risk_agent import RiskAgent
 import math
 
 def clean_nan(obj):
@@ -33,18 +29,18 @@ class Orchestrator(BaseAgent):
     """
     
     SYSTEM_PROMPT = """You are an expert Narrative & Portfolio Manager AI Agent.
-Your job is to synthesize reports from Technical, Fundamental, Sentiment, and Risk agents into a unified, high-level investment memo.
+Your job is to synthesize deterministic metrics, fundamental data and headlines into a research memo. Research/education only, not financial advice.
 Your final memo must be formatted in clean Markdown, look extremely premium, and include:
 
-1. **Executive Summary**: Core thesis (Buy/Hold/Sell/Strong Buy/Strong Sell) and key reasons.
-2. **Technical Setup & Action Plan**: Precise entry ranges, target 1 & 2, and stop-loss levels.
+1. **Executive Summary**: Research label (Watch / Research deeper / Entry zone / Avoid / Insufficient data) and key reasons.
+2. **Technical Setup**: What the deterministic metrics say; entry/target/stop only if evidence supports them, else N/A.
 3. **Fundamental Health vs. Sector**: Brief verdict on financial strength and valuation.
 4. **Sentiment & Market Narrative**: What the news flows and public sentiment suggest.
 5. **Risk Warnings & Guidelines**: Standardized risk description and size/execution guidelines.
 
 Also, you MUST output a final JSON metadata block at the very end of your response, enclosed in ```json and ```, with these exact keys:
 {
-  "recommendation": "Strong Buy" | "Buy" | "Hold" | "Sell" | "Strong Sell",
+  "recommendation": "Watch" | "Research deeper" | "Entry zone" | "Avoid" | "Insufficient data",
   "technical_score": 1-10,
   "fundamental_score": 1-10,
   "sentiment_score": 1-10,
@@ -63,10 +59,8 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
             system_prompt=self.SYSTEM_PROMPT,
             model_name=model_name
         )
-        self.technical_agent = TechnicalAgent(model_name)
-        self.fundamental_agent = FundamentalAgent(model_name)
-        self.sentiment_agent = SentimentAgent(model_name)
-        self.risk_agent = RiskAgent(model_name)
+        # No per-lens LLM agents: deterministic metrics first, ONE synthesis
+        # call per stock (free-tier budget). See docs/LLM_PROVIDERS.md.
         
     def fetch_news_headlines(self, symbol: str, name: str, is_ngx: bool) -> str:
         """Fetch recent news RSS from Google News (free, no API key)."""
@@ -225,53 +219,24 @@ MACD Line: {tech_metrics['macd']:.4f}
 MACD Signal Line: {tech_metrics['macd_signal']:.4f}
 MACD Histogram: {tech_metrics['macd_hist']:.4f}
 Annualized Historical Volatility: {tech_metrics['volatility']:.2f}%
-Monte Carlo Probability of reaching 10% upside in 30 days: {tech_metrics['mc_prob_15pct_up']:.1f}%
+Monte Carlo Probability of reaching 15% upside in 30 days: {tech_metrics['mc_prob_15pct_up']:.1f}%
 30-day Low: {tech_metrics['min_30d']:.2f}
 30-day High: {tech_metrics['max_30d']:.2f}
 """
-        # Call Technical Agent
-        print("  Running Technical Agent...")
-        tech_report = self.technical_agent.analyze(symbol, tech_summary)
-        
-        # 2. Fundamental details
-        print("  Running Fundamental Agent...")
         fundamental_summary = self.fetch_fundamental_data(symbol, is_ngx)
-        fund_report = self.fundamental_agent.analyze(symbol, fundamental_summary)
-        
-        # 3. Sentiment details
-        print("  Running Sentiment Agent...")
         news_headlines = self.fetch_news_headlines(symbol, name, is_ngx)
-        sent_report = self.sentiment_agent.analyze(symbol, news_headlines)
-        
-        # 4. Risk details
-        print("  Running Risk Agent...")
-        risk_summary = f"""**Technical Factors**:
-- Volatility: {tech_metrics['volatility']:.2f}%
-- Price Range: 30d range [{tech_metrics['min_30d']:.2f} - {tech_metrics['max_30d']:.2f}]
-
-**Fundamental Factors**:
+        # Deterministic evidence pack -> single LLM synthesis call.
+        pipeline_context = f"""Stock: {symbol} ({name}), market: {'NGX' if is_ngx else 'US'}
+## Deterministic technical metrics (computed in Python, trust these numbers)
+{tech_summary}
+## Fundamental data available
 {fundamental_summary}
-
-**Sentiment Tone**:
-{sent_report[:500]}...
+## Recent headlines (unverified sentiment only)
+{news_headlines}
+Write the memo from this evidence only. Say Insufficient data where
+fundamentals are generic/missing. Do not invent entry/target/stop prices.
 """
-        risk_report = self.risk_agent.analyze(symbol, risk_summary)
-        
-        # 5. Narrative integration
-        print("  Running Narrative Agent (Orchestrator)...")
-        pipeline_context = f"""
-### Technical Analysis Report:
-{tech_report}
-
-### Fundamental Analysis Report:
-{fund_report}
-
-### Sentiment Analysis Report:
-{sent_report}
-
-### Risk Analysis Report:
-{risk_report}
-"""
+        print("  Running single synthesis call (deterministic metrics first)...")
         narrative_report = self.run(pipeline_context, temperature=0.2)
         
         # Extract the JSON block from the narrative report
@@ -291,7 +256,7 @@ Monte Carlo Probability of reaching 10% upside in 30 days: {tech_metrics['mc_pro
             print(f"  [WARNING] Could not parse metadata block: {e}")
             
         # Parse output metadata, fallbacks if missing
-        rec = json_meta.get("recommendation", "Hold")
+        rec = json_meta.get("recommendation", "Insufficient data")
         overall = json_meta.get("overall_rating", 5)
         
         # Create standard detail response

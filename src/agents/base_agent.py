@@ -4,17 +4,11 @@ import time
 import requests
 import ssl
 import re
+import json
+import hashlib
 from typing import Dict, Any, Optional
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
-
-# Disable SSL verification globally to prevent certificate verify failed errors on Windows
-try:
-    ssl._create_default_https_context = ssl._create_unverified_context
-    import urllib3
-    urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-except Exception:
-    pass
 
 try:
     import google.generativeai as genai
@@ -47,6 +41,86 @@ def _retry_after_seconds(exc):
         return max(0, int((dt - datetime.now(timezone.utc)).total_seconds()))
     except Exception: return None
 
+# --- Free-tier provider rotation + budget (Equity Lens) ---
+# One primary provider per day (rotated), others are fallback ONLY on
+# 429/503/auth/model errors. Deterministic metrics run first in the
+# orchestrator; the LLM is called once per stock for synthesis.
+PROVIDER_SPECS = {
+    # name: (key env vars, model env, default model, OpenAI-compatible base or None)
+    "groq": (("GROQ_API_KEY",), "GROQ_MODEL", "llama-3.3-70b-versatile", "https://api.groq.com/openai/v1"),
+    "openrouter": (("OPENROUTER_API_KEY",), "OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct:free", "https://openrouter.ai/api/v1"),
+    "gemini": (("GEMINI_API_KEY",), "GEMINI_MODEL", "gemini-flash-latest", None),
+    "openai": (("OPENAI_API_KEY",), "OPENAI_MODEL", "gpt-4o-mini", "https://api.openai.com/v1"),
+    "cloudflare": (("CLOUDFLARE_API_TOKEN", "CLOUDFLARE_ACCOUNT_ID"), "CLOUDFLARE_MODEL",
+                   "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "cloudflare"),
+    "anthropic": (("ANTHROPIC_API_KEY",), "ANTHROPIC_MODEL", "claude-3-5-haiku-latest", None),
+}
+DEFAULT_ORDER = "groq,openrouter,gemini,openai,cloudflare,anthropic"
+
+def configured_providers(model_name=None):
+    order = [x.strip().lower() for x in os.environ.get("LLM_PROVIDER_ORDER", DEFAULT_ORDER).split(",") if x.strip()]
+    out = []
+    for name in order:
+        spec = PROVIDER_SPECS.get(name)
+        if not spec: continue
+        key_envs, model_env, default_model, base = spec
+        if all(os.environ.get(k) for k in key_envs):
+            model = os.environ.get(model_env) or (model_name if name == "openai" else None) or default_model
+            out.append((name, os.environ[key_envs[0]], model))
+    # Daily rotation: primary changes by day so free quotas are spread;
+    # LLM_PRIMARY_PROVIDER pins one; LLM_ROTATION=none keeps fixed order.
+    primary = os.environ.get("LLM_PRIMARY_PROVIDER", "").strip().lower()
+    if primary and any(p[0] == primary for p in out):
+        out.sort(key=lambda p: p[0] != primary)
+    elif os.environ.get("LLM_ROTATION", "daily").lower() == "daily" and len(out) > 1:
+        shift = datetime.now(timezone.utc).timetuple().tm_yday % len(out)
+        out = out[shift:] + out[:shift]
+    return out
+
+class _Budget:
+    """Per-day/run call cap + prompt cache, persisted to LLM_CACHE_PATH.
+    In GitHub Actions the file only persists if the workflow caches it;
+    within a run it still dedupes identical prompts and caps calls."""
+    _run_calls = 0
+    @staticmethod
+    def _path(): return os.environ.get("LLM_CACHE_PATH", ".cache/llm_cache.json")
+    @classmethod
+    def _load(cls):
+        try: return json.load(open(cls._path(), encoding="utf-8"))
+        except Exception: return {"days": {}, "cache": {}}
+    @classmethod
+    def _save(cls, data):
+        try:
+            os.makedirs(os.path.dirname(cls._path()) or ".", exist_ok=True)
+            json.dump(data, open(cls._path(), "w", encoding="utf-8"))
+        except Exception: pass
+    @classmethod
+    def key(cls, system, prompt):
+        return hashlib.sha256((system + "\0" + prompt).encode()).hexdigest()
+    @classmethod
+    def cached(cls, system, prompt):
+        ttl = float(os.environ.get("LLM_CACHE_TTL_HOURS", "20")) * 3600
+        hit = cls._load().get("cache", {}).get(cls.key(system, prompt))
+        if hit and time.time() - hit.get("ts", 0) < ttl: return hit.get("text")
+        return None
+    @classmethod
+    def store(cls, system, prompt, text):
+        data = cls._load(); data.setdefault("cache", {})[cls.key(system, prompt)] = {"ts": time.time(), "text": text}
+        cls._save(data)
+    @classmethod
+    def charge(cls):
+        """Count one HTTP attempt; raise ProviderRateLimitError at cap."""
+        daily_cap = int(os.environ.get("LLM_DAILY_CALL_BUDGET", "20"))
+        run_cap = int(os.environ.get("LLM_RUN_CALL_BUDGET", str(daily_cap)))
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        data = cls._load(); used = data.setdefault("days", {}).get(today, 0)
+        if used >= daily_cap or cls._run_calls >= run_cap:
+            raise ProviderRateLimitError(
+                f"LLM budget cap reached (today {used}/{daily_cap}, run {cls._run_calls}/{run_cap}); "
+                "failing fast, raise LLM_DAILY_CALL_BUDGET to spend more free quota")
+        data["days"][today] = used + 1; cls._run_calls += 1; cls._save(data)
+
+
 class BaseAgent:
     _exhausted_until = {}  # provider -> epoch; shared across agents/stocks
 
@@ -59,19 +133,7 @@ class BaseAgent:
         self.name = name
         self.system_prompt = system_prompt
         
-        # Provider order: OpenAI first when available (Gemini model 404s
-        # previously killed every stock while a valid OpenAI key sat unused),
-        # then Gemini, then Anthropic. run() falls through on failure.
-        self.providers = []
-        if os.environ.get("OPENAI_API_KEY"):
-            self.providers.append(("openai", os.environ["OPENAI_API_KEY"],
-                                   os.environ.get("OPENAI_MODEL") or model_name or "gpt-4o-mini"))
-        if os.environ.get("GEMINI_API_KEY"):
-            self.providers.append(("gemini", os.environ["GEMINI_API_KEY"],
-                                   os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"))
-        if os.environ.get("ANTHROPIC_API_KEY"):
-            self.providers.append(("anthropic", os.environ["ANTHROPIC_API_KEY"],
-                                   os.environ.get("ANTHROPIC_MODEL") or "claude-3-5-haiku-latest"))
+        self.providers = configured_providers(model_name)
         if self.providers:
             self.provider, self.api_key, self.model_name = self.providers[0]
             print(f"[INFO] {self.name}: provider={self.provider} model={self.model_name} "
@@ -88,6 +150,9 @@ class BaseAgent:
             if os.environ.get("ALLOW_MOCK_ANALYSIS") == "1":
                 return self._run_mock(prompt)
             raise RuntimeError(f"{self.name}: no LLM API key configured; refusing mock analysis")
+        hit=_Budget.cached(self.system_prompt,prompt)
+        if hit is not None:
+            print(f"  [CACHE] {self.name}: cached synthesis, 0 LLM calls"); return hit
         errors=[]; rate_limited=[]
         for provider, api_key, model_name in self.providers:
             until=BaseAgent._exhausted_until.get(provider,0)
@@ -96,9 +161,13 @@ class BaseAgent:
             self.provider,self.api_key,self.model_name=provider,api_key,model_name
             for attempt in range(max(1,retries)):
                 try:
-                    if provider=="gemini": return self._run_gemini(prompt,temperature)
-                    if provider=="openai": return self._run_openai(prompt,temperature)
-                    return self._run_anthropic(prompt,temperature)
+                    _Budget.charge()
+                    if provider=="gemini": text=self._run_gemini(prompt,temperature)
+                    elif provider=="anthropic": text=self._run_anthropic(prompt,temperature)
+                    else: text=self._run_openai_compatible(provider,prompt,temperature)
+                    _Budget.store(self.system_prompt,prompt,text); return text
+                except ProviderRateLimitError:
+                    raise
                 except Exception as e:
                     code=_status_code(e); errors.append(f"{provider}/{model_name}: {e}")
                     print(f"  [ERROR] {self.name} {provider} attempt {attempt+1}/{retries}: {e}")
@@ -141,36 +210,36 @@ class BaseAgent:
             },
             "generationConfig": {
                 "temperature": temperature,
-                "maxOutputTokens": 8192
+                "maxOutputTokens": int(os.environ.get("LLM_MAX_TOKENS","1800"))
             }
         }
         
-        response = requests.post(url, headers=headers, json=payload, timeout=20, verify=False)
+        response = requests.post(url, headers=headers, json=payload, timeout=20, verify=True)
         response.raise_for_status()
         res_json = response.json()
         return res_json["candidates"][0]["content"]["parts"][0]["text"]
 
-    def _run_openai(self, prompt: str, temperature: float) -> str:
-        """Call OpenAI API via direct HTTP request."""
-        url = "https://api.openai.com/v1/chat/completions"
-        headers = {
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {self.api_key}"
-        }
-        payload = {
-            "model": self.model_name,
-            "messages": [
-                {"role": "system", "content": self.system_prompt},
-                {"role": "user", "content": prompt}
-            ],
-            "temperature": temperature,
-            "max_tokens": 4096
-        }
-        
-        response = requests.post(url, headers=headers, json=payload, timeout=20, verify=False)
+    def _run_openai_compatible(self, provider, prompt, temperature):
+        """OpenAI, Groq, OpenRouter (:free models) and Cloudflare Workers AI
+        all speak POST /chat/completions with a Bearer key."""
+        base = PROVIDER_SPECS[provider][3]
+        if provider == "cloudflare":
+            base = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/ai/v1"
+        headers = {"Content-Type": "application/json", "Authorization": f"Bearer {self.api_key}"}
+        if provider == "openrouter":
+            headers["HTTP-Referer"] = os.environ.get("OPENROUTER_HTTP_REFERER", "https://benjam007.github.io/Stock-Analyzer/")
+            headers["X-Title"] = "Equity Lens"
+        payload = {"model": self.model_name,
+                   "messages": [{"role": "system", "content": self.system_prompt},
+                                {"role": "user", "content": prompt}],
+                   "temperature": temperature,
+                   "max_tokens": int(os.environ.get("LLM_MAX_TOKENS", "1800"))}
+        response = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=30, verify=True)
         response.raise_for_status()
-        res_json = response.json()
-        return res_json["choices"][0]["message"]["content"]
+        return response.json()["choices"][0]["message"]["content"]
+
+    def _run_openai(self, prompt, temperature):
+        return self._run_openai_compatible("openai", prompt, temperature)
 
     def _run_anthropic(self, prompt: str, temperature: float) -> str:
         """Call Anthropic API via direct HTTP request."""
@@ -187,10 +256,10 @@ class BaseAgent:
                 {"role": "user", "content": prompt}
             ],
             "temperature": temperature,
-            "max_tokens": 4096
+            "max_tokens": int(os.environ.get("LLM_MAX_TOKENS","1800"))
         }
         
-        response = requests.post(url, headers=headers, json=payload, timeout=20, verify=False)
+        response = requests.post(url, headers=headers, json=payload, timeout=20, verify=True)
         response.raise_for_status()
         res_json = response.json()
         return res_json["content"][0]["text"]

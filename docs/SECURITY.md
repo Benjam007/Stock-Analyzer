@@ -44,3 +44,11 @@ Proper fix, when local execution is approved: run `npm install` inside
 Regenerating the lockfile inside CI and committing it back automatically is
 possible but not recommended without review: it can mask dependency changes
 and create noisy bot commits. Prefer a reviewed local regeneration.
+
+## Free LLM providers
+
+Optional extra secrets: `GROQ_API_KEY`, `OPENROUTER_API_KEY`,
+`CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`. Rotation, budget caps and
+the exact add-a-key steps are in `docs/LLM_PROVIDERS.md`. A secret only
+reaches the pipeline once `.github/workflows/daily_analysis.yml` maps it in
+the pipeline step `env:` block.
