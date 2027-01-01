@@ -79,11 +79,11 @@ export default function App(){
 
     <main id="main-content">
       <header className="topbar">
-        <div><p className="eyebrow">NGX-first equity research</p><h1>Equity Lens</h1><p className="sub">What to research, when to wait, and who is moving. NGX first, with US equities planned for the future.</p></div>
+        <div><p className="eyebrow">NGX-first equity research</p><h1>Equity Lens</h1><p className="sub">What to research, when to wait, and who is moving.</p></div>
         <button type="button" className="icon-btn" onClick={loadSummary} disabled={loading} aria-label={loading?'Refreshing data':'Refresh data' }><RefreshCw size={18} className={loading?'spin':''}/></button>
       </header>
 
-      {dataStatus && dataStatus.status && dataStatus.status!=='fresh' && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : `Showing ${dataStatus.status} research data${dataStatus.generated_at?` from ${dataStatus.generated_at}`:''}. ${dataStatus.reason||'Fresh analysis did not complete; do not treat prices or labels as current.'}`}</p></div>}
+      {dataStatus && dataStatus.status && dataStatus.status!=='fresh' && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : `Research data may be stale${dataStatus.generated_at?` • Last synced ${new Date(dataStatus.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`:''}. ${dataStatus.reason||'Do not treat prices or labels as current.'}`}</p></div>}
       <section className="hero">
         <div><span className="pill">Research desk</span><h2>See the crowd before you join it.</h2>
         <p>Fundamentals for <b>what</b>, technicals for <b>when</b>, sentiment and insider flow for <b>who</b>.</p></div>
