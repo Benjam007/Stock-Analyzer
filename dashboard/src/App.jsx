@@ -26,11 +26,7 @@ function normalizeLabel(rating){
 function money(stock){
   if(stock?.price==null) return '—';
   const cur = stock.market==='NGX' ? '₦' : '$';
-  return cur + Number(stock.price).toLocaleString(undefined,{maximumFractionDigits:2});
-}
-function Spark({positive=true}){
-  const pts = positive ? '0,26 18,22 36,24 54,14 72,16 90,6' : '0,8 18,12 36,10 54,20 72,18 90,28';
-  return <svg className="spark" viewBox="0 0 90 34" aria-hidden="true"><polyline points={pts} fill="none" stroke={positive?'#22c55e':'#ef4444'} strokeWidth="2.5" strokeLinecap="round"/></svg>;
+  const n=Number(stock.price); return Number.isFinite(n)?cur+n.toLocaleString(undefined,{maximumFractionDigits:2}):'—';
 }
 
 export default function App(){
@@ -70,19 +66,19 @@ export default function App(){
   const counts=useMemo(()=>Object.fromEntries(LABELS.slice(1).map(l=>[l,stocks.filter(s=>normalizeLabel(s.recommendation)===l).length])),[stocks]);
   const selectedStock=stocks.find(s=>s.symbol===selected);
 
-  return <div className="app">
+  return <div className="app"><a className="skip-link" href="#main-content">Skip to research</a>
     <aside className="sidebar">
       <div className="brand"><div className="logo">◉</div><div><strong>Equity Lens</strong><span>NGX-first research desk</span></div></div>
       <p className="welcome">Welcome back,<br/><b>Benjamin</b></p>
       {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'News & events'],['portfolio',Briefcase,'Portfolio']].map(([id,Icon,text])=>
-        <button key={id} className={tab===id?'nav active':'nav'} onClick={()=>setTab(id)}><Icon size={18}/>{text}</button>)}
+        <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'nav active':'nav'} onClick={()=>setTab(id)}><Icon size={18}/>{text}</button>)}
       <div className="side-note"><ShieldAlert size={16}/> Research & education only. Not financial advice. No guaranteed returns.</div>
     </aside>
 
-    <main>
+    <main id="main-content">
       <header className="topbar">
         <div><p className="eyebrow">NGX-first equity research</p><h1>Equity Lens</h1><p className="sub">What to research, when to wait, and who is moving. NGX first, with US equities planned for the future.</p></div>
-        <button className="icon-btn" onClick={loadSummary} aria-label="Refresh data"><RefreshCw size={18}/></button>
+        <button type="button" className="icon-btn" onClick={loadSummary} disabled={loading} aria-label={loading?'Refreshing data':'Refresh data' }><RefreshCw size={18} className={loading?'spin':''}/></button>
       </header>
 
       <section className="hero">
@@ -97,7 +93,7 @@ export default function App(){
 
       <section className="index-strip" aria-label="Market overview">
         {['NGX All-Share','Market breadth','Value traded','Data consensus'].map((x,i)=>
-          <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><Spark positive={i!==1}/><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
+          <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
       </section>
 
       {(tab==='home'||tab==='portfolio') && <section className="panel">
@@ -109,16 +105,15 @@ export default function App(){
 
       {(tab==='home'||tab==='watchlist') && <section className="panel">
         <div className="panel-head"><h3>Watchlist</h3><span>{filtered.length} shown</span></div>
-        <label className="search"><Search size={18}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search ticker or company"/></label>
-        <div className="chips">{LABELS.map(l=><button key={l} className={label===l?'chip active':'chip'} onClick={()=>setLabel(l)}>{l}</button>)}</div>
-        {loading && <p className="muted">Loading research data…</p>}
-        {error && <p className="error">{error}</p>}
-        {!loading && !filtered.length && <div className="empty"><Activity/><strong>No stocks match yet</strong><span>When the pipeline publishes summary data, research cards will appear here.</span></div>}
+        <label className="search"><span className="sr-only">Search ticker or company</span><Search size={18} aria-hidden="true"/><input type="search" autoComplete="off" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search ticker or company"/></label>
+        <div className="chips">{LABELS.map(l=><button key={l} type="button" aria-pressed={label===l} className={label===l?'chip active':'chip'} onClick={()=>setLabel(l)}>{l}</button>)}</div>
+        {loading && <div className="skeleton-list" role="status" aria-label="Loading research data"><span/><span/><span/></div>}
+        {error && <div className="error-box" role="alert"><p>{error}</p><button type="button" className="text-btn" onClick={loadSummary}>Try again</button></div>}
+        {!loading && !filtered.length && <div className="empty"><Activity/><strong>No stocks match yet</strong><span>{stocks.length?'Try a different search or label.':'When the pipeline publishes summary data, research cards will appear here.'}</span>{stocks.length>0 && <button type="button" className="text-btn" onClick={()=>{setQuery('');setLabel('ALL');}}>Clear search and filters</button>}</div>}
         <div className="stock-list">{filtered.map(s=>{const lab=normalizeLabel(s.recommendation);const up=(s.change_pct||0)>=0;return (
-          <button key={s.symbol} className={selected===s.symbol?'stock selected':'stock'} onClick={()=>setSelected(s.symbol)}>
+          <button key={s.symbol} type="button" aria-pressed={selected===s.symbol} className={selected===s.symbol?'stock selected':'stock'} onClick={()=>setSelected(s.symbol)}>
             <span className="avatar">{s.symbol?.slice(0,1)}</span>
             <span className="stock-main"><strong>{s.symbol}</strong><small>{s.name} · {s.market||'Market'}</small><em className={`label ${lab.replaceAll(' ','-').toLowerCase()}`}>{lab}</em></span>
-            <Spark positive={up}/>
             <span className="price"><strong>{money(s)}</strong><small className={up?'up':'down'}>{up?<ArrowUpRight size={13}/>:<ArrowDownRight size={13}/>} {s.change_pct!=null?`${Number(s.change_pct).toFixed(2)}%`:'—'}</small></span>
           </button>)})}</div>
       </section>}
@@ -131,9 +126,9 @@ export default function App(){
           {EVENTS.map(e=><div className="event" key={e.title}><span>{e.date} · {e.tickers}</span><strong>{e.title}</strong><p>{e.body}</p></div>)}</article>
       </section>}
 
-      {selectedStock && <section className="panel detail">
+      {selectedStock && <section className="panel detail" aria-live="polite">
         <div className="panel-head"><div><span className="eyebrow">Stock detail</span><h3>{selectedStock.symbol} · {selectedStock.name}</h3></div>
-        <em className="label research-deeper">{normalizeLabel(selectedStock.recommendation)}</em></div>
+        <em className={`label ${normalizeLabel(selectedStock.recommendation).replaceAll(' ','-').toLowerCase()}`}>{normalizeLabel(selectedStock.recommendation)}</em></div>
         <div className="metrics">
           {[['Price in data file',money(selectedStock)],['RSI',selectedStock.rsi?.toFixed?.(1)??'—'],['Volatility',selectedStock.volatility?`${Number(selectedStock.volatility).toFixed(1)}%`:'—'],['Risk score',selectedStock.risk_score??'—'],['Fundamental score',selectedStock.fundamental_score??'—'],['Sentiment score',selectedStock.sentiment_score??'—']].map(([k,v])=><div key={k}><span>{k}</span><strong>{v}</strong></div>)}
         </div>
@@ -146,7 +141,7 @@ export default function App(){
 
     <nav className="bottom-nav">
       {[['home',Home,'Home'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'Events'],['portfolio',Briefcase,'Portfolio']].map(([id,Icon,text])=>
-        <button key={id} className={tab===id?'active':''} onClick={()=>setTab(id)}><Icon size={20}/><span>{text}</span></button>)}
+        <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'active':''} onClick={()=>setTab(id)}><Icon size={20}/><span>{text}</span></button>)}
     </nav>
   </div>;
 }
