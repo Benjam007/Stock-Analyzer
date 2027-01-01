@@ -1,12 +1,30 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, RefreshCw, Home, ListFilter, Newspaper, Briefcase, ShieldAlert, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
+import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
 import Markdown from 'markdown-to-jsx';
 
 const LABELS = ['ALL','Watch','Research deeper','Entry zone','Avoid','Insufficient data'];
-const HOLDINGS = [
-  { symbol:'ZENITHBANK', name:'Zenith Bank', units:43, note:'Possible long-term dividend accumulation' },
-  { symbol:'UBA', name:'United Bank for Africa', units:117, note:'Watch TOE / Heirs related-party flow' },
-  { symbol:'INTENEGINS', name:'International Energy Insurance', units:3500, note:'Exit watch: ₦4.50 strength / ₦3.35 near break-even' },
+const SECTORS = {
+  ZENITHBANK:'Banks',GTCO:'Banks',UBA:'Banks',FIRSTHOLDCO:'Banks',ACCESSCORP:'Banks',FIDELITYBK:'Banks',STANBIC:'Banks',FCMB:'Banks',
+  MTNN:'Telecoms',AIRTELAFRI:'Telecoms',
+  DANGCEM:'Cement & industrials',BUACEMENT:'Cement & industrials',HBMNG:'Cement & industrials',
+  BUAFOODS:'Consumer & food',DANGSUGAR:'Consumer & food',NASCON:'Consumer & food',NESTLE:'Consumer & food',NB:'Consumer & food',GUINNESS:'Consumer & food',UNILEVER:'Consumer & food',PZ:'Consumer & food',
+  DANGREF:'Energy',SEPLAT:'Energy',ARADEL:'Energy',OANDO:'Energy',TRANSCORP:'Energy & conglomerate',
+  INTENEGINS:'Insurance',AIICO:'Insurance',MANSARD:'Insurance',NEM:'Insurance',
+  NGXGROUP:'Market infrastructure',PRESCO:'Agriculture',OKOMUOIL:'Agriculture',ZICHIS:'Agriculture',
+  AAPL:'US tech',MSFT:'US tech',NVDA:'US tech',TSLA:'US tech',AMD:'US tech',
+};
+const LEARN = [
+  {title:'1. Emergency fund before stocks',body:'Money you may need soon should not depend on a market recovery. Build a starter buffer in a low-volatility, liquid place first; invest only long-horizon money.'},
+  {title:'2. Saving is not investing',body:'Saving protects near-term goals. Investing buys ownership in real businesses for long-term growth, with real risk of loss. Match the tool to the time horizon.'},
+  {title:'3. What, when, who',body:'Fundamentals decide what is worth owning. Technicals only help with when. Sentiment and insider flow show who is moving. No single lens is enough.'},
+  {title:'4. Quality before cheapness',body:'Check profit, operating cash flow, debt, dividend cover and governance. A low price-to-book or high yield can be a warning, not a bargain, until you know why.'},
+  {title:'5. Valuation and margin of safety',body:'Compare P/E, price-to-book and dividend yield with sector, history, inflation and Treasury-bill or money-market alternatives. Leave room to be wrong.'},
+  {title:'6. Liquidity: can you exit?',body:'Before buying any small NGX stock, check average daily value traded and spread. Thin stocks can gap, hit price limits and trap sellers.'},
+  {title:'7. Diversify on purpose',body:'Spread across sectors and asset classes, stage entries, and cap any single stock. A teaching example of 25% in one name is concentrated for a beginner.'},
+  {title:'8. Dividends are not guaranteed',body:'Read yield with earnings quality and payout sustainability. Past dividends can pause when capital, regulation or cash flow demands it.'},
+  {title:'9. Crowd cycle',body:'Quiet accumulation, recognition, popularity, distribution, neglect. Ask which phase you are joining and who is selling to you at this price.'},
+  {title:'10. Scams and verification',body:'Verify SEC licensing, never send investment money to personal accounts, and confirm prices, filings and dividends at primary sources. Guaranteed returns are a red flag.'},
+  {title:'How labels work here',body:'Watch = monitor. Research deeper = evidence is interesting, verify filings. Entry zone = quality, valuation, liquidity and timing align for research, not an instruction to buy. Avoid / Insufficient data = risk or evidence fails the gate.'},
 ];
 const EVENTS = [
   { title:'TOE assumes Seplat chairmanship', date:'1 Jan 2027', tickers:'SEPLAT · UBA · TRANSCORP', body:'Governance/control catalyst. Research deeper at most; watch insider filings, related-party deals and capital allocation.' },
@@ -37,6 +55,7 @@ export default function App(){
   const [error,setError]=useState('');
   const [query,setQuery]=useState('');
   const [label,setLabel]=useState('ALL');
+  const [sector,setSector]=useState('ALL');
   const [tab,setTab]=useState('home');
   const [dataStatus,setDataStatus]=useState(null);
 
@@ -62,8 +81,10 @@ export default function App(){
   const filtered=useMemo(()=>stocks.filter(s=>{
     const q=query.toLowerCase();
     return (!q || s.symbol?.toLowerCase().includes(q) || s.name?.toLowerCase().includes(q)) &&
-      (label==='ALL' || normalizeLabel(s.recommendation)===label);
-  }),[stocks,query,label]);
+      (label==='ALL' || normalizeLabel(s.recommendation)===label) &&
+      (sector==='ALL' || (s.sector||SECTORS[s.symbol]||'Other')===sector);
+  }),[stocks,query,label,sector]);
+  const sectors=useMemo(()=>['ALL',...new Set(stocks.map(s=>s.sector||SECTORS[s.symbol]||'Other'))],[stocks]);
 
   const counts=useMemo(()=>Object.fromEntries(LABELS.slice(1).map(l=>[l,stocks.filter(s=>normalizeLabel(s.recommendation)===l).length])),[stocks]);
   const selectedStock=stocks.find(s=>s.symbol===selected);
@@ -71,8 +92,8 @@ export default function App(){
   return <div className="app"><a className="skip-link" href="#main-content">Skip to research</a>
     <aside className="sidebar">
       <div className="brand"><div className="logo">◉</div><div><strong>Equity Lens</strong><span>NGX-first research desk</span></div></div>
-      <p className="welcome">Welcome back,<br/><b>Benjamin</b></p>
-      {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'News & events'],['portfolio',Briefcase,'Portfolio']].map(([id,Icon,text])=>
+      <p className="welcome">A shared research desk<br/><b>Learn before you leap</b></p>
+      {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'News & events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
         <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'nav active':'nav'} onClick={()=>setTab(id)}><Icon size={18}/>{text}</button>)}
       <div className="side-note"><ShieldAlert size={16}/> Research & education only. Not financial advice. No guaranteed returns.</div>
     </aside>
@@ -99,24 +120,24 @@ export default function App(){
           <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
       </section>
 
-      {(tab==='home'||tab==='portfolio') && <section className="panel">
-        <div className="panel-head"><h3>Your holdings watch</h3><span>Units you confirmed</span></div>
-        <div className="holding-grid">{HOLDINGS.map(h=>{const s=stocks.find(x=>x.symbol===h.symbol);return <article key={h.symbol} className="holding">
-          <div className="avatar">{h.symbol.slice(0,1)}</div><div><strong>{h.symbol}</strong><span>{h.name}</span><small>{h.units.toLocaleString()} units · {h.note}</small></div>
-          <b>{s?money(s):'—'}</b></article>})}</div>
+      {(tab==='home'||tab==='learn') && <section className="panel">
+        <div className="panel-head"><h3>Learn: beginner principles</h3><span>From the Nigerian investing guidebook, updated</span></div>
+        <div className="learn-grid">{LEARN.map(x=><article key={x.title} className="learn-card"><strong>{x.title}</strong><p>{x.body}</p></article>)}</div>
+        <p className="muted disclaimer"><ShieldAlert size={15}/> Education and research only, not financial advice or a recommendation to buy or sell any security. Prices can be delayed or stale; verify at NGX/company filings and consider a licensed adviser for personal decisions.</p>
       </section>}
 
       {(tab==='home'||tab==='watchlist') && <section className="panel">
         <div className="panel-head"><h3>Watchlist</h3><span>{filtered.length} shown</span></div>
         <label className="search"><span className="sr-only">Search ticker or company</span><Search size={18} aria-hidden="true"/><input type="search" autoComplete="off" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search ticker or company"/></label>
         <div className="chips">{LABELS.map(l=><button key={l} type="button" aria-pressed={label===l} className={label===l?'chip active':'chip'} onClick={()=>setLabel(l)}>{l}</button>)}</div>
+        <div className="chips" aria-label="Filter by sector">{sectors.map(x=><button key={x} type="button" aria-pressed={sector===x} className={sector===x?'chip active':'chip'} onClick={()=>setSector(x)}>{x}</button>)}</div>
         {loading && <div className="skeleton-list" role="status" aria-label="Loading research data"><span/><span/><span/></div>}
         {error && <div className="error-box" role="alert"><p>{error}</p><button type="button" className="text-btn" onClick={loadSummary}>Try again</button></div>}
-        {!loading && !filtered.length && <div className="empty"><Activity/><strong>No stocks match yet</strong><span>{stocks.length?'Try a different search or label.':'When the pipeline publishes summary data, research cards will appear here.'}</span>{stocks.length>0 && <button type="button" className="text-btn" onClick={()=>{setQuery('');setLabel('ALL');}}>Clear search and filters</button>}</div>}
+        {!loading && !filtered.length && <div className="empty"><Activity/><strong>No stocks match yet</strong><span>{stocks.length?'Try a different search or label.':'When the pipeline publishes summary data, research cards will appear here.'}</span>{stocks.length>0 && <button type="button" className="text-btn" onClick={()=>{setQuery('');setLabel('ALL');setSector('ALL');}}>Clear search and filters</button>}</div>}
         <div className="stock-list">{filtered.map(s=>{const lab=normalizeLabel(s.recommendation);const up=(s.change_pct||0)>=0;return (
           <button key={s.symbol} type="button" aria-pressed={selected===s.symbol} className={selected===s.symbol?'stock selected':'stock'} onClick={()=>setSelected(s.symbol)}>
             <span className="avatar">{s.symbol?.slice(0,1)}</span>
-            <span className="stock-main"><strong>{s.symbol}</strong><small>{s.name} · {s.market||'Market'}</small><em className={`label ${lab.replaceAll(' ','-').toLowerCase()}`}>{lab}</em></span>
+            <span className="stock-main"><strong>{s.symbol}</strong><small>{s.name} · {s.sector||SECTORS[s.symbol]||s.market||'Market'}</small><em className={`label ${lab.replaceAll(' ','-').toLowerCase()}`}>{lab}</em></span>
             <span className="price"><strong>{money(s)}</strong><small className={up?'up':'down'}>{up?<ArrowUpRight size={13}/>:<ArrowDownRight size={13}/>} {s.change_pct!=null?`${Number(s.change_pct).toFixed(2)}%`:'—'}</small></span>
           </button>)})}</div>
       </section>}
@@ -139,11 +160,11 @@ export default function App(){
         {detail?.report_md ? <div className="memo"><Markdown>{detail.report_md}</Markdown></div> : <p className="muted">Detail memo not available for this ticker yet.</p>}
       </section>}
 
-      <footer>Research and education only. Verify prices, filings and dividends at primary sources before any decision.</footer>
+      <footer>Equity Lens is a shared research and education desk. Not financial advice, not a stock-tip service, and no returns are guaranteed. Verify prices, filings and dividends at primary sources before any decision.</footer>
     </main>
 
     <nav className="bottom-nav">
-      {[['home',Home,'Home'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'Events'],['portfolio',Briefcase,'Portfolio']].map(([id,Icon,text])=>
+      {[['home',Home,'Home'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'Events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
         <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'active':''} onClick={()=>setTab(id)}><Icon size={20}/><span>{text}</span></button>)}
     </nav>
   </div>;
