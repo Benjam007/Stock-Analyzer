@@ -381,6 +381,19 @@ Monte Carlo Probability of reaching 10% upside in 30 days: {tech_metrics['mc_pro
                 import traceback
                 traceback.print_exc()
                 
+        # Summary guard: never overwrite/deploy an empty or mock summary.
+        # Raising here fails the pipeline step, so dashboard build/deploy
+        # are skipped instead of silently publishing an empty dashboard.
+        if not summary_items:
+            raise RuntimeError(
+                "No stocks analysed successfully; refusing to write empty summary.json "
+                "(check LLM provider keys/models and data downloads above)")
+        mock = [i["symbol"] for i in summary_items
+                if "MOCK" in str(i.get("recommendation", "")).upper()]
+        if mock:
+            raise RuntimeError(f"Mock analysis detected for {mock}; refusing to write summary.json")
+        print(f"[SUMMARY GUARD] {len(summary_items)}/{len(stocks_list)} stocks analysed")
+
         # Write summary file
         summary_filepath = os.path.join(output_folder, "summary.json")
         cleaned_summary = clean_nan(summary_items)

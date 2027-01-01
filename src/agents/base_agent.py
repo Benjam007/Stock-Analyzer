@@ -29,59 +29,58 @@ class BaseAgent:
         self.name = name
         self.system_prompt = system_prompt
         
-        # Detect provider and set up
-        self.provider = "gemini"
-        self.api_key = ""
-        
-        # Check environment variables
+        # Provider order: OpenAI first when available (Gemini model 404s
+        # previously killed every stock while a valid OpenAI key sat unused),
+        # then Gemini, then Anthropic. run() falls through on failure.
+        self.providers = []
+        if os.environ.get("OPENAI_API_KEY"):
+            self.providers.append(("openai", os.environ["OPENAI_API_KEY"],
+                                   os.environ.get("OPENAI_MODEL") or model_name or "gpt-4o-mini"))
         if os.environ.get("GEMINI_API_KEY"):
-            self.provider = "gemini"
-            self.api_key = os.environ.get("GEMINI_API_KEY")
-            self.model_name = model_name or "gemini-2.5-flash"
-            if GEMINI_AVAILABLE:
-                genai.configure(api_key=self.api_key, transport='rest')
-        elif os.environ.get("OPENAI_API_KEY"):
-            self.provider = "openai"
-            self.api_key = os.environ.get("OPENAI_API_KEY")
-            self.model_name = model_name or "gpt-4o-mini"
-        elif os.environ.get("ANTHROPIC_API_KEY"):
-            self.provider = "anthropic"
-            self.api_key = os.environ.get("ANTHROPIC_API_KEY")
-            self.model_name = model_name or "claude-3-5-haiku-latest"
+            self.providers.append(("gemini", os.environ["GEMINI_API_KEY"],
+                                   os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"))
+        if os.environ.get("ANTHROPIC_API_KEY"):
+            self.providers.append(("anthropic", os.environ["ANTHROPIC_API_KEY"],
+                                   os.environ.get("ANTHROPIC_MODEL") or "claude-3-5-haiku-latest"))
+        if self.providers:
+            self.provider, self.api_key, self.model_name = self.providers[0]
+            print(f"[INFO] {self.name}: provider={self.provider} model={self.model_name} "
+                  f"fallbacks={[p[0] for p in self.providers[1:]]}")
         else:
-            self.provider = "mock"
-            self.model_name = "mock-model"
+            self.provider, self.api_key, self.model_name = "mock", "", "mock-model"
             print(f"[WARNING] No API key found for {self.name}. Agent will run in MOCK mode.")
 
     def run(self, prompt: str, temperature: float = 0.2, retries: int = 3) -> str:
-        """Run the agent with a user prompt, returning the text response."""
-        for attempt in range(retries):
-            try:
-                # Proactively sleep 4 seconds to respect the 15 RPM free tier limit
-                if self.provider != "mock":
-                    time.sleep(4.0)
-                    
-                if self.provider == "gemini":
-                    res = self._run_gemini(prompt, temperature)
-                elif self.provider == "openai":
-                    res = self._run_openai(prompt, temperature)
-                elif self.provider == "anthropic":
-                    res = self._run_anthropic(prompt, temperature)
-                else:
-                    res = self._run_mock(prompt)
-                return res
-            except Exception as e:
-                print(f"  [ERROR] {self.name} failed (attempt {attempt + 1}/{retries}): {e}")
-                if attempt < retries - 1:
-                    # If rate limited (429), back off for 15 seconds
-                    if "429" in str(e) or "Too Many Requests" in str(e):
-                        print("    [RATE LIMIT] Hitting Gemini API limit. Backing off for 15 seconds...")
-                        time.sleep(15)
-                    else:
-                        time.sleep(3 * (attempt + 1))
-                else:
-                    raise e
-        return ""
+        """Run with provider fallback: a failing/invalid-model provider
+        (e.g. Gemini 404) falls through to the next configured provider."""
+        if self.provider == "mock":
+            if os.environ.get("ALLOW_MOCK_ANALYSIS") == "1":
+                return self._run_mock(prompt)
+            raise RuntimeError(
+                f"{self.name}: no LLM API key configured; refusing mock analysis "
+                "(set OPENAI_API_KEY/GEMINI_API_KEY, or ALLOW_MOCK_ANALYSIS=1 locally)")
+        errors = []
+        for provider, api_key, model_name in self.providers:
+            self.provider, self.api_key, self.model_name = provider, api_key, model_name
+            for attempt in range(retries):
+                try:
+                    if provider == "gemini":
+                        time.sleep(4.0)  # respect Gemini free-tier RPM
+                        return self._run_gemini(prompt, temperature)
+                    if provider == "openai":
+                        return self._run_openai(prompt, temperature)
+                    return self._run_anthropic(prompt, temperature)
+                except Exception as e:
+                    errors.append(f"{provider}/{model_name}: {e}")
+                    print(f"  [ERROR] {self.name} {provider} attempt {attempt + 1}/{retries}: {e}")
+                    # Invalid model / auth / not-found will not heal on retry:
+                    # fall through to the next provider immediately.
+                    if any(code in str(e) for code in ("404", "401", "403", "400")):
+                        break
+                    if attempt < retries - 1:
+                        time.sleep(15 if "429" in str(e) else 3 * (attempt + 1))
+            print(f"  [FALLBACK] {self.name}: {provider} exhausted, trying next provider")
+        raise RuntimeError(f"{self.name}: all LLM providers failed: " + " | ".join(errors))
 
     def _run_gemini(self, prompt: str, temperature: float) -> str:
         """Call Gemini API using Google Generative AI SDK."""
@@ -98,8 +97,8 @@ class BaseAgent:
 
     def _run_gemini_http(self, prompt: str, temperature: float) -> str:
         """Fallback HTTP request for Gemini API."""
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model_name}:generateContent?key={self.api_key}"
-        headers = {"Content-Type": "application/json"}
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model_name}:generateContent"
+        headers = {"Content-Type": "application/json", "x-goog-api-key": self.api_key}
         payload = {
             "contents": [
                 {"role": "user", "parts": [{"text": prompt}]}
