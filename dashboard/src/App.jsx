@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
+import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
 import Markdown from 'markdown-to-jsx';
 
 const LABELS = ['ALL','Watch','Research deeper','Entry zone','Avoid','Insufficient data'];
@@ -141,7 +141,10 @@ export default function App(){
   const [label,setLabel]=useState('ALL');
   const [sector,setSector]=useState('ALL');
   const [tab,setTab]=useState('home');
-  const [dataStatus,setDataStatus]=useState(null); const [detailTab,setDetailTab]=useState('technical');
+  const [dataStatus,setDataStatus]=useState(null); const [detailTab,setDetailTab]=useState('technical'); const [detailOpen,setDetailOpen]=useState(false);
+  const openStock=(symbol)=>{setSelected(symbol);setDetailTab('technical');setDetailOpen(true);};
+  const closeDetail=()=>{setDetailOpen(false);setTab('watchlist');};
+  useEffect(()=>{if(!detailOpen)return; const prev=document.body.style.overflow; document.body.style.overflow='hidden'; const onKey=e=>{if(e.key==='Escape')closeDetail();}; window.addEventListener('keydown',onKey); return()=>{document.body.style.overflow=prev;window.removeEventListener('keydown',onKey);};},[detailOpen]);
 
   const loadSummary=async()=>{
     setLoading(true); setError('');
@@ -221,7 +224,7 @@ export default function App(){
         {error && <div className="error-box" role="alert"><p>{error}</p><button type="button" className="text-btn" onClick={loadSummary}>Try again</button></div>}
         {!loading && !filtered.length && <div className="empty"><Activity/><strong>No stocks match yet</strong><span>{stocks.length?'Try a different search or label.':'When the pipeline publishes summary data, research cards will appear here.'}</span>{stocks.length>0 && <button type="button" className="text-btn" onClick={()=>{setQuery('');setLabel('ALL');setSector('ALL');}}>Clear search and filters</button>}</div>}
         <div className="stock-list">{filtered.map(s=>{const lab=normalizeLabel(s.recommendation);const up=(s.change_pct||0)>=0;return (
-          <button key={s.symbol} type="button" aria-pressed={selected===s.symbol} className={selected===s.symbol?'stock selected':'stock'} onClick={()=>setSelected(s.symbol)}>
+          <button key={s.symbol} type="button" aria-pressed={selected===s.symbol} className={selected===s.symbol?'stock selected':'stock'} onClick={()=>openStock(s.symbol)}>
             <span className="avatar">{s.symbol?.slice(0,1)}</span>
             <span className="stock-main"><strong>{s.symbol}</strong><small>{s.name} · {s.sector||SECTORS[s.symbol]||s.market||'Market'}</small><em className={`label ${lab.replaceAll(' ','-').toLowerCase()}`}>{lab}</em></span>
             <span className="price"><strong>{money(s)}</strong><small className={up?'up':'down'}>{up?<ArrowUpRight size={13}/>:<ArrowDownRight size={13}/>} {s.change_pct!=null?`${Number(s.change_pct).toFixed(2)}%`:'—'}</small></span>
@@ -236,9 +239,8 @@ export default function App(){
           {EVENTS.map(e=><div className="event" key={e.title}><span>{e.date} · {e.tickers}</span><strong>{e.title}</strong><p>{e.body}</p></div>)}</article>
       </section>}
 
-      {selectedStock && <section className="panel detail" aria-live="polite">
-        <div className="panel-head"><div><span className="eyebrow">Stock detail</span><h3>{selectedStock.symbol} · {selectedStock.name}</h3></div>
-        <em className={`label ${normalizeLabel(selectedStock.recommendation).replaceAll(' ','-').toLowerCase()}`}>{normalizeLabel(selectedStock.recommendation)}</em></div>
+      {detailOpen && selectedStock && <div className="detail-overlay" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)closeDetail();}}><section className="panel detail detail-drawer" role="dialog" aria-modal="true" aria-label={`${selectedStock.symbol} stock detail`}>
+        <div className="detail-sticky-head"><button type="button" className="back-btn" onClick={closeDetail} autoFocus><ArrowLeft size={18}/> Back to watchlist</button><button type="button" className="icon-btn detail-close" onClick={closeDetail} aria-label="Close stock detail"><X size={18}/></button><div className="detail-title"><span className="eyebrow">Stock detail</span><h3>{selectedStock.symbol} · {selectedStock.name}</h3><em className={`label ${normalizeLabel(selectedStock.recommendation).replaceAll(' ','-').toLowerCase()}`}>{normalizeLabel(selectedStock.recommendation)}</em></div></div>
         <MetricGrid items={[['Price in data file',money(selectedStock)],['Sector',selectedStock.sector||SECTORS[selectedStock.symbol]||'—'],['Consensus',detail?.technical?.consensus?.confidence||selectedStock.confidence||'—'],['Technical score',selectedStock.technical_score??'—'],['Fundamental score',selectedStock.fundamental_score??'—'],['Sentiment score',selectedStock.sentiment_score??'—']]}/>
         <div className="chips detail-tabs" role="tablist" aria-label="Stock detail tabs">
           {[['technical','Technical'],['fundamental','Fundamental'],['sentiment','Sentiment & insider'],['memo','Memo']].map(([id,text])=>
@@ -269,8 +271,8 @@ export default function App(){
           <p className="muted">{detail.sentiment?.note}</p>
         </div>}
         {detail && detailTab==='memo' && (detail.report_md ? <div className="memo"><Markdown>{detail.report_md}</Markdown></div> : <p className="muted">Detail memo not available for this ticker yet.</p>)}
-        <p className="muted">Research prompts, not instructions. Legacy entry/target/stop stay hidden until valuation, liquidity and invalidation are verified.</p>
-      </section>}
+        <p className="muted">Research prompts, not instructions. Legacy entry/target/stop stay hidden until valuation, liquidity and invalidation are verified.</p><button type="button" className="back-btn bottom-back" onClick={closeDetail}><ArrowLeft size={18}/> Back to watchlist</button>
+      </section></div>}
 
       <footer>Equity Lens is a shared research and education desk. Not financial advice, not a stock-tip service, and no returns are guaranteed. Verify prices, filings and dividends at primary sources before any decision.</footer>
     </main>
