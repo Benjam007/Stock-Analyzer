@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight, GitCompareArrows, NotebookPen, Bell, BellRing, Download } from 'lucide-react';
+import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
 import Markdown from 'markdown-to-jsx';
 
 const LABELS = ['ALL','Watch','Research deeper','Entry zone','Avoid','Insufficient data'];
@@ -71,6 +71,61 @@ function money(stock){
 }
 
 
+
+function cleanMemo(md){
+  return String(md||'')
+    .replace(/\b(None|nan|NaN|inf|-inf)\b/g,'not available')
+    .replace(/\[\]|\{\}/g,'not available')
+    .replace(/^.*\b(computed in python|python dict|python list)\b.*$/gim,'')
+    .replace(/\n{3,}/g,'\n\n').trim();
+}
+function normalizeHeadlines(items){
+  const byKey=new Map();
+  for(const raw of items||[]){
+    if(!raw?.title) continue;
+    let title=String(raw.title).replace(/\s+/g,' ').trim();
+    let publisher=raw.publisher||'';
+    if((raw.source==='Google News'||!raw.source)&&!publisher&&title.includes(' - ')){
+      const parts=title.split(' - '); publisher=parts.pop().trim(); title=parts.join(' - ').trim();
+    }
+    const published=raw.published_at||raw.date||null;
+    const dt=published?new Date(published):null;
+    const validDate=dt&&!Number.isNaN(dt.getTime());
+    const age=raw.age_days??(validDate?Math.max(0,Math.floor((Date.now()-dt.getTime())/86400000)):null);
+    const item={title,source:raw.source||'News',publisher,link:raw.link||'',
+      published_at:validDate?dt.toISOString():null,date:validDate?dt.toISOString().slice(0,10):null,
+      age_days:age,stale:raw.stale??(age!=null&&age>21)};
+    const titleKey=title.toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
+    const linkKey=item.link?item.link.replace(/[?#].*$/,'').replace(/\/$/,'').toLowerCase():'';
+    const rank=[item.published_at?1:0,item.source==='BusinessDay'?1:0,item.link?1:0,title.length];
+    const existing=byKey.get(titleKey)||(linkKey&&byKey.get(linkKey));
+    if(!existing||rank.join(',')>existing.rank.join(',')){
+      const entry={rank,item}; byKey.set(titleKey,entry); if(linkKey)byKey.set(linkKey,entry);
+    }
+  }
+  return [...new Set([...byKey.values()].map(x=>x.item))]
+    .sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||'')||Number(b.source==='BusinessDay')-Number(a.source==='BusinessDay'))
+    .slice(0,12);
+}
+function sentimentView(detail){
+  const raw=detail?.sentiment||{}; const headlines=normalizeHeadlines(raw.headlines);
+  const fresh=headlines.filter(h=>h.age_days!=null&&h.age_days<=21);
+  return {...raw,headlines,headline_count:headlines.length,fresh_headline_count:fresh.length,
+    stale_headline_count:headlines.filter(h=>h.stale).length,
+    latest_headline_date:headlines.find(h=>h.date)?.date||raw.latest_headline_date||null,
+    stale:headlines.length>0&&fresh.length===0,
+    sources:[...new Set(headlines.map(h=>h.source).filter(Boolean))],
+    crowd_phase:raw.crowd_phase||'insufficient evidence',
+    crowd_evidence:raw.crowd_evidence||'No crowd evidence in this detail file',
+    tone_score:raw.tone_score??0,insider:raw.insider||{note:'Verify director dealings in NGX disclosures.'},
+    note:raw.note||'BusinessDay first for NGX, Google News second; headlines are sentiment context, NGX filings are truth.'};
+}
+function formatSync(value){
+  if(!value) return 'unknown';
+  const d=new Date(value); if(Number.isNaN(d.getTime())) return 'unknown';
+  return d.toLocaleString('en-GB',{timeZone:'Africa/Lagos',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' WAT';
+}
+
 function fmt(v,suffix=''){return v==null||v===''||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString(undefined,{maximumFractionDigits:2})+suffix;}
 function Chart({series,support,resistance}){
  const pts=(series||[]).filter(x=>Number.isFinite(Number(x.close)));
@@ -96,7 +151,7 @@ function HoldingAnalyser({stocks}){
  const ticker=String(form.ticker||'').trim().toUpperCase();
  const stock=stocks.find(x=>x.symbol===ticker);
  useEffect(()=>{try{localStorage.setItem(HOLDING_KEY,JSON.stringify(form));}catch{}},[form]);
- useEffect(()=>{let live=true; if(!ticker){setDetail(null);return;} fetch(`${import.meta.env.BASE_URL}data/details/${ticker}.json`).then(r=>r.ok?r.json():null).then(d=>{if(live)setDetail(d);}).catch(()=>{if(live)setDetail(null);}); return()=>{live=false;};},[ticker]);
+ useEffect(()=>{let live=true; if(!ticker){setDetail(null);return;} fetch(`${import.meta.env.BASE_URL}data/details/${ticker}.json?v=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(live)setDetail(d);}).catch(()=>{if(live)setDetail(null);}); return()=>{live=false;};},[ticker]);
  const set=(k,v)=>setForm(f=>({...f,[k]:v}));
  const clear=()=>{try{localStorage.removeItem(HOLDING_KEY);}catch{} setForm({ticker:'',units:'',avgCost:'',target:'',horizon:'1-3 years',portfolioValue:'',reason:''}); setDetail(null);};
  const units=Number(form.units),avg=Number(form.avgCost),target=Number(form.target),port=Number(form.portfolioValue),price=Number(stock?.price);
@@ -154,66 +209,6 @@ function HoldingAnalyser({stocks}){
  </section>;
 }
 
-
-const COMPARE_KEY='equity-lens-compare-v1';
-function CompareStocks({stocks}){
- const defaults=['ZENITHBANK','GTCO','UBA'];
- const [picked,setPicked]=useState(()=>{try{const v=JSON.parse(localStorage.getItem(COMPARE_KEY));return Array.isArray(v)&&v.length?v.slice(0,3):defaults;}catch{return defaults;}});
- useEffect(()=>{try{localStorage.setItem(COMPARE_KEY,JSON.stringify(picked));}catch{}},[picked]);
- const rows=picked.map(sym=>stocks.find(s=>s.symbol===sym)).filter(Boolean);
- const setAt=(i,v)=>setPicked(p=>p.map((x,j)=>j===i?v:x));
- const metrics=[['Price',s=>money(s)],['Label',s=>normalizeLabel(s.recommendation)],['Sector',s=>s.sector||SECTORS[s.symbol]||'—'],['Change',s=>s.change_pct!=null?Number(s.change_pct).toFixed(2)+'%':'—'],['Technical',s=>s.technical_score??'—'],['Fundamental',s=>s.fundamental_score??'—'],['Sentiment',s=>s.sentiment_score??'—'],['Risk score',s=>s.risk_score??'—'],['RSI',s=>fmt(s.rsi)],['Volatility',s=>fmt(s.volatility,'%')],['Crowd phase',s=>s.crowd_phase||'—'],['Consensus',s=>s.confidence||'—'],['Value traded',s=>fmt(s.value_traded)],['Latest headline',s=>s.latest_headline_date||'—']];
- return <section className="panel compare-panel" aria-label="Compare stocks">
-  <div className="panel-head"><h3><GitCompareArrows size={17}/> Compare stocks</h3><span>Up to 3, saved on this device</span></div>
-  <p className="muted">Side-by-side research prompts, not a ranking or buy list. Compare like with like where possible, then verify filings, valuation and liquidity in each detail drawer.</p>
-  <div className="compare-selects">{[0,1,2].map(i=><label key={i}>Stock {i+1}<select value={picked[i]||''} onChange={e=>setAt(i,e.target.value)}><option value="">None</option>{stocks.map(s=><option key={s.symbol} value={s.symbol}>{s.symbol} · {s.name}</option>)}</select></label>)}</div>
-  {rows.length?<div className="compare-scroll"><table className="compare-table"><thead><tr><th>Metric</th>{rows.map(s=><th key={s.symbol}>{s.symbol}<small>{s.name}</small></th>)}</tr></thead><tbody>{metrics.map(([name,fn])=><tr key={name}><th>{name}</th>{rows.map(s=><td key={s.symbol}>{fn(s)}</td>)}</tr>)}</tbody></table></div>:<p className="muted">Choose at least one stock from the current data file.</p>}
- </section>;
-}
-
-const PAPER_KEY='equity-lens-paper-diary-v1';
-const ALERTS_KEY='equity-lens-alerts-v1';
-function loadLocal(key,fallback){try{const v=JSON.parse(localStorage.getItem(key));return v??fallback;}catch{return fallback;}}
-function PaperDiary({stocks}){
- const [entries,setEntries]=useState(()=>loadLocal(PAPER_KEY,[]));
- const [ticker,setTicker]=useState('ZENITHBANK'); const [thesis,setThesis]=useState(''); const [invalidation,setInvalidation]=useState('');
- useEffect(()=>{try{localStorage.setItem(PAPER_KEY,JSON.stringify(entries));}catch{}},[entries]);
- const stock=stocks.find(s=>s.symbol===ticker);
- const add=()=>{if(!stock)return; setEntries(e=>[{id:Date.now(),date:new Date().toISOString().slice(0,10),symbol:ticker,label:normalizeLabel(stock.recommendation),price:stock.price,crowd_phase:stock.crowd_phase||'',confidence:stock.confidence||'',thesis,invalidation,review_date:'',outcome:''},...e]); setThesis('');setInvalidation('');};
- const update=(id,k,v)=>setEntries(e=>e.map(x=>x.id===id?{...x,[k]:v}:x));
- const download=()=>{const blob=new Blob([JSON.stringify(entries,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='equity-lens-paper-diary.json';a.click();URL.revokeObjectURL(a.href);};
- return <section className="panel paper-panel" aria-label="Paper diary">
-  <div className="panel-head"><h3><NotebookPen size={17}/> Paper diary</h3><span>Local device only</span></div>
-  <p className="muted">Record a label before knowing the outcome. Review later with fees, spread and benchmark in mind. This is how Equity Lens earns trust; no ML probability is shown until calibration is proven.</p>
-  <div className="holding-form">
-   <label>Ticker<select value={ticker} onChange={e=>setTicker(e.target.value)}>{stocks.map(s=><option key={s.symbol} value={s.symbol}>{s.symbol} · {normalizeLabel(s.recommendation)} · {money(s)}</option>)}</select></label>
-   <label>Thesis<input value={thesis} onChange={e=>setThesis(e.target.value)} placeholder="Why this label might work"/></label>
-   <label className="wide">Invalidation<input value={invalidation} onChange={e=>setInvalidation(e.target.value)} placeholder="What fact would prove this wrong?"/></label>
-  </div>
-  <div className="button-row"><button type="button" className="text-btn" onClick={add} disabled={!stock}>Add paper signal</button><button type="button" className="text-btn" onClick={download} disabled={!entries.length}><Download size={15}/> Export JSON</button><button type="button" className="text-btn danger" onClick={()=>setEntries([])} disabled={!entries.length}><Trash2 size={15}/> Clear diary</button></div>
-  {entries.length?<ul className="diary-list">{entries.map(x=>{const now=stocks.find(s=>s.symbol===x.symbol);const move=now&&x.price?((now.price/x.price-1)*100):null;return <li key={x.id}><div><strong>{x.date} · {x.symbol}</strong><span>{x.label} at {fmt(x.price)} · crowd {x.crowd_phase||'—'} · confidence {x.confidence||'—'}{move!=null?` · now ${move>=0?'+':''}${move.toFixed(1)}% before costs`:''}</span>{x.thesis&&<p><b>Thesis:</b> {x.thesis}</p>}{x.invalidation&&<p><b>Invalidation:</b> {x.invalidation}</p>}</div><label>Review date<input type="date" value={x.review_date||''} onChange={e=>update(x.id,'review_date',e.target.value)}/></label><label>Outcome<input value={x.outcome||''} onChange={e=>update(x.id,'outcome',e.target.value)} placeholder="Worked / failed / still open"/></label><button type="button" className="text-btn danger" onClick={()=>setEntries(e=>e.filter(y=>y.id!==x.id))}>Delete</button></li>;})}</ul>:<p className="muted">No paper signals yet. Add one when a label interests you, especially Entry zone, and review it honestly later.</p>}
- </section>;
-}
-function AlertsPanel({stocks}){
- const [alerts,setAlerts]=useState(()=>loadLocal(ALERTS_KEY,[]));
- const [ticker,setTicker]=useState('ZENITHBANK'); const [kind,setKind]=useState('price_above'); const [value,setValue]=useState('');
- useEffect(()=>{try{localStorage.setItem(ALERTS_KEY,JSON.stringify(alerts));}catch{}},[alerts]);
- const triggered=a=>{const s=stocks.find(x=>x.symbol===a.ticker); if(!s)return false; if(a.kind==='price_above')return Number(s.price)>=Number(a.value); if(a.kind==='price_below')return Number(s.price)<=Number(a.value); if(a.kind==='label_is')return normalizeLabel(s.recommendation)===a.value; if(a.kind==='crowd_is')return String(s.crowd_phase||'').toLowerCase().includes(String(a.value).toLowerCase()); return false;};
- const add=()=>{if(!ticker||!value)return; setAlerts(a=>[{id:Date.now(),ticker,kind,value,created:new Date().toISOString().slice(0,10)},...a]); setValue('');};
- const notify=async()=>{if(!('Notification' in window)){alert('Browser notifications are not supported here. Alerts still show in-app when data refreshes.');return;} const p=await Notification.requestPermission(); if(p==='granted')new Notification('Equity Lens alerts on',{body:'In-app alerts will be checked when Equity Lens data refreshes. No server push is configured yet.'});};
- return <section className="panel alerts-panel" aria-label="Alerts">
-  <div className="panel-head"><h3><Bell size={17}/> Alerts</h3><span>In-app, local device</span></div>
-  <p className="muted">Design: price, label and crowd-phase alerts are checked against the latest published Equity Lens data when you open or refresh the app. This is not real-time or server push yet; delayed data can trigger late. Dividend qualification and insider alerts need filing/insider feeds before they can be trusted.</p>
-  <div className="holding-form">
-   <label>Ticker<select value={ticker} onChange={e=>setTicker(e.target.value)}>{stocks.map(s=><option key={s.symbol} value={s.symbol}>{s.symbol} · {money(s)}</option>)}</select></label>
-   <label>Condition<select value={kind} onChange={e=>setKind(e.target.value)}><option value="price_above">Price at or above</option><option value="price_below">Price at or below</option><option value="label_is">Label becomes</option><option value="crowd_is">Crowd phase contains</option></select></label>
-   <label className="wide">{kind.startsWith('price')?'Price level':kind==='label_is'?'Label (Watch, Research deeper, Entry zone, Avoid)':'Crowd text (e.g. distribution)'}<input value={value} onChange={e=>setValue(e.target.value)} placeholder={kind.startsWith('price')?'120.00':kind==='label_is'?'Entry zone':'distribution'}/></label>
-  </div>
-  <div className="button-row"><button type="button" className="text-btn" onClick={add}>Add alert</button><button type="button" className="text-btn" onClick={notify}><BellRing size={15}/> Enable browser notification</button><button type="button" className="text-btn danger" onClick={()=>setAlerts([])} disabled={!alerts.length}>Clear alerts</button></div>
-  {alerts.length?<ul className="diary-list">{alerts.map(a=>{const s=stocks.find(x=>x.symbol===a.ticker);const hit=triggered(a);return <li key={a.id} className={hit?'alert-hit':''}><div><strong>{a.ticker} · {a.kind.replaceAll('_',' ')} {a.value}</strong><span>{hit?'Triggered in latest data':'Not triggered'} · latest {s?money(s):'—'} · {s?normalizeLabel(s.recommendation):'—'} · crowd {s?.crowd_phase||'—'} · created {a.created}</span></div><button type="button" className="text-btn danger" onClick={()=>setAlerts(x=>x.filter(y=>y.id!==a.id))}>Delete</button></li>;})}</ul>:<p className="muted">No alerts yet.</p>}
- </section>;
-}
-
 export default function App(){
   const [stocks,setStocks]=useState([]);
   const [selected,setSelected]=useState('');
@@ -232,10 +227,10 @@ export default function App(){
   const loadSummary=async()=>{
     setLoading(true); setError('');
     try{
-      const res=await fetch(`${import.meta.env.BASE_URL}data/summary.json`);
+      const res=await fetch(`${import.meta.env.BASE_URL}data/summary.json?v=${Date.now()}`,{cache:'no-store'});
       if(!res.ok) throw new Error('Research data not found yet. Run the daily pipeline first.');
       const data=await res.json();
-      try{ const sr=await fetch(`${import.meta.env.BASE_URL}data/status.json`); if(sr.ok) setDataStatus(await sr.json()); }catch{}
+      try{ const sr=await fetch(`${import.meta.env.BASE_URL}data/status.json?v=${Date.now()}`,{cache:'no-store'}); if(sr.ok) setDataStatus(await sr.json()); }catch{}
       setStocks(Array.isArray(data)?data:[]);
       if(data?.length) setSelected(data[0].symbol);
     }catch(e){ setError(e.message||'Failed to load research data.'); }
@@ -244,7 +239,7 @@ export default function App(){
   useEffect(()=>{ loadSummary(); },[]);
   useEffect(()=>{
     if(!selected) return;
-    fetch(`${import.meta.env.BASE_URL}data/details/${selected}.json`)
+    fetch(`${import.meta.env.BASE_URL}data/details/${selected}.json?v=${Date.now()}`,{cache:'no-store'})
       .then(r=>r.ok?r.json():null).then(setDetail).catch(()=>setDetail(null));
   },[selected]);
 
@@ -258,6 +253,21 @@ export default function App(){
 
   const counts=useMemo(()=>Object.fromEntries(LABELS.slice(1).map(l=>[l,stocks.filter(s=>normalizeLabel(s.recommendation)===l).length])),[stocks]);
   const selectedStock=stocks.find(s=>s.symbol===selected);
+  const marketOverview=useMemo(()=>{
+    const ngx=stocks.filter(s=>s.market==='NGX');
+    const changed=ngx.filter(s=>Number.isFinite(Number(s.change_pct)));
+    const advancers=changed.filter(s=>Number(s.change_pct)>0).length;
+    const decliners=changed.filter(s=>Number(s.change_pct)<0).length;
+    const unchanged=changed.length-advancers-decliners;
+    const valueTraded=ngx.reduce((sum,s)=>sum+(Number(s.value_traded)||0),0);
+    const medium=ngx.filter(s=>s.confidence==='Medium').length;
+    const conflicts=ngx.filter(s=>s.confidence==='Conflict').length;
+    const sorted=[...changed].map(s=>Number(s.change_pct)).sort((a,b)=>a-b);
+    const median=sorted.length?sorted[Math.floor(sorted.length/2)]:null;
+    const latestHeadline=stocks.map(s=>s.latest_headline_date).filter(Boolean).sort().at(-1)||null;
+    return {ngxCount:ngx.length,advancers,decliners,unchanged,valueTraded,medium,conflicts,median,latestHeadline};
+  },[stocks]);
+  const sentiment=sentimentView(detail);
 
   return <div className="app"><a className="skip-link" href="#main-content">Skip to research</a>
     <aside className="sidebar">
@@ -274,8 +284,8 @@ export default function App(){
         <button type="button" className="icon-btn" onClick={loadSummary} disabled={loading} aria-label={loading?'Refreshing data':'Refresh data' }><RefreshCw size={18} className={loading?'spin':''}/></button>
       </header>
 
-      {dataStatus && dataStatus.status && (dataStatus.status!=='fresh' || true) && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : dataStatus.status==='fresh' ? `Data fresh • Last synced ${dataStatus.generated_at?new Date(dataStatus.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'unknown'} • ${dataStatus.analysed??''}/${dataStatus.total??''} analysed. Prices are delayed; NGX trade date is in each stock detail.` : `Research data may be stale${dataStatus.generated_at?` • Last synced ${new Date(dataStatus.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`:''}. ${dataStatus.reason||'Do not treat prices or labels as current.'}`}</p></div>}
-      {tab!=='learn' && tab!=='holding' && <section className="hero">
+      {dataStatus && dataStatus.status && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : `${dataStatus.status==='fresh'?'Data fresh':'Research data may be stale'} • Last synced ${formatSync(dataStatus.synced_at||dataStatus.generated_at)}${` • Site deployed ${formatSync(dataStatus.deployed_at||document.lastModified)}`} • ${dataStatus.analysed??stocks.length}/${dataStatus.total??stocks.length} analysed. Prices are delayed; NGX trade date is in each stock detail.${dataStatus.status!=='fresh'&&dataStatus.reason?` ${dataStatus.reason}`:''}`}</p></div>}
+      {tab==='home' && <section className="hero">
         <div><span className="pill">Research desk</span><h2>See the crowd before you join it.</h2>
         <p>Fundamentals for <b>what</b>, technicals for <b>when</b>, sentiment and insider flow for <b>who</b>.</p></div>
         <div className="hero-stats">
@@ -285,12 +295,13 @@ export default function App(){
         </div>
       </section>}
 
-      {tab!=='learn' && tab!=='holding' && <section className="index-strip" aria-label="Market overview">
-        {['NGX All-Share','Market breadth','Value traded','Data consensus'].map((x,i)=>
-          <article key={x} className="index-card"><span>{x}</span><strong>{i===3?'Kobo/Mansa + NGN':'Awaiting feed'}</strong><small>{i===3?'Conflict flags before scoring':'No invented live values'}</small></article>)}
+      {tab==='home' && <section className="index-strip" aria-label="Market overview from Equity Lens data">
+        <article className="index-card"><span>NGX watchlist breadth</span><strong>{marketOverview.advancers} up · {marketOverview.decliners} down</strong><small>{marketOverview.unchanged} unchanged of {marketOverview.ngxCount} NGX names; median change {fmt(marketOverview.median,'%')}</small></article>
+        <article className="index-card"><span>Watchlist value traded</span><strong>{marketOverview.valueTraded?'₦'+fmt(marketOverview.valueTraded):'—'}</strong><small>Sum of NGX names in this data file, not whole-market turnover</small></article>
+        <article className="index-card"><span>Data consensus</span><strong>{marketOverview.medium}/{marketOverview.ngxCount} Medium</strong><small>{marketOverview.conflicts} conflict flag{marketOverview.conflicts===1?'':'s'} · Kobo/Mansa + NGN Market</small></article>
+        <article className="index-card"><span>Latest headline in file</span><strong>{marketOverview.latestHeadline||'—'}</strong><small>BusinessDay first, Google News second; filings remain truth</small></article>
       </section>}
-
-      {tab==='holding' && <><HoldingAnalyser stocks={stocks}/><PaperDiary stocks={stocks}/><AlertsPanel stocks={stocks}/></>}
+      {tab==='holding' && <HoldingAnalyser stocks={stocks}/>}
 
       {tab==='learn' && <section className="panel learn-panel" aria-label="Learn">
         <div className="panel-head"><div><h3>Learn</h3><p className="muted">Beginner principles from the Nigerian investing guidebook, organised by topic.</p></div><span>Separate from the research dashboard</span></div>
@@ -318,8 +329,6 @@ export default function App(){
           </button>)})}</div>
       </section>}
 
-      {(tab==='home'||tab==='watchlist') && <CompareStocks stocks={stocks}/>}
-
       {(tab==='home'||tab==='events') && <section className="grid2">
         <article className="panel"><div className="panel-head"><h3><Users size={17}/> Crowd & insider flow</h3></div>
           <ol className="phases">{['Quiet accumulation','Recognition','Popularity / mania','Distribution','Capitulation / neglect'].map((p,i)=><li key={p}><b>{i+1}</b>{p}</li>)}</ol>
@@ -346,24 +355,24 @@ export default function App(){
         {detail && detailTab==='fundamental' && <div>
           <MetricGrid items={[['Market cap',fmt(detail.fundamental?.market_cap)],['Shares outstanding',fmt(detail.fundamental?.shares_outstanding)],['Value traded',fmt(detail.fundamental?.value_traded)],['52wk low',fmt(detail.fundamental?.low_52wk)],['52wk high',fmt(detail.fundamental?.high_52wk)],['YTD',fmt(detail.fundamental?.change_ytd_pct,'%')],['P/E',detail.fundamental?.valuation?.pe??'—'],['Price/book',detail.fundamental?.valuation?.price_to_book??'—'],['Dividend yield',detail.fundamental?.valuation?.dividend_yield_pct??'—'],['Profit margin',detail.fundamental?.valuation?.profit_margin_pct??'—'],['Revenue growth',detail.fundamental?.valuation?.revenue_growth_pct??'—'],['Debt/equity',detail.fundamental?.valuation?.debt_to_equity??'—']]}/>
           <MetricGrid items={[['Liquidity tier',detail.fundamental?.derived?.liquidity_tier||'—'],['Turnover % of market cap',fmt(detail.fundamental?.derived?.turnover_pct_of_market_cap,'%')],['Position in 52wk range',fmt(detail.fundamental?.derived?.position_in_52wk_pct,'%')],['Change 7d',fmt(detail.fundamental?.change_7d_pct,'%')]]}/>
-          {detail.fundamental?.filing_checklist?.length>0 && <div><h4>Filing checklist</h4><ul className="plain-list checklist">{detail.fundamental.filing_checklist.map(x=><li key={x}><span>Verify in filing</span>{x}</li>)}</ul><p className="muted">Record period end, source URL and retrieval date for each item. Vendor ratios are hints only; missing filing data stays missing, never estimated.</p></div>}
+          {detail.fundamental?.filing_checklist?.length>0 && <p className="muted"><b>Filing checklist for this sector:</b> {detail.fundamental.filing_checklist.join(' · ')}.</p>}
           <p className="muted"><b>Source:</b> {detail.fundamental?.source||'Filing-first'}.</p>
           {detail.fundamental?.missing?.length>0 && <p className="muted"><b>Not in feed (verify in NGX filings):</b> {detail.fundamental.missing.join(', ')}. Missing is not zero; no P/E or yield is invented.</p>}
           <p className="muted">{detail.fundamental?.note}</p>
         </div>}
         {detail && detailTab==='sentiment' && <div>
-          <MetricGrid items={[['Crowd phase',detail.sentiment?.crowd_phase||'—'],['Evidence',detail.sentiment?.crowd_evidence||'—'],['Headlines',detail.sentiment?.headline_count??0],['Fresh (≤21d)',detail.sentiment?.fresh_headline_count??'—'],['Latest headline',detail.sentiment?.latest_headline_date||'—'],['Tone score',detail.sentiment?.tone_score??'—'],['Sources',(detail.sentiment?.sources||[]).join(', ')||'—'],['Insider net (preview)',detail.sentiment?.insider?.net_shares!=null?fmt(detail.sentiment.insider.net_shares)+' shares':'—']]}/>
-          {detail.sentiment?.stale && <p className="muted"><b>Stale news:</b> no headline within 21 days in this run; do not treat sentiment as current.</p>}
-          {detail.sentiment?.insider?.latest && <p className="muted"><b>Latest insider preview:</b> {detail.sentiment.insider.latest.transaction_type} {fmt(detail.sentiment.insider.latest.volume)} shares at {fmt(detail.sentiment.insider.latest.price)} on {detail.sentiment.insider.latest.dealing_date} — {detail.sentiment.insider.latest.role||detail.sentiment.insider.latest.insider_name||'see NGX PDF'}.</p>}
-          <p className="muted"><b>Insider flow:</b> {detail.sentiment?.insider?.note||'Verify director dealings in NGX disclosures.'}</p>
-          {detail.sentiment?.headlines?.length ? <ul className="headlines">{detail.sentiment.headlines.map((h,i)=><li key={i}><span>{h.source}{h.date?` · ${h.date}`:''}{h.stale?' · stale':''}</span>{h.link?<a href={h.link} target="_blank" rel="noreferrer">{h.title}</a>:h.title}</li>)}</ul> : <p className="muted">No headlines in this run (deterministic tail or no recent BusinessDay/Google News matches).</p>}
-          <p className="muted">{detail.sentiment?.note}</p>
+          <MetricGrid items={[['Crowd phase',sentiment?.crowd_phase||'—'],['Evidence',sentiment?.crowd_evidence||'—'],['Headlines',sentiment?.headline_count??0],['Fresh (≤21d)',sentiment?.fresh_headline_count??'—'],['Latest headline',sentiment?.latest_headline_date||'—'],['Tone score',sentiment?.tone_score??'—'],['Sources',(sentiment?.sources||[]).join(', ')||'—'],['Insider net (preview)',sentiment?.insider?.net_shares!=null?fmt(sentiment.insider.net_shares)+' shares':'—']]}/>
+          {sentiment?.stale && <p className="muted"><b>Stale news:</b> no headline within 21 days in this run; do not treat sentiment as current.</p>}
+          {sentiment?.insider?.latest && <p className="muted"><b>Latest insider preview:</b> {sentiment.insider.latest.transaction_type} {fmt(sentiment.insider.latest.volume)} shares at {fmt(sentiment.insider.latest.price)} on {sentiment.insider.latest.dealing_date} — {sentiment.insider.latest.role||sentiment.insider.latest.insider_name||'see NGX PDF'}.</p>}
+          <p className="muted"><b>Insider flow:</b> {sentiment?.insider?.note||'Verify director dealings in NGX disclosures.'}</p>
+          {sentiment?.headlines?.length ? <ul className="headlines">{sentiment.headlines.map((h,i)=><li key={i}><span>{h.source}{h.publisher?` · ${h.publisher}`:''}{h.date?` · ${h.date}`:''}{h.stale?' · stale':''}</span>{h.link?<a href={h.link} target="_blank" rel="noreferrer">{h.title}</a>:h.title}</li>)}</ul> : <p className="muted">No headlines in this run. Sentiment is insufficient evidence until a dated BusinessDay/Google News item or NGX filing is checked.</p>}
+          <p className="muted">{sentiment?.note}</p>
         </div>}
-        {detail && detailTab==='memo' && (detail.report_md ? <div className="memo"><Markdown>{detail.report_md}</Markdown></div> : <p className="muted">Detail memo not available for this ticker yet.</p>)}
+        {detail && detailTab==='memo' && (detail.report_md ? <div className="memo"><Markdown>{cleanMemo(detail.report_md)}</Markdown></div> : <p className="muted">Detail memo not available for this ticker yet.</p>)}
         <p className="muted">Research prompts, not instructions. Legacy entry/target/stop stay hidden until valuation, liquidity and invalidation are verified.</p><button type="button" className="back-btn bottom-back" onClick={closeDetail}><ArrowLeft size={18}/> Back to watchlist</button>
       </section></div>}
 
-      <footer>Equity Lens is a shared research and education desk. Not financial advice, not a stock-tip service, and no returns are guaranteed. Verify prices, filings and dividends at primary sources before any decision. Market data is delayed and vendor-derived; check Kobo/Mansa, NGN Market and NGX licence terms before public redistribution or commercial use.</footer>
+      <footer>Equity Lens is a shared research and education desk. Not financial advice, not a stock-tip service, and no returns are guaranteed. Verify prices, filings and dividends at primary sources before any decision.</footer>
     </main>
 
     <nav className="bottom-nav">
