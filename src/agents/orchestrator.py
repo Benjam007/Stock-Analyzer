@@ -325,7 +325,7 @@ state that NGX filings must be checked.
         except Exception as e:
             return f"Error fetching US fundamental data: {e}"
 
-    def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None) -> Dict[str, Any]:
+    def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None, use_llm: bool = True, sector: str = None) -> Dict[str, Any]:
         """Run the full multi-agent pipeline on a stock."""
         print(f"\nAnalyzing stock: {symbol} - {name}...")
         
@@ -345,7 +345,7 @@ Monte Carlo Probability of reaching 15% upside in 30 days: {tech_metrics['mc_pro
 30-day High: {tech_metrics['max_30d']:.2f}
 """
         fundamental_summary = self.fetch_fundamental_data(symbol, is_ngx, snapshot)
-        news_headlines = self.fetch_news_headlines(symbol, name, is_ngx)
+        news_headlines = self.fetch_news_headlines(symbol, name, is_ngx) if use_llm else 'Headlines skipped for deterministic tail (LLM budget).'
         det = deterministic_assessment(tech_metrics, snapshot, is_ngx, len(df))
         # Deterministic evidence pack -> single LLM synthesis call.
         pipeline_context = f"""Stock: {symbol} ({name}), market: {'NGX' if is_ngx else 'US'}
@@ -358,8 +358,16 @@ Monte Carlo Probability of reaching 15% upside in 30 days: {tech_metrics['mc_pro
 Deterministic research label (authoritative, use exactly this label and no other): {det['recommendation']}
 Write the memo from this evidence only. Output only the memo, no reasoning or prompt text. Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence. Do not invent entry/target/stop prices.
 """
-        print("  Running single synthesis call (deterministic metrics first)...")
-        narrative_report = self.run(pipeline_context, temperature=0.2)
+        if use_llm:
+            print("  Running single synthesis call (deterministic metrics first)...")
+            try:
+                narrative_report = self.run(pipeline_context, temperature=0.2)
+            except ProviderRateLimitError as e:
+                print(f"  [RATE-LIMIT] {symbol}: deterministic memo fallback ({e})")
+                narrative_report = ""
+        else:
+            print("  Deterministic memo (LLM budget reserved for top names).")
+            narrative_report = ""
         
         # Robust metadata parse + deterministic fallback (free models
         # often return null/partial content; data present must not
@@ -375,14 +383,14 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             print(f"  [MEMO GUARD] {symbol}: leakage/misalignment/empty; deterministic fallback")
             narrative_report = deterministic_memo(symbol, rec, tech_metrics, snapshot,
                 fundamental_summary, news_headlines,
-                "LLM synthesis was empty, leaked reasoning/prompt text, or contradicted the deterministic label.")
+                "Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.")
         if rec != "Entry zone":
             json_meta = {**json_meta, "entry_range":"N/A","target_1":"N/A","target_2":"N/A","stop_loss":"N/A"}
         # Create standard detail response
         return {
             "symbol": symbol,
             "name": name,
-            "market": "NGX" if is_ngx else "US",
+            "market": "NGX" if is_ngx else "US", "sector": sector,
             "price": tech_metrics["current_price"],
             "change_pct": float((snapshot or {}).get("change_pct") if (snapshot or {}).get("change_pct") is not None else (df['Change_Pct'].iloc[-1] if 'Change_Pct' in df.columns and len(df) > 0 else 0.0)),
             "confidence": (snapshot or {}).get("confidence"), "sources": (snapshot or {}).get("sources", []),
@@ -416,7 +424,12 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
         os.makedirs(os.path.join(output_folder, "details"), exist_ok=True)
         
         summary_items = []
-        for stock in stocks_list:
+        try:
+            llm_top = max(0, int(os.getenv("LLM_TOP_N", "12")))
+        except ValueError:
+            llm_top = 12
+        print(f"[LLM BUDGET] synthesis for top {llm_top} of {len(stocks_list)}; deterministic for the rest")
+        for idx, stock in enumerate(stocks_list):
             symbol = stock['symbol']
             name = stock['name']
             is_ngx = stock['is_ngx']
@@ -448,7 +461,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     df[col] = pd.to_numeric(df[col], errors='coerce').ffill().fillna(0)
 
                 # Run full analysis
-                stock_result = self.run_stock_analysis(symbol, name, df, is_ngx, snapshot)
+                stock_result = self.run_stock_analysis(symbol, name, df, is_ngx, snapshot, use_llm=idx < llm_top, sector=stock.get('sector'))
                 
                 # Write individual details json
                 detail_filepath = os.path.join(output_folder, "details", f"{symbol}.json")
@@ -469,7 +482,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                 summary_items.append({
                     "symbol": stock_result["symbol"],
                     "name": stock_result["name"],
-                    "market": stock_result["market"],
+                    "market": stock_result["market"], "sector": stock_result.get("sector"),
                     "price": stock_result["price"],
                     "change_pct": stock_result["change_pct"],
                     "rsi": stock_result["rsi"],
