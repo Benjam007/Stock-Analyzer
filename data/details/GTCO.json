@@ -2,11 +2,11 @@
   "symbol": "GTCO",
   "name": "Guaranty Trust Holding Co",
   "market": "NGX",
-  "price": 115.0,
-  "change_pct": 0.0,
-  "rsi": 63.69047618516862,
-  "volatility": 33.718690215886014,
-  "recommendation": "Insufficient data",
+  "price": 125.55,
+  "change_pct": NaN,
+  "rsi": 38.47850055008005,
+  "volatility": 57.963231264535686,
+  "recommendation": "Hold",
   "overall_rating": 5,
   "technical_score": 5,
   "fundamental_score": 5,
@@ -16,112 +16,117 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "# GTCO (Guaranty Trust Holding Co) \u2013 Research Memo  \n*Nigerian Exchange (NGX) | As of 115.00 NGN*\n\n---\n\n## 1. Executive Summary\n**Research Label: Research deeper**  \n\n**Key Reasons**  \n- **Technicals neutral**: Price sits exactly at the 50- and 200-day SMAs (115.00), above the 20-day SMA (110.95). RSI at 63.7 shows modest bullish momentum but MACD is flat (zero histogram), indicating no clear trend impulse.  \n- **Fundamentals strong but opaque**: Headlines reveal H1 2026 PBT of \u20a6603bn and interim dividend of \u20a61.00, confirming sector-leading profitability and capitalization. However, only sector-level benchmarks (P/E 2\u20135\u00d7, yield 4\u201312%) are available\u2014no GTCO-specific multiples or balance-sheet detail.  \n- **Sentiment mixed**: Positive catalysts (FTSE Frontier 50 inclusion, Google Pay launch, brand festival) are offset by regulatory risk (CBN tightening HoldCo rules) and a court order on data-privacy marketing practices.  \n- **Risk elevated**: Nigeria macro (FX, inflation), NGX liquidity, 33.7% annualized volatility, and low Monte Carlo upside probability (13% for +15% in 30 days) argue for caution.\n\n---\n\n## 2. Technical Setup\n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current Price | 115.00 | At 50/200-day SMA; 3.7% above 20-day SMA |\n| RSI-14 | 63.69 | Bullish but not overbought |\n| MACD | 0.00 / 0.00 / 0.00 | No momentum signal |\n| 30-day Range | 106.30 \u2013 115.50 | Near upper bound; 115.50 acts as near-term resistance |\n| Ann. Volatility | 33.72% | Moderate-high; position sizing must reflect |\n| MC +15% / 30d Prob. | 13% | Low statistical expectation of near-term breakout |\n\n**Verdict**: No deterministic entry/target/stop levels are supported by the current evidence. A pullback toward the 20-day SMA (\u2248111) or 30-day low (106.30) would improve risk-reward, but the flat MACD and low Monte Carlo odds counsel patience.\n\n---\n\n## 3. Fundamental Health vs. Sector\n- **Profitability**: H1 2026 PBT \u20a6603.03bn + interim dividend \u20a61.00 \u2192 confirms top-tier earnings power.  \n- **Capitalization**: Named \u201cFirst HoldCo\u201d in Nigeria\u2019s 10 most capitalized banks (2026).  \n- **Valuation**: Sector P/E 2\u20135\u00d7 implies deep value vs. global peers, but GTCO-specific P/E, P/B, and ROE are **unavailable**.  \n- **Dividend**: Sector yield 4\u201312%; interim \u20a61.00 suggests full-year yield could be attractive if sustained.  \n- **Regulatory Overhang**: CBN tightening HoldCo capital/operational rules\u2014direct relevance to GTCO structure.  \n\n**Assessment**: **Insufficient data** for a precise fundamental score. Headlines point to strength, but lack of audited multiples, NPL ratios, and capital adequacy detail prevents a definitive verdict.\n\n---\n\n## 4. Sent",
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
-      "Date": "2026-01-12T00:00:00",
-      "Close": 114.0,
-      "Volume": 0.0
+      "Date": "2026-01-06T00:00:00",
+      "Close": 136.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-02-12T00:00:00",
-      "Close": 113.1,
-      "Volume": 0.0
+      "Date": "2026-02-06T00:00:00",
+      "Close": 136.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-03-12T00:00:00",
-      "Close": 111.5,
-      "Volume": 0.0
+      "Date": "2026-03-06T00:00:00",
+      "Close": 133.4,
+      "Volume": NaN
     },
     {
-      "Date": "2026-04-12T00:00:00",
-      "Close": 112.0,
-      "Volume": 0.0
+      "Date": "2026-04-06T00:00:00",
+      "Close": 135.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-07-12T00:00:00",
-      "Close": 111.0,
-      "Volume": 0.0
+      "Date": "2026-05-06T00:00:00",
+      "Close": 134.7,
+      "Volume": NaN
     },
     {
-      "Date": "2026-08-12T00:00:00",
-      "Close": 111.5,
-      "Volume": 0.0
+      "Date": "2026-08-06T00:00:00",
+      "Close": 135.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-09-12T00:00:00",
-      "Close": 110.4,
-      "Volume": 0.0
+      "Date": "2026-09-06T00:00:00",
+      "Close": 136.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-10-12T00:00:00",
-      "Close": 110.1,
-      "Volume": 0.0
+      "Date": "2026-10-06T00:00:00",
+      "Close": 136.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-11-12T00:00:00",
-      "Close": 110.5,
-      "Volume": 0.0
+      "Date": "2026-11-06T00:00:00",
+      "Close": 135.95,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-14T00:00:00",
-      "Close": 110.0,
-      "Volume": 0.0
+      "Date": "2026-12-06T00:00:00",
+      "Close": 135.95,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-15T00:00:00",
-      "Close": 110.0,
-      "Volume": 0.0
+      "Date": "2026-06-15T00:00:00",
+      "Close": 135.65,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-16T00:00:00",
-      "Close": 109.6,
-      "Volume": 0.0
+      "Date": "2026-06-16T00:00:00",
+      "Close": 126.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-17T00:00:00",
-      "Close": 109.6,
-      "Volume": 0.0
+      "Date": "2026-06-17T00:00:00",
+      "Close": 129.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-18T00:00:00",
-      "Close": 109.0,
-      "Volume": 0.0
+      "Date": "2026-06-18T00:00:00",
+      "Close": 128.35,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-21T00:00:00",
-      "Close": 108.6,
-      "Volume": 0.0
+      "Date": "2026-06-19T00:00:00",
+      "Close": 115.55,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-22T00:00:00",
-      "Close": 107.5,
-      "Volume": 0.0
+      "Date": "2026-06-22T00:00:00",
+      "Close": 127.1,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-23T00:00:00",
-      "Close": 106.3,
-      "Volume": 0.0
+      "Date": "2026-06-23T00:00:00",
+      "Close": 129.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-24T00:00:00",
-      "Close": 115.5,
-      "Volume": 0.0
+      "Date": "2026-06-24T00:00:00",
+      "Close": 129.8,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-29T00:00:00",
-      "Close": 113.9,
-      "Volume": 0.0
+      "Date": "2026-06-25T00:00:00",
+      "Close": 130.0,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-30T00:00:00",
-      "Close": 113.9,
-      "Volume": 0.0
+      "Date": "2026-06-26T00:00:00",
+      "Close": 127.9,
+      "Volume": NaN
     },
     {
-      "Date": "2026-12-31T00:00:00",
-      "Close": 115.0,
-      "Volume": 0.0
+      "Date": "2026-06-29T00:00:00",
+      "Close": 127.0,
+      "Volume": NaN
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 125.55,
+      "Volume": NaN
     }
   ]
 }

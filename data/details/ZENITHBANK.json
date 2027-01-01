@@ -2,11 +2,11 @@
   "symbol": "ZENITHBANK",
   "name": "Zenith Bank Plc",
   "market": "NGX",
-  "price": 110.4,
-  "change_pct": 0.0,
-  "rsi": 25.149700597748236,
-  "volatility": 38.327431438940366,
-  "recommendation": "Insufficient data",
+  "price": 110.5,
+  "change_pct": NaN,
+  "rsi": 25.225225224164717,
+  "volatility": 38.26993789299379,
+  "recommendation": "Hold",
   "overall_rating": 5,
   "technical_score": 5,
   "fundamental_score": 5,
@@ -16,117 +16,117 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": null,
+  "report_md": "### Narrative Portfolio Manager Agent (MOCK MODE)\n[No API Key provided. This is a simulated analysis response for test purposes.]\n\nPrompt analyzed:\n\"\n### Technical Analysis Report:\n### Technical Analyst Agent (MOCK MODE)\n[No API Key provided. This i...\"\n\nKey highlights:\n- Technical signals indicate a solid buy structure.\n- Sentiment signals moderate interest.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 128.85,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 125.95,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 124.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 124.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 128.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 128.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 129.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 127.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 124.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-12-06T00:00:00",
       "Close": 124.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 123.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 120.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 119.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 115.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 110.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 117.8,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 117.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 114.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 115.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 114.95,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 113.5,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 110.4,
-      "Volume": 0.0
+      "Close": 110.5,
+      "Volume": NaN
     }
   ]
 }
