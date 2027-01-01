@@ -72,7 +72,7 @@ export default function App(){
 
   return <div className="app">
     <aside className="sidebar">
-      <div className="brand"><div className="logo">◉</div><div><strong>Naija Equity Lens</strong><span>NGX research desk</span></div></div>
+      <div className="brand"><div className="logo">◉</div><div><strong>Equity Lens</strong><span>NGX-first research desk</span></div></div>
       <p className="welcome">Welcome back,<br/><b>Benjamin</b></p>
       {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['events',Newspaper,'News & events'],['portfolio',Briefcase,'Portfolio']].map(([id,Icon,text])=>
         <button key={id} className={tab===id?'nav active':'nav'} onClick={()=>setTab(id)}><Icon size={18}/>{text}</button>)}
@@ -81,7 +81,7 @@ export default function App(){
 
     <main>
       <header className="topbar">
-        <div><p className="eyebrow">Nigerian equity research</p><h1>Naija Equity Lens</h1><p className="sub">What to research, when to wait, and who is moving.</p></div>
+        <div><p className="eyebrow">NGX-first equity research</p><h1>Equity Lens</h1><p className="sub">What to research, when to wait, and who is moving. NGX first, with US equities planned for the future.</p></div>
         <button className="icon-btn" onClick={loadSummary} aria-label="Refresh data"><RefreshCw size={18}/></button>
       </header>
 

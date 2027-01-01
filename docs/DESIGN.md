@@ -1,6 +1,6 @@
-# Naija Equity Lens — Design Direction
+# Equity Lens — Design Direction
 
-Chosen name: **Naija Equity Lens** (NGX Research Desk).
+Chosen name: **Equity Lens**. NGX-first today, with a name that can expand to US equities in the future.
 Alternatives considered: NGX Research Desk, Naija Market Lens, Equity Lens NG.
 
 Reference-led refresh: dark fintech surfaces, black/navy panels, lime accent,

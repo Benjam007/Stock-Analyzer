@@ -1,6 +1,6 @@
-# Naija Equity Lens — NGX Research Desk
+# Equity Lens
 
-> **Rebuild in progress:** This project, formerly Stock Analyzer, is now **Naija Equity Lens**, a Nigerian equity research desk for research and education only. It is not financial advice and does not guarantee returns. See [docs/REBUILD_PLAN.md](docs/REBUILD_PLAN.md).
+> **Rebuild in progress:** This project, formerly Stock Analyzer, is now **Equity Lens**, an NGX-first equity research desk with US equities planned for the future for research and education only. It is not financial advice and does not guarantee returns. See [docs/REBUILD_PLAN.md](docs/REBUILD_PLAN.md).
 >
 > New direction: fundamental analysis for *what* to buy, technical analysis for *when*, and sentiment / ownership flow for *who* is moving. Outputs will use Watch, Research deeper, Entry zone, Avoid / Too risky, and Insufficient data, with multi-source consensus before scoring.
 >
