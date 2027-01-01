@@ -2,10 +2,10 @@
   "symbol": "WAPCO",
   "name": "Lafarge Africa Plc",
   "market": "NGX",
-  "price": 303.4,
-  "change_pct": 0.0,
-  "rsi": 12.215909090423125,
-  "volatility": 44.56945472458292,
+  "price": 287.2,
+  "change_pct": NaN,
+  "rsi": 8.365758754635877,
+  "volatility": 50.480835053640426,
   "recommendation": "Hold",
   "overall_rating": 5,
   "technical_score": 5,
@@ -21,107 +21,107 @@
     {
       "Date": "2026-01-06T00:00:00",
       "Close": 342.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-02-06T00:00:00",
       "Close": 342.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-03-06T00:00:00",
       "Close": 307.9,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-04-06T00:00:00",
       "Close": 320.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-05-06T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-08-06T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-09-06T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-10-06T00:00:00",
       "Close": 328.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-11-06T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-15T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-16T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-17T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-18T00:00:00",
       "Close": 330.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-19T00:00:00",
       "Close": 315.1,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-22T00:00:00",
       "Close": 316.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-23T00:00:00",
       "Close": 317.4,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-24T00:00:00",
       "Close": 317.4,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-25T00:00:00",
       "Close": 317.4,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-26T00:00:00",
       "Close": 317.4,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-29T00:00:00",
       "Close": 310.0,
-      "Volume": 0.0
+      "Volume": NaN
     },
     {
       "Date": "2026-06-30T00:00:00",
-      "Close": 303.4,
-      "Volume": 0.0
+      "Close": 287.2,
+      "Volume": NaN
     }
   ]
 }
