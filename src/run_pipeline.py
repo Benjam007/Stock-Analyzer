@@ -1,6 +1,8 @@
 import os
 import argparse
 import sys
+import json
+import urllib.request
 from typing import List, Dict, Any
 
 # Ensure parent directory is in path
@@ -58,6 +60,54 @@ DEFAULT_STOCKS = [
     {"symbol": "TSLA", "name": "Tesla Inc.", "is_ngx": False, "sector": "US tech"},
     {"symbol": "AMD", "name": "Advanced Micro Devices", "is_ngx": False, "sector": "US tech"},
 ]
+
+LAST_GOOD_SUMMARY_URL = (
+    "https://raw.githubusercontent.com/Benjam007/Stock-Analyzer/"
+    "gh-pages/data/summary.json"
+)
+
+def restore_last_good_summary(output_folder):
+    """Seed local summary from deployed gh-pages if it is larger.
+
+    A failed/partial run must never shrink the live dashboard back to the
+    small committed seed. Restoring at pipeline start means even a later
+    crash deploys the last-good rows; orchestrator merge then preserves
+    any symbols not refreshed this run.
+    """
+    path = os.path.join(output_folder, "summary.json")
+    local = []
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, list):
+                local = [i for i in data if isinstance(i, dict) and i.get("symbol")]
+    except Exception:
+        local = []
+    try:
+        req = urllib.request.Request(
+            LAST_GOOD_SUMMARY_URL,
+            headers={"User-Agent": "EquityLens/1.0 (+last-good restore)"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            remote = json.load(resp)
+    except Exception as e:
+        print(f"[LAST-GOOD] restore skipped ({e}); local rows={len(local)}")
+        return len(local)
+    if not isinstance(remote, list):
+        print(f"[LAST-GOOD] restore skipped (remote not a list); local rows={len(local)}")
+        return len(local)
+    remote = [i for i in remote if isinstance(i, dict) and i.get("symbol")]
+    if len(remote) <= len(local):
+        print(f"[LAST-GOOD] local rows={len(local)} remote rows={len(remote)}; keeping local")
+        return len(local)
+    os.makedirs(output_folder, exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(remote, f, indent=2)
+    os.replace(tmp, path)
+    print(f"[LAST-GOOD] restored {len(remote)} rows from gh-pages (local had {len(local)})")
+    return len(remote)
+
 
 def parse_stocks_arg(stocks_str: str) -> List[Dict[str, Any]]:
     """Parse comma-separated stock list argument."""
@@ -143,6 +193,7 @@ def main():
         sys.exit(1)
         
     print(f"Starting pipeline for {len(stocks_list)} stocks...")
+    restore_last_good_summary(args.output_folder)
     
     # 2. Data: NGX from Kobo/Mansa + NGN Market consensus (env secrets);
     # Yahoo/Investing only for US history. NGX scraping is retired.
