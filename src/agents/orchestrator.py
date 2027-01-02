@@ -283,9 +283,14 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
     def _fetch_feed(self, url):
         if url in self._feed_cache: return self._feed_cache[url]
         items=[]
-        try:
-            r=requests.get(url,timeout=10,verify=True,headers={"User-Agent":"EquityLens/0.3 (+personal research)"})
-            if r.status_code==200:
+        for attempt,ua in enumerate(("EquityLens/0.3 (+personal research)",
+                                     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36")):
+          try:
+            r=requests.get(url,timeout=12,verify=True,headers={"User-Agent":ua,"Accept":"application/rss+xml, application/xml, text/xml"})
+            if r.status_code!=200:
+                print(f"  [WARNING] News feed HTTP {r.status_code} attempt {attempt+1} ({url[:70]})")
+                continue
+            if True:
                 root=ET.fromstring(r.content)
                 source="BusinessDay" if "businessday.ng" in url else "Google News"
                 for item in root.findall('.//item')[:25]:
@@ -304,9 +309,13 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
                     items.append({"title":title.strip(),"link":link,"source":source,
                       "publisher":pub_src.strip(),"published_at":dt.isoformat() if dt else None,
                       "_dt":dt})
-        except Exception as e:
-            print(f"  [WARNING] News feed failed ({url[:60]}): {e}")
-        self._feed_cache[url]=items; return items
+          except Exception as e:
+            print(f"  [WARNING] News feed failed attempt {attempt+1} ({url[:60]}): {e}")
+          if items: break
+        # Never cache an empty/failed feed: a transient block must not
+        # zero headlines for every later stock sharing the feed.
+        if items: self._feed_cache[url]=items
+        return items
 
     def fetch_news_items(self, symbol, name, is_ngx):
         """Structured headlines: BusinessDay first for NGX, Google second.
@@ -326,7 +335,21 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
                 if url.endswith("/markets/feed/") and not any(k in t for k in keys):
                     continue
                 raw.append(it)
-        return normalize_headlines(raw,12)
+        heads=normalize_headlines(raw,12)
+        if not heads:
+            # Fallback variants: unquoted name, symbol-only, BusinessDay
+            # symbol search. A blocked/empty primary query must not
+            # silently publish headline_count=0 (run 22 regression).
+            alt=[f"https://news.google.com/rss/search?q={requests.utils.quote(name+' Nigeria stock')}&hl=en-NG&gl=NG&ceid=NG:en",
+                 f"https://news.google.com/rss/search?q={requests.utils.quote(symbol+' NGX')}&hl=en-NG&gl=NG&ceid=NG:en"]
+            if is_ngx:
+                alt.append(f"https://businessday.ng/?s={requests.utils.quote(symbol)}&feed=rss2")
+            for url in alt:
+                raw.extend(self._fetch_feed(url))
+                heads=normalize_headlines(raw,12)
+                if heads: break
+            print(f"  [NEWS] {symbol}: primary feeds empty, fallback headlines={len(heads)}")
+        return heads
     def fetch_news_headlines(self, symbol: str, name: str, is_ngx: bool) -> str:
         items=self.fetch_news_items(symbol,name,is_ngx)
         if not items: return "No recent news headlines found."
@@ -593,7 +616,7 @@ state that NGX filings must be checked.
           "note":"BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."}
         return {"technical":technical,"fundamental":fundamental,"sentiment":sentiment}
 
-    def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None, use_llm: bool = True, sector: str = None) -> Dict[str, Any]:
+    def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None, use_llm: bool = True, sector: str = None, fallback_headlines=None) -> Dict[str, Any]:
         """Run the full multi-agent pipeline on a stock."""
         print(f"\nAnalyzing stock: {symbol} - {name}...")
         
@@ -614,6 +637,11 @@ ML/Monte Carlo: uncalibrated simulation excluded; paper validation only, no prob
 """
         fundamental_summary = self.fetch_fundamental_data(symbol, is_ngx, snapshot)
         news_items = self.fetch_news_items(symbol, name, is_ngx)
+        if not news_items and fallback_headlines:
+            # Keep last-good dated headlines (stale-flagged by age) rather
+            # than publishing sentiment with zero headlines.
+            news_items = normalize_headlines(fallback_headlines,12)
+            print(f"  [NEWS] {symbol}: fresh feeds empty; preserved {len(news_items)} last-good headlines")
         news_headlines = "\n".join(f"- [{i['source']} {i['date'] or 'undated'}] {i['title']}" for i in news_items) or 'No recent news headlines found.'
         insider = self.fetch_insider_preview(symbol, is_ngx)
         det = deterministic_assessment(tech_metrics, snapshot, is_ngx, len(df))
@@ -707,6 +735,20 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             
             snapshot = (ngx_consensus or {}).get(ngx_canonical(symbol)) if is_ngx else None
             csv_path = os.path.join(data_folder, f"{symbol}.csv")
+            if not os.path.exists(csv_path):
+                # Legacy ticker filenames: FBNH is now FIRSTHOLDCO,
+                # WAPCO is now HBMNG. Without this, renamed names got a
+                # 1-session history while peers showed full TA.
+                for alias in ({"FIRSTHOLDCO":"FBNH","HBMNG":"WAPCO"}.get(symbol),):
+                    if alias and os.path.exists(os.path.join(data_folder,f"{alias}.csv")):
+                        csv_path=os.path.join(data_folder,f"{alias}.csv")
+                        print(f"  [HISTORY] {symbol}: using legacy {alias}.csv")
+            prev_headlines=[]
+            try:
+                with open(os.path.join(output_folder,"details",f"{symbol}.json"),encoding="utf-8") as _f:
+                    prev_headlines=(json.load(_f).get("sentiment") or {}).get("headlines") or []
+            except Exception:
+                prev_headlines=[]
             if not os.path.exists(csv_path) and not snapshot:
                 print(f"[WARNING] No CSV or NGX consensus for {symbol}. Skipping.")
                 continue
@@ -714,7 +756,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             try:
                 if os.path.exists(csv_path):
                     df = pd.read_csv(csv_path)
-                    df['Date'] = pd.to_datetime(df['Date'], format='mixed')
+                    df['Date'] = pd.to_datetime(df['Date'], format='mixed', dayfirst=True)
                 else:
                     df = pd.DataFrame(columns=['Date','Open','High','Low','Close','Volume'])
                 if snapshot:
@@ -732,7 +774,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     df[col] = pd.to_numeric(df[col], errors='coerce').ffill().fillna(0)
 
                 # Run full analysis
-                stock_result = self.run_stock_analysis(symbol, name, df, is_ngx, snapshot, use_llm=idx < llm_top, sector=stock.get('sector'))
+                stock_result = self.run_stock_analysis(symbol, name, df, is_ngx, snapshot, use_llm=idx < llm_top, sector=stock.get('sector'), fallback_headlines=prev_headlines)
                 
                 # Write individual details json
                 detail_filepath = os.path.join(output_folder, "details", f"{symbol}.json")

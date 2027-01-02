@@ -133,6 +133,35 @@ def restore_daily_snapshots(output_folder):
     return remote_days
 
 
+def restore_last_good_details(output_folder, stocks_list):
+    """Seed details/ from gh-pages so a run with blocked news feeds can
+    preserve last-good dated headlines instead of publishing zero.
+    Fresh analysis overwrites each symbol it processes."""
+    details_dir=os.path.join(output_folder,"details"); os.makedirs(details_dir,exist_ok=True)
+    restored=0
+    for stock in stocks_list:
+        sym=stock["symbol"]; path=os.path.join(details_dir,f"{sym}.json")
+        try:
+            with open(path,encoding="utf-8") as f:
+                if (json.load(f).get("sentiment") or {}).get("headlines"):
+                    continue
+        except Exception:
+            pass
+        try:
+            req=urllib.request.Request(
+                f"https://raw.githubusercontent.com/Benjam007/Stock-Analyzer/gh-pages/data/details/{sym}.json",
+                headers={"User-Agent":"EquityLens/1.0 (+last-good details restore)"})
+            with urllib.request.urlopen(req,timeout=15) as resp:
+                remote=json.load(resp)
+            if isinstance(remote,dict) and remote.get("symbol")==sym:
+                with open(path,"w",encoding="utf-8") as f: json.dump(remote,f,indent=2)
+                restored+=1
+        except Exception:
+            continue
+    print(f"[LAST-GOOD] restored {restored} detail file(s) for headline fallback")
+    return restored
+
+
 def parse_stocks_arg(stocks_str: str) -> List[Dict[str, Any]]:
     """Parse comma-separated stock list argument."""
     symbols = [ngx_canonical(s) for s in stocks_str.split(',') if s.strip()]
@@ -219,6 +248,7 @@ def main():
     print(f"Starting pipeline for {len(stocks_list)} stocks...")
     restore_last_good_summary(args.output_folder)
     restore_daily_snapshots(args.output_folder)
+    restore_last_good_details(args.output_folder, stocks_list)
     
     # 2. Data: NGX from Kobo/Mansa + NGN Market consensus (env secrets);
     # Yahoo/Investing only for US history. NGX scraping is retired.

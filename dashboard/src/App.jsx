@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight } from 'lucide-react';
+import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight, GitCompareArrows, NotebookPen, Bell, BellRing, Download } from 'lucide-react';
 import Markdown from 'markdown-to-jsx';
 
 const LABELS = ['ALL','Watch','Research deeper','Entry zone','Avoid','Insufficient data'];
@@ -25,6 +25,17 @@ const LEARN_SECTIONS = [
     {title:'Valuation and margin of safety',body:'Compare P/E, price-to-book and dividend yield with sector, history, inflation and Treasury-bill or money-market alternatives. Leave room to be wrong.'},
     {title:'Technical timing',body:'Trend, moving averages, RSI, support and resistance can improve entry discipline. They do not prove a business is good or a price is fair.'},
     {title:'Sentiment and crowd cycle',body:'Quiet accumulation, recognition, popularity, distribution, neglect. Ask which phase you are joining and who is selling to you at this price.'},
+  ]},
+  {id:'charts',title:'Charts in plain English',intro:'Technical analysis is only about timing and crowd behaviour. It cannot tell you a business is good or a price is fair.',topics:[
+    {title:'How to read the chart in 30 seconds',body:'Left is older, right is newer. The Close line is the price at the end of each trading day. Ask three questions: is it generally rising, falling or moving sideways? Is price above or below its averages? Is the move calm or wild? That is enough to start.'},
+    {title:'SMA20, SMA50 and SMA200',body:'SMA means simple moving average: the average closing price over the last 20, 50 or 200 trading days. It smooths daily noise. Price above a rising SMA20 suggests short-term strength; price below suggests short-term weakness. SMA200 is the long-term trend line. An average needs that many days of history, so SMA200 cannot exist until about 200 sessions are stored.'},
+    {title:'RSI-14: has it run too far, too fast?',body:'RSI scores recent momentum from 0 to 100 over 14 days. Above 70 often means stretched or overbought: buyers may be crowded, so chasing is risky. Below 30 often means oversold: it has fallen hard, but that alone does not make it cheap or safe. Between 30 and 70 is the normal zone. RSI needs at least about 15 closes and is unreliable on thinly traded stocks.'},
+    {title:'MACD: is momentum turning?',body:'MACD compares a faster and a slower average to show whether momentum is strengthening or fading. When MACD is above its signal line, momentum is improving; below it, momentum is weakening. The histogram is simply the gap between them. It lags price, so treat it as confirmation, not prediction. It needs roughly 35 or more sessions before it means much.'},
+    {title:'Support and resistance',body:'Support is a price area where buyers stepped in before, so falls slowed there. Resistance is where sellers stepped in before, so rises stalled there. They are zones, not magic walls: prices break through them, especially on news or thin trading. Near resistance, reward may be limited; near support, risk is clearer only if the business and liquidity still pass.'},
+    {title:'Volume: how many shares changed hands',body:'Volume shows participation. A rise on much higher volume than usual means many buyers agreed; a rise on tiny volume can be one order moving a thin stock. Equity Lens compares latest volume with its 20-day average: 2x means double the usual activity. Low volume also warns that selling later may be hard.'},
+    {title:'ATR-14 and volatility: how wild is the ride?',body:'ATR is the average true range: roughly how much the price typically moves in a day, in naira or dollars. Volatility expresses movement as a percentage. Higher ATR or volatility means bigger daily swings, so position size should be smaller and stop or review levels need more room. A calm stock and a wild stock should never be sized the same.'},
+    {title:'Why some stocks show no technical analysis',body:'Indicators need history. A chart needs at least 2 sessions, SMA20 needs 20 closes, SMA50 needs 50, SMA200 needs 200, and RSI and MACD need several weeks. Some NGX names trade rarely or the free data feed returns only a few sessions, so Equity Lens shows a dash rather than inventing a line. Daily snapshots are now stored, so history builds over time.'},
+    {title:'What to do while history is incomplete',body:'Wait on timing. Use the Fundamental and Sentiment tabs, check liquidity and filings, add the stock to your paper diary, and revisit when more sessions exist. Missing technicals is a reason to slow down, not a reason to guess. Never buy only because a chart is missing or because one indicator flashes green.'},
   ]},
   {id:'risk',title:'Risk',intro:'Protect capital first: exit ability, position size and thesis invalidation.',topics:[
     {title:'Liquidity: can you exit?',body:'Before buying any small NGX stock, check average daily value traded and spread. Thin stocks can gap, hit price limits and trap sellers.'},
@@ -127,9 +138,71 @@ function formatSync(value){
 }
 
 function fmt(v,suffix=''){return v==null||v===''||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString(undefined,{maximumFractionDigits:2})+suffix;}
+
+const TA_GLOSSARY=[
+ ['Close','The last traded price of the day. The main chart line connects daily closes.'],
+ ['Trend','The general direction: rising, falling or sideways. One green day is not a trend.'],
+ ['SMA20 / SMA50 / SMA200','Average close over the last 20, 50 or 200 trading days. Above a rising average suggests strength; below suggests weakness. Each needs that many sessions of history.'],
+ ['RSI-14','Momentum score from 0 to 100. Above 70 can mean stretched and crowded; below 30 can mean oversold after a hard fall. Neither is an automatic buy or sell.'],
+ ['MACD','Compares fast and slow averages. Above its signal line, momentum is improving; below it, momentum is weakening. It confirms, it does not predict.'],
+ ['Support','A price zone where buyers stepped in before and falls slowed. A zone, not a guaranteed floor.'],
+ ['Resistance','A price zone where sellers stepped in before and rises stalled. A zone, not a guaranteed ceiling.'],
+ ['Volume','How many shares changed hands. Compare it with the 20-day average: high volume means broad participation, tiny volume means one order can move the price.'],
+ ['ATR-14','Average daily price range. Bigger ATR means wilder daily swings, so smaller position size.'],
+ ['Volatility','How much price moves, as a percentage. Higher means a rougher ride and more room needed for being wrong.'],
+ ['Drawdown from 90d high','How far price has fallen from its highest point in about 90 days. A big drawdown is a question to investigate, not proof of a bargain.'],
+ ['History sessions','How many trading days of price data Equity Lens has for this stock. Fewer sessions means fewer indicators can be calculated honestly.'],
+];
+function numOrNull(v){const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?n:null;}
+function TechnicalGuide({detail,stock}){
+ const t=detail?.technical||{};
+ const series=(t.series||detail?.price_history||[]).filter(x=>(x.close??x.Close)!=null&&Number.isFinite(Number(x.close??x.Close)));
+ const sessions=numOrNull(t.history_days)??series.length;
+ const price=numOrNull(stock?.price)??numOrNull(series[series.length-1]?.close??series[series.length-1]?.Close);
+ const sma20=numOrNull(t.sma_20),sma50=numOrNull(t.sma_50),rsi=numOrNull(t.rsi_14);
+ const macd=numOrNull(t.macd),signal=numOrNull(t.macd_signal),hist=numOrNull(t.macd_hist);
+ const support=numOrNull(t.support_90d),resistance=numOrNull(t.resistance_90d),atr=numOrNull(t.atr_14);
+ const volRatio=(numOrNull(t.volume_latest)&&numOrNull(t.volume_avg_20))?t.volume_latest/t.volume_avg_20:null;
+ const lines=[];
+ if(sessions<20){
+   lines.push(`Only ${sessions} session${sessions===1?'':'s'} of price history is stored for this stock, so most indicators cannot be calculated honestly yet. SMA20 needs 20 closes, SMA50 needs 50 and SMA200 needs 200.`);
+   lines.push('What to do: wait on timing. Read the Fundamental and Sentiment tabs, check liquidity and filings, use the paper diary, and revisit as daily snapshots build history. A dash here means “not enough evidence”, not “bad stock” and not “buy”.');
+ } else {
+   if(t.trend) lines.push(`Trend reads “${t.trend}”. In plain English, that is the general direction of recent closes, not a promise about tomorrow.`);
+   if(price!=null&&sma20!=null) lines.push(price>=sma20?`Price is above its 20-day average (${fmt(sma20)}), so short-term buyers have recently been in control. That can also mean the easy move has happened, so check valuation before chasing.`:`Price is below its 20-day average (${fmt(sma20)}), so short-term sellers have recently been in control. Falling does not automatically mean cheap; find out why first.`);
+   if(sma20!=null&&sma50!=null) lines.push(sma20>=sma50?'The 20-day average sits above the 50-day average, which usually means the shorter-term trend is stronger than the medium-term trend.':'The 20-day average sits below the 50-day average, which usually means short-term weakness inside the medium-term picture.');
+   if(rsi!=null) lines.push(rsi>70?`RSI is ${fmt(rsi)}, above 70. Momentum looks stretched: buyers may be crowded and a pause or pullback would be normal. This is a warning against chasing, not a sell instruction.`:(rsi<30?`RSI is ${fmt(rsi)}, below 30. The stock looks oversold after a hard fall, but oversold can stay oversold if the business or liquidity is weak. Investigate the cause before calling it a bargain.`:`RSI is ${fmt(rsi)}, inside the normal 30 to 70 zone. Momentum is neither obviously stretched nor washed out.`));
+   if(macd!=null&&signal!=null) lines.push(macd>=signal?'MACD is above its signal line, so momentum is improving or holding up. Treat it as confirmation of the trend, not a prediction.':'MACD is below its signal line, so momentum is weakening. Treat it as a caution flag and look for fundamental or news reasons.');
+   else if(hist!=null) lines.push(hist>=0?'The MACD histogram is positive, so momentum is leaning up. It confirms; it does not predict.':'The MACD histogram is negative, so momentum is leaning down. It is a caution flag, not a verdict.');
+   if(price!=null&&support!=null&&resistance!=null&&resistance>support){
+     const pos=(price-support)/(resistance-support)*100;
+     lines.push(`Support is near ${fmt(support)} and resistance near ${fmt(resistance)}. Price sits about ${fmt(Math.max(0,Math.min(100,pos)))}% of the way from support to resistance. Near resistance, upside may stall; near support, risk is clearer only if quality and liquidity pass. These are zones, not walls.`);
+   }
+   if(volRatio!=null) lines.push(volRatio>=1.5?`Latest volume is about ${fmt(volRatio,'x')} the 20-day average, so participation is unusually high. Moves with broad participation deserve more attention, in either direction.`:(volRatio<0.5?`Latest volume is only about ${fmt(volRatio,'x')} the 20-day average. Trading is thin, so one order can move the price and selling later may be harder.`:`Latest volume is about ${fmt(volRatio,'x')} the 20-day average, close to normal participation.`));
+   if(atr!=null&&price) lines.push(`ATR-14 is ${fmt(atr)}, roughly ${fmt(atr/price*100,'%')} of price. That is the typical daily swing: expect moves of about that size without panicking, and size any position for that roughness.`);
+   if(sessions<50) lines.push(`History is still short (${sessions} sessions), so SMA50, SMA200 and MACD readings are missing or fragile. Give the chart less weight until more sessions build up.`);
+   else if(sessions<200) lines.push(`History is ${sessions} sessions, enough for short and medium indicators, but SMA200 needs 200 sessions, so the long-term trend line is not available yet.`);
+ }
+ return <section className="ta-guide" aria-label="Technical analysis in plain English">
+  <h4>How to read this chart, in plain English</h4>
+  <ol className="ta-steps">
+   <li><b>Direction first:</b> left is older, right is newer. Is the Close line generally rising, falling or sideways?</li>
+   <li><b>Then averages:</b> SMA20 and SMA50 smooth the noise. Price above them suggests strength; below suggests weakness.</li>
+   <li><b>Then stretch and participation:</b> RSI shows if momentum ran too far, volume shows if many people took part, ATR shows how wild the daily ride is.</li>
+  </ol>
+  <div className="ta-reading"><strong>What this stock’s chart is saying</strong>
+   {lines.length?<ul className="plain-list">{lines.map(x=><li key={x}>{x}</li>)}</ul>:<p className="muted">Not enough technical evidence in this run. Wait, check fundamentals, sentiment and liquidity, and revisit when more price history exists.</p>}
+  </div>
+  <details className="ta-glossary"><summary>Beginner glossary: SMA, RSI, MACD, support, volume, ATR</summary>
+   <dl>{TA_GLOSSARY.map(([term,def])=><div key={term}><dt>{term}</dt><dd>{def}</dd></div>)}</dl>
+   <p className="muted">Full lessons are in the Learn tab under “Charts in plain English”. Technicals help with timing only; they never prove a business is good or a price is fair.</p>
+  </details>
+ </section>;
+}
+
 function Chart({series,support,resistance}){
  const pts=(series||[]).filter(x=>Number.isFinite(Number(x.close)));
- if(pts.length<2) return <p className="muted">Chart needs at least 2 sessions of history. Consensus close is shown in metrics; no fake line is drawn.</p>;
+ if(pts.length<2) return <p className="muted">Not enough price history to draw an honest chart yet: a line needs at least 2 sessions, and indicators need far more. The latest consensus close is shown in the metrics below. Equity Lens will not invent a line; daily snapshots build this history over time.</p>;
  const vals=pts.flatMap(x=>[x.close,x.sma_20,x.sma_50].filter(v=>Number.isFinite(Number(v)))).map(Number);
  let min=Math.min(...vals),max=Math.max(...vals); if(min===max){min*=0.99;max*=1.01;}
  const W=640,H=220,P=14; const X=i=>P+i*(W-2*P)/(pts.length-1); const Y=v=>H-P-(Number(v)-min)*(H-2*P)/(max-min);
@@ -151,7 +224,7 @@ function HoldingAnalyser({stocks}){
  const ticker=String(form.ticker||'').trim().toUpperCase();
  const stock=stocks.find(x=>x.symbol===ticker);
  useEffect(()=>{try{localStorage.setItem(HOLDING_KEY,JSON.stringify(form));}catch{}},[form]);
- useEffect(()=>{let live=true; if(!ticker){setDetail(null);return;} fetch(`${import.meta.env.BASE_URL}data/details/${ticker}.json?v=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(live)setDetail(d);}).catch(()=>{if(live)setDetail(null);}); return()=>{live=false;};},[ticker]);
+ useEffect(()=>{let live=true; if(!ticker){setDetail(null);return;} fetch(`${import.meta.env.BASE_URL}data/details/${ticker}.json?v=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(live)setDetail(d&&d.symbol===ticker?d:null);}).catch(()=>{if(live)setDetail(null);}); return()=>{live=false;};},[ticker]);
  const set=(k,v)=>setForm(f=>({...f,[k]:v}));
  const clear=()=>{try{localStorage.removeItem(HOLDING_KEY);}catch{} setForm({ticker:'',units:'',avgCost:'',target:'',horizon:'1-3 years',portfolioValue:'',reason:''}); setDetail(null);};
  const units=Number(form.units),avg=Number(form.avgCost),target=Number(form.target),port=Number(form.portfolioValue),price=Number(stock?.price);
@@ -209,6 +282,65 @@ function HoldingAnalyser({stocks}){
  </section>;
 }
 
+
+const COMPARE_KEY='equity-lens-compare-v1';
+function CompareStocks({stocks}){
+ const defaults=['ZENITHBANK','GTCO','UBA'];
+ const [picked,setPicked]=useState(()=>{try{const v=JSON.parse(localStorage.getItem(COMPARE_KEY));return Array.isArray(v)&&v.length?v.slice(0,3):defaults;}catch{return defaults;}});
+ useEffect(()=>{try{localStorage.setItem(COMPARE_KEY,JSON.stringify(picked));}catch{}},[picked]);
+ const rows=picked.map(sym=>stocks.find(x=>x.symbol===sym)).filter(Boolean);
+ const setAt=(i,v)=>setPicked(prev=>prev.map((x,j)=>j===i?v:x));
+ const metrics=[['Price',x=>money(x)],['Label',x=>normalizeLabel(x.recommendation)],['Sector',x=>x.sector||SECTORS[x.symbol]||'—'],['Change',x=>x.change_pct!=null?Number(x.change_pct).toFixed(2)+'%':'—'],['Technical',x=>x.technical_score??'—'],['Fundamental',x=>x.fundamental_score??'—'],['Sentiment',x=>x.sentiment_score??'—'],['Risk score',x=>x.risk_score??'—'],['RSI',x=>fmt(x.rsi)],['Volatility',x=>fmt(x.volatility,'%')],['Crowd phase',x=>x.crowd_phase||'—'],['Consensus',x=>x.confidence||'—'],['Value traded',x=>fmt(x.value_traded)],['Headlines',x=>x.headline_count??'—'],['Latest headline',x=>x.latest_headline_date||'—']];
+ return <section className="panel compare-panel" aria-label="Compare stocks">
+  <div className="panel-head"><h3><GitCompareArrows size={17}/> Compare stocks</h3><span>Up to 3, saved on this device</span></div>
+  <p className="muted">Side-by-side research prompts, not a ranking or buy list. Compare like with like where possible, then verify filings, valuation and liquidity in each detail drawer.</p>
+  <div className="compare-selects">{[0,1,2].map(i=><label key={i}>Stock {i+1}<select value={picked[i]||''} onChange={e=>setAt(i,e.target.value)}><option value="">None</option>{stocks.map(x=><option key={x.symbol} value={x.symbol}>{x.symbol} · {x.name}</option>)}</select></label>)}</div>
+  {rows.length?<div className="compare-scroll"><table className="compare-table"><thead><tr><th>Metric</th>{rows.map(x=><th key={x.symbol}>{x.symbol}<small>{x.name}</small></th>)}</tr></thead><tbody>{metrics.map(([name,fn])=><tr key={name}><th>{name}</th>{rows.map(x=><td key={x.symbol}>{fn(x)}</td>)}</tr>)}</tbody></table></div>:<p className="muted">Choose at least one stock from the current data file.</p>}
+ </section>;
+}
+const PAPER_KEY='equity-lens-paper-diary-v1';
+const ALERTS_KEY='equity-lens-alerts-v1';
+function loadLocal(key,fallback){try{const v=JSON.parse(localStorage.getItem(key));return v??fallback;}catch{return fallback;}}
+function PaperDiary({stocks}){
+ const [entries,setEntries]=useState(()=>loadLocal(PAPER_KEY,[]));
+ const [ticker,setTicker]=useState('ZENITHBANK'); const [thesis,setThesis]=useState(''); const [invalidation,setInvalidation]=useState('');
+ useEffect(()=>{try{localStorage.setItem(PAPER_KEY,JSON.stringify(entries));}catch{}},[entries]);
+ const stock=stocks.find(x=>x.symbol===ticker);
+ const add=()=>{if(!stock)return; setEntries(e=>[{id:Date.now(),date:new Date().toISOString().slice(0,10),symbol:ticker,label:normalizeLabel(stock.recommendation),price:stock.price,crowd_phase:stock.crowd_phase||'',confidence:stock.confidence||'',thesis,invalidation,review_date:'',outcome:''},...e]); setThesis('');setInvalidation('');};
+ const update=(id,k,v)=>setEntries(e=>e.map(x=>x.id===id?{...x,[k]:v}:x));
+ const download=()=>{const blob=new Blob([JSON.stringify(entries,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='equity-lens-paper-diary.json';a.click();URL.revokeObjectURL(a.href);};
+ return <section className="panel paper-panel" aria-label="Paper diary">
+  <div className="panel-head"><h3><NotebookPen size={17}/> Paper diary</h3><span>Local device only</span></div>
+  <p className="muted">Record a label before knowing the outcome. Review later with fees, spread and benchmark in mind. This is how Equity Lens earns trust; no ML probability is shown until calibration is proven.</p>
+  <div className="holding-form">
+   <label>Ticker<select value={ticker} onChange={e=>setTicker(e.target.value)}>{stocks.map(x=><option key={x.symbol} value={x.symbol}>{x.symbol} · {normalizeLabel(x.recommendation)} · {money(x)}</option>)}</select></label>
+   <label>Thesis<input value={thesis} onChange={e=>setThesis(e.target.value)} placeholder="Why this label might work"/></label>
+   <label className="wide">Invalidation<input value={invalidation} onChange={e=>setInvalidation(e.target.value)} placeholder="What fact would prove this wrong?"/></label>
+  </div>
+  <div className="button-row"><button type="button" className="text-btn" onClick={add} disabled={!stock}>Add paper signal</button><button type="button" className="text-btn" onClick={download} disabled={!entries.length}><Download size={15}/> Export JSON</button><button type="button" className="text-btn danger" onClick={()=>setEntries([])} disabled={!entries.length}><Trash2 size={15}/> Clear diary</button></div>
+  {entries.length?<ul className="diary-list">{entries.map(x=>{const now=stocks.find(y=>y.symbol===x.symbol);const move=now&&x.price?((now.price/x.price-1)*100):null;return <li key={x.id}><div><strong>{x.date} · {x.symbol}</strong><span>{x.label} at {fmt(x.price)} · crowd {x.crowd_phase||'—'} · confidence {x.confidence||'—'}{move!=null?` · now ${move>=0?'+':''}${move.toFixed(1)}% before costs`:''}</span>{x.thesis&&<p><b>Thesis:</b> {x.thesis}</p>}{x.invalidation&&<p><b>Invalidation:</b> {x.invalidation}</p>}</div><label>Review date<input type="date" value={x.review_date||''} onChange={e=>update(x.id,'review_date',e.target.value)}/></label><label>Outcome<input value={x.outcome||''} onChange={e=>update(x.id,'outcome',e.target.value)} placeholder="Worked / failed / still open"/></label><button type="button" className="text-btn danger" onClick={()=>setEntries(e=>e.filter(y=>y.id!==x.id))}>Delete</button></li>;})}</ul>:<p className="muted">No paper signals yet. Add one when a label interests you, especially Entry zone, and review it honestly later.</p>}
+ </section>;
+}
+function AlertsPanel({stocks}){
+ const [alerts,setAlerts]=useState(()=>loadLocal(ALERTS_KEY,[]));
+ const [ticker,setTicker]=useState('ZENITHBANK'); const [kind,setKind]=useState('price_above'); const [value,setValue]=useState('');
+ useEffect(()=>{try{localStorage.setItem(ALERTS_KEY,JSON.stringify(alerts));}catch{}},[alerts]);
+ const triggered=a=>{const x=stocks.find(y=>y.symbol===a.ticker); if(!x)return false; if(a.kind==='price_above')return Number(x.price)>=Number(a.value); if(a.kind==='price_below')return Number(x.price)<=Number(a.value); if(a.kind==='label_is')return normalizeLabel(x.recommendation)===a.value; if(a.kind==='crowd_is')return String(x.crowd_phase||'').toLowerCase().includes(String(a.value).toLowerCase()); return false;};
+ const add=()=>{if(!ticker||!value)return; setAlerts(a=>[{id:Date.now(),ticker,kind,value,created:new Date().toISOString().slice(0,10)},...a]); setValue('');};
+ const notify=async()=>{if(!('Notification' in window)){alert('Browser notifications are not supported here. Alerts still show in-app when data refreshes.');return;} const p=await Notification.requestPermission(); if(p==='granted')new Notification('Equity Lens alerts on',{body:'In-app alerts will be checked when Equity Lens data refreshes. No server push is configured yet.'});};
+ return <section className="panel alerts-panel" aria-label="Alerts">
+  <div className="panel-head"><h3><Bell size={17}/> Alerts</h3><span>In-app, local device</span></div>
+  <p className="muted">Price, label and crowd-phase alerts are checked against the latest published Equity Lens data when you open or refresh the app. This is not real-time or server push yet; delayed data can trigger late. Dividend qualification and insider alerts need filing/insider feeds before they can be trusted.</p>
+  <div className="holding-form">
+   <label>Ticker<select value={ticker} onChange={e=>setTicker(e.target.value)}>{stocks.map(x=><option key={x.symbol} value={x.symbol}>{x.symbol} · {money(x)}</option>)}</select></label>
+   <label>Condition<select value={kind} onChange={e=>setKind(e.target.value)}><option value="price_above">Price at or above</option><option value="price_below">Price at or below</option><option value="label_is">Label becomes</option><option value="crowd_is">Crowd phase contains</option></select></label>
+   <label className="wide">{kind.startsWith('price')?'Price level':kind==='label_is'?'Label (Watch, Research deeper, Entry zone, Avoid)':'Crowd text (e.g. distribution)'}<input value={value} onChange={e=>setValue(e.target.value)} placeholder={kind.startsWith('price')?'120.00':kind==='label_is'?'Entry zone':'distribution'}/></label>
+  </div>
+  <div className="button-row"><button type="button" className="text-btn" onClick={add}>Add alert</button><button type="button" className="text-btn" onClick={notify}><BellRing size={15}/> Enable browser notification</button><button type="button" className="text-btn danger" onClick={()=>setAlerts([])} disabled={!alerts.length}>Clear alerts</button></div>
+  {alerts.length?<ul className="diary-list">{alerts.map(a=>{const x=stocks.find(y=>y.symbol===a.ticker);const hit=triggered(a);return <li key={a.id} className={hit?'alert-hit':''}><div><strong>{a.ticker} · {a.kind.replaceAll('_',' ')} {a.value}</strong><span>{hit?'Triggered in latest data':'Not triggered'} · latest {x?money(x):'—'} · {x?normalizeLabel(x.recommendation):'—'} · crowd {x?.crowd_phase||'—'} · created {a.created}</span></div><button type="button" className="text-btn danger" onClick={()=>setAlerts(prev=>prev.filter(y=>y.id!==a.id))}>Delete</button></li>;})}</ul>:<p className="muted">No alerts yet.</p>}
+ </section>;
+}
+
 export default function App(){
   const [stocks,setStocks]=useState([]);
   const [selected,setSelected]=useState('');
@@ -220,7 +352,7 @@ export default function App(){
   const [sector,setSector]=useState('ALL');
   const [tab,setTab]=useState('home');
   const [dataStatus,setDataStatus]=useState(null); const [detailTab,setDetailTab]=useState('technical'); const [detailOpen,setDetailOpen]=useState(false);
-  const openStock=(symbol)=>{setSelected(symbol);setDetailTab('technical');setDetailOpen(true);};
+  const openStock=(symbol)=>{setDetail(null);setSelected(symbol);setDetailTab('technical');setDetailOpen(true);};
   const closeDetail=()=>{setDetailOpen(false);setTab('watchlist');};
   useEffect(()=>{if(!detailOpen)return; const prev=document.body.style.overflow; document.body.style.overflow='hidden'; const onKey=e=>{if(e.key==='Escape')closeDetail();}; window.addEventListener('keydown',onKey); return()=>{document.body.style.overflow=prev;window.removeEventListener('keydown',onKey);};},[detailOpen]);
 
@@ -239,8 +371,10 @@ export default function App(){
   useEffect(()=>{ loadSummary(); },[]);
   useEffect(()=>{
     if(!selected) return;
+    let live=true; setDetail(null);
     fetch(`${import.meta.env.BASE_URL}data/details/${selected}.json?v=${Date.now()}`,{cache:'no-store'})
-      .then(r=>r.ok?r.json():null).then(setDetail).catch(()=>setDetail(null));
+      .then(r=>r.ok?r.json():null).then(d=>{if(live)setDetail(d&&d.symbol===selected?d:null);}).catch(()=>{if(live)setDetail(null);});
+    return ()=>{live=false;};
   },[selected]);
 
   const filtered=useMemo(()=>stocks.filter(s=>{
@@ -301,7 +435,7 @@ export default function App(){
         <article className="index-card"><span>Data consensus</span><strong>{marketOverview.medium}/{marketOverview.ngxCount} Medium</strong><small>{marketOverview.conflicts} conflict flag{marketOverview.conflicts===1?'':'s'} · Kobo/Mansa + NGN Market</small></article>
         <article className="index-card"><span>Latest headline in file</span><strong>{marketOverview.latestHeadline||'—'}</strong><small>BusinessDay first, Google News second; filings remain truth</small></article>
       </section>}
-      {tab==='holding' && <HoldingAnalyser stocks={stocks}/>}
+      {tab==='holding' && <><HoldingAnalyser stocks={stocks}/><PaperDiary stocks={stocks}/><AlertsPanel stocks={stocks}/></>}
 
       {tab==='learn' && <section className="panel learn-panel" aria-label="Learn">
         <div className="panel-head"><div><h3>Learn</h3><p className="muted">Beginner principles from the Nigerian investing guidebook, organised by topic.</p></div><span>Separate from the research dashboard</span></div>
@@ -329,6 +463,7 @@ export default function App(){
           </button>)})}</div>
       </section>}
 
+      {(tab==='home'||tab==='watchlist') && stocks.length>0 && <CompareStocks stocks={stocks}/>}
       {(tab==='home'||tab==='events') && <section className="grid2">
         <article className="panel"><div className="panel-head"><h3><Users size={17}/> Crowd & insider flow</h3></div>
           <ol className="phases">{['Quiet accumulation','Recognition','Popularity / mania','Distribution','Capitulation / neglect'].map((p,i)=><li key={p}><b>{i+1}</b>{p}</li>)}</ol>
@@ -346,10 +481,11 @@ export default function App(){
         </div>
         {!detail && <p className="muted">Detail file not available for this ticker yet. Summary metrics above are from the last published run.</p>}
         {detail && detailTab==='technical' && <div>
+          <TechnicalGuide detail={detail} stock={selectedStock}/>
           <Chart series={detail.technical?.series||detail.price_history?.map(x=>({date:String(x.Date).slice(0,10),close:x.Close,volume:x.Volume}))} support={detail.technical?.support_90d} resistance={detail.technical?.resistance_90d}/>
           <MetricGrid items={[['Trend',detail.technical?.trend||'—'],['SMA20',fmt(detail.technical?.sma_20)],['SMA50',fmt(detail.technical?.sma_50)],['SMA200',fmt(detail.technical?.sma_200)],['RSI-14',fmt(detail.technical?.rsi_14)],['MACD',fmt(detail.technical?.macd)],['MACD signal',fmt(detail.technical?.macd_signal)],['MACD hist',fmt(detail.technical?.macd_hist)],['Volatility',fmt(detail.technical?.volatility_pct,'%')],['Support 90d',fmt(detail.technical?.support_90d)],['Resistance 90d',fmt(detail.technical?.resistance_90d)],['History sessions',detail.technical?.history_days??'—'],['Return 30d',fmt(detail.technical?.returns_pct?.['30d'],'%')],['Return 90d',fmt(detail.technical?.returns_pct?.['90d'],'%')],['Distance to SMA20',fmt(detail.technical?.distance_pct?.sma_20,'%')],['Drawdown from 90d high',fmt(detail.technical?.drawdown_from_90d_high_pct,'%')],['ATR-14',fmt(detail.technical?.atr_14)],['Volume vs 20d avg',detail.technical?.volume_latest&&detail.technical?.volume_avg_20?fmt(detail.technical.volume_latest/detail.technical.volume_avg_20,'x'):'—']]}/>
           {detail.technical?.interpretation?.length>0 && <ul className="plain-list">{detail.technical.interpretation.map(x=><li key={x}>{x}</li>)}</ul>}
-          {detail.technical?.missing?.length>0 && <p className="muted">Missing / unreliable yet: {detail.technical.missing.join('; ')}.</p>}
+          {detail.technical?.missing?.length>0 && <p className="muted">Not available yet because history or feed data is incomplete: {detail.technical.missing.join('; ')}.</p>}
           <p className="muted"><b>ML:</b> {detail.technical?.ml?.note||'Paper validation only; no calibrated probability shown.'}</p>
         </div>}
         {detail && detailTab==='fundamental' && <div>
