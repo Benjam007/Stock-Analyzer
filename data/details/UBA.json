@@ -493,16 +493,6 @@
         "stale": false
       },
       {
-        "title": "Kaduna: Uba Sani sets up panel to review sacked traditional rulers\u2019 appeals",
-        "source": "Google News",
-        "publisher": "Daily Nigerian",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kTDNDVmFkU21fWWhrNUdlRXpkcGI2SjlwX0d1WW50OGsyRXBBSVJDRjdHZWJiQS1kRlNMRm9KT2xvQlpLbmNfczJvSnZuLXFCbS1haFVIV2k0UVRla1VVT0hPMA?oc=5",
-        "published_at": "2026-12-31T11:12:47Z",
-        "date": "2026-12-31",
-        "age_days": 1,
-        "stale": false
-      },
-      {
         "title": "Tinubu celebrates Uba Sani at 56, recalls risks of agitation for democratic rule",
         "source": "Google News",
         "publisher": "The Sun Nigeria",
@@ -519,7 +509,7 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTJmUTlYWXpqdmtSTG50MV9XYk1kQ0VXSU5OMjZtbm52N3k0QWsyRGdJdmQzSm5DLU95OWtzcXNlcjloTGxtMEh6X3RYWW9PczFnb0JZeDNUa2tCUy1pVUhNSDM3UjN3Q1dBLUhUVzdzRVBiS0YxMkF1M2Q0bGRvUkotMzVhS01OQUIwMkR4b1JpVEJKVWdnWVAzMmc4RWJ1MW5ZeHI3M2V6bmhmbVdhSQ?oc=5",
         "published_at": "2026-12-31T10:11:24Z",
         "date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "stale": false
       },
       {
@@ -528,6 +518,16 @@
         "publisher": "TechCabal",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SSlctblJxcHhpMVFTeXNfLXh4ZGhkakVuYzVtVU40bWhaa0VPUnp2ajhHcThvLTdNZE5yRHpvOUJBZENrakpySF9ObU1wVlJMckhwQzlyd0ZPMk5HUnZfNE1abXJqTmRWVU9RVFI0eFhwN2oyMS1VNG1xcw?oc=5",
         "published_at": "2026-12-31T09:00:28Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Tinubu celebrates Uba Sani at 56, recalls shared pro-democracy struggle",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkhDNVJLWUt4YTZTZ204bkhhSXMtRkZQU2FJX09aZ2NreW5DN2N3VHV4YzFzcF9KZDJHeFprbHZ5Wl9pT1hwdlZST3dITmZlc0oydjV1TzlHcVh0Uml5cWJ0LVBiNmJJb05CMURSMFBTdGJIVWt3M0E4c2NYUlI1SHhJam96VkN5UDh0X1pDenllalozLXc?oc=5",
+        "published_at": "2026-12-31T08:15:18Z",
         "date": "2026-12-31",
         "age_days": 2,
         "stale": false
@@ -545,11 +545,11 @@
       "Google News"
     ],
     "publishers": [
-      "Daily Nigerian",
       "Federal Radio Corporation of Nigeria",
       "PM News Nigeria",
       "PRNigeria News",
       "Peoples Gazette Nigeria",
+      "Punch Newspapers",
       "THISDAYLIVE",
       "TechCabal",
       "The News",
@@ -618,7 +618,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:03:01.449038Z",
+    "generated_at": "2027-01-02T10:44:19.075853Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

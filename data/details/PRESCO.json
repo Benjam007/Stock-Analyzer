@@ -217,16 +217,6 @@
         "stale": false
       },
       {
-        "title": "FCMB backs JB Farms with N7bn ($5.02M) palm oil plant",
-        "source": "Google News",
-        "publisher": "Dealroom",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVMwdkgwaU1DQmxHbzdLWkhmcVhONnItdF9UbkdXNlZTbC1ZTVAxd3l2U3lNNktwcERtMS1yTFBLY2lfZXd6TGVFM1F0enhiU2pjS0QzWU1lakJzdUtpYTVYNWEwU3pBN0t6VnI3T0l6S0Y4T2EtT3V6M2RiS2hQOGRRQTNOR29uU1k4NA?oc=5",
-        "published_at": "2026-12-25T01:14:42Z",
-        "date": "2026-12-25",
-        "age_days": 8,
-        "stale": false
-      },
-      {
         "title": "From Exit to Reclaim: What the PZ Cussons and Presco Deals Reveal About the Economic Trajectory of Nigeria",
         "source": "Google News",
         "publisher": "Proshare",
@@ -265,6 +255,16 @@
         "date": "2026-12-23",
         "age_days": 10,
         "stale": false
+      },
+      {
+        "title": "NGX Firms Set for Major Leadership Shake-up as New CEOs, Chairman Emerge in 2027",
+        "source": "Google News",
+        "publisher": "Brand Icon Image",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclcyMHp5bnF2Vmt6eHQtZmVqUWo1TFVnZzliTE9CU2ZfaUppaUZEVTNuOWJUT0JZTGphOUlrby1LMDdLVkJwM3JabWtLRXFKOGdtMUtZZjc0NE94aVNwYi1qVzVFTzVLdHllY05LM0EtQ0RVaW9QdkJVdWZHZEFuOE5YeW0?oc=5",
+        "published_at": "2026-12-23T06:06:00Z",
+        "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
       }
     ],
     "headline_count": 12,
@@ -280,8 +280,8 @@
     ],
     "publishers": [
       "African Insider",
+      "Brand Icon Image",
       "Business News Nigeria",
-      "Dealroom",
       "Independent Newspaper Nigeria",
       "Legit.ng",
       "Nairametrics",
@@ -311,7 +311,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:03:21.118762Z",
+    "generated_at": "2027-01-02T10:44:37.011888Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FCMB research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 13.45\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 709,066,751.80\n\n### Fundamental evidence\n- Price: NGN 13.45 (sources kobo: 13.45; ngn_market: 13.45, spread 0.00%, confidence Medium)\n- Change: 7.17% | 7d: 8.91% | YTD: not available\n- Volume (conservative): 54,505,189.00 | Value traded NGN: 709,066,751.80\n- Market cap NGN: 887,089,279,535.30 | Shares outstanding: 65,954,593,274.00\n- Sector: FINANCIAL SERVICES | 52wk range: 9.05 - 14.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Sterling Financial, FCMB lament industry slowdown as net interest income rises\n- Google News \u00b7 2027-01-01: Sterling Financial, Others Buck Nigeria\u2019s Banking Industry Interest Earning Slowdown\n- Google News \u00b7 2027-01-01: JB Farms Opens 30-metric-ton-per-hour Palm Oil Processing Plant\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n- Google News \u00b7 2026-12-30: FCMB supports 6 agritech startups with grants at 2026 summit\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## FCMB research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 13.45\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 709,066,751.80\n\n### Fundamental evidence\n- Price: NGN 13.45 (sources kobo: 13.45; ngn_market: 13.45, spread 0.00%, confidence Medium)\n- Change: 7.17% | 7d: 8.91% | YTD: not available\n- Volume (conservative): 54,505,189.00 | Value traded NGN: 709,066,751.80\n- Market cap NGN: 887,089,279,535.30 | Shares outstanding: 65,954,593,274.00\n- Sector: FINANCIAL SERVICES | 52wk range: 9.05 - 14.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Sterling Financial, FCMB lament industry slowdown as net interest income rises\n- Google News \u00b7 2027-01-01: Sterling Financial, Others Buck Nigeria\u2019s Banking Industry Interest Earning Slowdown\n- Google News \u00b7 2027-01-01: JB Farms Opens 30-metric-ton-per-hour Palm Oil Processing Plant\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n- Google News \u00b7 2026-12-31: Sterling Financial strengthens earnings capacity amid industry-wide pressures\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -187,6 +187,16 @@
         "stale": false
       },
       {
+        "title": "Sterling Financial strengthens earnings capacity amid industry-wide pressures",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcS15T2xpVVFhNWZSUXVTZ3JBMjg2THFMZDFqb0cwV2hESHAxblJlRmVGY3dneWx0YXJaY3FESE9tSm51THoyUm1mQW16WV9nYXJzb2xFUThIQXBjY2p3LXRNbEVac2pLMWUwNmo5eWVQQjZaYWl6M2pxaW45UGpHZDRwTmdXeDlCUmdacFZ0ZFhyU1RLaUpBZjJ3dThhYm56S0wxcWZqNzN4ZE4zTUFpLTVhOXpFUQ?oc=5",
+        "published_at": "2026-12-31T14:06:30Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
         "title": "FCMB supports 6 agritech startups with grants at 2026 summit",
         "source": "Google News",
         "publisher": "Daily Trust",
@@ -255,16 +265,6 @@
         "date": "2026-12-27",
         "age_days": 6,
         "stale": false
-      },
-      {
-        "title": "FCMB, Others Drive Emerging Agritech Businesses",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjhvbjVsU2g2clB2V20yclFQRjk3WlktVGZTRWdTN2h4eDZDU0lMX09YZVAxcFNwZE9XeHhBeVpFMUxhQmJsTXI4QVl2bHY1cWZKOS00ZUEyMkRObE1WNDdKOFhjTDJmUFh4Yl8zQktkVXBmdXFGMTMzQkcxUkdNYzdISVhzRlNQeTBxamJWdw?oc=5",
-        "published_at": "2026-12-27T07:55:24Z",
-        "date": "2026-12-27",
-        "age_days": 6,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -310,7 +310,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:03:13.187677Z",
+    "generated_at": "2027-01-02T10:44:29.292727Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

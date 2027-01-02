@@ -407,7 +407,7 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGt1ckM2c3ByQzVqdFE0NEpKcjAta1dyem1jS01LRWowakVrbjF6M1VCZHpkSnZfZTk1VWwyNkt1UXFGUEFIeG1ybmZPT1BpNlVUVnFxdHlqVnRiazc0aTJpT1RTckNXeGRHOGp0OUlpekhSMjQ4NkU4SHp5ZFJvbmNNbGFMdU5RTThPWEV2SXk2SWZaTjhHbllabDNOdEN0Mkh4aHJSUHF2bFJHNi1qd2pyTjNqRWJf?oc=5",
         "published_at": "2027-01-01T10:33:41Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -593,7 +593,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:03:03.344110Z",
+    "generated_at": "2027-01-02T10:44:20.742856Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

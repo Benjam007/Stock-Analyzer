@@ -10,7 +10,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 45.259014642589314,
-  "volatility": 29.117502574466396,
+  "volatility": 29.11749100441352,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 5,
@@ -551,7 +551,7 @@
     "series": [
       {
         "date": "2026-04-16",
-        "close": 262.7311706542969,
+        "close": 262.73114013671875,
         "volume": 43323100.0,
         "sma_20": null,
         "sma_50": null
@@ -565,7 +565,7 @@
       },
       {
         "date": "2026-04-20",
-        "close": 272.3566589355469,
+        "close": 272.35662841796875,
         "volume": 36590200.0,
         "sma_20": null,
         "sma_50": null
@@ -593,7 +593,7 @@
       },
       {
         "date": "2026-04-24",
-        "close": 270.3717041015625,
+        "close": 270.3716735839844,
         "volume": 38157100.0,
         "sma_20": null,
         "sma_50": null
@@ -642,7 +642,7 @@
       },
       {
         "date": "2026-05-05",
-        "close": 283.4583740234375,
+        "close": 283.4584045410156,
         "volume": 49311700.0,
         "sma_20": null,
         "sma_50": null
@@ -686,21 +686,21 @@
         "date": "2026-05-13",
         "close": 298.3857421875,
         "volume": 52684300.0,
-        "sma_20": 277.64003295898436,
+        "sma_20": 277.64002990722656,
         "sma_50": null
       },
       {
         "date": "2026-05-14",
         "close": 297.726806640625,
         "volume": 35324900.0,
-        "sma_20": 279.38981475830076,
+        "sma_20": 279.3898132324219,
         "sma_50": null
       },
       {
         "date": "2026-05-15",
         "close": 299.7435607910156,
         "volume": 54862800.0,
-        "sma_20": 280.89980163574216,
+        "sma_20": 280.8998001098633,
         "sma_50": null
       },
       {
@@ -735,49 +735,49 @@
         "date": "2026-05-22",
         "close": 308.31964111328125,
         "volume": 43670200.0,
-        "sma_20": 288.74900970458987,
+        "sma_20": 288.74901123046874,
         "sma_50": null
       },
       {
         "date": "2026-05-26",
         "close": 307.8304138183594,
         "volume": 48000500.0,
-        "sma_20": 290.7940078735352,
+        "sma_20": 290.79400939941405,
         "sma_50": null
       },
       {
         "date": "2026-05-27",
         "close": 310.3463439941406,
         "volume": 50430900.0,
-        "sma_20": 292.81019592285156,
+        "sma_20": 292.8101974487305,
         "sma_50": null
       },
       {
         "date": "2026-05-28",
         "close": 312.003662109375,
         "volume": 48220400.0,
-        "sma_20": 294.936181640625,
+        "sma_20": 294.9361831665039,
         "sma_50": null
       },
       {
         "date": "2026-05-29",
         "close": 311.55438232421875,
         "volume": 70026800.0,
-        "sma_20": 296.9808517456055,
+        "sma_20": 296.98085327148436,
         "sma_50": null
       },
       {
         "date": "2026-06-01",
         "close": 305.8136901855469,
         "volume": 48849900.0,
-        "sma_20": 298.30010375976565,
+        "sma_20": 298.3001052856445,
         "sma_50": null
       },
       {
         "date": "2026-06-02",
         "close": 314.6893005371094,
         "volume": 44534700.0,
-        "sma_20": 300.22821655273435,
+        "sma_20": 300.2282180786133,
         "sma_50": null
       },
       {
@@ -897,21 +897,21 @@
         "close": 283.3201904296875,
         "volume": 261775500.0,
         "sma_20": 297.80518493652346,
-        "sma_50": 290.9394769287109
+        "sma_50": 290.9394757080078
       },
       {
         "date": "2026-06-29",
         "close": 281.28350830078125,
         "volume": 66427000.0,
         "sma_20": 296.29164123535156,
-        "sma_50": 291.31052368164063
+        "sma_50": 291.3105230712891
       },
       {
         "date": "2026-06-30",
         "close": 288.8911437988281,
         "volume": 65100200.0,
         "sma_20": 295.4455139160156,
-        "sma_50": 291.6974700927734
+        "sma_50": 291.69746948242187
       },
       {
         "date": "2026-07-01",
@@ -946,49 +946,49 @@
         "close": 312.8822326660156,
         "volume": 41323500.0,
         "sma_20": 295.15348663330076,
-        "sma_50": 295.37328369140624
+        "sma_50": 295.3732843017578
       },
       {
         "date": "2026-07-09",
         "close": 315.7076416015625,
         "volume": 48124500.0,
         "sma_20": 296.4349075317383,
-        "sma_50": 296.34882751464846
+        "sma_50": 296.348828125
       },
       {
         "date": "2026-07-10",
         "close": 314.8091125488281,
         "volume": 34132300.0,
         "sma_20": 297.61998596191404,
-        "sma_50": 297.24455810546874
+        "sma_50": 297.2445587158203
       },
       {
         "date": "2026-07-13",
         "close": 316.79583740234375,
         "volume": 43257800.0,
         "sma_20": 298.70222930908204,
-        "sma_50": 298.1907958984375
+        "sma_50": 298.19079650878905
       },
       {
         "date": "2026-07-14",
         "close": 314.3498229980469,
         "volume": 36336800.0,
         "sma_20": 299.88680572509764,
-        "sma_50": 299.06457275390625
+        "sma_50": 299.0645733642578
       },
       {
         "date": "2026-07-15",
         "close": 326.9693603515625,
         "volume": 60957600.0,
         "sma_20": 301.43828735351565,
-        "sma_50": 300.0153869628906
+        "sma_50": 300.0153875732422
       },
       {
         "date": "2026-07-16",
         "close": 332.72003173828125,
         "volume": 62970600.0,
         "sma_20": 303.1365310668945,
-        "sma_50": 301.1472467041016
+        "sma_50": 301.1472473144531
       },
       {
         "date": "2026-07-17",
@@ -1813,12 +1813,12 @@
     "current_price": 337.3299865722656,
     "sma_20": 340.905500793457,
     "sma_50": 345.5360382080078,
-    "sma_200": 313.70667152404786,
+    "sma_200": 313.70667053222655,
     "rsi_14": 45.259014642589314,
-    "macd": -1.5421982633588982,
-    "macd_signal": -1.831591549344098,
-    "macd_hist": 0.28939328598519976,
-    "volatility_pct": 29.117502574466396,
+    "macd": -1.5421982633491211,
+    "macd_signal": -1.8315915493298343,
+    "macd_hist": 0.2893932859807131,
+    "volatility_pct": 29.11749100441352,
     "support_90d": 309.6647033691406,
     "resistance_90d": 358.5400085449219,
     "low_30d": 326.57000732421875,
@@ -1936,7 +1936,7 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFN4eWF5MDZwd0FmWmN2bF9ESnJXd3JzTndqNHJ3eHBKeHF5ZDJMaHptdVozNUpCLTlqY1ROaW9IdU9tM2YyMjBDaGdFX01VaEh0MXRWU0JxZzFQek1RSHREUmliVjU1c09UQnFIUWRXY3B0V1NCd1ZwamRNMW9PYXFFQ0pXS05WT0tMb0k1NVBLNmJnWlJhYg?oc=5",
         "published_at": "2027-01-01T10:30:50Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -1990,11 +1990,11 @@
         "stale": false
       },
       {
-        "title": "META_TITLE_QUOTE",
+        "title": "Apple Futures",
         "source": "Google News",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5",
-        "published_at": "2026-12-31T07:10:07Z",
+        "publisher": "CME Group",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODBqZ2ZKZ0E3ajZRd1h6T2lvSkxZWHBGQkdMZGNTXzVkRlFidDlwdXg0dkpkb3FZYzU3bGRILXpPbUFLNW9wVThUYzhhX0hZZTBZMnZaTkh6UTRYUVE4WXdpb2VlcjBMcVZNVA?oc=5",
+        "published_at": "2026-12-31T00:00:00Z",
         "date": "2026-12-31",
         "age_days": 2,
         "stale": false
@@ -2015,6 +2015,7 @@
       "24/7 Wall St.",
       "Barchart.com",
       "Business Insider",
+      "CME Group",
       "CNN",
       "TradingView",
       "Yahoo Finance",
@@ -2040,7 +2041,7 @@
       "rows": [],
       "locked": false
     },
-    "generated_at": "2027-01-02T10:03:27.022751Z",
+    "generated_at": "2027-01-02T10:44:42.708799Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## OANDO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 61.50\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 5,562,102,865.05\n\n### Fundamental evidence\n- Price: NGN 61.50 (sources kobo: 61.5; ngn_market: 61.5, spread 0.00%, confidence Medium)\n- Change: 9.92% | 7d: 18.27% | YTD: not available\n- Volume (conservative): 95,183,163.00 | Value traded NGN: 5,562,102,865.05\n- Market cap NGN: 764,531,867,581.50 | Shares outstanding: 12,431,412,481.00\n- Sector: OIL AND GAS | 52wk range: 31.00 - 61.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Adewale Tinubu bullish on energy expansion\n- Google News \u00b7 2027-01-01: Nigerian oil tycoon Wale Tinubu's Oando stake jumps 10% to $83 million\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2027-01-01: NGX: Investors Gain N131trn In 2026\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## OANDO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 61.50\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 5,562,102,865.05\n\n### Fundamental evidence\n- Price: NGN 61.50 (sources kobo: 61.5; ngn_market: 61.5, spread 0.00%, confidence Medium)\n- Change: 9.92% | 7d: 18.27% | YTD: not available\n- Volume (conservative): 95,183,163.00 | Value traded NGN: 5,562,102,865.05\n- Market cap NGN: 764,531,867,581.50 | Shares outstanding: 12,431,412,481.00\n- Sector: OIL AND GAS | 52wk range: 31.00 - 61.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Adewale Tinubu bullish on energy expansion\n- Google News \u00b7 2027-01-01: Nigerian oil tycoon Wale Tinubu's Oando stake jumps 10% to $83 million\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n- Google News \u00b7 2026-12-31: Oando, NNPC partner to sell 430MW electricity\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -177,16 +177,6 @@
         "stale": false
       },
       {
-        "title": "NGX: Investors Gain N131trn In 2026",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IQ05MSzc4Mzk3S0dyUmlWekNVX1lPekk0QVBEaWF3QVJFWmw2LV9tam9GeEwtSjBxNDVOSTNYTDJfUUlxY3VZa1R4ZWZRMFNJSjhSb3llU19nNTVFRzUwTjk5YkhTb1lS?oc=5",
-        "published_at": "2027-01-01T06:59:10Z",
-        "date": "2027-01-01",
-        "age_days": 1,
-        "stale": false
-      },
-      {
         "title": "Sterling Financial closes year among gainers as NGX delivers 52.33% annual return",
         "source": "Google News",
         "publisher": "PM News Nigeria",
@@ -265,6 +255,16 @@
         "date": "2026-12-29",
         "age_days": 3,
         "stale": false
+      },
+      {
+        "title": "Oando JV signs $2.1bn electricity sale agreement",
+        "source": "Google News",
+        "publisher": "Daily Trust",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WdlZVMWRQVzhMeHBCU0hweFhSSXl3SmVxMWhwYTB4NVhJVVlwb3psS2VaaEgyamZfOFdyeThjM3NKd25vZUpKdzExcWllWVJKOF93VVowcEFiWnN1VDA1MGk5UEFkaHNLVTFMUG03MnBUR25FcG5YSkFaUQ?oc=5",
+        "published_at": "2026-12-29T06:21:11Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
       }
     ],
     "headline_count": 12,
@@ -282,8 +282,8 @@
       "Arise News",
       "Billionaires.Africa",
       "Business Post Nigeria",
+      "Daily Trust",
       "Energy News Network",
-      "LEADERSHIP Newspapers",
       "PM News Nigeria",
       "Peoples Gazette Nigeria",
       "Punch Newspapers",
@@ -310,7 +310,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:03:15.870805Z",
+    "generated_at": "2027-01-02T10:44:31.858647Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

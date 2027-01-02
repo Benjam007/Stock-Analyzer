@@ -163,7 +163,7 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakl0NkdSdzhFSmg1Y0VoUFpLX05KTXYyNGp1ZlZFcmt5b3RES0QySlZRc2h3WEVVMmpSQWJQRU5TUEtRdm5OU0VKbFJPYWNvbnJEN2lqdkl1Y1BQQUF3UkI5ZUZhbFZ3dm5NQ0RlcXdtbmFzMTNBQ3ZiTU5fVnd2d2MzdjVJODhkSFdVa9IBkgFBVV95cUxQUmo4WDc0bzdEV3BPSmVIR05JTHlxSWlKN3gwSFVPZmpxdE5KNEswbHh3Zm5XcGhBUkxLLThuZG9mSjlnY3RvcVBORlNKZDhmNFVaeEp1WjlMdi1mQ3ZFMGpndGJUXzF3Mm5pNHdnVy00cHFwN25LWEZkTURRS2VSSmJpVnlhR2VGLTVBZE95SEZmQQ?oc=5",
         "published_at": "2026-12-29T10:42:00Z",
         "date": "2026-12-29",
-        "age_days": 3,
+        "age_days": 4,
         "stale": false
       },
       {
@@ -234,7 +234,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:03:25.451041Z",
+    "generated_at": "2027-01-02T10:44:41.174367Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

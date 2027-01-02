@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIDELITYBK research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 20.10\n- RSI-14: 52.17; annualised volatility: 47.93%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 422,932,582.20\n\n### Fundamental evidence\n- Price: NGN 20.10 (sources kobo: 20.1; ngn_market: 20.1, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 1.01% | YTD: not available\n- Volume (conservative): 21,041,422.00 | Value traded NGN: 422,932,582.20\n- Market cap NGN: 1,269,797,400,000.00 | Shares outstanding: 63,174,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 17.50 - 24.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Stanley Chiedoziem Amuchie: Fidelity Bank\u2019s Powerful New CEO After 30 Years\n- Google News \u00b7 2027-01-02: FidBank UK Broadens Investment Pathways for Nigerians into the UK Market\n- Google News \u00b7 2027-01-01: Amuchie assumes duty as Fidelity Bank Managing Director and CEO\n- Google News \u00b7 2026-12-30: Fidelity Bank Restores Power Supply to Charity Home after 18years\n- Google News \u00b7 2026-12-28: EXCLUSIVE: Fidelity Bank Authenticates Letter to Peter Obi, Validates Disputed Account Number\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## FIDELITYBK research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 20.10\n- RSI-14: 52.17; annualised volatility: 47.93%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 422,932,582.20\n\n### Fundamental evidence\n- Price: NGN 20.10 (sources kobo: 20.1; ngn_market: 20.1, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 1.01% | YTD: not available\n- Volume (conservative): 21,041,422.00 | Value traded NGN: 422,932,582.20\n- Market cap NGN: 1,269,797,400,000.00 | Shares outstanding: 63,174,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 17.50 - 24.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Stanley Chiedoziem Amuchie: Fidelity Bank\u2019s Powerful New CEO After 30 Years\n- Google News \u00b7 2027-01-02: FidBank UK Broadens Investment Pathways for Nigerians into the UK Market\n- Google News \u00b7 2027-01-01: Amuchie assumes duty as Fidelity Bank Managing Director and CEO\n- Google News \u00b7 2026-12-30: Obi\u2019s Account Controversy: Rufai Oseni Fires Back at Critics as Fidelity Bank Confirms Letter\n- Google News \u00b7 2026-12-30: Fidelity Bank Restores Power Supply to Charity Home after 18years\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -431,6 +431,16 @@
         "stale": false
       },
       {
+        "title": "Obi\u2019s Account Controversy: Rufai Oseni Fires Back at Critics as Fidelity Bank Confirms Letter",
+        "source": "Google News",
+        "publisher": "Nigerian Eye",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3hlcUNDbk9sY25NRnN4Q3hDYllYQWozRHl0bzV4b2pQZDZrb09CMGh5WnlwRGM4OWJPV2ptMENwZXA4bzNhMUd6Z1pUMl8xOFFjVjBRdzFRZkNCcnlxU3N3amxrMGktQnMxMVhJeThOejZPeElkYVppNmhpV2VFTE1rVQ?oc=5",
+        "published_at": "2026-12-30T10:54:00Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
         "title": "Fidelity Bank Restores Power Supply to Charity Home after 18years",
         "source": "Google News",
         "publisher": "Nigeria Communications Week",
@@ -481,8 +491,8 @@
         "stale": false
       }
     ],
-    "headline_count": 8,
-    "fresh_headline_count": 8,
+    "headline_count": 9,
+    "fresh_headline_count": 9,
     "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
@@ -496,12 +506,13 @@
       "Brand Spur",
       "JustNews",
       "Nigeria Communications Week",
+      "Nigerian Eye",
       "Starconnect Media",
       "THEWILL NEWS",
       "The Sun Nigeria"
     ],
     "source_mix": {
-      "Google News": 8
+      "Google News": 9
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -541,7 +552,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:03:10.712848Z",
+    "generated_at": "2027-01-02T10:44:27.470790Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

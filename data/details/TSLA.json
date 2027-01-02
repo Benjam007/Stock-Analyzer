@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TSLA research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 389.99\n- RSI-14: 79.87; annualised volatility: 56.22%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Tesla, Inc.\n- Sector: Consumer Cyclical\n- Industry: Auto Manufacturers\n- Market Cap: 1541536088064\n- P/E Ratio (Trailing): 433.32224\n- P/E Ratio (Forward): 180.13478\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) interactive stock chart\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) stock price, news, quote and history\n- Google News \u00b7 2026-12-31: TSLA Jan 2027 355.000 call (TSLA270115C00355000) interactive stock chart\n- Google News \u00b7 2026-12-31: Tesla, Inc. Common Stock (TSLA) Stock Price and Data\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## TSLA research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 389.99\n- RSI-14: 79.87; annualised volatility: 56.22%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Tesla, Inc.\n- Sector: Consumer Cyclical\n- Industry: Auto Manufacturers\n- Market Cap: 1541536088064\n- P/E Ratio (Trailing): 433.32224\n- P/E Ratio (Forward): 180.13478\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 402.500 put (TSLA270104P00402500) interactive stock chart\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) interactive stock chart\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) stock price, news, quote and history\n- Google News \u00b7 2026-12-31: TSLA Jan 2027 355.000 call (TSLA270115C00355000) interactive stock chart\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-08-11T00:00:00",
@@ -1890,6 +1890,16 @@
         "stale": false
       },
       {
+        "title": "TSLA Jan 2027 402.500 put (TSLA270104P00402500) interactive stock chart",
+        "source": "Google News",
+        "publisher": "Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZNXJzVzgtbE9vUGxKM2Y1UTNHd3hrV0NBRmZKaDlxTnAzU1FDTEczSTBLOFVUdjNKcTdoY1A2Y2t2TUgwbFpyaURtZUE4Tmk4ZmRmQ2VMeHJjRFJxRGg2MlZRcTZuSjNNTWt6aUNn?oc=5",
+        "published_at": "2027-01-01T12:42:17Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
         "title": "TSLA Jan 2027 357.500 call (TSLA270104C00357500) interactive stock chart",
         "source": "Google News",
         "publisher": "Yahoo Finance UK",
@@ -1988,16 +1998,6 @@
         "date": "2026-12-30",
         "age_days": 2,
         "stale": false
-      },
-      {
-        "title": "Tesla is headed for its biggest annual stock decline since 2022",
-        "source": "Google News",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFlOczNUcFRQMmhOdm4xY0RXakJXNlJsN2NMZHdpRjMydzdiQ181MGJ6dnQwSndKdlA3SHVKdkJjYmNkdFlHc1FPSlZ3MmExUXZMMUlfM3ZVSGR0NXFxTThXc3dPQml3T1ZTMzdoQU5xdUlhVC04aEF4d2dUQ25pd0lOSENvcTB1NTNGem13WWxqMVRJY3FURE05Q1FpUXc5bnBrbzkzTldMY2ItMzNQNzlXdXhUa20zRG1qc3dQWGs?oc=5",
-        "published_at": "2026-12-30T15:32:34Z",
-        "date": "2026-12-30",
-        "age_days": 2,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -2006,7 +2006,7 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -3,
+    "tone_score": -2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -2040,7 +2040,7 @@
       "rows": [],
       "locked": false
     },
-    "generated_at": "2027-01-02T10:03:29.041073Z",
+    "generated_at": "2027-01-02T10:44:44.871614Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
