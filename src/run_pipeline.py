@@ -11,6 +11,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from stock_downloader import StockDownloader, NGX_STOCKS, normalize_stock_symbol, get_stock_info
 from src.agents.orchestrator import Orchestrator
 from src.research.data_sources import fetch_ngx_consensus, canonical as ngx_canonical
+from src.research.funds import write_funds
 
 # Default stocks list
 # Diversified general watchlist. Order = LLM priority: deterministic
@@ -273,6 +274,7 @@ def main():
         ngx_consensus=ngx_consensus
     )
     
+    write_funds(args.output_folder)
     print("\nPipeline execution complete!")
 
 if __name__ == "__main__":

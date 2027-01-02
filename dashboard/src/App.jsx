@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight, GitCompareArrows, NotebookPen, Bell, BellRing, Download } from 'lucide-react';
+import { Search, RefreshCw, Home, ListFilter, Newspaper, BookOpen, ShieldAlert, BriefcaseBusiness, ArrowLeft, X, Trash2, Lock, Activity, Users, CalendarDays, ArrowUpRight, ArrowDownRight, GitCompareArrows, NotebookPen, Bell, BellRing, Download, PiggyBank } from 'lucide-react';
 import Markdown from 'markdown-to-jsx';
 
 const LABELS = ['ALL','Watch','Research deeper','Entry zone','Avoid','Insufficient data'];
@@ -341,6 +341,55 @@ function AlertsPanel({stocks}){
  </section>;
 }
 
+function fmtNgn(v){const n=Number(v);if(!Number.isFinite(n))return '—';if(Math.abs(n)>=1e12)return '₦'+(n/1e12).toFixed(2)+'trn';if(Math.abs(n)>=1e9)return '₦'+(n/1e9).toFixed(1)+'bn';if(Math.abs(n)>=1e6)return '₦'+(n/1e6).toFixed(1)+'m';return '₦'+n.toLocaleString('en-NG',{maximumFractionDigits:0});}
+function FundsTab({data}){
+ const [q,setQ]=useState(''); const [sort,setSort]=useState('featured');
+ const [amount,setAmount]=useState('100000'); const [months,setMonths]=useState('12'); const [pick,setPick]=useState('');
+ const funds=data?.funds||[];
+ const shown=useMemo(()=>{let list=funds.filter(f=>!q||(f.name+' '+f.manager).toLowerCase().includes(q.toLowerCase()));
+  if(sort==='yield')list=[...list].sort((a,b)=>(b.yield_pct||0)-(a.yield_pct||0));
+  else if(sort==='size')list=[...list].sort((a,b)=>(b.nav_ngn||0)-(a.nav_ngn||0));
+  else list=[...list].sort((a,b)=>(b.featured-a.featured)||((b.yield_pct||0)-(a.yield_pct||0)));
+  return list;},[funds,q,sort]);
+ const chosen=funds.find(f=>f.name===pick)||funds.find(f=>f.featured)||funds[0];
+ const amt=Number(amount)||0, m=Number(months)||0, y=chosen?.yield_pct||0;
+ const gross=amt*y/100*m/12;
+ if(!data) return <section className="panel"><div className="panel-head"><h3>Funds</h3></div><p className="muted">Fund data loads with the next pipeline run. SEC weekly NAV is the primary source; no yield is shown until it is sourced and dated.</p></section>;
+ return <section className="panel funds-panel" aria-label="Money market and mutual funds">
+  <div className="panel-head"><div><h3>Money market funds</h3><p className="muted">Nigerian MMFs from SEC weekly NAV. Yield is annualised, moves weekly, and is not guaranteed ROI.</p></div><span>{data.count} funds</span></div>
+  <p className="muted"><b>Source:</b> {data.source} · <b>Week ended {data.week_ended}</b>{data.stale?' · STALE, verify before acting':''}. {data.note} {data.source_url&&<a href={data.source_url} target="_blank" rel="noreferrer">SEC source</a>}</p>
+  <div className="learn-grid">
+   <article className="learn-card"><strong>What is an MMF, in plain English?</strong><p>Many people pool money; a manager buys short-term Treasury bills, commercial paper and bank placements. You earn the pool's income minus fees. It is usually steadier than stocks, but it is not a bank deposit and not NDIC-insured.</p></article>
+   <article className="learn-card"><strong>How to read the yield</strong><p>17% p.a. means about ₦17,000 gross in a year on ₦100,000 if that rate held all year. It will not hold exactly: next week's SEC figure can rise or fall. Compare yield with fund size, manager, fees, minimum and redemption terms, not yield alone.</p></article>
+  </div>
+  <div className="holding-form funds-calc">
+   <label>Calculator fund<select value={chosen?.name||''} onChange={e=>setPick(e.target.value)}>{funds.map(f=><option key={f.name} value={f.name}>{f.name} · {f.yield_pct??'—'}% p.a.</option>)}</select></label>
+   <label>Amount (₦)<input inputMode="numeric" value={amount} onChange={e=>setAmount(e.target.value.replace(/[^0-9.]/g,''))}/></label>
+   <label>Months<input inputMode="numeric" value={months} onChange={e=>setMonths(e.target.value.replace(/[^0-9.]/g,''))}/></label>
+  </div>
+  <p className="muted"><b>Illustration only:</b> {fmtNgn(amt)} at {y}% p.a. for {m} month{m===1?'':'s'} ≈ <b>{fmtNgn(gross)} gross</b> (about {fmtNgn(m?gross/m:0)}/month) before tax, fees and rate changes. Past SEC yield does not promise this result.</p>
+  <label className="search"><span className="sr-only">Search fund or manager</span><Search size={18} aria-hidden="true"/><input type="search" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search fund or manager, e.g. Stanbic, ARM, Coronation"/></label>
+  <div className="chips">{[['featured','Featured first'],['yield','Highest yield'],['size','Largest fund']].map(([id,text])=><button key={id} type="button" aria-pressed={sort===id} className={sort===id?'chip active':'chip'} onClick={()=>setSort(id)}>{text}</button>)}</div>
+  <div className="funds-list">{shown.map(f=><article key={f.name} className="fund-card">
+   <div className="fund-head"><div><strong>{f.name}</strong><small>{f.manager}</small></div><div className="fund-yield"><strong>{f.yield_pct!=null?f.yield_pct.toFixed(2)+'%':'—'}</strong><small>p.a. SEC week {data.week_ended}</small></div></div>
+   <div className="fund-meta"><span>Fund size <b>{fmtNgn(f.nav_ngn)}</b></span><span>Unitholders <b>{f.unitholders?f.unitholders.toLocaleString():'—'}</b></span><span>Unit price <b>{f.unit_price??'—'}</b></span></div>
+   <p><b>Access:</b> {f.access}. <b>Minimum:</b> {f.minimum_note}.</p>
+   <p className="muted"><b>Risk:</b> {f.risk} <b>Liquidity:</b> {f.liquidity}</p>
+  </article>)}</div>
+  {!shown.length&&<p className="muted">No funds match that search.</p>}
+  <h3 className="funds-subhead">Platforms and access</h3>
+  <div className="learn-grid">{(data.platforms||[]).map(p=><article key={p.name} className="learn-card"><strong>{p.name}</strong><p>{p.note}</p></article>)}</div>
+  <h3 className="funds-subhead">Platform savings, separate from MMFs</h3>
+  <p className="muted">These are app savings products, not SEC money market funds. Base rates and promo rates are labelled separately. Verify live rate, cap and lock terms in the app before saving.</p>
+  <div className="funds-list">{(data.platform_savings||[]).map(p=><article key={p.platform+p.product} className="fund-card">
+   <div className="fund-head"><div><strong>{p.platform} {p.product}</strong><small>{p.rate_type}</small></div><div className="fund-yield"><strong>{p.rate_label}</strong></div></div>
+   <p><b>Cap/tier:</b> {p.cap}</p><p><b>Lock/access:</b> {p.lock}</p><p className="muted">{p.note}</p>
+  </article>)}</div>
+  <p className="muted disclaimer"><ShieldAlert size={15}/> Education only, not financial advice or a recommendation. Verify SEC registration, current yield, fees, minimum, holding period and redemption terms with the manager or platform before investing.</p>
+ </section>;
+}
+
+
 export default function App(){
   const [stocks,setStocks]=useState([]);
   const [selected,setSelected]=useState('');
@@ -351,7 +400,7 @@ export default function App(){
   const [label,setLabel]=useState('ALL');
   const [sector,setSector]=useState('ALL');
   const [tab,setTab]=useState('home');
-  const [dataStatus,setDataStatus]=useState(null); const [autoEvents,setAutoEvents]=useState([]); const [detailTab,setDetailTab]=useState('technical'); const [detailOpen,setDetailOpen]=useState(false);
+  const [dataStatus,setDataStatus]=useState(null); const [autoEvents,setAutoEvents]=useState([]); const [fundsData,setFundsData]=useState(null); const [detailTab,setDetailTab]=useState('technical'); const [detailOpen,setDetailOpen]=useState(false);
   const openStock=(symbol)=>{setDetail(null);setSelected(symbol);setDetailTab('technical');setDetailOpen(true);};
   const closeDetail=()=>{setDetailOpen(false);setTab('watchlist');};
   useEffect(()=>{if(!detailOpen)return; const prev=document.body.style.overflow; document.body.style.overflow='hidden'; const onKey=e=>{if(e.key==='Escape')closeDetail();}; window.addEventListener('keydown',onKey); return()=>{document.body.style.overflow=prev;window.removeEventListener('keydown',onKey);};},[detailOpen]);
@@ -364,6 +413,7 @@ export default function App(){
       const data=await res.json();
       try{ const sr=await fetch(`${import.meta.env.BASE_URL}data/status.json?v=${Date.now()}`,{cache:'no-store'}); if(sr.ok) setDataStatus(await sr.json()); }catch{}
       try{ const er=await fetch(`${import.meta.env.BASE_URL}data/events.json?v=${Date.now()}`,{cache:'no-store'}); if(er.ok){ const ej=await er.json(); setAutoEvents(Array.isArray(ej.events)?ej.events:[]); } }catch{}
+      try{ const fr=await fetch(`${import.meta.env.BASE_URL}data/funds.json?v=${Date.now()}`,{cache:'no-store'}); if(fr.ok) setFundsData(await fr.json()); }catch{}
       setStocks(Array.isArray(data)?data:[]);
       if(data?.length) setSelected(data[0].symbol);
     }catch(e){ setError(e.message||'Failed to load research data.'); }
@@ -408,7 +458,7 @@ export default function App(){
     <aside className="sidebar">
       <div className="brand"><div className="logo">◉</div><div><strong>Equity Lens</strong><span>NGX-first research desk</span></div></div>
       <p className="welcome">A shared research desk<br/><b>Learn before you leap</b></p>
-      {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['holding',BriefcaseBusiness,'My holding'],['events',Newspaper,'News & events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
+      {[['home',Home,'Overview'],['watchlist',ListFilter,'Watchlist'],['funds',PiggyBank,'Funds'],['holding',BriefcaseBusiness,'My holding'],['events',Newspaper,'News & events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
         <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'nav active':'nav'} onClick={()=>setTab(id)}><Icon size={18}/>{text}</button>)}
       <div className="side-note"><ShieldAlert size={16}/> Research & education only. Not financial advice. No guaranteed returns.</div>
     </aside>
@@ -436,6 +486,7 @@ export default function App(){
         <article className="index-card"><span>Data consensus</span><strong>{marketOverview.medium}/{marketOverview.ngxCount} Medium</strong><small>{marketOverview.conflicts} conflict flag{marketOverview.conflicts===1?'':'s'} · Kobo/Mansa + NGN Market</small></article>
         <article className="index-card"><span>Latest headline in file</span><strong>{marketOverview.latestHeadline||'—'}</strong><small>BusinessDay first, Google News second; filings remain truth</small></article>
       </section>}
+      {tab==='funds' && <FundsTab data={fundsData}/>}
       {tab==='holding' && <><HoldingAnalyser stocks={stocks}/><PaperDiary stocks={stocks}/><AlertsPanel stocks={stocks}/></>}
 
       {tab==='learn' && <section className="panel learn-panel" aria-label="Learn">
@@ -513,7 +564,7 @@ export default function App(){
     </main>
 
     <nav className="bottom-nav">
-      {[['home',Home,'Home'],['watchlist',ListFilter,'Watchlist'],['holding',BriefcaseBusiness,'Holding'],['events',Newspaper,'Events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
+      {[['home',Home,'Home'],['watchlist',ListFilter,'Watch'],['funds',PiggyBank,'Funds'],['holding',BriefcaseBusiness,'Holding'],['events',Newspaper,'Events'],['learn',BookOpen,'Learn']].map(([id,Icon,text])=>
         <button key={id} type="button" aria-current={tab===id?'page':undefined} className={tab===id?'active':''} onClick={()=>setTab(id)}><Icon size={20}/><span>{text}</span></button>)}
     </nav>
   </div>;
