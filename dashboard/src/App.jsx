@@ -380,11 +380,12 @@ function FundsTab({data}){
   <h3 className="funds-subhead">Platforms and access</h3>
   <div className="learn-grid">{(data.platforms||[]).map(p=><article key={p.name} className="learn-card"><strong>{p.name}</strong><p>{p.note}</p></article>)}</div>
   <h3 className="funds-subhead">Platform savings, separate from MMFs</h3>
-  <p className="muted">These are app savings products, not SEC money market funds. Base rates and promo rates are labelled separately. Verify live rate, cap and lock terms in the app before saving.</p>
+  <p className="muted">Dated snapshot {data.platform_savings_as_of||''}. These are app/bank savings products, not SEC money market funds. Base, locked and promo rates are labelled separately. {data.platform_savings_note||''}</p>
   <div className="funds-list">{(data.platform_savings||[]).map(p=><article key={p.platform+p.product} className="fund-card">
    <div className="fund-head"><div><strong>{p.platform} {p.product}</strong><small>{p.rate_type}</small></div><div className="fund-yield"><strong>{p.rate_label}</strong></div></div>
-   <p><b>Cap/tier:</b> {p.cap}</p><p><b>Lock/access:</b> {p.lock}</p><p className="muted">{p.note}</p>
+   <p><b>Cap/tier:</b> {p.cap}</p><p><b>Lock/access:</b> {p.lock}</p>{p.protection&&<p><b>Protection:</b> {p.protection}</p>}{p.source&&<p className="muted"><b>Source:</b> {p.source}</p>}<p className="muted">{p.note}</p>
   </article>)}</div>
+  {data.treasury_bills&&<><h3 className="funds-subhead">Treasury bills</h3><p className="muted">{data.treasury_bills.as_of} · {data.treasury_bills.source}. {data.treasury_bills.note}</p><div className="learn-grid">{data.treasury_bills.bills.map(b=><article key={b.tenor} className="learn-card"><strong>{b.tenor} T-bill</strong><p>Stop rate <b>{b.stop_rate_pct}%</b> · effective yield about <b>{b.effective_yield_pct}%</b>. Locked to maturity unless sold early.</p></article>)}</div></>}
   <p className="muted disclaimer"><ShieldAlert size={15}/> Education only, not financial advice or a recommendation. Verify SEC registration, current yield, fees, minimum, holding period and redemption terms with the manager or platform before investing.</p>
  </section>;
 }
@@ -496,7 +497,7 @@ export default function App(){
           <div className="learn-section-head"><h4 id={`learn-${section.id}-title`}>{section.title}</h4><p>{section.intro}</p></div>
           <div className="learn-grid">{section.topics.map(x=><article key={x.title} className="learn-card"><strong>{x.title}</strong><p>{x.body}</p></article>)}</div>
         </section>)}
-        <p className="muted disclaimer"><ShieldAlert size={15}/> Education and research only, not financial advice or a recommendation to buy or sell any security. Prices can be delayed or stale; verify at NGX/company filings and consider a licensed adviser for personal decisions.</p>
+  <p className="muted disclaimer"><ShieldAlert size={15}/> Education and research only, not financial advice or a recommendation to buy or sell any security. Prices can be delayed or stale; verify at NGX/company filings and consider a licensed adviser for personal decisions.</p>
       </section>}
 
       {(tab==='home'||tab==='watchlist') && <section className="panel">
