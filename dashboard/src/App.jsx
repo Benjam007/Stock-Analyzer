@@ -478,6 +478,9 @@ export default function App(){
     return {ngxCount:ngx.length,advancers,decliners,unchanged,valueTraded,medium,conflicts,median,latestHeadline};
   },[stocks]);
   const sentiment=sentimentView(detail);
+  const initialLoading=loading&&!stocks.length;
+  const filtersActive=Boolean(query)||label!=='ALL'||sector!=='ALL';
+  const clearFilters=()=>{setQuery('');setLabel('ALL');setSector('ALL');};
 
   return <div className="app"><a className="skip-link" href="#main-content">Skip to research</a>
     <aside className="sidebar">
@@ -499,17 +502,17 @@ export default function App(){
         <div><span className="pill">Research desk</span><h2>See the crowd before you join it.</h2>
         <p>Fundamentals for <b>what</b>, technicals for <b>when</b>, sentiment and insider flow for <b>who</b>.</p></div>
         <div className="hero-stats">
-          <div><span>Stocks in data file</span><strong>{loading&&!stocks.length?'—':stocks.length}</strong></div>
-          <div><span>Research deeper</span><strong>{loading&&!stocks.length?'—':(counts['Research deeper']||0)}</strong></div>
-          <div><span>Entry zone</span><strong>{loading&&!stocks.length?'—':(counts['Entry zone']||0)}</strong></div>
+          <div><span>Stocks in data file</span><strong>{initialLoading?'—':stocks.length}</strong></div>
+          <div><span>Research deeper</span><strong>{initialLoading?'—':(counts['Research deeper']||0)}</strong></div>
+          <div><span>Entry zone</span><strong>{initialLoading?'—':(counts['Entry zone']||0)}</strong></div>
         </div>
       </section>}
 
       {tab==='home' && <section className="index-strip" aria-label="Market overview from Equity Lens data">
-        <article className="index-card"><span>NGX watchlist breadth</span><strong>{loading&&!stocks.length?'Loading…':`${marketOverview.advancers} up · ${marketOverview.decliners} down`}</strong><small>{marketOverview.unchanged} unchanged of {marketOverview.ngxCount} NGX names; median change {fmt(marketOverview.median,'%')}</small></article>
-        <article className="index-card"><span>Watchlist value traded</span><strong>{marketOverview.valueTraded?'₦'+fmt(marketOverview.valueTraded):'—'}</strong><small>Sum of NGX names in this data file, not whole-market turnover</small></article>
-        <article className="index-card"><span>Data consensus</span><strong>{marketOverview.medium}/{marketOverview.ngxCount} Medium</strong><small>{marketOverview.conflicts} conflict flag{marketOverview.conflicts===1?'':'s'} · Kobo/Mansa + NGN Market</small></article>
-        <article className="index-card"><span>Latest headline in file</span><strong>{marketOverview.latestHeadline||'—'}</strong><small>BusinessDay first, Google News second; filings remain truth</small></article>
+        <article className="index-card"><span>NGX watchlist breadth</span><strong>{initialLoading?'Loading…':`${marketOverview.advancers} up · ${marketOverview.decliners} down`}</strong><small>{initialLoading?'Loading breadth…':`${marketOverview.unchanged} unchanged of ${marketOverview.ngxCount} NGX names; median change ${fmt(marketOverview.median,'%')}`}</small></article>
+        <article className="index-card"><span>Watchlist value traded</span><strong>{marketOverview.valueTraded?'₦'+fmt(marketOverview.valueTraded):'—'}</strong><small>{initialLoading?'Loading value traded…':'Sum of NGX names in this data file, not whole-market turnover'}</small></article>
+        <article className="index-card"><span>Data consensus</span><strong>{initialLoading?'—':`${marketOverview.medium}/${marketOverview.ngxCount} Medium`}</strong><small>{initialLoading?'Loading consensus…':`${marketOverview.conflicts} conflict flag${marketOverview.conflicts===1?'':'s'} · Kobo/Mansa + NGN Market`}</small></article>
+        <article className="index-card"><span>Latest headline in file</span><strong>{marketOverview.latestHeadline||'—'}</strong><small>{initialLoading?'Loading headlines…':'BusinessDay first, Google News second; filings remain truth'}</small></article>
       </section>}
       {tab==='funds' && <FundsTab data={fundsData}/>}
       {tab==='holding' && <><HoldingAnalyser stocks={stocks}/><PaperDiary stocks={stocks}/><AlertsPanel stocks={stocks}/></>}
@@ -525,13 +528,16 @@ export default function App(){
       </section>}
 
       {(tab==='home'||tab==='watchlist') && <section className="panel">
-        <div className="panel-head"><h3>Watchlist</h3><span>{filtered.length} shown</span></div>
+        <div className="panel-head"><h3>Watchlist</h3><span>{initialLoading?'Loading…':`${filtered.length} of ${stocks.length} shown`}</span></div>
         <label className="search"><span className="sr-only">Search ticker or company</span><Search size={18} aria-hidden="true"/><input type="search" autoComplete="off" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search ticker or company"/></label>
-        <div className="chips">{LABELS.map(l=><button key={l} type="button" aria-pressed={label===l} className={label===l?'chip active':'chip'} onClick={()=>setLabel(l)}>{l}</button>)}</div>
-        <div className="chips" aria-label="Filter by sector">{sectors.map(x=><button key={x} type="button" aria-pressed={sector===x} className={sector===x?'chip active':'chip'} onClick={()=>setSector(x)}>{x}</button>)}</div>
+        <div className="filter-bar">
+          <label className="filter-field"><span>Label</span><select value={label} onChange={e=>setLabel(e.target.value)} aria-label="Filter by label">{LABELS.map(l=><option key={l} value={l}>{l==='ALL'?'All labels':initialLoading?l:`${l} (${counts[l]||0})`}</option>)}</select></label>
+          <label className="filter-field"><span>Sector</span><select value={sector} onChange={e=>setSector(e.target.value)} aria-label="Filter by sector">{sectors.map(x=><option key={x} value={x}>{x==='ALL'?'All sectors':x}</option>)}</select></label>
+          <button type="button" className="clear-filters" onClick={clearFilters} disabled={!filtersActive}>Clear filters</button>
+        </div>
         {loading && <div className="skeleton-list" role="status" aria-label="Loading research data"><span/><span/><span/></div>}
         {error && <div className="error-box" role="alert"><p>{error}</p><button type="button" className="text-btn" onClick={loadSummary}>Try again</button></div>}
-        {!loading && !filtered.length && <div className="empty"><Activity/><strong>No stocks match yet</strong><span>{stocks.length?'Try a different search or label.':'When the pipeline publishes summary data, research cards will appear here.'}</span>{stocks.length>0 && <button type="button" className="text-btn" onClick={()=>{setQuery('');setLabel('ALL');setSector('ALL');}}>Clear search and filters</button>}</div>}
+        {!loading && !filtered.length && <div className="empty"><Activity/><strong>No stocks match yet</strong><span>{stocks.length?'Try a different search or label.':'When the pipeline publishes summary data, research cards will appear here.'}</span>{stocks.length>0 && <button type="button" className="text-btn" onClick={clearFilters}>Clear search and filters</button>}</div>}
         <div className="stock-list">{filtered.map(s=>{const lab=normalizeLabel(s.recommendation);const up=(s.change_pct||0)>=0;return (
           <button key={s.symbol} type="button" aria-pressed={selected===s.symbol} className={selected===s.symbol?'stock selected':'stock'} onClick={()=>openStock(s.symbol)}>
             <span className="avatar">{s.symbol?.slice(0,1)}</span>
