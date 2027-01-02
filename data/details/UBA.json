@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Entry zone**  \n- Price is trading just above the 20\u2011day SMA and essentially flat on the 50\u2011 and 200\u2011day SMAs, indicating a short\u2011term equilibrium.  \n- RSI at 58\u202f% is comfortably below overbought levels, leaving upside room.  \n- Daily volume is robust (>\u202f200\u202fM shares) and the stock sits in the middle of its 52\u2011week range, suggesting adequate liquidity for new positions.  \n- No recent news or macro\u2011driven catalysts are evident, keeping the narrative neutral.  \n\n**Technical Setup**  \n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current price | 42.05 NGN | Near 50\u2011 and 200\u2011day SMAs |\n| 20\u2011day SMA | 41.39 NGN | Price > SMA \u2192 mild bullish bias |\n| 50\u2011day SMA | 42.05 NGN | Price \u2248 SMA \u2013 flat |\n| 200\u2011day SMA | 42.05 NGN | Price \u2248 SMA \u2013 long\u2011term equilibrium |\n| RSI (14) | 58.4\u202f% | Neutral, below overbought |\n| MACD | 0 / 0 | No clear momentum divergence |\n| 30\u2011day low / high | 39.05 / 44.50 NGN | Current price sits ~60\u202f% up from low, ~5\u202f% down from high |\n| Annualized volatility | 46.6\u202f% | High \u2013 price can swing sharply |\n\n*Entry / target / stop*: **N/A** \u2013 deterministic metrics do not provide a clear price corridor for a disciplined entry, profit\u2011taking, or stop\u2011loss level beyond the generic 30\u2011day low reference.\n\n**Fundamental Health vs. Sector**  \n- Market cap \u2248\u202fNGN\u202f1.86\u202ftrillion; shares outstanding \u2248\u202f44.2\u202fbn \u2013 a large, well\u2011established bank in the Nigerian financial\u2011services sector.  \n- Core fundamentals (earnings, P/E, dividend yield, book value) are **not available** in the supplied feed; valuation cannot be quantified.  \n- Liquidity is strong (\u2248\u202fNGN\u202f9\u202fbn daily turnover).  \n- Without earnings or cash\u2011flow data, the bank\u2019s profitability and risk profile remain opaque; further filing review is required before a valuation\u2011driven decision.\n\n**Sentiment & Market Narrative**  \n- No recent headlines were identified; market chatter appears muted.  \n- The absence of news suggests the stock is trading on fundamentals (or lack thereof) rather than event\u2011driven catalysts.  \n- Investor sentiment is therefore likely **neutral to mildly positive**, reflecting the technical positioning rather than external hype.\n\n**Risk Warnings & Guidelines**  \n- **Volatility:** 46\u202f% annualized implies large intraday moves; position sizing should be conservative (\u2264\u202f2\u202f% of portfolio equity).  \n- **Fundamental opacity:** Missing earnings and dividend data increase information risk; monitor NGX filings for upcoming results.  \n- **Liquidity risk:** While volume is high, price impact can still be material on large orders; use limit orders and stagger entries.  \n- **Stop\u2011loss consideration:** In the absence of a model\u2011derived stop, a pragmatic guard could be placed just below the 30\u2011day low (\u2248\u202f38.80\u202fNGN) to protect against a breakdown.  \n- **Macro risk:** Nigerian banking is sensitive to exchange\u2011rate pressure, inflation, and regulatory changes; stay alert to macro data releases.\n\n---",
+  "report_md": "## UBA research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 42.05\n- RSI-14: 58.38; annualised volatility: 46.59%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 8,965,363,474.30\n\n### Fundamental evidence\n- Price: NGN 42.05 (sources kobo: 42.05; ngn_market: 42.05, spread 0.00%, confidence Medium)\n- Change: 2.56% | 7d: 13.34% | YTD: not available\n- Volume (conservative): 214,049,711.00 | Value traded NGN: 8,965,363,474.30\n- Market cap NGN: 1,858,449,171,659.35 | Shares outstanding: 44,196,175,307.00\n- Sector: FINANCIAL SERVICES | 52wk range: 35.10 - 55.20\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: 2027: \u2018Our people are behind You' - Southern Kaduna monarch assures Uba Sani\n- Google News \u00b7 2027-01-01: Tinubu pays tribute to Uba Sani on 56th birthday\n- Google News \u00b7 2027-01-01: Man seeks intervention of Tinubu, Uba Sani, NBA, security agencies over wife\u2019s absence\n- Google News \u00b7 2027-01-01: UBA Locale: How banks can drive SME growth beyond traditional lending\n- Google News \u00b7 2026-12-31: Tinubu Praises Uba Sani\u2019s Contributions To Democracy At 56\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -411,18 +411,155 @@
     "raw_summary": "Stock: UBA (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 42.05 (sources kobo: 42.05; ngn_market: 42.05, spread 0.00%, confidence Medium)\n- Change: 2.56% | 7d: 13.34% | YTD: not available\n- Volume (conservative): 214,049,711.00 | Value traded NGN: 8,965,363,474.30\n- Market cap NGN: 1,858,449,171,659.35 | Shares outstanding: 44,196,175,307.00\n- Sector: FINANCIAL SERVICES | 52wk range: 35.10 - 55.20\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "fresh_headline_count": 0,
-    "latest_headline_date": null,
+    "headlines": [
+      {
+        "title": "2027: \u2018Our people are behind You' - Southern Kaduna monarch assures Uba Sani",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkJNNi1NakZnZTQtSDBFTDNhQ2pyWDdrNlBpN1dUaXpkNUljSEJ4ZVhtZmQ3NjVrdzd4SWNXa0lRQ2pZMjJlYVdlYXBZcHU0cVYyUUw3eTBLRS1zekcyMjdRellRNUREUVdLV2c5RHVSbVdMSzhCS3Z3UVBnTjJYQjhJeXhFdlExclduN08yQzRwWjV5VXoxNENFc1Y2dWZIV2tEdUh6dw?oc=5",
+        "published_at": "2027-01-01T10:48:23Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Tinubu pays tribute to Uba Sani on 56th birthday",
+        "source": "Google News",
+        "publisher": "Peoples Gazette Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xc3VhREZWRVJLaG54Smpyc0NETW9ac0R3OUUzZ0NqV1AwSGl5MG85WXJLeGtpd013R3lHTEYtc1R3Q00tTXFvSnd2c1psREptaS0xZTFESkFwVWhGRWhoeFNpOTVvNkZrWS00azJrMkFIOU1jd1QzZnRlWjQ?oc=5",
+        "published_at": "2027-01-01T08:43:21Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Man seeks intervention of Tinubu, Uba Sani, NBA, security agencies over wife\u2019s absence",
+        "source": "Google News",
+        "publisher": "Vanguard News",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNE9FUVJFYWRRWHFoc0dhNXhMb2lJSXg4RTd5U1poT0I4eS1Bcmdod0kycFFpYkFndlFYTjA0WXNKQWFQMmd5NEpLcG1ERm5ta0oyVW1rQkNOWlIwMEZ1N3M3dXVtM2VmVUhHcFA3T0M2MnFKUExVWHBGc2dhcERJUFdtTEVWSldIN2lZTmNoZTd0TFVuNWpULVBMV3ZITEpFQVExYTBtRkhsSEp4QVhkckV4Nlh5MXB4X0ZV0gHAAUFVX3lxTFBmeVdYa2NRekYwdHZ5RWdmNjBuSXNjZkdkNHhjZW1wazNja0k4M21JQzF1bFpWYjBZTmEwY0VjMDBnYVhHX1N2UVM1aWhjZnl1QWx0WGRvREY1dEloMlVJdi1HMktHTWpKVE9tOEhQUVBXOVVjcnVCcGlIQmZ1TDFBbTIwY1E4RC1TLXlrNlh5Z0VNOWJiMUY5cGY3ck1WRjJKZU1UVU01UTZLQnhoeTNJRnpldHFHWnBCX1BnYkk3Zw?oc=5",
+        "published_at": "2027-01-01T08:18:23Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "UBA Locale: How banks can drive SME growth beyond traditional lending",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13SkMyR1JwS2RhendyN09IcEJPMjRDaEFRaE9GaF9XTk5IMWNqSjNPdW1oTGlyNURRRHFBZG8xT2ozNDl5Z0lZX3ZNSk9HcVU?oc=5",
+        "published_at": "2027-01-01T02:55:00Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Tinubu Praises Uba Sani\u2019s Contributions To Democracy At 56",
+        "source": "Google News",
+        "publisher": "New National Star",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHpOTXBleFhtMkk1NzhTRXdXSVNGUnVfc1hUalF5djU0Rk1ETW5aTjFxMTVXWGZVbW5hMEdsbVBBY3BycTRiQUJ2LXdwak5rcmVzY1ZjSXBOVDNRWDRkd3UxMXlMamV0cTF4VzFHUHZ5YnJMN1RMb1pENnYzOG5sell6TEZtZW5rbFR4QU5fcw?oc=5",
+        "published_at": "2026-12-31T22:26:02Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Tinubu hails Uba Sani at 56, recalls shared struggle for democracy",
+        "source": "Google News",
+        "publisher": "Federal Radio Corporation of Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQU8ybXQxX09saUpHYktuMlE1UXhNb2JqcHU3TEpVZWhUMVBsZGdySzlwTGRBYm11NmVfcElvYU9DOW1JQ1Blc1h5UW5LaXVZc0Y5bDMxcm8wT21vNFg5dTJ4ZjgyU0dEYm56QnM2X3pxejc3UkhfZTlBOU93NXVLUFJSLWt3dHZkR0x0TTVrd1pGQ1NnQVVtaTJCXzkxVUU?oc=5",
+        "published_at": "2026-12-31T20:36:11Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Uba Sani sets up committee to review 2018 sack of Kaduna district, village heads",
+        "source": "Google News",
+        "publisher": "Nigerian Eye",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDFYZFhKTlg2ZFRCakNTSGhiemloblFOQTUxQjlOQzVqanEtZUVhUVlTcnhjV3NVVFhCcUtkaXIwTWFvdFE3YmZVSG5CT21yUy1pSkc5RlRjbUZSSzFDMnd5TzFaRVZUWnp1M1pkbnN0RmNSUXlMNmhUbmdraVFoR1Z5NA?oc=5",
+        "published_at": "2026-12-31T16:38:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Kaduna: Businessman seeks Tinubu's intervention over missing Moroccan wife",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcll2TDR1RDh0M29KUzJ4STlraGtBbDlZcTJBemFMV2ZKUl90ZDhEUUJpU3Nsa2l4eVQ5WXJtN3B0NElZZU5nVEV0bEZoSEU3ZnN4VS1SVjBLQVd1SUdOTG52Q2F6eUdYV05XSHU5MWc2NkxHa2VhelhXSnFCVndXSEhEQjc3RVN1dTVaMndReW5HQkRkTWpLTjZ6OHdhcUMzSHl4anhQRm5ZZzhXa3ZvTkFDVjhRdG13RkE?oc=5",
+        "published_at": "2026-12-31T15:58:25Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "I Salute Uba Sani for His Courage and Sacrifices in Nigeria\u2019s Democratic Struggle",
+        "source": "Google News",
+        "publisher": "The News",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT3RaZlV1MXpPcFlKZkgzYnNqZmhzektlUmdjY25jMkhhVm5TNWs1QlR0bDVTR29TWHdWZmlNcTVLNnI3emxib2R0NGJLTkJfSlhsMXRrVmFFODY5MGxKVS1GTU55UXJfZkxEeXRKdE42QkNCeVJKbGV2czlQbHlYaWpCRGNPTUh1TnA5ZlktZElDUUtVamI5bGhWTDdqWk5JcGVBV3FNLTY0Nm9tRHZ1R3o3UHlySmNoUzZ3eUdOSQ?oc=5",
+        "published_at": "2026-12-31T13:22:29Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Uba Sani sets up committee to review sacked monarchs\u2019 appeal",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTElDTklfZG9VREtaSXRrZzIxY1pvNDNWbklVVDR4Rks4ZklUQXZTMG5Od2h2cThFUlVobFhLTlJXaklIaWtaN1lFdXRNMTR5bTBucE5ocHBOZG5yb1ZDSlYycHI2WExmc0FpbC1lemZDUmgtMF9jWlhKcGh6OWNtRFV2ci0yRnlFbFEyMjc3NzZtYm9lbmtN?oc=5",
+        "published_at": "2026-12-31T11:53:33Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "From pro-democracy battles to government house: Tinubu celebrates Uba Sani",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTJmUTlYWXpqdmtSTG50MV9XYk1kQ0VXSU5OMjZtbm52N3k0QWsyRGdJdmQzSm5DLU95OWtzcXNlcjloTGxtMEh6X3RYWW9PczFnb0JZeDNUa2tCUy1pVUhNSDM3UjN3Q1dBLUhUVzdzRVBiS0YxMkF1M2Q0bGRvUkotMzVhS01OQUIwMkR4b1JpVEJKVWdnWVAzMmc4RWJ1MW5ZeHI3M2V6bmhmbVdhSQ?oc=5",
+        "published_at": "2026-12-31T10:11:24Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Court orders UBA to pay \u20a65M over blind customer ATM rule",
+        "source": "Google News",
+        "publisher": "TechCabal",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SSlctblJxcHhpMVFTeXNfLXh4ZGhkakVuYzVtVU40bWhaa0VPUnp2ajhHcThvLTdNZE5yRHpvOUJBZENrakpySF9ObU1wVlJMckhwQzlyd0ZPMk5HUnZfNE1abXJqTmRWVU9RVFI0eFhwN2oyMS1VNG1xcw?oc=5",
+        "published_at": "2026-12-31T09:00:28Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "Daily Post Nigeria",
+      "Federal Radio Corporation of Nigeria",
+      "Legit.ng",
+      "New National Star",
+      "Nigerian Eye",
+      "PM News Nigeria",
+      "Peoples Gazette Nigeria",
+      "TechCabal",
+      "The News",
+      "Tribune Online",
+      "Vanguard News"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -481,7 +618,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:38:04.541455Z",
+    "generated_at": "2027-01-02T02:36:37.670488Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

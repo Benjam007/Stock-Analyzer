@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TSLA research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 389.99\n- RSI-14: 79.87; annualised volatility: 56.22%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Tesla, Inc.\n- Sector: Consumer Cyclical\n- Industry: Auto Manufacturers\n- Market Cap: 1541536088064\n- P/E Ratio (Trailing): 433.32224\n- P/E Ratio (Forward): 180.13478\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## TSLA research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 389.99\n- RSI-14: 79.87; annualised volatility: 56.22%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Tesla, Inc.\n- Sector: Consumer Cyclical\n- Industry: Auto Manufacturers\n- Market Cap: 1541536088064\n- P/E Ratio (Trailing): 428.56042\n- P/E Ratio (Forward): 180.52501\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 520.000 call (TSLA270106C00520000) interactive stock chart\n- Google News \u00b7 2027-01-01: Tesla Stock Forecast: How Much Could Optimus Gen 3 Add to TSLA's Valuation?\n- Google News \u00b7 2027-01-01: What Does Tesla (TSLA) Face From The 15 Year China Car Ban?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) interactive stock chart\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -1851,8 +1851,8 @@
     "low_52wk": null,
     "high_52wk": null,
     "valuation": {
-      "pe": "433.32224",
-      "forward_pe": "180.13478",
+      "pe": "428.56042",
+      "forward_pe": "180.52501",
       "price_to_book": "17.265362",
       "ev_ebitda": "147.94",
       "dividend_yield_pct": "0.0",
@@ -1875,21 +1875,154 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Long Name: Tesla, Inc.\nSector: Consumer Cyclical\nIndustry: Auto Manufacturers\nMarket Cap: 1541536088064\nP/E Ratio (Trailing): 433.32224\nP/E Ratio (Forward): 180.13478\nPEG Ratio: 38.44\nPrice-to-Book (P/B): 17.265362\nEV/EBITDA: 147.94\nBeta: 1.713\nDividend Yield: 0.0\nProfit Margin: 3.1070001\nOperating Margin: 3.4029999999999996\nRevenue Growth (YoY): -0.2\nTotal Debt/Equity: 18.295\nQuick Ratio: 1.239\nCurrent Ratio: 1.739\nFree Cash Flow: 5210999808"
+    "raw_summary": "Long Name: Tesla, Inc.\nSector: Consumer Cyclical\nIndustry: Auto Manufacturers\nMarket Cap: 1541536088064\nP/E Ratio (Trailing): 428.56042\nP/E Ratio (Forward): 180.52501\nPEG Ratio: 38.44\nPrice-to-Book (P/B): 17.265362\nEV/EBITDA: 147.94\nBeta: 1.713\nDividend Yield: 0.0\nProfit Margin: 3.1070001\nOperating Margin: 3.4029999999999996\nRevenue Growth (YoY): -0.2\nTotal Debt/Equity: 18.295\nQuick Ratio: 1.239\nCurrent Ratio: 1.739\nFree Cash Flow: 5210999808"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "fresh_headline_count": 0,
-    "latest_headline_date": null,
+    "headlines": [
+      {
+        "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+        "source": "Google News",
+        "publisher": "BeInCrypto",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Fam9BYlA2RWU2QzlidGluSkZjbFBoYVB4dlhjWDBIc2RXVVBxVVN3OVFaMzJPaXhfYVFxT0J2d244YTExVFhwUzg5WGJTWHpKRTl1NHhHZ2FBRGluVk05SjY0YmRCakdaUVdKY2psSQ?oc=5",
+        "published_at": "2027-01-01T16:03:26Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "TSLA Jan 2027 520.000 call (TSLA270106C00520000) interactive stock chart",
+        "source": "Google News",
+        "publisher": "Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NSEt0WlV6cWZ1VzlCZ0xzM2RNb3Joa0JzNWRNTUo1bG9McXFydGpiNGQxRkh1YVFEcFRDcGxVckE4cm15WTRlcmlfNnNsNktlN3AzZzZBT2VxVjRWVl9RRVpOOVNJQ3hHc2RkTllR?oc=5",
+        "published_at": "2027-01-01T12:45:04Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Tesla Stock Forecast: How Much Could Optimus Gen 3 Add to TSLA's Valuation?",
+        "source": "Google News",
+        "publisher": "Coinpaper",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkJ6QlFpcjFQMGltOFlJRUdZcnM2NGVWcE9IWjVLV2JLbk9jYTkxaDhCZ3ZwN25GOWpvS2JZNFFEcG5yWlhxZmI3Z2NXYmlURE8zcHZ5U1BXT2xCYU8wcERySlBSek9ZOVV4am5ESDNjUUhVUzZLak1Sb29RTmpsRGNVb19IeXlVdXpDZFJZNTNpQWJVcWlBLW5IWWNNMjdDQVRV?oc=5",
+        "published_at": "2027-01-01T11:27:28Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVBCcVhaSlRuNnVPeDVXYnltVGJwZ3I5MENmWVcwWHhpR2twT2FVTUNleW5hZFRzZTJjeDdrWm5RNzRiLUUtdTNWTVZ4Y3dsUlFhT2ROYmlyYlBXSF9KQWd5SGhOYUUtdzQ5bXdxZ1dIS0dpelJLcE1XWDhHWG1BcmFzUXNhRWM0Y3dicXBiRk01UQ?oc=5",
+        "published_at": "2027-01-01T05:28:03Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "TSLA Jan 2027 357.500 call (TSLA270104C00357500) interactive stock chart",
+        "source": "Google News",
+        "publisher": "Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1cV9GUWJZdjhMREZZYUVSM2pVdjRrRjNvMXpnWTdRczZ0bUNPZ3haT3l3bkdGZlNwTGFRdGlySEFYcmktSmx0Ym40a2YzaVRUN0xGSlBVOEZrYXIzd1NZTUFfbThuRnBGbzFPS1dR?oc=5",
+        "published_at": "2027-01-01T01:08:35Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "TSLA Jan 2027 357.500 call (TSLA270104C00357500) stock price, news, quote and history",
+        "source": "Google News",
+        "publisher": "Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xWWJnaVh6N0hMakpld194eFBXUUJpSmN4RENTclZZOUMyMjVZX2ZiR1UyaWtvcGZzTkJhSTZKVk5MUjBydFZXbjFtam4zU0tvc0tqdUJDbVAtai1kOW83anB6NjdRQQ?oc=5",
+        "published_at": "2027-01-01T01:05:36Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Tesla, Inc. Common Stock (TSLA) Stock Price and Data",
+        "source": "Google News",
+        "publisher": "Business Insider",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSmlqZDUxTnozb05CWXAzbTE3WDZGQTJta0VEU05ZUXRzcUo1a0w3b0xpVkE4aExsamk2RDRHelVVNjBlYnZXN0dUSi1NS09WLWV2ekozOWMyZWhuT2tFMjk1WUtSOVR0?oc=5",
+        "published_at": "2026-12-31T21:42:53Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Tesla stock suffers second-worst annual decline of all time",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzVLc3c2S2c2RDVubEUyLUkxRVFhU1hVYVJZeW9NRFpJNmppcGNKWUpzNzFtdXVXSnAzeUkySHIzTGlDUG5CY1NYYWh6Zzl2cTV2dTdSdnlNdVRKZGZERlFzQjd2ZVVJZHU5WlVOcWpPTE8taFc1akpDSkRLQVhDdnJOSm1PcHNxeVA4SUpVOVdiazZRdTJkTmdiUGl5c0pFUm1QRFVhT05XVzU0bVZtSnJKTmUyR3JRbnhB?oc=5",
+        "published_at": "2026-12-31T21:04:22Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQkJWMHNHTGVpMkZJOUM1azhQOXlZMTFvcWh5X0dqT0l3Q1FMYlJpRmFhOTVyU3lqZVQ4SS1rVzdQV3l2YllHUExKREVJM2hJN1I4UjVDWVFpY3ZBbjhzbGdDZ2NOeGtOdjhBNVZ4RlNFTXBnUXpzOWVKZDBNTE1pdjYtQ3U3cWJvOTFMSnlNdnFKOGswOG93?oc=5",
+        "published_at": "2026-12-31T16:33:04Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "TSLA Stock Alert: What Investors Need to Know Amid a Probe That Could Force Tesla to Recall Millions of Vehicles",
+        "source": "Google News",
+        "publisher": "Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX05KMUZxb1h5VWFPbnNEU3NPMjhUVmxwUnB0amFjSW1wbVBnNDY5WmxKTkNrWF9BZ1B3TDJjS0hwOUNQWHhtTU5hX18yT2VKTmh5cUZRYkZhaG5ZUVRsZ2l0ODVsWjZ0RzVLT01Wc1lYSk9RQ2NVZHhCWlRxYjhneHltazNWUF9QeVNvdUlfSnhEQm11NF9fV3Nra1pZZDFfbkhkRFczT0dQdFBDNFJ4TXRteHpmMHNVNmhWVi1XQ1E4ekVuYmVNOFB5Y1NWMDJGTXQxTVdSclMwVnJlMkltNmg5SFRuYWVhNllN?oc=5",
+        "published_at": "2026-12-31T15:56:37Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Tesla Stock (TSLA) Rises 0.9% to $387.54 (Dec 30)",
+        "source": "Google News",
+        "publisher": "Gotrade",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SN1JFSEc3elBvQ2xqRWVpaTBybnRLQzcyc3VJTWxsME5XLVVRQXg2ekJJMkJIaXU0YzlmQ1c4MVpOTkc1Q3FjY1V5ckVxbWJiYzU1RXVGS1ZGWVkxUGl5WHFBYUlINTMzZmh4NElmVkFzcjhuS0VFenpHeWNpS28?oc=5",
+        "published_at": "2026-12-31T03:00:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkNoeHVaSmxCVVdtd0tVNFRZQVdLcXdYRTNnWkZManhxLXk0NmEwM0FhRzljVGE5YXY0S3otRFZCckp0T21OOEs3WVNBU29IelZ0dTlYTzd5YW5BT1JsVHNZTGZLVFRCZEEzck9sdG11M0VkRFFOQk10RDBtQVkzRUFwbjJiemIwNHZrZ0JxdGZTUXp2NlRWWXBDUk5hNm8?oc=5",
+        "published_at": "2026-12-30T23:50:36Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": -2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "Barchart.com",
+      "BeInCrypto",
+      "Business Insider",
+      "Coinpaper",
+      "Gotrade",
+      "Yahoo Finance",
+      "Yahoo Finance UK"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -1907,7 +2040,7 @@
       "rows": [],
       "locked": false
     },
-    "generated_at": "2027-01-01T23:42:17.686010Z",
+    "generated_at": "2027-01-02T02:38:19.091452Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

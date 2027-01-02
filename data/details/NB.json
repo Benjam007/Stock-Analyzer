@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NB research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 68.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,176,585,891.95\n\n### Fundamental evidence\n- Price: NGN 68.00 (sources kobo: 68.0; ngn_market: 68.0, spread 0.00%, confidence Medium)\n- Change: 0.74% | 7d: 2.87% | YTD: not available\n- Volume (conservative): 17,329,383.00 | Value traded NGN: 1,176,585,891.95\n- Market cap NGN: 2,106,845,830,560.00 | Shares outstanding: 30,983,026,920.00\n- Sector: CONSUMER GOODS | 52wk range: 62.05 - 103.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- BusinessDay \u00b7 2026-12-29: Elite tier of the Nigerian Exchange cements its status\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NB research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 68.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,176,585,891.95\n\n### Fundamental evidence\n- Price: NGN 68.00 (sources kobo: 68.0; ngn_market: 68.0, spread 0.00%, confidence Medium)\n- Change: 0.74% | 7d: 2.87% | YTD: not available\n- Volume (conservative): 17,329,383.00 | Value traded NGN: 1,176,585,891.95\n- Market cap NGN: 2,106,845,830,560.00 | Shares outstanding: 30,983,026,920.00\n- Sector: CONSUMER GOODS | 52wk range: 62.05 - 103.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- BusinessDay \u00b7 2026-12-29: Elite tier of the Nigerian Exchange cements its status\n- Google News \u00b7 2026-12-20: 80th anniversary: FG commends NB Plc on commitment to Nigeria\u2019s economic growth, says policy difficult, but necessary\n- Google News \u00b7 2026-12-03: We contributed over N1.6trn to Nigeria\u2019s GDP, in 2025 \u2014 NB Plc\n- Google News \u00b7 2026-12-02: Exit of Dangote, MTN, NB, Flour Mills from national grid could cripple electricity market: NERC\n- Google News \u00b7 2026-11-25: NB marks 80 years with N1.6tr contribution to 2025 GDP\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -155,22 +155,142 @@
         "date": "2026-12-29",
         "age_days": 3,
         "stale": false
+      },
+      {
+        "title": "80th anniversary: FG commends NB Plc on commitment to Nigeria\u2019s economic growth, says policy difficult, but necessary",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbTNvdWdBYzhGM1NMX0FfZENXQWVTeEpOd25wM2djTGtLdVppUklVdklBQVNLSUJOSDZjR0ZsdkdQZTdUUzRWNUIxYlV1YkM4RGM5SHVwOUtGVkIwREtLaGRfY21PMEJMTHpPcDBqRTU3T1pFalRQdzVKRXhKNjJublV4emp0Y0JxZkk5b1QyOFViX04xbHhoc0VpYUFrM2tKM3hBWkZ3UVBZWlNDbmZHUHdMVTdGaFpCei1XVW91Mnp0QkM4N0pMZnZ5aDhnRVBjam5YQkc0aDZXUQ?oc=5",
+        "published_at": "2026-12-20T23:24:00Z",
+        "date": "2026-12-20",
+        "age_days": 12,
+        "stale": false
+      },
+      {
+        "title": "We contributed over N1.6trn to Nigeria\u2019s GDP, in 2025 \u2014 NB Plc",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkQ2OUtTVkstXzNlREFmUWhPY0NYcV9xaDk4ajVLMHpZOE9mbXp6Q0pFXzk0SlhBaHh3Ty1YWEtjeEFPTXEzMS1NdHJzY0c2b2pCOGpxRXdQMG9DbTRiLVdFMFFOWmtoaU56cFc0cEtpaW5wMXg2NlJBY2JHWjk3VE1XMDFWUVdlc01mUnZ2MHM?oc=5",
+        "published_at": "2026-12-03T08:00:00Z",
+        "date": "2026-12-03",
+        "age_days": 29,
+        "stale": true
+      },
+      {
+        "title": "Exit of Dangote, MTN, NB, Flour Mills from national grid could cripple electricity market: NERC",
+        "source": "Google News",
+        "publisher": "Peoples Gazette Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWlYbm1MM3ZCTzNYbWJXR1M2S3RiUThOUEt2YzdpYUVsRDU2UHlELXhQNTUyRjU3QmFoeHFQMUFTdjFqVXRJYW5lTWVab2U5dXMzSkNuN0JOSWw0T2tjMUhBNTZsaHViMFYtZzR0UUdJX0w4R3VNcXI3T2NYaEpRUFFJaWgzUzBFNVhodkxhM2MxM2p6dGFKTnNNVzFCSGZwLVRfQmdqQk1OVmpVVVVzUW9EcXNsZw?oc=5",
+        "published_at": "2026-12-02T08:00:00Z",
+        "date": "2026-12-02",
+        "age_days": 30,
+        "stale": true
+      },
+      {
+        "title": "NB marks 80 years with N1.6tr contribution to 2025 GDP",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXJyTUk3Y0FfekUyMEJWUG5Wbl9CTHI5QW12OXJtTzhRY2tGdUkxdlBkbEc0Qm5BUEVNZEswUXE2SHNPWnoxSVp0TG5kMGhILXdGWGF0V190RVMxMm44bzVnZjgxNURwbzhNMHI1M0h1MUZfVXZMdE1qX19xc0ItX0Q0Vi0xQTh2MWlZYkFkY05kZTBlUHpqLQ?oc=5",
+        "published_at": "2026-11-25T08:00:00Z",
+        "date": "2026-11-25",
+        "age_days": 37,
+        "stale": true
+      },
+      {
+        "title": "NB Plc celebrates at 80",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UOGQzRm1STDN5WWdNTmNZa0d2V0Z6WmNBTnR4U3htTW5iMjJoZ194Wlk5Vkw0RVZ2N2tsNEZHWG91M1J6SEN0WVBEaF9mUFAwdmRSRmdIVi1YWDlnNndUenpyUFrSAWpBVV95cUxOdUd2Y3VxTHMyQXJ0MXZ4VmR3OEw4dUtkYUV3YThXcjZYSUlROFJ0QTZWVXBOWU5PeHhKNXVXVjhDUGpqa2dQeFZ6OWhPcG5iR1JMOWx2eFR2LUJ2eC1GbWpKUG8wMWhISWRn?oc=5",
+        "published_at": "2026-11-20T08:00:00Z",
+        "date": "2026-11-20",
+        "age_days": 42,
+        "stale": true
+      },
+      {
+        "title": "NB, HBM, Nestl\u00e9 Nigeria, others book N129.4 billion in fees and royalties paid to parent",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFJTYkJOSExNUkZRMkw4aFNzWS1CZXNtN0ZFM1RqMG85VXNxTkhDdjNMLXMxMmhkcG1ZZktFTDdkN3VuOHVlbThYUFF3TzhjVWhCTHZkcGM4bHotSG05RjBhM182ZjlyOHNZQzhvTjRZOU4ybFFVcU8zR2JTSnVzQzhyeEdKN1l2RXpTZ0tkbk5XYzFFck1hNGtOTW1zQV9PMm9qY29KaFlEbVRwemt6U3BpUmhLbThXZXdiM2g0bw?oc=5",
+        "published_at": "2026-11-10T08:00:00Z",
+        "date": "2026-11-10",
+        "age_days": 52,
+        "stale": true
+      },
+      {
+        "title": "\u2018Many companies left Nigeria due to lack of financial shield, but NB remains resilient\u2019",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWlBX1U5SDNYYjRrbmRxellrVUZxWVlKNUVRRUlnT3RvcDhva2lIZ3ZkcUZDcVloRHI5TmR6QVcwU081R1ZNbXlUUnRFX0xpc2NmVDVnSHR5OF9nTHFuLWxwVmVjdjR2Uy1SXy1XTU80d19vWjNUMElzaTBnMUlNSk1qN0k3VjFqcFc0TWctUEZYWG8wS18tdDBMWENsNlRzNVRqajRTQXV2a2hjclRXU1dfb0oxY2F2S2lrRVdwSjlEUkdXM0VHR19XQ1Y?oc=5",
+        "published_at": "2026-10-21T07:00:00Z",
+        "date": "2026-10-21",
+        "age_days": 72,
+        "stale": true
+      },
+      {
+        "title": "We have been part of Nigeria\u2019s story for 80 years - MD/CEO, Nigerian Breweries Plc, Thibaut Boidin",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQWdUT3M2UldEN3JueGkwV3BaLVBPNnF2VWNTVzNUbS1IZDQtNzFkV1pPR2dlVVgwb0tWQWRpRVI0UHp2SUVFSlFRTUViWG51S040YnZETThNbG1KNjM2SVhVYkV5NzhSd3o4QzNPZ3NkTGRlczBHZ0tjbTIwaDdmU1E2dzJnbVVpZVRqSV84OHdUcTJ0SEZsR1htdFo0N0ltdjg5OGc3WkFrSHVGREhJUmdUU01ZQ3kxdG9QZDBYU0I4bHNXUmc3RHVEU21zSVVKM2x2SQ?oc=5",
+        "published_at": "2026-10-17T07:00:00Z",
+        "date": "2026-10-17",
+        "age_days": 76,
+        "stale": true
+      },
+      {
+        "title": "Brewing industry has huge growth potential \u2014 NB CEO",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42T2hsX2g2b19rMm85ZHVQX0tjRmJMejByVTc2YlZYVWc4dnYzUlVkbzZ1NUo4WEU1eHZiRkFLREhnZ1lmWUlRMjY1OUlaZHd3enRhTWM5V216OUhXQ0VqSGJHdVVSbXNHdjVad3J3cmFxTXUzbXZQYnJn?oc=5",
+        "published_at": "2026-10-15T07:00:00Z",
+        "date": "2026-10-15",
+        "age_days": 78,
+        "stale": true
+      },
+      {
+        "title": "Nigerian Breweries Plc ignite Oktoberfest",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTmRwLUNFUHZUMXlrWHhTdDg1TVNpV3BvYmtXaVJqaWs5ajVWMlRtbXNtYmEwY1NtX2ZOWjJTbkREZGUtRWFCTW1CTE84OFAtdFV0dlNVVmhvNHFBOFoxXzZPOFJudUhod0ZULVRBLXRpa0d3bWtySmd2Y3HSAYIBQVVfeXFMTUNkZFdSdkdhN1VBLVBLNDdKYnEyenRNbm9DYWdreGpkZWhRWGdzNDFyMUFlQ3FUT2dreC1BMWJ1SFA1azliYWRmZGFpOGNUTnJvMXlUZEJfa3JoRW9PMHlvYU45MU84ZlNZTnFzMEMwT2RNdThyQTVucWdYTVdpeDRTdw?oc=5",
+        "published_at": "2026-10-10T07:00:00Z",
+        "date": "2026-10-10",
+        "age_days": 83,
+        "stale": true
+      },
+      {
+        "title": "Nigerian Breweries kicks off festive season with month-long \u2018Oktoberfest\u2019 celebrations across Nigeria",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mME1xbHo0VUREbE9vRGhJVjJZWFZ6VVN4VDRDZ1pwNXl0cC0tTC1nc2Q3TGRGWXVFWmY2c2xCbmxtUGpxeUx0YzExYzJ1dWc?oc=5",
+        "published_at": "2026-10-09T07:00:00Z",
+        "date": "2026-10-09",
+        "age_days": 84,
+        "stale": true
       }
     ],
-    "headline_count": 1,
-    "fresh_headline_count": 1,
+    "headline_count": 12,
+    "fresh_headline_count": 2,
     "latest_headline_date": "2026-12-29",
     "stale": false,
-    "stale_headline_count": 0,
+    "stale_headline_count": 10,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
-      "BusinessDay"
+      "BusinessDay",
+      "Google News"
     ],
-    "publishers": [],
+    "publishers": [
+      "Business News Nigeria",
+      "Nairametrics",
+      "Peoples Gazette Nigeria",
+      "Punch Newspapers",
+      "The Guardian Nigeria News",
+      "The Nation Newspaper",
+      "Tribune Online"
+    ],
     "source_mix": {
-      "BusinessDay": 1
+      "BusinessDay": 1,
+      "Google News": 11
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -189,7 +309,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:40:22.896036Z",
+    "generated_at": "2027-01-02T02:38:03.202186Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

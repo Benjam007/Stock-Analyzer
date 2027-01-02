@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## GUINNESS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 399.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 44,834,659.60\n\n### Fundamental evidence\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## GUINNESS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 399.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 44,834,659.60\n\n### Fundamental evidence\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-28: Nigerian Breweries, Guinness Shares Decline Despite Christmas Season\n- Google News \u00b7 2026-12-27: Guinness Nigeria Plc Notifies of Changes to Board of Directors\n- Google News \u00b7 2026-12-23: Guinness Nigeria PLC Market Cap \u2013 NSENG:GUINNESS\n- Google News \u00b7 2026-12-22: Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle\n- Google News \u00b7 2026-12-22: Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -145,18 +145,154 @@
     "raw_summary": "Stock: GUINNESS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "fresh_headline_count": 0,
-    "latest_headline_date": null,
+    "headlines": [
+      {
+        "title": "Nigerian Breweries, Guinness Shares Decline Despite Christmas Season",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWtfdUFvbzg4T3p0WnlWQ3l4Vy1rX3FMb2M3Ym9hUGo0cC1mbHRBeG9SU0ZOZHlVcUR1dGwxMFV5NTNyRXhKREpmWHFHQk53UGQ2RkZjSVdFelZHcW4tLWpkNHQ4YjdrdVZnZnI3SklrR1lDVERJTHZVeS1SdFNSWmJ5dGR3ekxkVFVXMlFYQVlIUEVBamhQUlBJNGE1Q1liZnBIbG1TWGHSAa4BQVVfeXFMUGFvWU9IbTlCRmlnVkxTT3dyeGs1NXJXR0lyZ1FwdXd4VWZNYWhDSFJ6bFNhWlB2ekFVTFZISExiN0lEaTY1V04xQmo3am1IQXFaS0JEaXRsbGl1VFdULUFIaVREQWVGTkt6WW1MTGE3RllRc0VxMF9LV1l6TWlzMnc3RlpqMDNIQ3RYVV85ZGRUUWpIZnhzNUxsSWNFN2FXQU94TVljMVI1N1o4Mk93?oc=5",
+        "published_at": "2026-12-28T06:17:38Z",
+        "date": "2026-12-28",
+        "age_days": 4,
+        "stale": false
+      },
+      {
+        "title": "Guinness Nigeria Plc Notifies of Changes to Board of Directors",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT29SZ3BZdjlGcDBlalV3Wk9hSTVjZ1REaGZTSm9YSUNoUXBnTUNWVGNPVEtiOVRrd2VOSVBvSm9sWVFnaGxQVzFyb2ZvOGNvcmxjSnI5ek5GWmo0Qmt6X2s4WWZWTUk2NkNDZEhMZ09BWFFTcVlDejRyc2M3alJlRElBNk1lc19MMVdjTTRBVHE3MldTN3ZxMWI3U1djM1VEa0Noakp1X2FqRkF1ZmI4bktzLTk5bEFxem1tTjNMQmhLZ2NiVWprcWlZYw?oc=5",
+        "published_at": "2026-12-27T10:21:34Z",
+        "date": "2026-12-27",
+        "age_days": 5,
+        "stale": false
+      },
+      {
+        "title": "Guinness Nigeria PLC Market Cap \u2013 NSENG:GUINNESS",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UcVJpTmszOWI5dGxlX0hlNnVxOU1UQWQwbjI4a3BIWmZDaDFockRUX21GdzA3UklGSWpfZnVVTUpiTENlMTJrbXFfS3ZvbWdkdldwaXlRWlhnU0xHdXZyS0RPa1NMSTVad0NWdWg5YjB5em5peFBRR3g5SGRRZw?oc=5",
+        "published_at": "2026-12-23T23:42:35Z",
+        "date": "2026-12-23",
+        "age_days": 9,
+        "stale": false
+      },
+      {
+        "title": "Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV3ZjZGxaVmF0Q1pIZTd6alZOVERtX0FfM1NrMUZ6LWVPcWZYOTZDYVZjcEdWM2VNNlV1TF9DUVd6N01JOFdIQmlUMncwZm1XaUoxQkdQMlVZbmpGVmpMUXlyc3d1SzJJWGIyd3lnSng0VWdwNU9PdDZFQlYtTW56Tm8zZ2tWYWVXNVg3N0lCSUFXdmJJaW5QUWNrSjZEQjNTSDlOQlprU05EN0sycFdWTE9sUmZnbEZMTk93VmJWV2U?oc=5",
+        "published_at": "2026-12-22T12:08:38Z",
+        "date": "2026-12-22",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW1OMlVKMmFOU0J2cGxBN2RvMDBwVXlyNHM5T2VfR1dRM2VmOFlNdjREOFdXX1pTTXBBV3Bmb0ZDUUF3ZFJ4THZHcjdQdHhMVjJRSDluRUhZLVVjTXI3QkY1d3g0alZFUEtzQnY1anZOVGtTLVZRMVFGbEF6eEtHdUxKSjdRaTZJSFZHdjd1TmlMcWxsQ01xYlJsQWZRN2NJTU9WaklKWVlBQnlZd3FEYg?oc=5",
+        "published_at": "2026-12-22T07:26:41Z",
+        "date": "2026-12-22",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "Guinness Nigeria Reshuffles Board, Appoints Todi Finance, Strategy Director",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbURBMDVaWjhyUkhtU3hvLVAycm50U2gyRzRNSEgwOS05d3B1U0NmZmpCRC1UWGpFQWV1YzRGdTdJMjhnenNyOV9Ka3E4S3RmeVVwM0dBQ3hJbENZZmR4UnNzbTI0dmNOS0RxMDFiOFZ5RzlDVFpXYUlnWEcxZjZRYmdiWGVzVldBZXFvaGtXdUQzenZrazVvbEdnQ0g4dw?oc=5",
+        "published_at": "2026-12-22T06:26:19Z",
+        "date": "2026-12-22",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director, Succeeding Mayank Kabra",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOHBBdGZ0aXQ2RTVETl9vMFVhaEcweDViZHNBMkt6ZDRNWGxsMk5tNnJ5cFFwUVV6aEFxc3daN2FhYUZIQnlhSjZ1ZnN1cE1hVmlibDc1NVNvZmNoTmYwc2xOOHNCejFldnctUDRra09Ubkd5d3BxT3BuTEoyOURFZk9pdVh5Yk0zYzQ3RFVqMjltSlZXZHYzTk00a2lGbWJmcFE4VExNWnJCVDBNVFNJZUJNQlBVUzhYM0ZrSmVtUThkQQ?oc=5",
+        "published_at": "2026-12-21T21:48:53Z",
+        "date": "2026-12-21",
+        "age_days": 11,
+        "stale": false
+      },
+      {
+        "title": "Guinness Nigeria Appoints Prakash Todi as Finance Director After 53% Profit Growth",
+        "source": "Google News",
+        "publisher": "Techeconomy",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFFHSERJenJlNFc1RWNpY1pfRnRjSlRjaG5CNm1iQ2FXRmZodWdUWUxRVEpGbDVnV0RqNFhtSmVCVU5ydm1NUFFqcHVsem5KV3ZYaVdRNmMtNk1GLWZtbElLOVMxMG9lbWVOa2UybVNsUThYUlFaTVo2S0lsdy1PQzJmcHY?oc=5",
+        "published_at": "2026-12-21T08:00:00Z",
+        "date": "2026-12-21",
+        "age_days": 11,
+        "stale": false
+      },
+      {
+        "title": "Lagos Hosts Pet Carnival in Guinness World Record Bid",
+        "source": "Google News",
+        "publisher": "Voice of Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EczRrVF8wWldLNkJqTThRTDYwY2pXbDRreUhnZk1nMG5ISmU3VWNxWFp6WUR0b1ZuS1pTaVBuU1BpRHJKY01lclZwbmZWbjk1eldfczRIS1Fkb05tZERzM1NVREtxT05ZMDRTNFdJU3ExM1duWnJWMERLeGVfQQ?oc=5",
+        "published_at": "2026-12-15T08:00:00Z",
+        "date": "2026-12-15",
+        "age_days": 17,
+        "stale": false
+      },
+      {
+        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+        "source": "Google News",
+        "publisher": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GTG51VUYyVExRT255MnljSXNuSk5SYnUtV1lSWkt6N2FZaTR1UWFtNV9uZXZWUU1XVXJ0UGZBZm5EdzFsU01UYWc5dTREREdBa3luakFRSWxQdzQ?oc=5",
+        "published_at": "2026-12-14T08:00:00Z",
+        "date": "2026-12-14",
+        "age_days": 18,
+        "stale": false
+      },
+      {
+        "title": "Nigerian Chef Seeks Guinness Record with 200-Hour Cookathon",
+        "source": "Google News",
+        "publisher": "Voice of Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2hxaWdSSHJDaVp2MVFaVl8taGRnSHRMZTAzR3FYNGVBc2ctZ0lYOV9nTlZIdUk5REVSb1EzNVVVTlNKbE9OMmt4d29vNzgxNjluRTJPR290RzNCMVFaeTlaNW5ab1NLcFJLeDJJcG9hMFhZZUxLUjRxOGpTWDRzc01GU0ZzQQ?oc=5",
+        "published_at": "2026-12-13T08:00:00Z",
+        "date": "2026-12-13",
+        "age_days": 19,
+        "stale": false
+      },
+      {
+        "title": "Guinness urges local sourcing to strengthen manufacturing competitiveness",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEcwaVQtMEdseW5qcFZ2eEJkWnRSMnpkWTNkcTBacDVzTUJPUjgtOTNucFdIanRub2hENWMybjVua2dzR0pkbDY1SWxFaVR3XzhHQTBTaUhtY1JzLXVMTTVWMzVFME5nN3BSanlGUXRybG1ZVFE1MkNjUVlTaW9najY2S1hsVllBcEc4bDRDa0ZUYy1kNERFMkN3?oc=5",
+        "published_at": "2026-11-26T08:00:00Z",
+        "date": "2026-11-26",
+        "age_days": 36,
+        "stale": true
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 11,
+    "latest_headline_date": "2026-12-28",
     "stale": false,
-    "stale_headline_count": 0,
+    "stale_headline_count": 1,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 5,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "BBC",
+      "Independent Newspaper Nigeria",
+      "Investors King",
+      "Nairametrics",
+      "Proshare",
+      "Punch Newspapers",
+      "THISDAYLIVE",
+      "Techeconomy",
+      "TradingView",
+      "Voice of Nigeria"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -235,7 +371,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:40:32.603281Z",
+    "generated_at": "2027-01-02T02:38:04.385175Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

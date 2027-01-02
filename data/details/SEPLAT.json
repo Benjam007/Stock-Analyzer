@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n- **Research label:** **Research deeper**  \n- **Key reasons:** The stock is perched at its 30\u2011day high with an extreme RSI of 99.8, indicating severe overbought conditions. Technical indicators (20\u2011day SMA far below price, MACD flat) provide no clear entry or exit signals. Fundamental data is sparse \u2013 earnings, P/E, dividend yield and recent financial statements are missing, preventing any valuation judgment. No news flow or sentiment cues are available. Consequently, a deeper dive into company filings, recent earnings releases, and sector dynamics is required before any trading decision.\n\n---\n\n**Technical Setup**  \n- **Current price:** 15,918.60 NGN  \n- **20\u2011day SMA:** 1,294.25 NGN (far below price)  \n- **50\u2011day & 200\u2011day SMA:** 15,918.60 NGN (price equals both)  \n- **RSI\u201114:** 99.79 (extremely overbought)  \n- **MACD:** All lines at 0 \u2013 no momentum indication  \n- **30\u2011day range:** Low\u202f=\u202f477.50 NGN, High\u202f=\u202f15,918.60 NGN (price at high)  \n- **Annualized volatility:** 9,602.5\u202f% (very high)  \n\n*Interpretation:* The price is at a technical extreme with no supportive trend or momentum signals. No reliable entry, target, or stop\u2011loss levels can be derived from the available metrics. **Entry/Target/Stop:** **N/A**\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** ~9.55\u202ftrillion NGN (large\u2011cap within Nigerian Oil & Gas)  \n- **Shares outstanding:** ~600\u202fmillion  \n- **Sector:** Oil & Gas (subject to commodity price cycles, regulatory risk, and geopolitical factors)  \n\n*Missing data:* No earnings, P/E, dividend cover, or book\u2011value information is present in the feed. Without recent financial statements or analyst coverage, the company\u2019s profitability, cash\u2011flow health, and valuation relative to peers cannot be assessed. **Verdict:** Insufficient fundamental data for a confident health or valuation judgment.\n\n---\n\n**Sentiment & Market Narrative**  \n- No recent headlines or news items were identified.  \n- Absence of media coverage suggests low market attention or a quiet reporting period.  \n- Combined with the technical overbought signal, the narrative is ambiguous: price may be driven by thin liquidity rather than substantive fundamentals.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Volatility:** Extremely high (\u22489,600\u202f% annualized) \u2013 price can swing dramatically in short periods.  \n- **Liquidity:** Daily volume ~31,200 shares; relative to ~600\u202fM shares outstanding, liquidity is thin, increasing slippage risk.  \n- **Data gaps:** Critical financial metrics are missing; reliance on price alone is speculative.  \n- **Execution:** If a position is later considered, use a small allocation (\u22642\u202f% of portfolio) and employ tight, adaptive risk controls (e.g., immediate stop\u2011loss if price moves 5\u202f% against you).  \n- **Regulatory/Geopolitical:** Nigerian oil & gas firms face currency risk, regulatory changes, and export\u2011related uncertainties.\n\n> **Bottom line:** Proceed only after obtaining the latest audited financials, earnings releases, and a clearer view of sector dynamics. Until then, treat the stock as a research candidate rather than a tradeable opportunity.\n\n---",
+  "report_md": "## SEPLAT research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 15,918.60\n- RSI-14: 99.79; annualised volatility: 9,602.50%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 479,199,711.50\n\n### Fundamental evidence\n- Price: NGN 15,918.60 (sources kobo: 15918.6; ngn_market: 15918.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 31,218.00 | Value traded NGN: 479,199,711.50\n- Market cap NGN: 9,550,277,488,734.60 | Shares outstanding: 599,944,561.00\n- Sector: OIL AND GAS | 52wk range: 5,610.00 - 16,500.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Tony Elumelu Takes over as Seplat Energy chairman Following Udoma's Retirement\n- Google News \u00b7 2027-01-01: Seplat Energy Welcomes Tony Elumelu as New Board Chairman\n- Google News \u00b7 2027-01-01: Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05%\n- Google News \u00b7 2026-12-31: Seplat Completes $281.6m Sale of 10% Stake in NNPC JV Assets\n- Google News \u00b7 2026-12-21: Nigeria: NNPC, Seplat Hand Over $6.16m Airstrip, Three Aircraft To Air Force\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -411,18 +411,156 @@
     "raw_summary": "Stock: SEPLAT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 15,918.60 (sources kobo: 15918.6; ngn_market: 15918.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 31,218.00 | Value traded NGN: 479,199,711.50\n- Market cap NGN: 9,550,277,488,734.60 | Shares outstanding: 599,944,561.00\n- Sector: OIL AND GAS | 52wk range: 5,610.00 - 16,500.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "fresh_headline_count": 0,
-    "latest_headline_date": null,
+    "headlines": [
+      {
+        "title": "Tony Elumelu Takes over as Seplat Energy chairman Following Udoma's Retirement",
+        "source": "Google News",
+        "publisher": "Nigeria Communications Week",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3ZNVWdobVBCbWZxWnhmYmN0WkphZHFrUUM2aEdVUmdDSTcwd0otc1JrMk82RnR1aXJxbUNkSExITXRwMmp0OURJeFZ6VnFEbzZOejk1M0x3em9zVUQ1cC1yTlBuZjBrTm01eDRXY05MNElPSUYyd2ZfcXlmdXpnRFhBc1VmVm9icS02dkdLRjVDdExmWHAtV3lNcWFaM21EeW4zdXUwQmdCRWl5Mk9nWjV3bXRXQWl1YVRIMXJkUWJnQV9YSkRfYQ?oc=5",
+        "published_at": "2027-01-01T23:16:54Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Seplat Energy Welcomes Tony Elumelu as New Board Chairman",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3d1Z0E3LTVJRTQzcVN0cl9lREJBbWtrcE1TWThlcFhPYWtEc1hrRjY4cnVoS3BHNy1qenRPYTJfandueXYtcTBUWEthRS1OTE10MEYwN2lYMzZ3cWV2TjB2NmhSZU9WU3J0aHQ1amRJUTZyLVk2Nm5TcVAyMnR6UlBaX0pIT2hJVEFzQTZWZXc?oc=5",
+        "published_at": "2027-01-01T19:16:12Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05%",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZHhHNks2THV1aFV6dkxXNGQyTUZCN0ZyWjBwVGpHazc2Q0VScC1OMWs1SDJqSkgwR0E4YnJoREJGQzNITnRnZkx3ZFBKdVFhbWhsRHFnMndlaGxjNnVMLWpoYkhZMEMwN2s2a1hPV19adE9DeWpMMXRWVGlzQlV5enU4NnVMUlJPLXdiQ1NXR3d5WVR6ZV9oVGtsWExhZDhScXctdzZMejVpMTRlb1Q4TjQ2Y01sRFJtdzRUTNIBwgFBVV95cUxOa0JnbTc2aVVXQnRqWVlncXNWTm84V1hXNXpNa1k3VEs0NFUyd2FDMUY1RmhIdlg1eEVDRVhiMXpXejRFb015UklxaDFzcEVBYWVTcjZsQjl1MFhldmNtS2tTcU1YS3otX0g2clhuZmJjWmpsZGlLMG9oSnljcEJLVmNQNDROMXhKa1dpZDhtdnZSaUc1dFdtcU5Wajh6ZWg1U0VEZ2I1WTA0N1F3WEtXVGNERGY2Ync1eHJiMmFDNmxUUQ?oc=5",
+        "published_at": "2027-01-01T12:04:38Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Seplat Completes $281.6m Sale of 10% Stake in NNPC JV Assets",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmFiRGVjS3FWOFJGT0Y0cHQ0bFRMekV4ODZ6VXkzbmtXZ0ZuWU1iLU5zUVJyZzRPV0RZcFR1bnVnUGxYN19wc29JRENrTktiQW9pX1hLWnJJMl9PeUpMTXNFQmNWdEk0aU1reW96OXR1aG5YaWl1aTRsSzN6S3o2Yy1SMkJrNEhkeDRkN3U5R3JjUzJNdFVkOGJvRFJ3dkU?oc=5",
+        "published_at": "2026-12-31T00:58:06Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Nigeria: NNPC, Seplat Hand Over $6.16m Airstrip, Three Aircraft To Air Force",
+        "source": "Google News",
+        "publisher": "Heritage Times",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1NYNmhHRjc5emRpOFRUdVA5ZG13WXlzWmR3N01kWm1WdmJld3AyS29OSzVCZEFKbjBzUHpiVktvY1NsbzlmY0lrbXlvYlEzQ3ZYUlJKZWdMamZrSGh1UXFRUHlhdGR0Um9kNDlqN2hmY1pVSDNta2tUZThfOUl1UUNfU1EyMmJod09LNGFnVnZreEFqVnBmNkpUWVhDMkNiLVppQXcyVl9JUQ?oc=5",
+        "published_at": "2026-12-21T08:00:00Z",
+        "date": "2026-12-21",
+        "age_days": 11,
+        "stale": false
+      },
+      {
+        "title": "NNPC, Seplat donate $6.16m airstrip, 3 aircraft to Air Force",
+        "source": "Google News",
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdF9TYVd6QmhEVTFTandDUVRyblBtc3VhYlZjcUl0dlRnV0dVdWozQXNmZDRlY09yUUtPZFh0QzJNN1BrLWlXZlZaZG1rQkl5Y0dwcEF6Z0dTVUpSNlduMDVTRS14aHBQZFVOUzdGR2pXVlVrQlRUSWlmaTRBTXkwV3pB?oc=5",
+        "published_at": "2026-12-21T08:00:00Z",
+        "date": "2026-12-21",
+        "age_days": 11,
+        "stale": false
+      },
+      {
+        "title": "Seplat Led Joint Venture Donates $6.16 Million Eket Airstrip and Three Aircraft to Nigerian Air Force",
+        "source": "Google News",
+        "publisher": "Africa Oil+Gas Report",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGl5NURCcDJYYzY1VVREU29pM3JUQk5ObC1rck5fQ0FvYnpYd2RySWJTYmFIc3dLZGlwalZaTHdILWhRSUxqTWg5MldYTjlZaHFOQjM2a25XeDFMVklXU2dmZlVXU01IWk5icUU4SzZrVUptdkNYSTNUaXN2RXNDempnd0JiMnZ1VElYR0FxVmtpWlNfTEpQaDFtUldNU3VVaUhvcHRfRHloMEplY0JVSkhKeVVpanVkLUxocDNza0hzX1AzSUEtV3pfUlMySExnYTFoYXJ4enNaWEdHNV92ODMxLTJveXc?oc=5",
+        "published_at": "2026-12-21T03:24:53Z",
+        "date": "2026-12-21",
+        "age_days": 11,
+        "stale": false
+      },
+      {
+        "title": "NNPC/Seplat Energy JV donates $6.16m Eket Airstrip, 3 aircraft to Nigerian Air Force",
+        "source": "Google News",
+        "publisher": "Businessamlive",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjltOS1uaHVKeExHX3NscWRCTjA5QzcwdlBBNGxsdTdSQmVzMmMwM2lnQk9RdGY4NWprOEI2SVhtTDFaa0ZNQUJoRjVRMDg2aWtfRVZpNEdQekQwMlBkSzN1eUxNMVhENnBLRWpkeTBqRHJlY2tzY1BhSGpjQ3oxRWxQSjBEbV9xUmRWZHpHTkl5QS1BZmlxcEhuUnRhaVVUN3NvUUxkWGxIWkRfQld3?oc=5",
+        "published_at": "2026-12-21T01:25:41Z",
+        "date": "2026-12-21",
+        "age_days": 12,
+        "stale": false
+      },
+      {
+        "title": "NNPC and Seplat donate airstrip, three Beechcraft to Nigerian Air Force",
+        "source": "Google News",
+        "publisher": "Military Africa",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczEyU0R4Sm1FeDlvUGRISXF5eE01V2tfYld3YkFaTVluNWRsQ25NbHhMUDVIM0t0ZFhxNHl1alBlSGZLbFE5TmFVNkxxUUJoMHlrRzE5eld1MnZJeXFoN1d5eUZHQ1BWZnBtOXN1eHBMR2RTbzZoUnNMRDRHa21KckFWYzAxQm9jc3BSNkRYRklEYWpqMWFv?oc=5",
+        "published_at": "2026-12-20T15:38:55Z",
+        "date": "2026-12-20",
+        "age_days": 12,
+        "stale": false
+      },
+      {
+        "title": "NNPC/Seplat JV Donates $6.16m Airstrip, Three Aircraft to Nigerian Air Force",
+        "source": "Google News",
+        "publisher": "TVC News",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObERYdzM0OWdRbWxEd2JGTmJrTDYwVzBGSFVXel93dTZVVDJpY1lEQ29wbkJUWkk1Ti1WbjRaUHc1SzVBaUxxM0o5UWZSVzFET3UzTTdTNGRoaUg3R2plLXpWYU9NLXE2Mkp1bjNsTDZRRVNiYWVVa1ZidmdkQkV1U3I4Wnl0UmRpRWxSWWhkZzdnUFZ3a2x6dkxHSFJXd2c?oc=5",
+        "published_at": "2026-12-20T14:57:00Z",
+        "date": "2026-12-20",
+        "age_days": 12,
+        "stale": false
+      },
+      {
+        "title": "NNPC, Seplat donate Eket airstrip, three aircraft to NAF",
+        "source": "Google News",
+        "publisher": "TheCable",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM09qVkFxOXpUT1MzTG5OOXh1NmdpbG4weWwxMk1UTTBvWnEyUzRNSnBSdlJIMm1vcnVMR3dsYjA0cDJpS2FkWjRZLUtiRUZsYVpEb09fbFVUNUJHYlRtUHJEekFCN0Z5aU9Oc1NjbWFWOVJSWHp6cncyb3h4bHJ3ekt0ZVhVQQ?oc=5",
+        "published_at": "2026-12-20T08:00:00Z",
+        "date": "2026-12-20",
+        "age_days": 12,
+        "stale": false
+      },
+      {
+        "title": "NNPC/Seplat JV donates $6.16m airstrip, three aircraft to NAF",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM2NBbjJGcGdfYnRSS2xfdFdSelVqQ0RpMmgySGRBRmFwR2lJTkVqWDA3cGxVMEs2NkQ4VWprYXRGNHozanlUMHdRMlRwUk01VC0zbVc4UTlrLUhiWVMtNDR6SWZkR2M4TmlxczM0d21TNm1DR21vTXRkOGcxaEYxOThGZ0FmTGMwN1hJa2hCN09ZdmM1RDlCUEd0Z292dw?oc=5",
+        "published_at": "2026-12-20T08:00:00Z",
+        "date": "2026-12-20",
+        "age_days": 12,
+        "stale": false
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
     "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "Africa Oil+Gas Report",
+      "Business Post Nigeria",
+      "Businessamlive",
+      "Heritage Times",
+      "Investors King",
+      "Military Africa",
+      "Nigeria Communications Week",
+      "PM News Nigeria",
+      "THISDAYLIVE",
+      "TVC News",
+      "The Sun Nigeria",
+      "TheCable"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -440,7 +578,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:37:55.369608Z",
+    "generated_at": "2027-01-02T02:36:18.261697Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

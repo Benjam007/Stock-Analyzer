@@ -10,7 +10,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 58.76795418980259,
-  "volatility": 52.42399448191004,
+  "volatility": 52.42399147702571,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NVDA research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 134.85\n- RSI-14: 58.77; annualised volatility: 52.42%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: NVIDIA Corporation\n- Sector: Technology\n- Industry: Semiconductors\n- Market Cap: 3236400201728\n- P/E Ratio (Trailing): 14.484426\n- P/E Ratio (Forward): 8.10366\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NVDA research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 134.85\n- RSI-14: 58.77; annualised volatility: 52.42%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: NVIDIA Corporation\n- Sector: Technology\n- Industry: Semiconductors\n- Market Cap: 3236400201728\n- P/E Ratio (Trailing): 14.484426\n- P/E Ratio (Forward): 8.10366\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Nvidia Stock and the Chip Export Law: What Changes Friday\n- Google News \u00b7 2027-01-01: Nvidia Stock Price Forecast \u2014 NVDA ($134.85) $164 Upside Target on $130B Revenue Guide, China Chip Law\n- Google News \u00b7 2027-01-01: 'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA\n- Google News \u00b7 2027-01-01: Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest\n- Google News \u00b7 2027-01-01: Are gaps magnets? We tested 39,594 in US stocks for NASDAQ:NVDA by EdoLab-Markets\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-11-08T00:00:00",
@@ -565,35 +565,35 @@
       },
       {
         "date": "2026-04-20",
-        "close": 201.27748107910156,
+        "close": 201.27749633789062,
         "volume": 119381400.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-21",
-        "close": 199.10595703125,
+        "close": 199.10594177246094,
         "volume": 107945300.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-22",
-        "close": 201.71578979492188,
+        "close": 201.71580505371094,
         "volume": 107501000.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-23",
-        "close": 198.8668670654297,
+        "close": 198.86685180664062,
         "volume": 113561800.0,
         "sma_20": null,
         "sma_50": null
       },
       {
         "date": "2026-04-24",
-        "close": 207.46343994140625,
+        "close": 207.4634552001953,
         "volume": 214134400.0,
         "sma_20": null,
         "sma_50": null
@@ -614,7 +614,7 @@
       },
       {
         "date": "2026-04-29",
-        "close": 208.4396514892578,
+        "close": 208.43963623046875,
         "volume": 123711800.0,
         "sma_20": null,
         "sma_50": null
@@ -691,184 +691,184 @@
       },
       {
         "date": "2026-05-14",
-        "close": 234.8270721435547,
+        "close": 234.82705688476562,
         "volume": 180782900.0,
-        "sma_20": 208.30915756225585,
+        "sma_20": 208.3091567993164,
         "sma_50": null
       },
       {
         "date": "2026-05-15",
         "close": 224.44741821289062,
         "volume": 180977600.0,
-        "sma_20": 209.486580657959,
+        "sma_20": 209.48657989501953,
         "sma_50": null
       },
       {
         "date": "2026-05-18",
         "close": 221.45904541015625,
         "volume": 146280900.0,
-        "sma_20": 210.49565887451172,
+        "sma_20": 210.49565734863282,
         "sma_50": null
       },
       {
         "date": "2026-05-19",
         "close": 219.7556610107422,
         "volume": 140948200.0,
-        "sma_20": 211.52814407348632,
+        "sma_20": 211.52814331054688,
         "sma_50": null
       },
       {
         "date": "2026-05-20",
         "close": 222.60458374023438,
         "volume": 184201600.0,
-        "sma_20": 212.57258377075195,
+        "sma_20": 212.57258224487305,
         "sma_50": null
       },
       {
         "date": "2026-05-21",
         "close": 218.659912109375,
         "volume": 203381800.0,
-        "sma_20": 213.5622360229492,
+        "sma_20": 213.56223526000977,
         "sma_50": null
       },
       {
         "date": "2026-05-22",
-        "close": 214.49610900878906,
+        "close": 214.49609375,
         "volume": 169275700.0,
-        "sma_20": 213.91386947631835,
+        "sma_20": 213.9138671875,
         "sma_50": null
       },
       {
         "date": "2026-05-26",
-        "close": 214.02793884277344,
+        "close": 214.02792358398438,
         "volume": 187202600.0,
-        "sma_20": 213.826708984375,
+        "sma_20": 213.8267059326172,
         "sma_50": null
       },
       {
         "date": "2026-05-27",
-        "close": 211.77667236328125,
+        "close": 211.7766876220703,
         "volume": 167601200.0,
-        "sma_20": 213.79831924438477,
+        "sma_20": 213.7983169555664,
         "sma_50": null
       },
       {
         "date": "2026-05-28",
         "close": 213.4202880859375,
         "volume": 143996000.0,
-        "sma_20": 214.04735107421874,
+        "sma_20": 214.04734954833984,
         "sma_50": null
       },
       {
         "date": "2026-05-29",
-        "close": 210.3223419189453,
+        "close": 210.32232666015625,
         "volume": 289410600.0,
-        "sma_20": 214.6236114501953,
+        "sma_20": 214.62360916137695,
         "sma_50": null
       },
       {
         "date": "2026-01-06",
         "close": 223.4911346435547,
         "volume": 212850700.0,
-        "sma_20": 215.9140937805176,
+        "sma_20": 215.91409149169922,
         "sma_50": null
       },
       {
         "date": "2026-02-06",
         "close": 221.95709228515625,
         "volume": 193362900.0,
-        "sma_20": 217.12638092041016,
+        "sma_20": 217.1263786315918,
         "sma_50": null
       },
       {
         "date": "2026-03-06",
-        "close": 213.91835021972656,
+        "close": 213.91836547851562,
         "volume": 160907000.0,
-        "sma_20": 218.03534774780275,
+        "sma_20": 218.03534622192382,
         "sma_50": null
       },
       {
         "date": "2026-04-06",
         "close": 218.06707763671875,
         "volume": 169022200.0,
-        "sma_20": 218.58744430541992,
+        "sma_20": 218.58744277954102,
         "sma_50": null
       },
       {
         "date": "2026-05-06",
         "close": 204.54383850097656,
         "volume": 219655500.0,
-        "sma_20": 218.28058929443358,
+        "sma_20": 218.28058776855468,
         "sma_50": null
       },
       {
         "date": "2026-08-06",
         "close": 208.07423400878906,
         "volume": 138372800.0,
-        "sma_20": 217.96597061157226,
+        "sma_20": 217.96596908569336,
         "sma_50": null
       },
       {
         "date": "2026-09-06",
         "close": 207.62545776367188,
         "volume": 180962500.0,
-        "sma_20": 217.41773376464843,
+        "sma_20": 217.41773223876953,
         "sma_50": null
       },
       {
         "date": "2026-10-06",
         "close": 199.87652587890625,
         "volume": 161746600.0,
-        "sma_20": 216.41530990600586,
+        "sma_20": 216.41530838012696,
         "sma_50": null
       },
       {
         "date": "2026-11-06",
         "close": 204.314453125,
         "volume": 158643200.0,
-        "sma_20": 215.38326034545898,
+        "sma_20": 215.38325881958008,
         "sma_50": null
       },
       {
         "date": "2026-12-06",
         "close": 204.63360595703125,
         "volume": 112001800.0,
-        "sma_20": 213.87358703613282,
+        "sma_20": 213.87358627319335,
         "sma_50": null
       },
       {
         "date": "2026-06-15",
         "close": 211.8739013671875,
         "volume": 149936700.0,
-        "sma_20": 213.24491119384766,
+        "sma_20": 213.2449104309082,
         "sma_50": null
       },
       {
         "date": "2026-06-16",
         "close": 206.8475799560547,
         "volume": 125694100.0,
-        "sma_20": 212.51433792114258,
+        "sma_20": 212.51433715820312,
         "sma_50": null
       },
       {
         "date": "2026-06-17",
         "close": 204.0950469970703,
         "volume": 128363500.0,
-        "sma_20": 211.73130722045897,
+        "sma_20": 211.73130645751954,
         "sma_50": null
       },
       {
         "date": "2026-06-18",
         "close": 210.11868286132812,
         "volume": 241272000.0,
-        "sma_20": 211.10701217651368,
+        "sma_20": 211.1070114135742,
         "sma_50": null
       },
       {
         "date": "2026-06-22",
         "close": 208.08419799804688,
         "volume": 122041400.0,
-        "sma_20": 210.57822647094727,
+        "sma_20": 210.5782257080078,
         "sma_50": null
       },
       {
@@ -882,7 +882,7 @@
         "date": "2026-06-24",
         "close": 198.4603729248047,
         "volume": 151810700.0,
-        "sma_20": 209.04992065429687,
+        "sma_20": 209.04992141723633,
         "sma_50": null
       },
       {
@@ -897,189 +897,189 @@
         "close": 192.00791931152344,
         "volume": 179304100.0,
         "sma_20": 207.15093002319335,
-        "sma_50": 209.3486248779297
+        "sma_50": 209.34862426757812
       },
       {
         "date": "2026-06-29",
         "close": 194.44129943847656,
         "volume": 148835700.0,
-        "sma_20": 206.35687789916992,
-        "sma_50": 209.2858135986328
+        "sma_20": 206.35687866210938,
+        "sma_50": 209.28581298828124
       },
       {
         "date": "2026-06-30",
         "close": 199.5474090576172,
         "volume": 166476700.0,
-        "sma_20": 205.15969161987306,
-        "sma_50": 209.2587826538086
+        "sma_20": 205.1596923828125,
+        "sma_50": 209.25878204345702
       },
       {
         "date": "2026-01-07",
         "close": 197.0442352294922,
         "volume": 146147600.0,
-        "sma_20": 203.91404876708984,
-        "sma_50": 209.1741177368164
+        "sma_20": 203.9140495300293,
+        "sma_50": 209.17411682128906
       },
       {
         "date": "2026-02-07",
         "close": 194.30169677734375,
         "volume": 142068700.0,
         "sma_20": 202.9332160949707,
-        "sma_50": 209.07803253173827
+        "sma_50": 209.07803192138672
       },
       {
         "date": "2026-06-07",
         "close": 195.01974487304688,
         "volume": 108999000.0,
         "sma_20": 201.7808494567871,
-        "sma_50": 208.9441116333008
+        "sma_50": 208.94411071777344
       },
       {
         "date": "2026-07-07",
         "close": 196.39598083496094,
         "volume": 124154600.0,
         "sma_20": 201.37345657348632,
-        "sma_50": 208.8946939086914
+        "sma_50": 208.89469329833983
       },
       {
         "date": "2026-08-07",
         "close": 203.5664825439453,
         "volume": 147419100.0,
         "sma_20": 201.14806900024413,
-        "sma_50": 208.81675476074219
+        "sma_50": 208.81675384521483
       },
       {
         "date": "2026-09-07",
         "close": 202.23011779785156,
         "volume": 132037400.0,
         "sma_20": 200.87830200195313,
-        "sma_50": 208.5459341430664
+        "sma_50": 208.54593322753905
       },
       {
         "date": "2026-10-07",
         "close": 210.38795471191406,
         "volume": 148421000.0,
         "sma_20": 201.40387344360352,
-        "sma_50": 208.50680389404297
+        "sma_50": 208.50680297851562
       },
       {
         "date": "2026-07-13",
         "close": 202.97808837890625,
         "volume": 121411000.0,
         "sma_20": 201.33705520629883,
-        "sma_50": 208.39757263183594
+        "sma_50": 208.39757202148436
       },
       {
         "date": "2026-07-14",
         "close": 211.22567749023438,
         "volume": 124379600.0,
         "sma_20": 201.666658782959,
-        "sma_50": 208.64614349365235
+        "sma_50": 208.64614288330077
       },
       {
         "date": "2026-07-15",
         "close": 211.92376708984375,
         "volume": 124797200.0,
         "sma_20": 201.6691520690918,
-        "sma_50": 208.93098907470704
+        "sma_50": 208.93098846435547
       },
       {
         "date": "2026-07-16",
         "close": 206.8376007080078,
         "volume": 122986100.0,
         "sma_20": 201.66865310668945,
-        "sma_50": 209.1135140991211
+        "sma_50": 209.11351348876954
       },
       {
         "date": "2026-07-17",
         "close": 202.26004028320312,
         "volume": 144281900.0,
         "sma_20": 201.5769027709961,
-        "sma_50": 209.24393463134766
+        "sma_50": 209.2439340209961
       },
       {
         "date": "2026-07-20",
         "close": 202.72877502441406,
         "volume": 88701500.0,
         "sma_20": 201.2074073791504,
-        "sma_50": 209.15800720214844
+        "sma_50": 209.15800659179686
       },
       {
         "date": "2026-07-21",
         "close": 206.72789001464844,
         "volume": 108685600.0,
         "sma_20": 201.13959197998048,
-        "sma_50": 209.07894622802735
+        "sma_50": 209.07894561767577
       },
       {
         "date": "2026-07-22",
         "close": 211.48497009277344,
         "volume": 137645600.0,
         "sma_20": 201.73896255493165,
-        "sma_50": 209.0213134765625
+        "sma_50": 209.02131286621093
       },
       {
         "date": "2026-07-23",
         "close": 208.19390869140625,
         "volume": 110505300.0,
         "sma_20": 202.22563934326172,
-        "sma_50": 208.81338775634765
+        "sma_50": 208.8133871459961
       },
       {
         "date": "2026-07-24",
         "close": 206.27911376953125,
         "volume": 114836800.0,
         "sma_20": 202.77913360595704,
-        "sma_50": 208.54046997070313
+        "sma_50": 208.54046936035155
       },
       {
         "date": "2026-07-27",
         "close": 195.9771270751953,
         "volume": 154353700.0,
         "sma_20": 202.97759399414062,
-        "sma_50": 207.96090362548827
+        "sma_50": 207.96090301513672
       },
       {
         "date": "2026-07-28",
         "close": 196.47576904296875,
         "volume": 134111500.0,
         "sma_20": 203.07931747436524,
-        "sma_50": 207.19387756347658
+        "sma_50": 207.19387725830077
       },
       {
         "date": "2026-07-29",
         "close": 189.4947509765625,
         "volume": 147680800.0,
         "sma_20": 202.5766845703125,
-        "sma_50": 206.49482421875
+        "sma_50": 206.4948239135742
       },
       {
         "date": "2026-07-30",
         "close": 194.5111083984375,
         "volume": 129010200.0,
         "sma_20": 202.45002822875978,
-        "sma_50": 205.95586547851562
+        "sma_50": 205.95586517333984
       },
       {
         "date": "2026-07-31",
         "close": 200.20562744140625,
         "volume": 139961200.0,
         "sma_20": 202.7452247619629,
-        "sma_50": 205.5648648071289
+        "sma_50": 205.56486450195314
       },
       {
         "date": "2026-03-08",
         "close": 206.0796661376953,
         "volume": 128406900.0,
         "sma_20": 203.2982208251953,
-        "sma_50": 205.23436645507812
+        "sma_50": 205.23436614990234
       },
       {
         "date": "2026-04-08",
         "close": 211.3652801513672,
         "volume": 134922000.0,
         "sma_20": 204.04668579101562,
-        "sma_50": 205.08847381591798
+        "sma_50": 205.08847351074218
       },
       {
         "date": "2026-05-08",
@@ -1093,7 +1093,7 @@
         "close": 218.39617919921875,
         "volume": 113940600.0,
         "sma_20": 205.60794219970703,
-        "sma_50": 205.25842742919923
+        "sma_50": 205.258427734375
       },
       {
         "date": "2026-07-08",
@@ -1114,21 +1114,21 @@
         "close": 216.91021728515625,
         "volume": 101273100.0,
         "sma_20": 207.23950576782227,
-        "sma_50": 205.69250122070312
+        "sma_50": 205.6925015258789
       },
       {
         "date": "2026-12-08",
         "close": 223.48233032226562,
         "volume": 108783600.0,
         "sma_20": 207.81743392944335,
-        "sma_50": 205.69232513427735
+        "sma_50": 205.69232543945313
       },
       {
         "date": "2026-08-13",
         "close": 224.68907165527344,
         "volume": 98867200.0,
         "sma_20": 208.71000747680665,
-        "sma_50": 205.7469647216797
+        "sma_50": 205.74696502685546
       },
       {
         "date": "2026-08-14",
@@ -1815,10 +1815,10 @@
     "sma_50": 160.81532669067383,
     "sma_200": 196.69972896575928,
     "rsi_14": 58.76795418980259,
-    "macd": -5.491031491436274,
-    "macd_signal": -7.984249329595499,
-    "macd_hist": 2.4932178381592243,
-    "volatility_pct": 52.42399448191004,
+    "macd": -5.491031491426924,
+    "macd_signal": -7.98424932958178,
+    "macd_hist": 2.493217838154856,
+    "volatility_pct": 52.42399147702571,
     "support_90d": 119.22000122070312,
     "resistance_90d": 238.85824584960938,
     "low_30d": 119.22000122070312,
@@ -1878,18 +1878,152 @@
     "raw_summary": "Long Name: NVIDIA Corporation\nSector: Technology\nIndustry: Semiconductors\nMarket Cap: 3236400201728\nP/E Ratio (Trailing): 14.484426\nP/E Ratio (Forward): 8.10366\nPEG Ratio: 0.15\nPrice-to-Book (P/B): 12.168382\nEV/EBITDA: 13.147\nBeta: 2.318\nDividend Yield: 74.0\nProfit Margin: 62.535\nOperating Margin: 66.082\nRevenue Growth (YoY): 103.2\nTotal Debt/Equity: 14.517\nQuick Ratio: 2.902\nCurrent Ratio: 4.084\nFree Cash Flow: 77337624576"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "fresh_headline_count": 0,
-    "latest_headline_date": null,
+    "headlines": [
+      {
+        "title": "Nvidia Stock and the Chip Export Law: What Changes Friday",
+        "source": "Google News",
+        "publisher": "FinanceFeeds",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SY1BYNWxxSTdqYnJWNV9vVXZ2b3lYdVZveDBWTVBZRkxSZXpYcGRoQzEyV2tCVDdmbTY1SWRCOTQzSTNUcGNqaF9KenctVVdJVGhyRXpheUl5TDRySExuYThDNll2bWZqbFBhUG9tQUM5UTNtQnBQdDYtZS1SN2M?oc=5",
+        "published_at": "2027-01-02T00:54:27Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Nvidia Stock Price Forecast \u2014 NVDA ($134.85) $164 Upside Target on $130B Revenue Guide, China Chip Law",
+        "source": "Google News",
+        "publisher": "TradingNEWS",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUk1La0I4QjRMMDN5Rm92RUgzYi1iMks0aGo3Nmh6SXhwdzU4NEhoYkJuQ3M0X2YyRGZnT09SYk1YUFVYczlXbTdtM2hxb1RoTVVjeXZNbXIzTTRNZU1STjkyeDFsd205aDdDR08ycVdlaEQzbjg3UHBjdnVSSWx5RWNnUFBEbmkwbGRLY0huV1k4c19HZkwycFZja29US2VEZjgxNkFoaURjQWtubmZWdjFDU3JNRWs?oc=5",
+        "published_at": "2027-01-01T18:08:59Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+        "source": "Google News",
+        "publisher": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVkZJZ0tpQjBiLTdlQTR5UXRucGk1X18tbUVVWlR1ZmNGTWxCQ0F3cDFPRzRxc2VBZjc4VXdrUHNNZTRicVZNcHlvVndUdEZxb0x2dWJQa3d5VHhzUW9GNTcwNm8tU2xMUGVBRVVEbFpOV1NhYjVhVWdDaFR0bEJLcGE4RWlYNDVsdjBMS1pEVUhYcElPT3FxelJKU0tRODhjSi1fYlZEcUhSbjlBLUkxWk5lLUtOOGdqQjZiS3RSc0J5bzY4VXJmTG80N0FHTHJxTXIxT0s5SHZSMVFkZ2x5amQ2N3o0dVhRNHROdmFEenRBbGhxMjY1R2hENExXSHJTajdKTktibDB6U2VpeGdmcg?oc=5",
+        "published_at": "2027-01-01T17:05:00Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
+        "published_at": "2027-01-01T14:37:14Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Are gaps magnets? We tested 39,594 in US stocks for NASDAQ:NVDA by EdoLab-Markets",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjBCQnRSQnZ0U3BEUFoxb0p0bEIzRFh3LWlyVEpkV0IzbG9uejhTMmE1X29xMkRCUjVQYmlmbFRkS3VhUXBJbm10VjVPVzVRNVpEdmhfaTU1U1BpX0tNUFczMkIySEJ1Vk0zQ0RtX0tKVk91MFh3UGdWVDhkYXluRUJqN09yYk04RllIQkJaLW9ZTWpVZmNrUkRqRQ?oc=5",
+        "published_at": "2027-01-01T13:27:00Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5",
+        "published_at": "2027-01-01T12:33:21Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "NVDA: Nvidia Sheds $2.5 Trillion in Market Value from Its Peak. Can the AI Giant Rebuild?",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXpCMUlDc0NWdGlqZ0FTcElQM0hIWExRLTV2Vm5INWEwZm9PczNFMXhGLXZGUU1LLUJzR2t3alRGY0J6c1FLV21BUmQtUTY1TElNQWQ4T0hFYTBQal80enJWY1VlTVpsUDRVRm4xeWtVR2ctMnVaSlhxT0pPNk0wdHNzb1N3TGxWNU1xUmstRVJULUkzRDVMaUx2M3ktV1VnUVZiRGtja0RxMWtlNlBGelZLSFl3WnpnQno4bzVmTUM4RjMyNWYxWXZ0Mmw2Z0hUYjZoVmxYMVRiY2VncDZqNw?oc=5",
+        "published_at": "2027-01-01T09:48:17Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "NVDA Jan 2027 138.000 call (NVDA270104C00138000) Stock Price, News, Quote & History",
+        "source": "Google News",
+        "publisher": "Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PWGk5TmJveWszNnhtTkQtX24xM0Y5VlI2UmEzVzFMMlVfZS1wcTdMam9KSlRVTHFhd05wU1RkX2Z0MnlxbEpZV09pTVN1M0RpV291bUt1blFNU3ZYeHBxdndXYV95UQ?oc=5",
+        "published_at": "2027-01-01T01:56:29Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Nvidia Corp (NVDA) Stock Price and Data",
+        "source": "Google News",
+        "publisher": "Business Insider",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lS3NiVEp6RnhSOEtVaXhSbDdBbUZWcEZaMW81R2x6NmVibXBjTnVKaEdONEhFSmhUQURrWE5sUmRseHlwTWtIWFpZUnJaU3N0NmdnRWtQbl90VUdJWmthMmhDeEw5LWp3?oc=5",
+        "published_at": "2026-12-31T21:35:31Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+        "source": "Google News",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUtJeWQ1V1N5bjVOQkgwVTR6UU1VRWU2Z3pMVzNZQms1c3RqekZJdllqMnIyNTF5MWJHUkprbldLTER5Rk5yTzVzQUMxTnUxZjY0MXRIMXdmclFsNVVsVVREb2Vjb1BKZkM2SDcyNGVWSEVodjBUa3JfSGZhQ0c4OHlTUC1WMUUzY1BRQ3VtRVRUMVVFa1NKX096SEoycXh3a0IxM3phODg4dw?oc=5",
+        "published_at": "2026-12-31T18:07:16Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
+        "source": "Google News",
+        "publisher": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0pQb0s1UEhZMVNPdXRpRTNsQmVHamFLNXRzOG5DRXJwd2t4MGtBdmd5V1BRM3k1Qmd5SjViQmFjMTZwcHE5RUdCQWlnemlxOHJEbzg1cHlPa3IxQXJZMkFXVFkta01lT1NYNFA3emVVd0tGNFR0aC1QTEtmdnRkeF9mWUxVYXRCLUdkOFhDTEdvR0xs?oc=5",
+        "published_at": "2026-12-31T11:50:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+        "source": "Google News",
+        "publisher": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHpUSW9aVFJyRXpNMXpWS2JXU1ZGckFXMWpJZzVLU25wVW5BUlpRSDFHMi1ZWWxOaERHYWptU0tHNTgzb29uX1IxRUVkQ1RISU5nVC13OXR3bmstTHVibnR5MVJUNFhSYlVkLVZUa2xsaUlIelRtNDBxaTk0My15Rng5YnJySFRnUGUwSA?oc=5",
+        "published_at": "2026-12-31T03:20:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "24/7 Wall St.",
+      "Business Insider",
+      "FinanceFeeds",
+      "Nasdaq",
+      "TradingNEWS",
+      "TradingView",
+      "Yahoo Finance",
+      "Yahoo! Finance Canada"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -1907,7 +2041,7 @@
       "rows": [],
       "locked": false
     },
-    "generated_at": "2027-01-01T23:42:08.836855Z",
+    "generated_at": "2027-01-02T02:38:18.265419Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

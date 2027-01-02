@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \n*Key reasons:* The deterministic technical indicators are flat (price equals all SMAs, RSI neutral, MACD zero) and provide no actionable trend. Fundamental data is limited to price, volume, and market\u2011cap; critical metrics such as earnings, P/E, dividend yield, and book value are missing. There are no recent news items to shape market sentiment. Consequently, a deeper dive into NGX filings, analyst reports, and macro\u2011financial context is required before any positioning decision.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f108.00  \n- **20\u2011day / 50\u2011day / 200\u2011day SMA:** NGN\u202f108.00 (identical to price)  \n- **RSI (14):** 50.0\u202f\u2192\u202fneutral, no over\u2011bought/over\u2011sold signal  \n- **MACD:** Line\u202f=\u202f0, Signal\u202f=\u202f0, Histogram\u202f=\u202f0 \u2192 no momentum divergence  \n- **30\u2011day range:** Low\u202f=\u202fHigh\u202f=\u202fNGN\u202f108.00 (no price movement captured)  \n- **Annualized volatility:** 0\u202f% (data placeholder)  \n\n*Interpretation:* The technical picture is indeterminate; there is no clear entry, target, or stop\u2011loss level supported by the metrics. **Entry/Target/Stop:** **N/A**\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.91\u202ftrillion (large\u2011cap within Financial Services)  \n- **Shares outstanding:** 45.48\u202fbillion  \n- **52\u2011week range:** NGN\u202f40.60\u202f\u2013\u202fNGN\u202f165.00 (current price sits near the upper half)  \n- **Missing data:** No earnings, P/E, dividend cover, or book\u2011value information is available in the feed.  \n\n*Verdict:* While the company is sizable and operates in the broad Financial Services sector, the absence of core profitability and valuation metrics prevents any meaningful assessment of financial strength or relative valuation. A deeper review of NGX filings and analyst coverage is essential.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Headline flow:** not available identified.  \n- **Public sentiment:** Neutral/unknown due to lack of news.  \n\n*Interpretation:* With no recent coverage, market participants likely have limited information, leading to low sentiment signals. Any future catalyst (regulatory change, earnings release, macro\u2011financial event) could materially shift perception.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Data limitation risk:** Critical fundamentals are missing; reliance on price/volume alone is insufficient.  \n- **Liquidity risk:** Average daily volume (~11.6\u202fm shares) suggests reasonable liquidity, but price impact could be higher in thinly traded periods.  \n- **Volatility risk:** Reported volatility is a placeholder; real market volatility may be higher, especially in emerging\u2011market equities.  \n- **Execution guideline:** If proceeding after deeper research, consider a modest allocation (\u2264\u202f2\u202f% of portfolio) and use tight, adaptive stop\u2011losses once a clear technical entry is identified.  \n- **Monitoring:** Track upcoming NGX quarterly filings, any regulatory announcements affecting Financial Services, and macro\u2011economic data (interest rates, Naira exchange movements).\n\n---",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nFirst HoldCo Plc (NGX:\u202fFIRSTHOLDCO) shows a perfectly flat technical profile\u2014price equals its 20\u2011, 50\u2011 and 200\u2011day SMAs, RSI sits at a neutral 50, and MACD lines are zeroed out. Liquidity is decent (\u224811.6\u202fM shares daily) but the price has been static over the past 30\u202fdays, offering no clear entry signal. Fundamental data are sparse: market\u2011cap is sizable (\u2248NGN\u202f4.9\u202ftrn) and volume is healthy, yet earnings, dividend coverage, and book\u2011value metrics are absent, preventing a robust valuation assessment. Recent headlines are mixed\u2014large private\u2011placement share issuances, short\u2011term market\u2011value erosion, and inclusion in the FTSE Frontier 50 index\u2014creating an ambiguous market narrative. Given the lack of decisive technical direction and incomplete fundamentals, a deeper dive into NGX filings and upcoming earnings releases is warranted before any positioning.\n\n---\n\n**Technical Setup**  \n- **Current price vs. SMAs (20/50/200):** 108\u202fNGN = all SMAs \u2192 no trend bias.  \n- **RSI (14):** 50 \u2192 neutral momentum.  \n- **MACD:** All lines at 0 \u2192 no bullish or bearish divergence.  \n- **30\u2011day range:** Low\u202f=\u202fHigh\u202f=\u202f108\u202fNGN \u2192 price has been flat.  \n- **Volatility:** 0\u202f% (historical) \u2192 no price dispersion to model risk\u2011reward.  \n\n*Entry / Target / Stop:* **N/A** \u2013 deterministic metrics provide no actionable levels.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.91\u202ftrn (large\u2011cap within Nigerian Financial Services).  \n- **Shares outstanding:** 45.48\u202fbn \u2013 high dilution risk given recent 2.575\u202fbn\u2011share private placement.  \n- **Liquidity:** ~11.6\u202fM shares traded daily, value \u2248NGN\u202f1.21\u202fbn \u2013 sufficient for sizable orders.  \n- **Valuation:** No P/E, book value, or dividend data available; cannot gauge relative cheapness or growth premium.  \n- **Sector positioning:** Financial Services; inclusion in FTSE Frontier 50 suggests institutional recognition, but recent share\u2011sale activity may pressure valuation.\n\n*Verdict:* **Fundamentally opaque** \u2013 strong balance\u2011sheet size but missing key profitability metrics; dilution from recent placements adds caution.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive cues:** Inclusion in FTSE Frontier 50 (Sept\u202f2026) and robust investor demand for recent share disposals (Oct\u202f2026).  \n- **Negative cues:** Large private\u2011placement of 2.575\u202fbn shares (Dec\u202f2026) and reported loss of NGN\u202f2.5\u202ftrn in market value (Nov\u202f2026).  \n- **Overall tone:** Mixed/volatile \u2013 market enthusiasm for capital\u2011raising is tempered by concerns over dilution and short\u2011term price pressure.  \n\n---\n\n**Risk Warnings & Guidelines**  \n- **Liquidity risk:** While daily volume is respectable, the flat price action suggests limited price discovery; large orders could move the market.  \n- **Dilution risk:** Recent and upcoming share issuances may further dilute existing shareholders and suppress price.  \n- **Information risk:** Absence of earnings, cash\u2011flow, and dividend data hampers valuation; reliance on NGX filings is essential.  \n- **Execution guidance:** If proceeding after deeper analysis, consider a **small\u2011to\u2011moderate** position (\u2264\u202f2\u202f% of portfolio) with tight monitoring of any earnings release or regulatory filing. Use limit orders to avoid slippage in a low\u2011volatility environment.  \n\n---",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -145,18 +145,150 @@
     "raw_summary": "Stock: FIRSTHOLDCO (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 108.00 (sources kobo: 108.0; ngn_market: 108.0, spread 0.00%, confidence Medium)\n- Change: 6.82% | 7d: 4.85% | YTD: not available\n- Volume (conservative): 11,576,251.00 | Value traded NGN: 1,211,596,834.10\n- Market cap NGN: 4,911,302,989,116.00 | Shares outstanding: 45,475,027,677.00\n- Sector: FINANCIAL SERVICES | 52wk range: 40.60 - 165.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
+    "headlines": [
+      {
+        "title": "First Holdco Lists New 2.575 billion Shares from Private Placement on NGX",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnhrVXJjdHRoamlDdC1UcFl6UWVvY0dSVnQtRFJ2SGZSSDJ5VHF6LUc1ZVdBUi04RTFmc1k5dDllT09iTFdIQVZXVHo1aXNCcjEyV3FvWGN2cnJtaG5CcEdnekQwSDFGVS1WcE44dVhrUDNHU19URnpRb0FROFFfXzQ1bjFJMUl0ck03bnE4dnowc09kc3dXbDhkM3FGMWVLNFRQVUV6LXlfdw?oc=5",
+        "published_at": "2026-12-01T08:00:00Z",
+        "date": "2026-12-01",
+        "age_days": 31,
+        "stale": true
+      },
+      {
+        "title": "FirstHoldco Loses N2.50trn In Market Value As Euphoria Fades",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMU5XM3k1RFBQc1RIcFQ4aXVKd2s5Rnl3ajRmWm53UlZtYkVwRjJZYXJXUjQwVTctak0wclMwOTltbUxrY0hibGtCSXhZdzRtQmNUZlN2YUdxV3RHTGJKSjBhbS0zbU5pQ3RpcndqR1JkbjcxU1hMR2syRmZ2alBJbFNuZUdQVkJUNFA0Q01waDY?oc=5",
+        "published_at": "2026-11-08T08:00:00Z",
+        "date": "2026-11-08",
+        "age_days": 54,
+        "stale": true
+      },
+      {
+        "title": "FirstHoldCo share sale gains momentum as investors absorb 5.2bn units",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejJ0ME9tYUozeDVYd3dxTl9LTEJTRF9vU2xxVE1xc1JMc2hBcWMzZUxXR0V1b2hRZjZnM2h4azNsRXcyWHdOa1RzNjlGSVZEZG54SHVvdjl5Ti1SZTQwWFQ5WjRFNURjT3otNXJJSWJzQkNBSGNOZl9CdlhvVU9TNjZFLXZjaHNZZ3gyZmk0a0VOR2cyVDR1SnR4SldaQmtZeHVJcXlzSlk3N28?oc=5",
+        "published_at": "2026-10-31T07:00:00Z",
+        "date": "2026-10-31",
+        "age_days": 62,
+        "stale": true
+      },
+      {
+        "title": "FirstHoldCo, RCIM share disposal gets robust investor demand",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1g2Y1FVYk1IWXpaTERFZTBqVWdjS0NDdWJuaDNqenAteWg4UXc5WkEyaWJseWNmQnhmU1BMY1RLeW4zR0tFQWNtZjBjMlk1a01DZ2sxbjhQa1lfQTQ3bGRvTEpsRkF2RDNnUmVaWV9OT0RxeFd6dWhGeUt5b20xVFZSS2tPMjFlalJzUGdoMTE3MVps0gGaAUFVX3lxTE1IaE9Gc04tdk03NXNlVHZORVVPZmFPdDhTNDh1Yi1fU1hLa1d6bXNKMzZYaEMzX3o5M3hYdzZBeWRsR0xMOEZsYTBjWTZVdlFiMHh3V3dOSGtxeHJHRHpfTG41ZG01SWtUT3RZaUQyZ1IwMlVkbG5kMC1LcjJvdW5XdVU5bFk4bFBfaXBKZU4tN0loTGEtWTFVREE?oc=5",
+        "published_at": "2026-10-30T07:00:00Z",
+        "date": "2026-10-30",
+        "age_days": 63,
+        "stale": true
+      },
+      {
+        "title": "NGX All Share Index Rises, FirstHoldco Drives Trading Volume",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHA4dWN1dHpUX0lKcVptSlQtUERxNVJYTjdfWFdfSzRZN1RweEJwREZLeGNZTHJCdlVyTVBwYzI1YmkxQW1ETndKMlNJdGlGTEwtcWJjSGh6Z25JM29Oamh5MGRpTlFySDg2bWtkOHVjVmtubTB0X05lN252dWJERXBoS2dPR0RFOW9jOXZzbw?oc=5",
+        "published_at": "2026-10-30T07:00:00Z",
+        "date": "2026-10-30",
+        "age_days": 63,
+        "stale": true
+      },
+      {
+        "title": "Equities Investors Lose N719bn As FirstHoldco, GTCO Decline",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlB1V0NWQ3RkTm9OTEJBeGxmU1BvV0t5eE5HN1M2NVlkRUdLX3NKOVNQcHRoNEZObFlzazJqN2N2VGh5TS1xTTJSOUNoSE9LeGNsLVk1WjFMMjJmekhkeUM1NDd5ajVUUzFvZjBnVXg5YTBsa2xUNkJ6bU44YlFiQXVnRXplVXh5N1pxT2VR?oc=5",
+        "published_at": "2026-10-28T07:00:00Z",
+        "date": "2026-10-28",
+        "age_days": 65,
+        "stale": true
+      },
+      {
+        "title": "Dangote, FirstHoldCo Halt NGX Downtrend, Investors Gain N1.47trn",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3B5U0h2VWVISVpXaXVJMTFELXdPSUZvRGN6WFp1XzF0M1pPUXdGdS0xSXcwQkhFUEQyMEhKSEFDdVBjY0xMQ0NtVzM4RXBPQ0pQRTNGdXVoOVdicFhBbDJtUUdiS0VaNUJEREpDOC1zNGhaV25GUjBEVUVJWS1GQkVvQmd5aTBVVHY2c3VXc1F2Vms?oc=5",
+        "published_at": "2026-10-23T07:00:00Z",
+        "date": "2026-10-23",
+        "age_days": 70,
+        "stale": true
+      },
+      {
+        "title": "FirstHoldCo Appoints Gwen Mwaba as Non-Executive Director",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzhpeXpSU041THZPRU1YNWxGc0ZsYXNxdlZScm56M1h0S2hYamVzcjFqdnlmSy1qbThWVllfRU1YbUxqeVNpc2ZNbGJ0U18yZEtTMHgyeU5RTDhsaU93bHk3b1l3N25fTDZ2U280NnA5NDNEWGJfaERieG9mSjR1RFNYaHU1Qk1RWnJXcDNhcjdBWEMz?oc=5",
+        "published_at": "2026-10-22T07:00:00Z",
+        "date": "2026-10-22",
+        "age_days": 71,
+        "stale": true
+      },
+      {
+        "title": "FirstHoldco, Zenith Bank Drag NGX Index, Investors Lose N516bn",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeEVPaHJldWdKNVphTnRCRjVTc0dFZEgyd19IelhYcG05Y1JZNmlaaG5oNHV5QXdUSkJnbDdPTnlSMGtSU1M0b0hRN3RMeXRkdGdsUXhWc3dGVDU5YUVVOEtVRW5DcDM3Y3EzcnZpVWd0SC10SktibTNXZkI2X3o3Zk9TejNFN1NxSmFJQXpLUnM?oc=5",
+        "published_at": "2026-10-21T07:00:00Z",
+        "date": "2026-10-21",
+        "age_days": 72,
+        "stale": true
+      },
+      {
+        "title": "FirstHoldCo, MTN Nigeria, Dangote Cement, GTCO, Two Others Lead, as Six Nigerian Companies Secure Spot in FTSE Frontier 50 Index \u2013 THISDAYLIVE",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzJ4bUVFVDdGR0hmTGROWWVVVkhWZVJKVlducjB6Qmhpc19neDVGVmlxTWNiM1FJdzVDNEF1VVZtZzdwRU1aU3VVMTdZUEtVQ3JKbk1ieThDTnJ3R0JyWVRsMUJtS3BFNFRXWjd4STZWd2MzZHlNSEJrbVhSc3c1TjU0YTJyR2dlaFgwRHlfVVZ1djRzNzN3eExrX3FNcEsyZ19zM19lWmg2cVI0c3FKdWlpRm1nX0JXMFZEcGs4MlczM3lqeGdObTZpNWwzaDUwakEzNm5kNzRpWHlkLUZSd0daaUd5MjlESTl6YWsyaGREQjBmcGc?oc=5",
+        "published_at": "2026-09-08T07:00:00Z",
+        "date": "2026-09-08",
+        "age_days": 115,
+        "stale": true
+      },
+      {
+        "title": "MTNN, FirstHoldco Drag NGX Index, Investors Lose N1.88trn",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGJySTdZQlB0dHQ1aWlvMEktNmkxYXQ1OGJEeW0zNGw3bHdjM3MycURWdHBXRDNNRGFrTWFSZ2Yzdk1wcEJGaXc4Njk2b0ZDdjE2UmUzV0t6UTUzbFpBQTBJZzZuVXFXVGlqSVl5QWhvS3JGRHkwSE9ZU25JY2t0MllJMzFJd1lub2c?oc=5",
+        "published_at": "2026-09-08T07:00:00Z",
+        "date": "2026-09-08",
+        "age_days": 115,
+        "stale": true
+      },
+      {
+        "title": "FTSE Russell Names Dangote Cement, FirstHoldCo, GTCO, MTN Nigeria and Zenith Bank Among 10 Newly Eligible Nigerian Stocks",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOV9tem5TWnJySEJsR2lsQlltSXZDWEhkRDFpb2VOMm14bEF0TVlNOXNXc2R3Y3dvVFgxZ3BnbmowLU9RT1pRcGMyNzY1WGZoSnk1S3VTcXBNdnhYbGI5OFlnWUo1VmVyODJ4TDVLeGRqMW5qMXpOR191dFlEWTBjcUdVMDVoRWhTNEJFeUNyTWpGUDllNDZUbFc0LWdTSXVaX2VFbk90LU1LTlJvc3RlaHY3dWZyNnc3UnlLUThid3NQc2E0dlJKdFNVNDhFcXFGY1NzaUFZaWFzYlRiTnBnYVRCRFd3Zw?oc=5",
+        "published_at": "2026-09-03T07:00:00Z",
+        "date": "2026-09-03",
+        "age_days": 120,
+        "stale": true
+      }
+    ],
+    "headline_count": 12,
     "fresh_headline_count": 0,
-    "latest_headline_date": null,
-    "stale": false,
-    "stale_headline_count": 0,
+    "latest_headline_date": "2026-12-01",
+    "stale": true,
+    "stale_headline_count": 12,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": -2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "Business Post Nigeria",
+      "MarketForces Africa",
+      "PM News Nigeria",
+      "Proshare",
+      "THISDAYLIVE",
+      "The Nation Newspaper"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -235,7 +367,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:38:15.081896Z",
+    "generated_at": "2027-01-02T02:36:40.682712Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

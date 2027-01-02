@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 38.66; annualised volatility: 122.61%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 38.66; annualised volatility: 122.61%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-23: Transnational Corporation of Nigeria PLC Market Cap \u2013 NSENG:TRANSCORP\n- Google News \u00b7 2026-12-18: Powering Nigeria's Future: Transcorp Grooms Next Generation Of Engineers Through Training Programme\n- Google News \u00b7 2026-12-18: Transcorp Power wins 2026 International Safety Performance Award\n- Google News \u00b7 2026-12-18: 20 Young Engineers Emerge from Transcorp\u2019s Drive to Build Nigeria\u2019s Power Future\n- Google News \u00b7 2026-12-18: Transcorp Power wins International Safety Performance Award\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-01-06T00:00:00",
@@ -399,18 +399,152 @@
     "raw_summary": "Stock: TRANSCORP (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
-    "fresh_headline_count": 0,
-    "latest_headline_date": null,
+    "headlines": [
+      {
+        "title": "Transnational Corporation of Nigeria PLC Market Cap \u2013 NSENG:TRANSCORP",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yWlM5RmRlbW9RVW5TUXRYaURqN3NPN2xqMjlEWGJicFo0RUJGWjF0ajBfUTd3LU5wZnFzYmxESWZYZDJuQzRldWNyM2tKUzJqSlJTNUU0MFV5SWFPSzA4aXpSZFVJZExmR1NkSFlNNXRkSUNXb2JmWUdGOW1hdzQ?oc=5",
+        "published_at": "2026-12-23T17:42:47Z",
+        "date": "2026-12-23",
+        "age_days": 9,
+        "stale": false
+      },
+      {
+        "title": "Powering Nigeria's Future: Transcorp Grooms Next Generation Of Engineers Through Training Programme",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1owcVo4bkZ2b1l1ZlJValNMd3pXa3BueXR2WEVLQk1nMW1xWFFyU0NSZzBmbUZMVE15dUpDemRaTWs3ZDZGbFVIeHNLQTMyTUluWDBfd1AxT09WVDJtQTU3SzhWQS11OVJZRW9ZT3F1NEFYY3BLckJJS2FSMTNmZG1qU3NpdExWRFhfWk04eC0yMDZQdGpnTjZSVENQanM3M0R2bVpORllPaGxYT0UtRmI4cEc0WFJ6Z0Z1Q2VGTHRuakVE?oc=5",
+        "published_at": "2026-12-18T17:41:04Z",
+        "date": "2026-12-18",
+        "age_days": 14,
+        "stale": false
+      },
+      {
+        "title": "Transcorp Power wins 2026 International Safety Performance Award",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFNlUVdiZU1vZGlLc2JCTXNCMm9kZXhrQ3dtMUZjcTI0N3pmM3JfMkU0VGpEWVg3RHZ2QlUteE1yYlZSV0JwbTBMZGlEb2JPdF9kblVyTHZ5TnRTTWpBa1V4M2FkazB5VWQ3dnpLZ3p3blp6UDh6R3JXbmxtUm5pQldzcENrdGZIRFRqNEpDLTNSVE1tUTFOMnFTNNIBoAFBVV95cUxPUEZMenprTHFhRHNNcDJxZFR0YzRiUHhITFhBUGcwMUx0ejRkblBJSEkxejdhVmRxV3BUMDJVVHAzWk0tX1VCT3B4ekpIcW1QX051WHhfQVE4V3hGRGhYTWxrVzF4X1NpX3ZWSXlJWjEycDJ5ZEpGcnU4MExFeE9NNDZ6UmltRWVFdmlITHNWUnYtdVVFSXF0aFNrbzhUdFhD?oc=5",
+        "published_at": "2026-12-18T11:44:40Z",
+        "date": "2026-12-18",
+        "age_days": 14,
+        "stale": false
+      },
+      {
+        "title": "20 Young Engineers Emerge from Transcorp\u2019s Drive to Build Nigeria\u2019s Power Future",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0FHNFFCQjdFTE84cnQ5MGJaMWRqaElyNW9JeW0zNV9NQ0JXS2poUTczOFNmbVBpTVY3Uy03TWdKeWZoaFZublVvX1diRlRSMDJrYUVqcXplSGRSZ3JaM1hMUFk2aXhoS0VXVm5PQVJxU280Uzg5NFZlV2h4UDVxenVBcm94cFEwOVd4dmZQWndFYXd1VHF0UjcyQ3VIN0c5c2pUSWV5blV2ZW5XTDdZTHNSVTFQQ1h1dHc?oc=5",
+        "published_at": "2026-12-18T08:00:00Z",
+        "date": "2026-12-18",
+        "age_days": 14,
+        "stale": false
+      },
+      {
+        "title": "Transcorp Power wins International Safety Performance Award",
+        "source": "Google News",
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWJRT1FUM3hUX3NCU202ZmJlWElwc25PdklpQ2RmamhlSm12TVIzSk00U29iRXpiZ3JtM0JuaktzVHFjZ2xuLXY4M2NBX214V0NhN2hFMHpmNWtmMmx2Znk0S09KSm9ENzY4LU1TeG80NGJGNXRmUVlhZHluR3F5RmMySkU?oc=5",
+        "published_at": "2026-12-18T08:00:00Z",
+        "date": "2026-12-18",
+        "age_days": 14,
+        "stale": false
+      },
+      {
+        "title": "Transcorp graduates first cohort of young engineers under Ignite programme",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTE94ZE05LUtUY3hTYmJicjFyYUN3dkpvXzNRelg1VEcwY0FlTVR2UWt0aU03RG84a2RkT0cwZzNqUEp4ek9ELXB3Ul81SGRsWWNKaUxJWkV1ZjgxX3lPaVZyVU5GYklzYzU3UEtBV1BYRlFWVU9nWGtyTWU2NFFGNXJ3VXo2Ykk4OVZTcHNtLVZIQnJSSlFBYzdack03TmpDMktBbFlvMHfSAa4BQVVfeXFMT3QzbEtUak5WZ2ZsNk5wVWR5SG8tT0VKOUhSbUpfRDQ4UlhLWEJXTWRfcWpfektoNWhaLTdDdi1laHZ3NW1PZUczTGIxRHBiclM2RHVWcGtHWXRaUmtfUXJ4QzhxeWlqOVpGejBqa0hiNVlkNllsdEd3Q2FzdGZaOWgxS0ktTlJXTGthbmc4azE5djBpcjNnY3RfR0w3VXJPX0RfQnhnWnJLeC1RMmxn?oc=5",
+        "published_at": "2026-12-18T08:00:00Z",
+        "date": "2026-12-18",
+        "age_days": 14,
+        "stale": false
+      },
+      {
+        "title": "Nigeria: Transcorp earnings down year-on-year",
+        "source": "Google News",
+        "publisher": "African Energy",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYktXaGt6STJUZDJiRVpSMkRIRzZKNHJvc0xzNjJnS0tFRlIwMEdFWVRMZUZsVDR6NE1yS1o3elhvNG5RNEI3eXdodFJtblE5WmFPRHZOQl90R2tkZHlYbUtZTzYyQmY5djRnS252U3g2MmN6Z0xjSTRTQV9sUTRMQzl5Wklha19XQk1HSElRUWZZODNqVlE?oc=5",
+        "published_at": "2026-11-10T08:00:00Z",
+        "date": "2026-11-10",
+        "age_days": 52,
+        "stale": true
+      },
+      {
+        "title": "Transcorp Power seeks sustained investment across Nigeria\u2019s electricity value chain",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGtXUUxlRmtYNjBYckkydHF0X0ZqUGNCTlBwNERCeDQtSzdzc3VCMUtvZWg5SDVrOXFZdlY4UXMxQnllRl8waFcyYXdPdUZBbjF5TWdQRFJScUwwcWZrTDUtS09CUDBuRVVEVzZiekNHVkprZDVqRnM5dmthcnlRN3BVcHNDRG1KSGVZZnBMY0JKMno3QzJQVldVUmhwY1h6MVdpTDQzMzBSSVR0SnpWelJUZ9IBuAFBVV95cUxOOTBzY1FnclpDRG9zT1JOUVBXbTlNaXQ3ZXhkekZXaF9RRm1iU1hPTjVQX3JLd2h2RmhwUTRndUZ5cWFXeTFoUDFwVlpYQXRQNUp0NC1SVlhna1R6bU82WjNaRWh2OWRza1liWnU3LTVMejdlcFV1MjNlWVJ1U3Y5emxsNUxZaV9iVUpQTDFhQnJXQ0JFQnhNc0I0X05WU3p2ajFmRE9nV2hjbURwM1ZzdWp3elE5UV91?oc=5",
+        "published_at": "2026-11-06T08:00:00Z",
+        "date": "2026-11-06",
+        "age_days": 56,
+        "stale": true
+      },
+      {
+        "title": "NGX Index Climbs As Access Holdings, Transcorp Power Rally",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0E0bjlvNXFnLVEyMmZmVk0xS2YtVzIzenpnTU9pNXNGTW9hVFlkSWFWelhEZFVGTl95V00yZ2IxM0pXYmRSbHI5TGZMUkxUUXAwb09ZN1dueEQ0MnppR09sOGxKa3BwSTNYWFRLV0NSSUl1NEdkcURWdmlBSWpuM0p2dWdMQllmY1Q0MA?oc=5",
+        "published_at": "2026-11-03T08:00:00Z",
+        "date": "2026-11-03",
+        "age_days": 59,
+        "stale": true
+      },
+      {
+        "title": "Transcorp Group delivers N111.4bn PBT, strengthens balance sheet",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa3VYeWVfbzZjNS0xMGNHd2JqVFRqVEVoRElXNlE5Y0d5ejBrOHpnTWZqMmRpUGtkSl9DSkxnYkNlZ2FEZGhwRlhKOVFibjNsZzh3cm81LTRhNDBRaURGLUowZnRLemRQZTNWVC1HSE84elJPZ2tLcWdGcVpVWVk5R3ZyUjAwUEVkWnkzUQ?oc=5",
+        "published_at": "2026-10-27T07:00:00Z",
+        "date": "2026-10-27",
+        "age_days": 66,
+        "stale": true
+      },
+      {
+        "title": "Transcorp Group posts \u20a6111.4bn profit before tax in nine months",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWZWbzhZOGJwLW43WHlUeFpLUjRlZmFhd3N1WnljTlluX3lVcDdYY2ZXMWp4X1ZZM3YxMkpmYkQzNkIwS0d3enlNSUdBM0ExWUxtTUV3dU8xdGQtNU9aYUw4azVFTHNuQXZ0SWs0TWhUUnh3VERPYTZqUGxrWWZjT05iWGY5cnQ4eE94aE55eC1qWWtPTnpJMks3TTdXNG9DRERrR9IBqgFBVV95cUxPemNERVpwQ1VBRjBXNnJlVmVpcVpfV1BYOXdlV0tmcXdsUmxmS2J2b2JNWXY5cTZ3LVFYSm9FUGRzQzZnVDU4WGhrZ0UxZHdUSzVGZTZrSjh4MmhzaTNDVVNtWUtqcHV3UzlHWjdwSDhrM24teU1BVlp1Q0VZQjRnUEQwNGlXd1ZnZDF6OHc1MWRoZjR1V1FMVVFBNFpjMTJpZ2UtX1Y0ZWVOdw?oc=5",
+        "published_at": "2026-10-26T07:00:00Z",
+        "date": "2026-10-26",
+        "age_days": 67,
+        "stale": true
+      },
+      {
+        "title": "Transnational Corporation of Nigeria PLC Estimates \u2013 NSENG:TRANSCORP",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJMDJ1dGlYbURGdFRIRkpmb1htVGg5eW9TQ0tYZExyY3pPekpLVHR0WEdWbTFDWm5MeGRlMFZpeGtlUnVMOTJ0Smx1ZkNZdWpGY2xRYVdHM09qS25LR1JnTF9JQVUzVlFhQk53dHVpbVdKSEl1ZzIzNUVaLXVKZw?oc=5",
+        "published_at": "2026-10-25T08:03:50Z",
+        "date": "2026-10-25",
+        "age_days": 68,
+        "stale": true
+      }
+    ],
+    "headline_count": 12,
+    "fresh_headline_count": 6,
+    "latest_headline_date": "2026-12-23",
     "stale": false,
-    "stale_headline_count": 0,
+    "stale_headline_count": 6,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "African Energy",
+      "MarketForces Africa",
+      "Proshare",
+      "Punch Newspapers",
+      "THISDAYLIVE",
+      "The Nation Newspaper",
+      "The Sun Nigeria",
+      "TradingView"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -489,7 +623,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:39:52.151939Z",
+    "generated_at": "2027-01-02T02:37:57.987651Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

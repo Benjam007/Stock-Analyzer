@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NEM research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 29.10\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 298,528,315.50\n\n### Fundamental evidence\n- Price: NGN 29.10 (sources kobo: 29.1; ngn_market: 29.1, spread 0.00%, confidence Medium)\n- Change: 3.93% | 7d: 3.93% | YTD: not available\n- Volume (conservative): 10,258,705.00 | Value traded NGN: 298,528,315.50\n- Market cap NGN: 145,979,503,019.70 | Shares outstanding: 5,016,477,767.00\n- Sector: FINANCIAL SERVICES | 52wk range: 25.50 - 36.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NEM research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 29.10\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 298,528,315.50\n\n### Fundamental evidence\n- Price: NGN 29.10 (sources kobo: 29.1; ngn_market: 29.1, spread 0.00%, confidence Medium)\n- Change: 3.93% | 7d: 3.93% | YTD: not available\n- Volume (conservative): 10,258,705.00 | Value traded NGN: 298,528,315.50\n- Market cap NGN: 145,979,503,019.70 | Shares outstanding: 5,016,477,767.00\n- Sector: FINANCIAL SERVICES | 52wk range: 25.50 - 36.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-11-30: NEM Insurance, Jaiz, MTN Nigeria top stock pick this week\n- Google News \u00b7 2026-11-25: Insurers Must Jettison Archaic Tools, Go Digital \u2014 NEM Chairman\n- Google News \u00b7 2026-11-16: NEM Insurance appoints former SEC DG to board\n- Google News \u00b7 2026-10-05: Zenith, Fidson, NEM top stock pick this week\n- Google News \u00b7 2026-08-27: Nigerian stock market drops 402 points as selling pressure persists\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -145,18 +145,151 @@
     "raw_summary": "Stock: NEM (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 29.10 (sources kobo: 29.1; ngn_market: 29.1, spread 0.00%, confidence Medium)\n- Change: 3.93% | 7d: 3.93% | YTD: not available\n- Volume (conservative): 10,258,705.00 | Value traded NGN: 298,528,315.50\n- Market cap NGN: 145,979,503,019.70 | Shares outstanding: 5,016,477,767.00\n- Sector: FINANCIAL SERVICES | 52wk range: 25.50 - 36.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
+    "headlines": [
+      {
+        "title": "NEM Insurance, Jaiz, MTN Nigeria top stock pick this week",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcHlodEdsR1hTb2VzcFJuQXpUZkJVNndFR0c2MENSSGJRRW5pQlBRSy1jYURoYklNeHBhZFZLT3RSZkN2ODh6UUpxelQyamxJeC1kS0d4V2g0akl6Uzl4YTI5azJWNTViRm9pdVVCeEFUUUNPTDY2UFdjclNCWE5KcS1WVTV0ZXk5dTJZM2hKWS1tQTlTWEJfSS1MTk1nU1hfaEUwWF8yamVuY19zVi1GaEZqNGlfQnM2cU1acUFR?oc=5",
+        "published_at": "2026-11-30T08:00:00Z",
+        "date": "2026-11-30",
+        "age_days": 32,
+        "stale": true
+      },
+      {
+        "title": "Insurers Must Jettison Archaic Tools, Go Digital \u2014 NEM Chairman",
+        "source": "Google News",
+        "publisher": "News Agency of Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVowSzU4XzlFdnAwNVktdDV1bDdvZlJUZEtnTEhEQjFRZEJBaUdYTzVaUHBSd0VPR1U2YjBpUWdSa0swNWRObVREMGg2cmxkVVVtUXdfOXlfSk9XLXhyUEsxbXpDWDVocWlMRTI4UjNHV3NadjRMN0VsLXlzc09ZU2dwaFVLQjA?oc=5",
+        "published_at": "2026-11-25T13:12:56Z",
+        "date": "2026-11-25",
+        "age_days": 37,
+        "stale": true
+      },
+      {
+        "title": "NEM Insurance appoints former SEC DG to board",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52ajhCTmdQWGJNc0VQdzNzYVFVQTgwdUI5aF9DdWhWZ2VJNjRvbWxoY1htZ3ZGbS14WGp6THE2QmdUaGo4OW1POFFudDdzMkdWVERYTEJsOGY4c1BCaUNNT3l1cXdQWVNDNUhJZGtNTnJzQm8x?oc=5",
+        "published_at": "2026-11-16T08:00:00Z",
+        "date": "2026-11-16",
+        "age_days": 46,
+        "stale": true
+      },
+      {
+        "title": "Zenith, Fidson, NEM top stock pick this week",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDVxVkp1aldjWDFENXlzTjFiRW92MTRBXzJRLW44N1Q3WFdLT3Fxb1QxdndxV0thYmppcmdhWmFrOF81bDJTY3lfNGo2ZHpkMTBoZ01jNW1rX2NXMDBGSjl5TnVSNWVnV0VNNHRtMmVyYXBaa2ZVSGVsSmtQX0V0blpkQWNTemhvLVB0TTMtdWEwWGozbmxONi01YWVGYzhUWE5oRHluMnVGRFVD?oc=5",
+        "published_at": "2026-10-05T07:00:00Z",
+        "date": "2026-10-05",
+        "age_days": 88,
+        "stale": true
+      },
+      {
+        "title": "Nigerian stock market drops 402 points as selling pressure persists",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3NCX2tOS2Qzb0txMmYyMXZyUE1CdGR3Zm9SY2paSEQyVk13Y1JkNkNHbm5NOHpTUW01ejZBeVhfb192WlFaWF9QcjVLOFhuRXIxSDltNTNyczNjc0FFV3h1LVV4RnpETGNnbHhoUDhsNmxNcV9TNUFtVlpHY2owQlFSRnBWTEtpOUk3cFQ1TVY3VGpKQnZwZDBEWDNPUDJDdGZjVTN6REdYZw?oc=5",
+        "published_at": "2026-08-27T07:00:00Z",
+        "date": "2026-08-27",
+        "age_days": 127,
+        "stale": true
+      },
+      {
+        "title": "UACN, Wema, NEM top stock pick this week",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkRpOWVqUkJ0Q3cyVFNoQkFfTHVJckRZYW5VaThrVS1jNjlYZHVZX0Y3ME45clZLY3I4MUhiclZTVkxyaUFkMnFON0ZCRU9XckJoaE1vcDNHRmNvLU1CS19BYVpNWnVCT2o2ckYwVFpQYmdYaDZ2c0o5U2pBWGpWTGh3bU9WYVFpSXNCYVg2NzlWd0lYajBwWHpUaThKc2Q3VmtzbS1Ndw?oc=5",
+        "published_at": "2026-08-24T07:00:00Z",
+        "date": "2026-08-24",
+        "age_days": 130,
+        "stale": true
+      },
+      {
+        "title": "Aradel, NEM, FCMB Group top stock pick this week",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNE5hVDFIUTdzZzBHdW92NzQzZzZZMjRhN0hyUmQ1cENqNEhjU2lmQ1JjTW5oV3Q2SGtZbTM2MzZCSENtVURoNVd6enh3QnpzTTFfZXR6ZXFRVHFDckdnRUdOOC1LSWVEV3BlVWVzY2oyX3BrUWJvZHJVOEd5RGI3MWRTWTYyTkRfb3AwTF9yUGprQmM3cjlZQWxRUjUtaVc4TmJhOXRaQm5wYkR4dF9aS21n?oc=5",
+        "published_at": "2026-06-15T07:00:00Z",
+        "date": "2026-06-15",
+        "age_days": 200,
+        "stale": true
+      },
+      {
+        "title": "NEM Insurance pays N41.46b claims, earns rating upgrade on strong financial performance",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWtVZ3ZKSkJXVzZsWFVEMnhZLVJ3c3FwV0ZVRVNRUXFsMHV1c2dsaUMxZlB0bWNCRi1qWXRWLW8yWmxQdDJiRDM4UjR5MVhYY3ljU0I2WFpQeUtpbDA2TzUzOHExYUkyMzJKd0VWX2l6a1ZtZ2o2SHktZDR0ZEcyTFVhQ3JKalVncW4zM0ZTTXFLbHpWVVNSYzBvSWhOdnhaS2JYREpyaDd2QUNTZzZrbHR3?oc=5",
+        "published_at": "2026-06-01T07:00:00Z",
+        "date": "2026-06-01",
+        "age_days": 214,
+        "stale": true
+      },
+      {
+        "title": "NEM Insurance Announces N49.8bn Claims Settlement In 2025",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQal9jOGhFcGEwZ0lxNDlfVE9iTHJqcXlNZEUzQzBrQ2gxcndaOHZRUjA2eE4zZUhSaFVfVmtzeTFwdUdMa0JCcHhOckFlTWZhdXJBSDNEbnA1a1ZuMnNjd0pYTVdPcXFhd1ZRdG84dzlKQ093dVJ3eFM5S2Iwa0ZDYW52dHNsUmdE?oc=5",
+        "published_at": "2026-05-18T07:00:00Z",
+        "date": "2026-05-18",
+        "age_days": 228,
+        "stale": true
+      },
+      {
+        "title": "NEM Insurance champions wellness with fitness walk campaign",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUC1TVWs3RWM1OElXclIwMFd3Snl5SFVfMkJESFpzQXk4TWlsZ0Q0NWdIZW1UQTlYdC13LVE4Q19LalJkeHpJR29rVEs5R0VXS3NsNGM2Qk5HTHRVRDljVkNZOE5QWHFFLUdxLUhzMnc1SHE0X1BPT3pwOV9JaFJkb2ZIOGVONkE?oc=5",
+        "published_at": "2026-03-17T07:00:00Z",
+        "date": "2026-03-17",
+        "age_days": 290,
+        "stale": true
+      },
+      {
+        "title": "NEM celebrates women, pledges inclusive workplace",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WVEg5NDItdmJ4TnhzUGVfeHQweWlkNTZsV3NFb0p6SmI2U2R3dzcwUk0tcGVwYWVHSmU5cGR3RWdIMXFZa0ljZ2dhR3JsWTNGajNFTm0wcUZ3TWxSQWpadWNOVjIwOW1HdmRkZWY2dkZQYWg4Wlp2ag?oc=5",
+        "published_at": "2026-03-16T07:00:00Z",
+        "date": "2026-03-16",
+        "age_days": 291,
+        "stale": true
+      },
+      {
+        "title": "NEM Insurance bolsters women empowerment with \u2018She Means Business\u2019 3.0",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGpZcHRsZjlkRWg0ekJRbEpUZEFPRkZIV2daOGg1UHk4NWNmYXFLNVpwMlBpR0hDOE11aEZTX3ltbzcyWGNwWTJxVVh1SVk2TGh0blE2WWlnZzFiLVBrSlVLSDVpVkFOZFE5WGRmUGtzbHhKY3AySUhtbHlqa2hLRk81S3duMUVsZU44RTQweUtjRDFnQVhxWDRJMVdEdUVUMXp3?oc=5",
+        "published_at": "2026-02-18T08:00:00Z",
+        "date": "2026-02-18",
+        "age_days": 317,
+        "stale": true
+      }
+    ],
+    "headline_count": 12,
     "fresh_headline_count": 0,
-    "latest_headline_date": null,
-    "stale": false,
-    "stale_headline_count": 0,
+    "latest_headline_date": "2026-11-30",
+    "stale": true,
+    "stale_headline_count": 12,
     "undated_headline_count": 0,
     "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "Daily Post Nigeria",
+      "Independent Newspaper Nigeria",
+      "Legit.ng",
+      "News Agency of Nigeria",
+      "Premium Times Nigeria",
+      "Punch Newspapers",
+      "The Guardian Nigeria News"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -174,7 +307,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:41:34.805442Z",
+    "generated_at": "2027-01-02T02:38:14.298476Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

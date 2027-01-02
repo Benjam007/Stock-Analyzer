@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## BUAFOODS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 760.60\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 22,672,093.80\n\n### Fundamental evidence\n- Price: NGN 760.60 (sources kobo: 760.6; ngn_market: 760.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 32,340.00 | Value traded NGN: 22,672,093.80\n- Market cap NGN: 13,690,800,000,000.00 | Shares outstanding: 18,000,000,000.00\n- Sector: CONSUMER GOODS | 52wk range: 760.60 - 967.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- No dated headline was available in this run; check NGX disclosures and BusinessDay before relying on sentiment.\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "**Executive Summary**  \n**Research label:** **Watch**  \nBUA Foods Plc trades at NGN\u202f760.60 with all key moving averages (20\u2011, 50\u2011, 200\u2011day) converging on the current price, a neutral RSI (50) and a flat MACD. The technical picture is flat and offers no clear entry or exit bias. Fundamental data are limited to market\u2011cap and share count; earnings, cash flow and valuation multiples are unavailable, preventing a robust financial health assessment. Recent news headlines are broadly positive\u2014record profits, capacity expansion, and leadership appointments\u2014yet a regulatory\u2011related resignation adds a modest note of caution. Given the presence of price, volume and consensus data but the lack of decisive technical or fundamental catalysts, the stock merits a **Watch** stance.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f760.60  \n- **20\u2011day SMA / 50\u2011day SMA / 200\u2011day SMA:** NGN\u202f760.60 (all equal)  \n- **RSI (14):** 50.0 (neutral)  \n- **MACD:** Line\u202f0, Signal\u202f0, Histogram\u202f0 (no momentum)  \n- **30\u2011day range:** Low\u202fNGN\u202f760.60 \u2013 High\u202fNGN\u202f760.60 (price has been flat)  \n- **Annualized volatility:** 0\u202f% (no price movement in the sample)  \n\n*Interpretation:* The price is sitting exactly on its major averages with no momentum or volatility, indicating a consolidation phase. No statistically supported entry, target, or stop\u2011loss levels can be derived from the deterministic metrics. **Entry/Target/Stop:** **N/A**\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f13.69\u202ftrillion (large\u2011cap consumer\u2011goods player)  \n- **Shares outstanding:** 18\u202fbillion  \n- **Sector:** Consumer Goods (Nigeria)  \n\n*Missing data:* No disclosed earnings, P/E, dividend yield, book value, or cash\u2011flow metrics in the provided feed. Without these, valuation and profitability cannot be quantified. The sheer size of the market cap suggests a financially significant entity, but the absence of key fundamentals forces a **cautious** view. **Verdict:** **Insufficient quantitative fundamentals for a definitive health rating; qualitative signals are mixed\u2011positive.**\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive drivers:**  \n  - FY\u202f2025 audited results released (implies transparency).  \n  - Record H1 profit and double\u2011profit headlines (Jan\u202f2026).  \n  - Expansion of wheat\u2011flour milling capacity to 2.5\u202fMtpa (2024).  \n  - Leadership appointment (Feb\u202f2026) indicating succession planning.  \n\n- **Potential headwinds:**  \n  - Executive director resignation over regulatory guidelines (Apr\u202f2024) \u2013 could hint at compliance scrutiny.  \n\nOverall, market chatter leans bullish, emphasizing growth, profitability and capacity upgrades, while regulatory news tempers enthusiasm slightly. Sentiment is **moderately positive**.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Liquidity risk:** Average daily volume (~32\u202fk shares) is modest relative to 18\u202fbillion shares outstanding; large orders may impact price.  \n- **Information risk:** Critical fundamentals (earnings, cash flow, valuation multiples) are missing; investors should verify the latest NGX filings before any position.  \n- **Regulatory risk:** Recent executive resignation tied to regulatory issues may signal future compliance costs or operational constraints.  \n- **Market risk:** Nigerian equities can be volatile due to macro\u2011economic factors (exchange rate, inflation, political environment).  \n\n**Position sizing:** Limit exposure to \u2264\u202f2\u202f% of portfolio capital for a single NGX equity, given data gaps. Use limit orders to manage execution slippage. Consider a **stop\u2011loss** only after a clear technical level emerges (e.g., a break below a newly formed support zone).\n\n---",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -145,18 +145,155 @@
     "raw_summary": "Stock: BUAFOODS (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 760.60 (sources kobo: 760.6; ngn_market: 760.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 32,340.00 | Value traded NGN: 22,672,093.80\n- Market cap NGN: 13,690,800,000,000.00 | Shares outstanding: 18,000,000,000.00\n- Sector: CONSUMER GOODS | 52wk range: 760.60 - 967.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
+    "headlines": [
+      {
+        "title": "Bua Foods Plc (BUAFOODS) \u2014 NGX",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41d0pYNXBlc3YwcmxhVElMc0hNZGxKM0ZsYS0zTGVJbnAyX3RycE8tMzVyNm9iTjlja1dlbk5QMjJoVGlKb2pNVmVpLTBxVGNoUkJ5UmxCa1Z1SWVZY2FHal8xRUc?oc=5",
+        "published_at": "2026-09-03T01:06:52Z",
+        "date": "2026-09-03",
+        "age_days": 121,
+        "stale": true
+      },
+      {
+        "title": "BUAFOODS Forecast \u2014 Price Target \u2014 Prediction for 2027",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdFlrYmo2d29ZRjZ1dmExZ2hnY0FYMzVyWTU3RW01czdiemVudlRYRkpnSWJxc0Q0Wm9CNUtENzVjdEQ4UVlmZm5fVWUxZF85WmM2d3Q0cDRjXzFyNkh1eklGTFpfLVlEdk40YUlnMWFLeVVUV24tVjNIYWxOdw?oc=5",
+        "published_at": "2026-06-25T21:15:41Z",
+        "date": "2026-06-25",
+        "age_days": 190,
+        "stale": true
+      },
+      {
+        "title": "Dangote Cement Hits N18.4trn Market Cap, Overtakes MTN, BUAFOODS",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQlRXNUJhbHlPenYycnJhTEpFbTBrMTZZbzlCTmNveTRFWmdSbmxIZGV2eVlseVllVWNvREpWOTVlX2FzTE1NSTFvUmZIdVJTcDRiSWFxVUJzbGp1STdqZHFNU3ZSVWJUWUdWa2F3TC03V3ZtcnBRVEFnbE9XMlJVdU5PVHFYUHhzZW0tNl9BaEpFUzQ?oc=5",
+        "published_at": "2026-05-10T07:00:00Z",
+        "date": "2026-05-10",
+        "age_days": 236,
+        "stale": true
+      },
+      {
+        "title": "BUA Foods Plc FY 2025 Audited Financial Statement for the Period Ended 31st December 2025",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFJlU0xGNXh5NlVvVXBTTUZEbzY4MkhMdERvcTVpeW9iUXl1NzRvNGJ2am1IRExqTThNT1N6WWtyV1kxa3JtYURwMkd3bG1Hcl9GSVRncDU3Q2RNY0JGUjdEam1FNVJKZ3JMNG0zUVVrZnlaOXIyakxmM2ZsRWQwXzVkYTRCT3hlVmZZZmV2MC1VYUdncXUtTW84eFBBVS15Mk1rU2FqcFRQbHFwRGxXMVVsX3lSRVZid1E?oc=5",
+        "published_at": "2026-04-09T07:00:00Z",
+        "date": "2026-04-09",
+        "age_days": 267,
+        "stale": true
+      },
+      {
+        "title": "BUA Foods Plc announces executive leadership appointment",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXhUS0Q3bmpfRmptVTlSZWhLb0xsVkZ5NWRicnlsVUdTQ1NjVHFXTDdzVVAwbF85a2tmTHgyZExhYlY5NWt5cDhjSko4dk1iVm1wQjh1czFYTThoaUg5TmFiMkl2VThKdnU0NjE3ZFd3MlhTd3VsX2ZKSDVLNTJZZFZ1dXNCd0plcWJYRTItSjRrdmN4LVdVSQ?oc=5",
+        "published_at": "2026-02-10T08:00:00Z",
+        "date": "2026-02-10",
+        "age_days": 325,
+        "stale": true
+      },
+      {
+        "title": "More money: Nigeria's most valuable company announces double profit",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0FRbklaZzBONl9OcV95Y0RjWkFHa1dRY3Bwcm93OEtuN0FrMnl3eEtEU1psWGVyTXQ0ajhrMEQzYnBQc1lWZGxlZmM1NUhzaDVtS25JUXBCQ1FmRzlWSW1JaE1haE5sNDlNTjFUM1hYUndJQmk5emp1bDdXVDYyZzdxWTk1WEZybkNzUXFiY1hXYXluZlBUWWF3V2dtZw?oc=5",
+        "published_at": "2026-01-29T08:00:00Z",
+        "date": "2026-01-29",
+        "age_days": 337,
+        "stale": true
+      },
+      {
+        "title": "Nigeria\u2019s most valuable company rides stable naira to nearly double profit",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEY3RmU4TEQ4dURJTGtyQ2VDRzNlOFFud3hLUDBraEtkVHBXVTNwLVdSOXRQNDJSZ0d5cTZxUmVrOTdna2FmUHd6bzJLTFVfOE11c1BkVnRKYjRWa2liWV9wcFpYU2RiRUFRMEtibEFudlhZMGhIU2JKNWd2NXRkS2hsNWkwQ1BUZW1mSFZhN2IxTnBXSkZ0Q3J3VlR2TzJVSzJtUTNkYWJUaTJWemZ0N0hXZnFpQQ?oc=5",
+        "published_at": "2026-01-29T08:00:00Z",
+        "date": "2026-01-29",
+        "age_days": 337,
+        "stale": true
+      },
+      {
+        "title": "BUA Foods hits N10.3trn market cap after record H1 profit",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEVrcHFfNl9kNUtVeE9HdElCWHV1dmNTS3RPbnFTcWg4NWZ1ZXZhWWVqSlcyZEg3UG9LYzE4cUQ4QjI1TkdLNUtCd2xya0hETmc2XzZhZHVfYzBWakE0WUd4Wl9Bb3VTeHo2ckFVWUl5R093Y2xfTzRpdHRNZVhRYmlGWlRTeDRDMDFQMWFpYWRsZ3ktcWVkZzlR?oc=5",
+        "published_at": "2025-08-10T07:00:00Z",
+        "date": "2025-08-10",
+        "age_days": 509,
+        "stale": true
+      },
+      {
+        "title": "BUA Foods declares 24% revenue growth in Q1",
+        "source": "Google News",
+        "publisher": "Vanguard News",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbzV4WDB1WkhxQ3hlSmpBbkZxajhiUmhGeWZxMUw4N3l6ZlhYTjEtcmM0bFQ2WEhweG5UM1NEQnZPVWJreldRc3NUU09uZ2tVbUxjQjR3LTg5M3NPVjFqVFAwd2JpaHlvNEI2Y295YmFWSk4zUEl1ZWFuSTFjQmJ5NDREWEoyUdIBiwFBVV95cUxOMjRvcXd5VnAzVVpwQXc3ZnZScVJlMWNKRXIxcG9VdWxnV2JaUWpYX3BuYlBrZHZvMGNWTURYdGZtU1ZmUnhzVkxsb1Jad0hKT3ExeHlyTVhwUmNxckpvRTh1WXphaW02cnJMOHFiVEd5U2JSbEJMUHQ1cWxyZ3JQTUJUT0ktdGpHcFFj?oc=5",
+        "published_at": "2025-05-01T07:00:00Z",
+        "date": "2025-05-01",
+        "age_days": 610,
+        "stale": true
+      },
+      {
+        "title": "Investors\u2019 wealth rises by N505b amid gains in BUAFoods, others",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGluX1g5RENuNG9WajZLRG5hVnByQ0hCN0piWjJuWFUyRGRCSnhYcS1FMFlCVkJqSzljYjREY3dXMzFVLW1XYkdYWFBZUnBFLTQ1U29Halg1RGlMSlpMTTItbGg0eGNhZkotTE5wZ04xaThNbzAxNEZYVG1ZdW5pU3pwQ0dXcV96MkxZMWFxR1pmd3RQWHotTVZIcXNoMEVHYk5kdG9pN091X0M3c2c?oc=5",
+        "published_at": "2025-02-20T08:00:00Z",
+        "date": "2025-02-20",
+        "age_days": 680,
+        "stale": true
+      },
+      {
+        "title": "BUA Foods To Expand Its Wheat Flour Milling Capacity To 2.5m MTpa, Signs Agreement With IMAS Of T\u00fcrkiye",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODRKWmRTc2VhUWdEVWd5WVlwWGxvNEhfTlZpR3hHbWNRNW5tU3FtdnlrcHN2Snp2ZzhKMDl4OUlRbkpPbHN6cUkyVi1ld0NkLWFBVHQ1X3V0cUhkM3JQTFdlVFg4cWlxNTF5ZDBKa1l1NGRWSnFNc09zbWN3bnNVNHg0VU5kSGl2YW15NWw0WFpNSlJqTFRIRG1DYTFZU0Z6RGM3bmNBT1RFcm9DVEdDb05aWXEySW0xS3dmOEZna2h4Sml6?oc=5",
+        "published_at": "2024-08-21T07:00:00Z",
+        "date": "2024-08-21",
+        "age_days": 863,
+        "stale": true
+      },
+      {
+        "title": "Isyaku Rabiu resigns as executive director of BUA Foods over regulatory guidelines",
+        "source": "Google News",
+        "publisher": "TheCable",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFZUSld0ZVk3ODB5Qk03Skd0U0NOc3gwNlJVY0d3aTV4MmxJS1lnYkNLd1I4S1duQ05UbHY5V2ltTkZOaktJdUZycE5OQzF2MjlGaklyVzJNNFFZcXZBU0tIbnA2MHhBNWh6WFl2SHFqUEVLVWV5NWE4ZUNWbEJ3cjVjd3JUaHRXekZXZTFJNC1jUmg4aGZEdFA4bkFnR2hOV19LRTBpTlNKSzg?oc=5",
+        "published_at": "2024-04-05T14:42:39Z",
+        "date": "2024-04-05",
+        "age_days": 1001,
+        "stale": true
+      }
+    ],
+    "headline_count": 12,
     "fresh_headline_count": 0,
-    "latest_headline_date": null,
-    "stale": false,
-    "stale_headline_count": 0,
+    "latest_headline_date": "2026-09-03",
+    "stale": true,
+    "stale_headline_count": 12,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 5,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "Business News Nigeria",
+      "Dabafinance",
+      "Independent Newspaper Nigeria",
+      "Legit.ng",
+      "MarketForces Africa",
+      "Nairametrics",
+      "Proshare",
+      "The Guardian Nigeria News",
+      "TheCable",
+      "TradingView",
+      "Vanguard News"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -174,7 +311,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:38:29.826635Z",
+    "generated_at": "2027-01-02T02:36:47.118475Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

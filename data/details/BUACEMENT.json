@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Watch**  \nThe stock shows a completely flat technical profile (price equals all moving averages, RSI at neutral 50, MACD at zero, zero volatility) and no recent news flow. Fundamental data is limited to market\u2011cap and share count; earnings, cash flow, and valuation multiples are absent. With price and liquidity visible but lacking deeper financial insight, the prudent stance is to monitor the security for any emerging information.\n\n---\n\n**Technical Setup**  \n- Current price: **NGN\u202f290.00** \u2013 identical to the 20\u2011, 50\u2011 and 200\u2011day SMAs.  \n- RSI (14): **50** \u2013 neutral momentum.  \n- MACD: line, signal and histogram all **0** \u2013 no trend indication.  \n- Annualized historical volatility: **0\u202f%** \u2013 suggests either a data\u2011capture issue or an extremely illiquid/price\u2011stuck situation.  \n- 30\u2011day range: **NGN\u202f290.00 \u2013 NGN\u202f290.00** \u2013 no price movement recorded.  \n\n*Conclusion:* No actionable technical signal. **Entry/Target/Stop:** **N/A**.\n\n---\n\n**Fundamental Health vs. Sector**  \n- Market cap: **NGN\u202f9.82\u202ftrillion** (\u2248\u202f33.86\u202fbillion shares).  \n- Sector: **Industrial Goods** (Cement).  \n- Available data: price, volume, market cap, sector classification.  \n- Missing: earnings, P/E, dividend yield, book value, cash\u2011flow metrics, debt ratios.  \n\n*Verdict:* The company sits in a capital\u2011intensive sector, but the lack of core financial statements prevents any meaningful valuation or strength assessment. **Fundamental rating:** low confidence.\n\n---\n\n**Sentiment & Market Narrative**  \n- No recent headlines or analyst commentary identified.  \n- Absence of news suggests a quiet market environment, possibly reflecting limited analyst coverage or a dormant trading period.  \n\n*Implication:* Market narrative is neutral to unknown; no catalyst identified.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Liquidity risk:** Volume (~123\u202fk shares) is modest relative to the massive share base; price may be thinly traded.  \n- **Data risk:** Zero volatility and identical SMAs indicate potential data quality issues; verify price history before any trade.  \n- **Fundamental risk:** No earnings or balance\u2011sheet data; cannot assess profitability or solvency.  \n- **Execution guideline:** If a trade is contemplated after further data collection, limit position size to **\u2264\u202f2\u202f% of portfolio** and use tight execution controls (e.g., limit orders) to avoid slippage in a possibly illiquid market.  \n\n---\n\n**Recommendation Summary**  \nMaintain a **Watch** stance until reliable earnings, cash\u2011flow, and valuation data become available or a clear market catalyst emerges.",
+  "report_md": "Let me analyze this task carefully.\n\nThe stock is BUACEMENT (BUA Cement Plc) on the NGX (Nigerian Exchange). Current price: NGN 290.00.\n\nThe deterministic technical metrics are unusual \u2014 all SMAs equal 290.00 (same as current price), RSI exactly 50.00, MACD all zeros, volatility 0.00%, 30-day low = high = 290.00. This suggests flat/unchanged price data \u2014 possibly the price hasn't moved in the window, or the data feed is degenerate. The trade date is 2026-12-31, which is odd (future date relative to headlines). The 7d change is 7.41% though, and 52wk range 173.00 - 460.00.\n\nThe deterministic research label given: \"Watch\" \u2014 I must use exactly this label and no other.\n\nSo the memo must be labeled \"Watch\" per the authoritative instruction.\n\nLet me think about the scores:\n\nFundamental: Market cap NGN 9.82 trillion, shares outstanding 33.86 billion. Price NGN 290. Earnings, dividend cover, book value NOT in feed \u2014 verify in NGX filings before any entry decision. Do not invent P/E or yield. Headlines: strong earnings growth (9M'26 topline expansion, FX tailwinds; H1 profit growth 40% sector-wide; HY2026 interim report; strong 2025 performance with N10 dividend per share approved; revenue growth 90.5% to N867.5bn with N2.05 dividend; expansion investments $240m Sokoto plant; supply expansion deal). Sentiment seems positive \u2014 bullish headlines, dividend approvals, expansion. But fundamental data feed lacks earnings/dividend cover/book value \u2014 so fundamental score can't be fully computed; but headlines suggest strong fundamentals. The label is Watch, meaning we have price/liquidity/consensus data present but need more research.\n\nFundamental score: maybe 6 \u2014 positive headlines (strong earnings growth, dividends, expansion) but missing key metrics (P/E, yield, book value) that must be verified. Sector: INDUSTRIAL GOODS. Valuation unknown \u2014 can't invent. So fundamental verdict: financial strength appears strong based on headlines (profit growth, margin expansion, dividend), but valuation metrics unavailable; verify in filings.\n\nSentiment: headlines are largely positive \u2014 CardinalStone bullish notes, dividend approval, expansion deals, billionaire gains. Sentiment score maybe 7. But \"unverified sentiment only\" \u2014 headlines unverified. Still, the news flow suggests positive sentiment. Score 6-7.\n\nRisk: 52wk range 173-460 \u2014 wide range, stock at 290 mid. Volatility metric 0% is degenerate (likely data artifact). NGX liquidity: volume 123,707 shares, value NGN 35.1M \u2014 moderate. Market cap huge (NGN 9.8 trillion) \u2014 large cap. Risks: missing earnings data, unverified headlines, flat technicals give no edge, wide 52wk range implies volatility historically. Risk score maybe 5-6.\n\nOverall rating: Watch label. Overall rating maybe 5.\n\nLet me draft the memo structure:\n\n1. Executive Summary: Research label: Watch. Key reasons: price/liquidity/consensus present but technicals flat/degenerate (no momentum, zero volatility, price pinned at all MAs), fundamental earnings data missing from feed (must verify NGX filings), headlines positive but unverified. So Watch \u2014 monitor, don't enter yet.\n\n2. Technical Setup: Deterministic metrics: price 290.00 equals 20/50/200-day SMAs; RSI-14 exactly 50.00 (neutral); MACD line/signal/histogram all 0.0000 (no momentum); annualized historical volatility 0.00% (degenerate/flat tape); 30-day low = high = 290.00 (no range in window). 52wk range 173.00\u2013460.00 (price mid-range). 7d change +7.41% per consensus feed but deterministic window flat. ML/Monte Carlo excluded \u2014 no probability claim. Entry/target/stop: N/A \u2014 flat, zero-volatility technicals provide no statistically supported levels; do not trade off degenerate indicators.\n\n3. Fundamental Health vs Sector: Sector INDUSTRIAL GOODS. Market cap NGN ~9.82 trillion, shares 33.86bn. Earnings, dividend cover, book value NOT in feed \u2014 cannot compute P/E or yield; must verify NGX filings before entry. Headline evidence: 9M'26 topline expansion + FX tailwinds (CardinalStone), H1 sector profit +40% to N1.17tn, HY2026 interim report, strong 2025 performance with N10/share dividend approved, FY2025 revenue +90.5% to N867.5bn with N2.05 dividend, $240m Sokoto expansion, supply expansion deal. Verdict: financial strength narrative positive but unverified; valuation indeterminate from feed.\n\n4. Sentiment & Market Narrative: News flow bullish: analyst upgrades/notes (CardinalStone margin expansion, FX gains), dividend approvals rewarding shareholders, capacity expansion ($240m Sokoto, supply deal), chairman wealth gains on rally. Public sentiment appears constructive. Caveat: headlines unverified, dates mixed (some 2025-2026), YTD not available. Sentiment suggests positive bias but not actionable alone.\n\n5. Risk Warnings & Guidelines: Standardized risk: flat technicals = no edge; degenerate volatility metric may be data artifact; missing earnings/dividend cover/book value means valuation risk unquantified; wide 52wk range (173\u2013460) implies historical volatility despite 0% printed metric; NGX liquidity moderate (volume ~123.7k shares, value ~NGN 35.1M); unverified headlines; trade date 2026-12-31 with YTD unavailable. Size/execution: Watch label \u2014 no entry; if researching deeper, verify NGX filings (earnings, dividend cover, book value), confirm price data integrity (flat tape anomaly), use limit orders given moderate liquidity; position sizing conservative until fundamentals verified; avoid chasing headline-driven rallies without filings confirmation.\n\nJSON metadata:\n- recommendation: \"Watch\"\n- technical_score: 4 (flat, no signal) \u2014 hmm, maybe 5? The metrics give literally zero information; neutral RSI 50, zero MACD. I'd score 4 because there's no actionable technical evidence; but \"neutral\" isn't bad. Let me think: 1-10 scale where higher presumably better setup? The scores feed overall rating. With Watch label and flat technicals, technical_score 4 seems fair (no trend confirmation, no momentum, degenerate vol). Actually maybe 5 as neutral. I'll go 4 to reflect absence of actionable evidence... Hmm, but RSI 50 neutral, price at all MAs \u2014 technically \"neutral\" not bearish. I'll give 5? The label Watch suggests mid. Let me assign:",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -145,18 +145,155 @@
     "raw_summary": "Stock: BUACEMENT (Nigerian Exchange)\nConsensus vendor snapshot (Kobo/Mansa one pipeline + NGN Market check):\n- Price: NGN 290.00 (sources kobo: 290.0; ngn_market: 290.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.41% | YTD: not available\n- Volume (conservative): 123,707.00 | Value traded NGN: 35,124,232.80\n- Market cap NGN: 9,820,662,677,400.00 | Shares outstanding: 33,864,354,060.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 173.00 - 460.00\n- Trade date: 2026-12-31\nEarnings, dividend cover and book value are NOT in this feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n"
   },
   "sentiment": {
-    "headlines": [],
-    "headline_count": 0,
+    "headlines": [
+      {
+        "title": "CardinalStone: BUA Cement PLC: Topline Expansion and FX Tailwinds Propel 9M\u201926 Earnings",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZTlvSXBqcGQ4OUdZdW5uUUZZMmV5UmFJYjdPOHI0YmJCQmZXbG9LQXJuQ2dZYVludjZ4MFZUQVk2QlJwWTRqS2RoVll4RWRKMlNPckFkOFUwaktvM1NfdkxCUzBKT2s0NS1PVmo3YVpEM1ZhejFadzJOT3NDSHc3UVVxcm02YXJ4SU1WcUM4c0pxSVRVaVFIek9TMEszVDNiTV9HaFJRSm9BTWd2ZE1PRWsxeGxDUWxkY19tMkhDU1ltbmhpTS1WTG9XX1dsSTFrX01faW1kbHdBVHdOWk9GRzhBU0hsNHNkRTY3OVltbGRhTzNqX1I4cW5vOWhsRmZwMWc?oc=5",
+        "published_at": "2026-11-02T08:00:00Z",
+        "date": "2026-11-02",
+        "age_days": 60,
+        "stale": true
+      },
+      {
+        "title": "Bua Cement Plc (BUACEMENT) \u2014 NGX",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OdTQtcWxNQjhxdS1USk1IdHRfcy1LdEpob3BlY19za0JiOE5CTXp5ZllncUROMHc4YjUwWG5nemg4Qy0tQlNWSVgtcS1DSzhsNUwwU01BbU5fc0kwQVJCYUZJTTBodw?oc=5",
+        "published_at": "2026-09-03T01:07:08Z",
+        "date": "2026-09-03",
+        "age_days": 121,
+        "stale": true
+      },
+      {
+        "title": "Cement firms grow profit by 40% to N1.17 trillion in H1",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3YtSU5LdEtUMFdEeHUyZl95akNXMldEem9WR2k2QmM4ancxX2tTQ1NZcE1jNjN4Mk42d0ZBeW0yaGV6aElpc0dlVFM0R0RILVgtS001ajJpOGlHdzVlc0xXVUJ2NktQMHJUTWtWNHJoNGlabmpEYVFTNTdnY1lwbWZGVmFvZGZJNng5UGNyTGhudEN3cGhrbw?oc=5",
+        "published_at": "2026-08-03T07:00:00Z",
+        "date": "2026-08-03",
+        "age_days": 151,
+        "stale": true
+      },
+      {
+        "title": "BUA Cement Plc (BUAC.ng) HY2026 Interim Report",
+        "source": "Google News",
+        "publisher": "AfricanFinancials",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95aFl6TEFoX3I5WFU2NE1vcGV4cmlfWU1sT2VjWnpkRGppX2pQdno4bUdUbTVZZFNTZ25iQi04clVTMUFMakloVHYyNTNNeGxDeUZrdnpaVnV0YlZvZWtxcVo1Vy1TWXNubHc?oc=5",
+        "published_at": "2026-07-23T07:00:00Z",
+        "date": "2026-07-23",
+        "age_days": 162,
+        "stale": true
+      },
+      {
+        "title": "BUA Cement excites shareholders with strong 2025 performance, approves N10 dividend per share",
+        "source": "Google News",
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaEtUVFB5M3FMcktNSElaRmUxUmprVlg4bXRhSk5jM0dIeEczclNLNkp3Z0I2aXJBbzJUczQ3bFZBMGpqRWp0VGFDMzdBSi1TZWZKSHJBc2xZemthamRva0JCc0ZPRm5PY0VjaVlWSTNJMjFJVXBwbHRLRThlRmtSSTJZaFFSZklCN1JPNG81UGo4OHBNbl9za2ZBZDhFRzJ3Y1N6NW5tNEgxMEFUODI5RDV1TnMzMXoxX1h5UGM0M2JhOTFuYjkwN1JxZmhwMGtGcWhfbHpRb09vOWsxWHJIUnZuOWluTnV2U05nRTB5UQ?oc=5",
+        "published_at": "2026-05-22T07:00:00Z",
+        "date": "2026-05-22",
+        "age_days": 224,
+        "stale": true
+      },
+      {
+        "title": "CardinalStone: BUA Cement PLC: Lower Cost Pressures and FX Gains Drive Impressive Margin Expansion",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSm1WUWdxQTFQUXBLckF6MG1sdTFfNEstdEVqS2t6SXB3eVpLb2thd25PQ3VNLWJJbEJNdWxpc2V3TkFCRWRHTG1rSVhQbEl6TUg1N0I2NEpxNFFJTnJjQjRLSXJwZmdiQzdoQ0lvSV9yczg4LWxGMHhKY2dSRDRuRVVJUzUtZHVSLXB3amhKVklPSzUtYXROR2tBZWJRZzJxLThYYUZJN0F3azFyWldZb2J3dE16Ykd4aFJKTG1NbE9PZlZlbzV6ZQ?oc=5",
+        "published_at": "2026-04-24T07:00:00Z",
+        "date": "2026-04-24",
+        "age_days": 252,
+        "stale": true
+      },
+      {
+        "title": "Abdulsamad Rabiu gains $2.2 billion in under 30 days as BUA stocks rally",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVpmcktremNld3RCNUhBai1sYnc4bzhhaEZDUXdoeUYwbktHcTRqSTFVWUNzRGNxMTNtY0ZPZUMtREo0MVYxLU1pVkRUMzFqdnBGZHdoWlFXSGxsM1Vxd1BMOU5ZczlqQXh1dTZhLUowanEyU2xmVFgtaFBKdldWdTdwNlA5TlJFNV9VT2FuOThOX1pkZV90Qll4NUFPaU1EbUJXN2o2V2JPMnhi?oc=5",
+        "published_at": "2026-03-30T07:00:00Z",
+        "date": "2026-03-30",
+        "age_days": 277,
+        "stale": true
+      },
+      {
+        "title": "Cheap cement coming as BUA signs deal to expand supply in Nigeria",
+        "source": "Google News",
+        "publisher": "Legit.ng",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2lHZE9SdTNYOVlaS01XUTZEZVNUUXFMamMyOHJhN0JPMC0yU2FUdW9oZ2R5aG5OQVZvN2lGT2Rpd0xfVEhOalFXaDlTdFdUWnE0cXphTjcyejRnTTc5RUVIRVh4cnZkbldvUm5vWHUtUklTZC1hLTNUdDFpeWRYMWxCNno1X0MtUDBza2d0dW5nZHhCalVfX1dnNllBNGlFRDh6U1ZrM3JCbFFLV1ptMFNwWXVYZzJUSHQ3LQ?oc=5",
+        "published_at": "2026-01-25T08:00:00Z",
+        "date": "2026-01-25",
+        "age_days": 341,
+        "stale": true
+      },
+      {
+        "title": "BUA Cement to expand Sokoto plant with $240m investment",
+        "source": "Google News",
+        "publisher": "Businessamlive",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTYwVmRPRkZRMTRiVUtpTndaNTRRUTFxN0VvajRiX2p6STBlMzQ0MXM0OXJBWnd6NldkUmlkSExBeDdUbnZwSXllaTJRN2hCbl8xRnp1azl4QmNvN0tfLTZaSkhfdEtkb0ZNVDM5aEhVSHFrV3M2NGQ4b3lHSzdlSFZpaXo2MllEYWc?oc=5",
+        "published_at": "2026-01-22T08:00:00Z",
+        "date": "2026-01-22",
+        "age_days": 344,
+        "stale": true
+      },
+      {
+        "title": "BUACEMENT Stock Price and Chart \u2014 NSENG:BUACEMENT",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBta3FRZU1BZEdHajA4OXhROEhCc2NqQnd2T2NudDNyUFJCMEh6TnE5LXJCSG9tNzA0ZXpyWkxCcndSYWphTWhmUjJ3TXV5S0hhQW4tVm1PclZvVTBvTUljSVBB?oc=5",
+        "published_at": "2025-09-26T07:00:00Z",
+        "date": "2025-09-26",
+        "age_days": 462,
+        "stale": true
+      },
+      {
+        "title": "BUA Cement Plc records strong revenue growth of 90.5% to N867.5bn, pays N2.05 dividend per share",
+        "source": "Google News",
+        "publisher": "Daily Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmZNNXkwSHNWUGJzV25SQUVoT2JEX3lRUDdHbFFjUmJhVnVPSmNEeVVSOG11ak1EY2I1c25jTzlISHRGZmQ5cWNKeFJOa0Y5VmFIWnAtTFlpbVpDZXdSVkR6WDdTNkVPVGh4X1JFZDNvRUdBR2xWTVBfVWdMQzlXRmFZazlpbDAwaDRMQWctbEtjcEZUWHF4ajdIVHJMTnhIODNqZ2JnbHR2eEhENHFTU3NDWmZYcE9fMjlkNWllRF90a0ZWY1E?oc=5",
+        "published_at": "2025-07-23T07:00:00Z",
+        "date": "2025-07-23",
+        "age_days": 527,
+        "stale": true
+      },
+      {
+        "title": "BUA Cement PLC (NGX: BUACEMENT) | Share Price",
+        "source": "Google News",
+        "publisher": "AskTraders.com",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSGVpUUJqMzNSWjQ5bDBtdE5uTUpFbEUwdW9FSGFfLUN2cU5OLTZqMUJjZ3c4LUJOSDYtaHpGRFZOSjktVVFkNkZ6VElxbWxncEFkUUFMUUVoVEZsU2s5Qi1xc0VteXZ1bEIxZFhB?oc=5",
+        "published_at": "2024-05-20T07:00:00Z",
+        "date": "2024-05-20",
+        "age_days": 956,
+        "stale": true
+      }
+    ],
+    "headline_count": 12,
     "fresh_headline_count": 0,
-    "latest_headline_date": null,
-    "stale": false,
-    "stale_headline_count": 0,
+    "latest_headline_date": "2026-11-02",
+    "stale": true,
+    "stale_headline_count": 12,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 7,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
-    "sources": [],
-    "publishers": [],
-    "source_mix": {},
+    "sources": [
+      "Google News"
+    ],
+    "publishers": [
+      "AfricanFinancials",
+      "AskTraders.com",
+      "Businessamlive",
+      "Dabafinance",
+      "Daily Post Nigeria",
+      "Legit.ng",
+      "Nairametrics",
+      "Premium Times Nigeria",
+      "Proshare",
+      "The Guardian Nigeria News",
+      "TradingView"
+    ],
+    "source_mix": {
+      "Google News": 12
+    },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
     "insider": {
@@ -235,7 +372,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-01T23:37:45.680060Z",
+    "generated_at": "2027-01-02T02:36:00.051021Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
