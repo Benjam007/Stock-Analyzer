@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 33 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "ZENITHBANK",
   "name": "Zenith Bank Plc",
   "market": "NGX",
@@ -12,20 +16,46 @@
   ],
   "value_traded": 2856409509.0,
   "market_cap": 4558751130000.0,
-  "rsi": 28.57142857015873,
-  "volatility": 37.641974205263644,
+  "rsi": 46.153846152741615,
+  "volatility": 65.48054688805605,
+  "history_days": 33,
   "recommendation": "Research deeper",
   "overall_rating": 6,
-  "technical_score": 4,
+  "technical_score": 5,
   "fundamental_score": 6,
   "sentiment_score": 6,
-  "risk_score": 7,
+  "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## ZENITHBANK research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 111.00\n- RSI-14: 28.57; annualised volatility: 37.64%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 2,856,409,509.00\n\n### Fundamental evidence\n- Price: NGN 111.00 (sources kobo: 111.0; ngn_market: 111.0, spread 0.00%, confidence Medium)\n- Change: 2.78% | 7d: 3.06% | YTD: not available\n- Volume (conservative): 25,733,419.00 | Value traded NGN: 2,856,409,509.00\n- Market cap NGN: 4,558,751,130,000.00 | Shares outstanding: 41,069,830,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 60.00 - 136.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Amuchie Assumes Office as Fidelity Bank Managing Director and CEO\n- Google News \u00b7 2027-01-01: Tinubu\u2019s reforms set Nigeria on path to stronger growth in 2027 \u2013 Economist\n- Google News \u00b7 2027-01-01: Why Zenith Bank (NGSE:ZENITHBANK) Doubters Were Wrong Before A 94% Gain\n- Google News \u00b7 2026-12-28: Zenith Bank delivers 74% return to shareholders in 12 months\n- Google News \u00b7 2026-12-27: Zenith Bank, OPay shine as biggest winners at 2026 Netcore Customer Excellence Awards\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## ZENITHBANK research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 111.00\n- RSI-14: 46.15; annualised volatility: 65.48%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 2,856,409,509.00\n\n### Fundamental evidence\n- Price: NGN 111.00 (sources kobo: 111.0; ngn_market: 111.0, spread 0.00%, confidence Medium)\n- Change: 2.78% | 7d: 3.06% | YTD: not available\n- Volume (conservative): 25,733,419.00 | Value traded NGN: 2,856,409,509.00\n- Market cap NGN: 4,558,751,130,000.00 | Shares outstanding: 41,069,830,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 60.00 - 136.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Amuchie Assumes Office as Fidelity Bank Managing Director and CEO\n- Google News \u00b7 2027-01-01: Tinubu\u2019s reforms set Nigeria on path to stronger growth in 2027 \u2013 Economist\n- Google News \u00b7 2027-01-01: Why Zenith Bank (NGSE:ZENITHBANK) Doubters Were Wrong Before A 94% Gain\n- Google News \u00b7 2026-12-28: Zenith Bank delivers 74% return to shareholders in 12 months\n- Google News \u00b7 2026-12-27: Zenith Bank, OPay shine as biggest winners at 2026 Netcore Customer Excellence Awards\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 128.85,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 125.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 124.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 124.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 128.0,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 128.85,
@@ -137,36 +167,96 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 128.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 129.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 127.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 111.0,
       "Volume": 25733419.0
     }
   ],
   "technical": {
-    "history_days": 23,
+    "history_days": 33,
     "returns_pct": {
-      "1d": 0.54,
-      "7d": -5.77,
-      "30d": null,
+      "1d": -10.84,
+      "7d": -2.2,
+      "30d": -11.13,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": -7.09,
+      "sma_20": -6.94,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 0.91,
       "resistance_90d": -13.95
     },
-    "atr_14": 4.0357142857142865,
+    "atr_14": 0.0,
     "volume_latest": 25733419.0,
     "volume_avg_20": 25733419,
     "drawdown_from_90d_high_pct": -13.95,
     "interpretation": [
-      "Price is 7.09% below SMA20",
-      "RSI oversold zone (<30): falling-knife check",
+      "Price is 6.94% below SMA20",
+      "RSI neutral (30-70)",
       "Range position: 5% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 128.85,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 125.95,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 124.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 124.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 128.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 128.85,
@@ -269,35 +359,35 @@
         "date": "2026-06-19",
         "close": 110.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 124.335,
         "sma_50": null
       },
       {
         "date": "2026-06-22",
         "close": 117.8,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 123.7825,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 117.9,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 123.38,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 114.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 122.86000000000001,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 115.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 122.36500000000001,
         "sma_50": null
       },
       {
@@ -322,22 +412,57 @@
         "sma_50": null
       },
       {
+        "date": "2026-08-06",
+        "close": 128.5,
+        "volume": 0.0,
+        "sma_20": 120.3475,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 129.0,
+        "volume": 0.0,
+        "sma_20": 120.55250000000001,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 127.0,
+        "volume": 0.0,
+        "sma_20": 120.50250000000001,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 124.5,
+        "volume": 0.0,
+        "sma_20": 120.30250000000001,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-06",
+        "close": 124.5,
+        "volume": 0.0,
+        "sma_20": 120.07750000000001,
+        "sma_50": null
+      },
+      {
         "date": "2026-12-31",
         "close": 111.0,
         "volume": 25733419.0,
-        "sma_20": 119.47250000000001,
+        "sma_20": 119.2775,
         "sma_50": null
       }
     ],
     "current_price": 111.0,
-    "sma_20": 119.47250000000001,
+    "sma_20": 119.2775,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 28.57142857015873,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 37.641974205263644,
+    "rsi_14": 46.153846152741615,
+    "macd": -1.0502450059888986,
+    "macd_signal": -1.485647658621136,
+    "macd_hist": 0.43540265263223743,
+    "volatility_pct": 65.48054688805605,
     "support_90d": 110.0,
     "resistance_90d": 129.0,
     "low_30d": 110.0,
@@ -473,16 +598,6 @@
         "stale": false
       },
       {
-        "title": "Ikenna Obele Joins Executives, Monarchs At Opening Of Zenith Bank\u2019s Ezinifite Branch",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkJrcEJCS2hqakEzNUhaaEhpMS0wSlgySzNON2Fyc2txdlZoSk15MTlJQU1GbFN5LVlqRzBqN0RrdVo0VksydE5mckNycThlRVhnSzQ0SndqWlZ4ODdJcGZJb3Z6ZXY4NzFQcVV6WlZYMEpRajBTWlZMR1FveUR4dXgtOXJLMzA4Z3FiUE95ek9OUUNQTUdGaW5IOHplVVhhX2tvalhjaTNfQQ?oc=5",
-        "published_at": "2026-12-25T08:35:04Z",
-        "date": "2026-12-25",
-        "age_days": 8,
-        "stale": false
-      },
-      {
         "title": "Zenith Bank PLC (ZENITH.ng)",
         "source": "Google News",
         "publisher": "AfricanFinancials",
@@ -490,6 +605,16 @@
         "published_at": "2026-12-24T08:00:00Z",
         "date": "2026-12-24",
         "age_days": 9,
+        "stale": false
+      },
+      {
+        "title": "Zenith Bank Plc Q3 2019 - Earnings Release",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ya1ZXbXk3bXR3QUxlci1nVjFoM1JxbVFId0d6VHcxUldaYV9vRlRUUDVRT0Y3VGJ3Qk9TNWZud0hFcHRxNWZybVJ5YTBfbzlNM3Y2djJ6ZWs5el91T2p6OVRfVHU3azNSYWVFRXl0bWw1Q2RfdUxnRm9Gel9qdw?oc=5",
+        "published_at": "2026-12-22T08:00:00Z",
+        "date": "2026-12-22",
+        "age_days": 11,
         "stale": false
       }
     ],
@@ -507,8 +632,8 @@
     "publishers": [
       "AfricanFinancials",
       "Blueprint Newspapers",
-      "Independent Newspaper Nigeria",
       "Nigeria Communications Week",
+      "Proshare",
       "Simply Wall St",
       "THISDAYLIVE",
       "The Sun Nigeria"
@@ -594,7 +719,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:19.635710Z",
+    "generated_at": "2027-01-02T12:22:22.416527Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

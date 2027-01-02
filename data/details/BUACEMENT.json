@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Thin price history: 1 session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "BUACEMENT",
   "name": "BUA Cement Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 35124232.8,
   "market_cap": 9820662677400.0,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": null,
+  "volatility": null,
+  "history_days": 1,
   "recommendation": "Watch",
   "overall_rating": 5,
   "technical_score": 6,
@@ -24,7 +29,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## BUACEMENT research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 290.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 35,124,232.80\n\n### Fundamental evidence\n- Price: NGN 290.00 (sources kobo: 290.0; ngn_market: 290.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.41% | YTD: not available\n- Volume (conservative): 123,707.00 | Value traded NGN: 35,124,232.80\n- Market cap NGN: 9,820,662,677,400.00 | Shares outstanding: 33,864,354,060.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 173.00 - 460.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-22: N700bn FX suit: CBN asks court to dismiss Dangote, BUA, MAN\u2019s claims\n- Google News \u00b7 2026-12-22: MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals\n- Google News \u00b7 2026-12-22: CBN seeks dismissal of Dangote, BUA, MAN\u2019s N700bn FX forward suit\n- Google News \u00b7 2026-12-22: Manufacturers institute N700bn suit over \u2018cancelled\u2019 FX contracts\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## BUACEMENT research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 290.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 35,124,232.80\n\n### Fundamental evidence\n- Price: NGN 290.00 (sources kobo: 290.0; ngn_market: 290.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.41% | YTD: not available\n- Volume (conservative): 123,707.00 | Value traded NGN: 35,124,232.80\n- Market cap NGN: 9,820,662,677,400.00 | Shares outstanding: 33,864,354,060.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 173.00 - 460.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-22: N700bn FX suit: CBN asks court to dismiss Dangote, BUA, MAN\u2019s claims\n- Google News \u00b7 2026-12-22: MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals\n- Google News \u00b7 2026-12-22: CBN seeks dismissal of Dangote, BUA, MAN\u2019s N700bn FX forward suit\n- Google News \u00b7 2026-12-22: MAN, 23 leading companies sue CBN over cancelled FX contracts\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -71,7 +76,7 @@
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
+    "volatility_pct": null,
     "support_90d": 290.0,
     "resistance_90d": 290.0,
     "low_30d": 290.0,
@@ -187,20 +192,20 @@
         "stale": false
       },
       {
-        "title": "Manufacturers institute N700bn suit over \u2018cancelled\u2019 FX contracts",
+        "title": "MAN, 23 leading companies sue CBN over cancelled FX contracts",
         "source": "Google News",
-        "publisher": "Daily Trust",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORERYMnpmMUtHaGNKaEpGVXI2ZGFMQk5QZmY4a28wb1VteHg5SjZDTVg4Z2VreFN5TGJHbnh6SWY4aHh1M1ZoYjctOGd6eHVWOVZrUmJwNmJ1ZmhkYzlBZktLZXE0d1BjcXE3NHhyTWx4Wmdma1BYRTRvRk02ZnplcmZsdVpTNWFpVnJWNzhacFk?oc=5",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmEwYV80bnNHNVJ1VFVUOXhnZEpRdmlvNlVvMk1hRGR2RkFBVHJjVElBdnRna042cTJwbFlRdXFiTnpWR0pnenVsTEN6aGY4OEttM1JzdXBXU24xd3NXWmRfLWJ0a1BERC12UlZ0NGxkallYdnlCYU85RDBld2JudTNJQUs4ZDJHdXNkdkdiMA?oc=5",
         "published_at": "2026-12-22T08:00:00Z",
         "date": "2026-12-22",
         "age_days": 11,
         "stale": false
       },
       {
-        "title": "MAN, 23 leading companies sue CBN over cancelled FX contracts",
+        "title": "Manufacturers institute N700bn suit over \u2018cancelled\u2019 FX contracts",
         "source": "Google News",
-        "publisher": "The Guardian Nigeria News",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmEwYV80bnNHNVJ1VFVUOXhnZEpRdmlvNlVvMk1hRGR2RkFBVHJjVElBdnRna042cTJwbFlRdXFiTnpWR0pnenVsTEN6aGY4OEttM1JzdXBXU24xd3NXWmRfLWJ0a1BERC12UlZ0NGxkallYdnlCYU85RDBld2JudTNJQUs4ZDJHdXNkdkdiMA?oc=5",
+        "publisher": "Daily Trust",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORERYMnpmMUtHaGNKaEpGVXI2ZGFMQk5QZmY4a28wb1VteHg5SjZDTVg4Z2VreFN5TGJHbnh6SWY4aHh1M1ZoYjctOGd6eHVWOVZrUmJwNmJ1ZmhkYzlBZktLZXE0d1BjcXE3NHhyTWx4Wmdma1BYRTRvRk02ZnplcmZsdVpTNWFpVnJWNzhacFk?oc=5",
         "published_at": "2026-12-22T08:00:00Z",
         "date": "2026-12-22",
         "age_days": 11,
@@ -317,7 +322,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:24.313181Z",
+    "generated_at": "2027-01-02T12:22:26.295675Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 33 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "UBA",
   "name": "United Bank for Africa",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 8965363474.3,
   "market_cap": 1858449171659.3499,
-  "rsi": 45.02617800387049,
-  "volatility": 35.191131004412476,
+  "rsi": 58.37563450946944,
+  "volatility": 39.63067398325739,
+  "history_days": 33,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -24,8 +29,33 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## UBA research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 42.05\n- RSI-14: 45.03; annualised volatility: 35.19%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 8,965,363,474.30\n\n### Fundamental evidence\n- Price: NGN 42.05 (sources kobo: 42.05; ngn_market: 42.05, spread 0.00%, confidence Medium)\n- Change: 2.56% | 7d: 13.34% | YTD: not available\n- Volume (conservative): 214,049,711.00 | Value traded NGN: 8,965,363,474.30\n- Market cap NGN: 1,858,449,171,659.35 | Shares outstanding: 44,196,175,307.00\n- Sector: FINANCIAL SERVICES | 52wk range: 35.10 - 55.20\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Uba Sani: A Transformational Leader at 56\n- Google News \u00b7 2027-01-01: New Year: Uba Sani Pardons Five Inmates, Approves Payment of Fines, Compensation for Over 50 Convicts\n- Google News \u00b7 2027-01-01: Kaduna will reward your performance with re-election, monarch tells Uba Sani\n- Google News \u00b7 2027-01-01: Tinubu pays tribute to Uba Sani on 56th birthday\n- Google News \u00b7 2027-01-01: UBA Locale: How banks can drive SME growth beyond traditional lending\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## UBA research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 42.05\n- RSI-14: 58.38; annualised volatility: 39.63%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 8,965,363,474.30\n\n### Fundamental evidence\n- Price: NGN 42.05 (sources kobo: 42.05; ngn_market: 42.05, spread 0.00%, confidence Medium)\n- Change: 2.56% | 7d: 13.34% | YTD: not available\n- Volume (conservative): 214,049,711.00 | Value traded NGN: 8,965,363,474.30\n- Market cap NGN: 1,858,449,171,659.35 | Shares outstanding: 44,196,175,307.00\n- Sector: FINANCIAL SERVICES | 52wk range: 35.10 - 55.20\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Uba Sani: A Transformational Leader at 56\n- Google News \u00b7 2027-01-01: New Year: Uba Sani Pardons Five Inmates, Approves Payment of Fines, Compensation for Over 50 Convicts\n- Google News \u00b7 2027-01-01: Kaduna will reward your performance with re-election, monarch tells Uba Sani\n- Google News \u00b7 2027-01-01: Tinubu pays tribute to Uba Sani on 56th birthday\n- Google News \u00b7 2027-01-01: UBA Locale: How banks can drive SME growth beyond traditional lending\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 44.3,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 44.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 43.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 43.3,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 43.6,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 44.3,
@@ -137,36 +167,96 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 43.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 43.3,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 43.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 42.05,
       "Volume": 214049711.0
     }
   ],
   "technical": {
-    "history_days": 23,
+    "history_days": 33,
     "returns_pct": {
-      "1d": 7.68,
-      "7d": 4.99,
-      "30d": null,
+      "1d": -2.21,
+      "7d": 6.46,
+      "30d": -2.44,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": 1.61,
+      "sma_20": 1.72,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 7.68,
       "resistance_90d": -5.51
     },
-    "atr_14": 1.1142857142857154,
+    "atr_14": 0.0,
     "volume_latest": 214049711.0,
     "volume_avg_20": 214049711,
     "drawdown_from_90d_high_pct": -5.51,
     "interpretation": [
-      "Price is 1.61% above SMA20",
+      "Price is 1.72% above SMA20",
       "RSI neutral (30-70)",
       "Range position: 55% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 44.3,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 44.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 43.1,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 43.3,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 43.6,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 44.3,
@@ -269,35 +359,35 @@
         "date": "2026-06-19",
         "close": 39.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 42.95,
         "sma_50": null
       },
       {
         "date": "2026-06-22",
         "close": 40.05,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 42.7375,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 40.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 42.5125,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 39.8,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 42.347500000000004,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 39.1,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 42.1375,
         "sma_50": null
       },
       {
@@ -311,7 +401,7 @@
         "date": "2026-06-29",
         "close": 39.5,
         "volume": 0.0,
-        "sma_20": 41.71,
+        "sma_20": 41.709999999999994,
         "sma_50": null
       },
       {
@@ -322,22 +412,57 @@
         "sma_50": null
       },
       {
+        "date": "2026-08-06",
+        "close": 43.5,
+        "volume": 0.0,
+        "sma_20": 41.457499999999996,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 43.3,
+        "volume": 0.0,
+        "sma_20": 41.457499999999996,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 43.1,
+        "volume": 0.0,
+        "sma_20": 41.4325,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 43.0,
+        "volume": 0.0,
+        "sma_20": 41.4075,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-06",
+        "close": 43.0,
+        "volume": 0.0,
+        "sma_20": 41.3925,
+        "sma_50": null
+      },
+      {
         "date": "2026-12-31",
         "close": 42.05,
         "volume": 214049711.0,
-        "sma_20": 41.385000000000005,
+        "sma_20": 41.339999999999996,
         "sma_50": null
       }
     ],
     "current_price": 42.05,
-    "sma_20": 41.385000000000005,
+    "sma_20": 41.339999999999996,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 45.02617800387049,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 35.191131004412476,
+    "rsi_14": 58.37563450946944,
+    "macd": -0.09938684091232375,
+    "macd_signal": -0.4798419898817419,
+    "macd_hist": 0.3804551489694182,
+    "volatility_pct": 39.63067398325739,
     "support_90d": 39.05,
     "resistance_90d": 44.5,
     "low_30d": 39.05,
@@ -618,7 +743,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:26.530593Z",
+    "generated_at": "2027-01-02T12:22:28.476552Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

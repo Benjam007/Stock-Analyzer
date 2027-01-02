@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Thin price history: 1 session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "MTNN",
   "name": "MTN Nigeria Communications Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 1861746993.7,
   "market_cap": 16355541320237.0,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": null,
+  "volatility": null,
+  "history_days": 1,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 6,
@@ -71,7 +76,7 @@
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
+    "volatility_pct": null,
     "support_90d": 779.0,
     "resistance_90d": 779.0,
     "low_30d": 779.0,
@@ -247,21 +252,21 @@
         "stale": false
       },
       {
-        "title": "MTN to Pay 30% of N754bn Spectrum Cost Before Year End, Balance in 2027",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1BybFZTbWpkdHl0dDlob0wyQ3RVd1VBQWx4QlFhbXhMNXc4WDhTVlJaU3RxR3E3RENhdGFXZ1JpbkR0QmFWbVR6ZmRMUElXSkRsUmVhRkNWMkNselE4ZDRDeHhzcS02ZGlvLTdNSUYtQXFUenJlUnhTU1VSRHBCbEx3alF2a2ZTdktlcnNhRHJQSmlBOEdmNkNtRDJpcEU3aDh3TW5ReWQ?oc=5",
-        "published_at": "2026-12-28T09:35:49Z",
-        "date": "2026-12-28",
-        "age_days": 5,
-        "stale": false
-      },
-      {
         "title": "MTN to Pay $540 Million for Additional Spectrum in Nigeria",
         "source": "Google News",
         "publisher": "Bloomberg.com",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONXM3bmJVRXVycFQ3bmNmSExya05ENWhWcF91enJaWmNwRThYaGJ2RFNtbkcwVTR0NHJ5OTVNR0x3NzhuUEFNdmtWLUJwSHE2WnFLdHY3Vk96TS1WV21wSnA0eXFVaE94MXlfYUJNMzlqRE5qWlpMTVpKLWREbUJEMjZJRW1RNUdReUJfREhabUJtTnpNU1plR3FRWE1Xb1AtaFpZd2lnY3N0QnlE?oc=5",
         "published_at": "2026-12-28T08:27:28Z",
+        "date": "2026-12-28",
+        "age_days": 5,
+        "stale": false
+      },
+      {
+        "title": "MTN Secures NCC Approval For N754bn Mafab Spectrum Acquisition",
+        "source": "Google News",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVURuOUtOaUViNkNmQW5KelloLVpXdFFseWl2cWplbl9NWHNnUzFBMlc5bmFnczA0UGhkMUF3d3c3RG0xcDhYWkpFRG8tdlRHbVM3T1Bab3JLaUdZdDFmRElic09nMnZ2VHZEM2Jrdklsc2J1aWRvNWNaTlFzbHE4RHVKdm9aSXItdXliMmxn?oc=5",
+        "published_at": "2026-12-28T07:07:29Z",
         "date": "2026-12-28",
         "age_days": 5,
         "stale": false
@@ -273,7 +278,7 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 3,
+    "tone_score": 4,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -281,7 +286,6 @@
     "publishers": [
       "Bloomberg.com",
       "Brand Communicator",
-      "Business Post Nigeria",
       "Investors King",
       "LEADERSHIP Newspapers",
       "Nairametrics",
@@ -372,7 +376,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:22.213486Z",
+    "generated_at": "2027-01-02T12:22:24.364050Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

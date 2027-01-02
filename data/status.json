@@ -3,7 +3,7 @@
   "analysed": 39,
   "total": 39,
   "reason": "",
-  "generated_at": "2027-01-02T12:12:58.550662Z",
-  "synced_at": "2027-01-02T12:12:58.550662Z",
+  "generated_at": "2027-01-02T12:22:57.806430Z",
+  "synced_at": "2027-01-02T12:22:57.806430Z",
   "autonomy": "Scheduled GitHub Actions runs gather prices, BusinessDay/Google news and Kobo insider previews automatically; LLM synthesis once daily post-close, deterministic fallback otherwise; last-good data with stale banner if a run fails."
 }

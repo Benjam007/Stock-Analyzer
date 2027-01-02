@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 31 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "ACCESSCORP",
   "name": "Access Holdings Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 1786070162.25,
   "market_cap": 1345800962335.5,
-  "rsi": 47.96747966387732,
-  "volatility": 51.73503031206358,
+  "rsi": 61.90476188825397,
+  "volatility": 44.17103134014604,
+  "history_days": 31,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -24,8 +29,33 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## ACCESSCORP research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 24.75\n- RSI-14: 47.97; annualised volatility: 51.74%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,786,070,162.25\n\n### Fundamental evidence\n- Price: NGN 24.75 (sources kobo: 24.75; ngn_market: 24.75, spread 0.00%, confidence Medium)\n- Change: -2.17% | 7d: 1.43% | YTD: not available\n- Volume (conservative): 72,164,451.00 | Value traded NGN: 1,786,070,162.25\n- Market cap NGN: 1,345,800,962,335.50 | Shares outstanding: 54,375,796,458.00\n- Sector: FINANCIAL SERVICES | 52wk range: 21.00 - 36.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Access Holdings Promotes Men\u2019s Health with Free Community Medical Outreach in Lagos\n- Google News \u00b7 2026-12-31: Access Holdings screens 300 Lagos residents in free health outreach\n- Google News \u00b7 2026-12-30: Sterling Financial Outpaces Listed Banking HoldCos with 30.4% Asset Growth\n- Google News \u00b7 2026-12-24: Access Bank Appoints Aziegbe As Executive Director\n- Google News \u00b7 2026-12-24: Access Holdings Plc (ACCESS.ng)\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## ACCESSCORP research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 24.75\n- RSI-14: 61.90; annualised volatility: 44.17%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,786,070,162.25\n\n### Fundamental evidence\n- Price: NGN 24.75 (sources kobo: 24.75; ngn_market: 24.75, spread 0.00%, confidence Medium)\n- Change: -2.17% | 7d: 1.43% | YTD: not available\n- Volume (conservative): 72,164,451.00 | Value traded NGN: 1,786,070,162.25\n- Market cap NGN: 1,345,800,962,335.50 | Shares outstanding: 54,375,796,458.00\n- Sector: FINANCIAL SERVICES | 52wk range: 21.00 - 36.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Access Holdings Promotes Men\u2019s Health with Free Community Medical Outreach in Lagos\n- Google News \u00b7 2026-12-31: Access Holdings screens 300 Lagos residents in free health outreach\n- Google News \u00b7 2026-12-30: Sterling Financial Outpaces Listed Banking HoldCos with 30.4% Asset Growth\n- Google News \u00b7 2026-12-24: Access Bank Appoints Aziegbe As Executive Director\n- Google News \u00b7 2026-12-24: Access Holdings Plc (ACCESS.ng)\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 24.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 24.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 24.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 24.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 24.0,
@@ -132,36 +162,91 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 24.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 24.7,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 24.75,
       "Volume": 72164451.0
     }
   ],
   "technical": {
-    "history_days": 22,
+    "history_days": 31,
     "returns_pct": {
-      "1d": 12.5,
-      "7d": 8.55,
-      "30d": null,
+      "1d": 0.2,
+      "7d": 7.84,
+      "30d": 3.12,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": 4.38,
+      "sma_20": 4.0,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 12.5,
       "resistance_90d": -1.0
     },
-    "atr_14": 0.7928571428571433,
+    "atr_14": 0.0,
     "volume_latest": 72164451.0,
     "volume_avg_20": 72164451,
     "drawdown_from_90d_high_pct": -1.0,
     "interpretation": [
-      "Price is 4.38% above SMA20",
+      "Price is 4.0% above SMA20",
       "RSI neutral (30-70)",
       "Range position: 92% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 24.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 24.0,
@@ -264,35 +349,35 @@
         "date": "2026-06-22",
         "close": 22.8,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 24.0825,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 23.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 24.0325,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 23.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 23.982499999999998,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 23.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 23.932499999999997,
         "sma_50": null
       },
       {
         "date": "2026-06-26",
         "close": 22.95,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 23.880000000000003,
         "sma_50": null
       },
       {
@@ -310,22 +395,50 @@
         "sma_50": null
       },
       {
+        "date": "2026-08-06",
+        "close": 24.5,
+        "volume": 0.0,
+        "sma_20": 23.7,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": 23.75,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": 23.8,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 24.7,
+        "volume": 0.0,
+        "sma_20": 23.785,
+        "sma_50": null
+      },
+      {
         "date": "2026-12-31",
         "close": 24.75,
         "volume": 72164451.0,
-        "sma_20": 23.7125,
+        "sma_20": 23.7975,
         "sma_50": null
       }
     ],
     "current_price": 24.75,
-    "sma_20": 23.7125,
+    "sma_20": 23.7975,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 47.96747966387732,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 51.73503031206358,
+    "rsi_14": 61.90476188825397,
+    "macd": 0.13328302174289774,
+    "macd_signal": -0.08355339121782526,
+    "macd_hist": 0.216836412960723,
+    "volatility_pct": 44.17103134014604,
     "support_90d": 22.0,
     "resistance_90d": 25.0,
     "low_30d": 22.0,
@@ -593,7 +706,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:28.509607Z",
+    "generated_at": "2027-01-02T12:22:30.275826Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

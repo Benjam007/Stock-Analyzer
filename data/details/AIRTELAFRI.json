@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Thin price history: 1 session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "AIRTELAFRI",
   "name": "Airtel Africa Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 209724068.6,
   "market_cap": 23519263742332.8,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": null,
+  "volatility": null,
+  "history_days": 1,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 6,
@@ -71,7 +76,7 @@
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
+    "volatility_pct": null,
     "support_90d": 6258.2,
     "resistance_90d": 6258.2,
     "low_30d": 6258.2,
@@ -302,7 +307,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:35.483141Z",
+    "generated_at": "2027-01-02T12:22:36.553874Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

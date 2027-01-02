@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 31 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "FIRSTHOLDCO",
   "name": "First HoldCo Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 1211596834.1,
   "market_cap": 4911302989116.0,
-  "rsi": 77.18478985846485,
-  "volatility": 305.4835620998439,
+  "rsi": 84.82404691907986,
+  "volatility": 184.70809293397352,
+  "history_days": 31,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 5,
@@ -24,8 +29,33 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIRSTHOLDCO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 108.00\n- RSI-14: 77.18; annualised volatility: 305.48%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,211,596,834.10\n\n### Fundamental evidence\n- Price: NGN 108.00 (sources kobo: 108.0; ngn_market: 108.0, spread 0.00%, confidence Medium)\n- Change: 6.82% | 7d: 4.85% | YTD: not available\n- Volume (conservative): 11,576,251.00 | Value traded NGN: 1,211,596,834.10\n- Market cap NGN: 4,911,302,989,116.00 | Shares outstanding: 45,475,027,677.00\n- Sector: FINANCIAL SERVICES | 52wk range: 40.60 - 165.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Otedola-linked firm buys \u20a612.63bn First HoldCo shares\n- Google News \u00b7 2026-12-31: Otedola acquires additional N12.63bn shares in FirstHoldCo\n- Google News \u00b7 2026-12-31: Otedola Buys Additional N12.63bn First HoldCo Shares\n- Google News \u00b7 2026-12-30: Billionaire Otedola raises First HoldCo stake to 26.95%\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## FIRSTHOLDCO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 108.00\n- RSI-14: 84.82; annualised volatility: 184.71%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,211,596,834.10\n\n### Fundamental evidence\n- Price: NGN 108.00 (sources kobo: 108.0; ngn_market: 108.0, spread 0.00%, confidence Medium)\n- Change: 6.82% | 7d: 4.85% | YTD: not available\n- Volume (conservative): 11,576,251.00 | Value traded NGN: 1,211,596,834.10\n- Market cap NGN: 4,911,302,989,116.00 | Shares outstanding: 45,475,027,677.00\n- Sector: FINANCIAL SERVICES | 52wk range: 40.60 - 165.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Otedola-linked firm buys \u20a612.63bn First HoldCo shares\n- Google News \u00b7 2026-12-31: Otedola acquires additional N12.63bn shares in FirstHoldCo\n- Google News \u00b7 2026-12-31: Otedola Buys Additional N12.63bn First HoldCo Shares\n- Google News \u00b7 2026-12-30: Billionaire Otedola raises First HoldCo stake to 26.95%\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 67.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 62.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 58.25,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 62.15,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 62.0,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 67.0,
@@ -132,36 +162,91 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 63.6,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 69.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 67.25,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 69.0,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 108.0,
       "Volume": 11576251.0
     }
   ],
   "technical": {
-    "history_days": 22,
+    "history_days": 31,
     "returns_pct": {
-      "1d": 84.62,
+      "1d": 56.52,
       "7d": 78.51,
-      "30d": null,
+      "30d": 61.19,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": 68.19,
+      "sma_20": 65.25,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 96.36,
       "resistance_90d": 0.0
     },
-    "atr_14": 2.9857142857142867,
+    "atr_14": 0.0,
     "volume_latest": 11576251.0,
     "volume_avg_20": 11576251,
     "drawdown_from_90d_high_pct": 0.0,
     "interpretation": [
-      "Price is 68.19% above SMA20",
+      "Price is 65.25% above SMA20",
       "RSI overbought zone (>70): chase risk",
       "Range position: 100% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 67.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 62.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 58.25,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 62.15,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 62.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 67.0,
@@ -264,35 +349,35 @@
         "date": "2026-06-22",
         "close": 60.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 62.8325,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 61.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 62.532500000000006,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 61.1,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 62.4625,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 60.9,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 62.595000000000006,
         "sma_50": null
       },
       {
         "date": "2026-06-26",
         "close": 60.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 62.5125,
         "sma_50": null
       },
       {
@@ -310,22 +395,50 @@
         "sma_50": null
       },
       {
+        "date": "2026-08-06",
+        "close": 63.6,
+        "volume": 0.0,
+        "sma_20": 61.99249999999999,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 69.0,
+        "volume": 0.0,
+        "sma_20": 62.529999999999994,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 67.25,
+        "volume": 0.0,
+        "sma_20": 62.785000000000004,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 69.0,
+        "volume": 0.0,
+        "sma_20": 63.135000000000005,
+        "sma_50": null
+      },
+      {
         "date": "2026-12-31",
         "close": 108.0,
         "volume": 11576251.0,
-        "sma_20": 64.2125,
+        "sma_20": 65.35499999999999,
         "sma_50": null
       }
     ],
     "current_price": 108.0,
-    "sma_20": 64.2125,
+    "sma_20": 65.35499999999999,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 77.18478985846485,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 305.4835620998439,
+    "rsi_14": 84.82404691907986,
+    "macd": 3.9229104848604806,
+    "macd_signal": 0.29213948705426585,
+    "macd_hist": 3.6307709978062146,
+    "volatility_pct": 184.70809293397352,
     "support_90d": 55.0,
     "resistance_90d": 108.0,
     "low_30d": 55.0,
@@ -471,6 +584,16 @@
         "stale": false
       },
       {
+        "title": "Sterling Financial Outpaces Listed Banking HoldCos with 30.4% Asset Growth",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS09LcFZfZjhRckIyNjZCSmZ1ZGRKZzZRRzREN19aNjNtbnFaSEJOOEhpVzAwUXNSUWdWaFZOc1ZwQ1ZQN01aMUtxOHhNUy1YUjFFUHhELTk4T0psOEZtaUdWMWkwWXNrM3A4VkYzWTlsZjBOVDVhVVhjNi1BdXJPRTI4cmxOeWgycWRwUFE2Ql9SSVliV2Nab3ZZYTNpNjNvYnR4aG1kblZLczFUR1FWcQ?oc=5",
+        "published_at": "2026-12-30T08:00:00Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
+      },
+      {
         "title": "Billionaires Aliko Dangote and Femi Otedola lead Nigeria's most profitable companies in 2026",
         "source": "Google News",
         "publisher": "Billionaires.Africa",
@@ -491,23 +614,13 @@
         "stale": false
       },
       {
-        "title": "Nigerian billionaire Femi Otedola's FirstBank keeps CEO Olusegun Alebiosu for three more years",
+        "title": "FirstBank Extends CEO Olusegun Alebiosu\u2019s Mandate For Three More Years",
         "source": "Google News",
-        "publisher": "Billionaires.Africa",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNHF6eGFnSDNwMzUtaEFwVk9ZbUpDbEVSdWJ6dkFVRHlwMHpzVXQ0eWZjTG5EV01hWDdQQm9fa3ZNOGU5bldLRW5ycVNPeG91SERPLVZGaWEtM2VoWm5IdGxLc2RoUHBUMlBTWDd2RnptWWhWSDNYOHdxNFdOQnVpVWhFdFcyaE9GOWxXVnhrXzdmbVhrVElIWFJwcGRUdFpIc1N2SFFzdzhabDFjWTZDT0h4MWdJMVNLMzc3NEhwT2FOc1NuOHdTVlY0eW5QaS1SY1hR?oc=5",
-        "published_at": "2026-12-24T23:05:56Z",
-        "date": "2026-12-24",
-        "age_days": 8,
-        "stale": false
-      },
-      {
-        "title": "FirstBank Renews Olusegun Alebiosu's Term as MD/CEO for Three More Years",
-        "source": "Google News",
-        "publisher": "Nigerian Bulletin",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVROMWVrYlhZWXBIazlRNndSM2ZpSkRod2EtRnMwSmU2bWxodTlZM2FtMXByTHFvY19PMk1FRHVQRFF1Tlg5QWF2OXR1UV9WZnF1V0xHQl9GU0xjYWpMcFhDZlc3SzI4TXVoRE9uWW5VZlVaNnB6UjdBaEJUZnh3N1pFeEdvanVSbFlXRXZscWlVeFFvY0hjSERraHNqVkdRTUEzRHlIY1NMNE5Ra1BKTg?oc=5",
-        "published_at": "2026-12-24T15:36:53Z",
-        "date": "2026-12-24",
-        "age_days": 8,
+        "publisher": "P.M.EXPRESS",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjBBdGF3OTNPQnd3UlpUbDJjMlV6c1pYTjM0dGRZQ3lMSTk1dkQyTUR4QkxObWFKLVNVVFdoNzRobk9OWndJWWtZV2xTLU8wME93UnpVd2c4T3RfRnFjTFl1UEhvTVZiZkxvLW50cXNsQk5hdTk3UjdEQjlfaFhaazQyUVRydDVTT3FTQ0ZiS0RSMFg4dVFKUWFR?oc=5",
+        "published_at": "2026-12-26T05:06:06Z",
+        "date": "2026-12-26",
+        "age_days": 7,
         "stale": false
       },
       {
@@ -527,7 +640,7 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 4,
+    "tone_score": 5,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -537,7 +650,8 @@
       "Daily Report Nigeria",
       "Encomium Magazine",
       "Nairametrics",
-      "Nigerian Bulletin",
+      "P.M.EXPRESS",
+      "PM News Nigeria",
       "Premium Times Nigeria",
       "Punch Newspapers",
       "QED.NG",
@@ -624,7 +738,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:27.537041Z",
+    "generated_at": "2027-01-02T12:22:29.376612Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

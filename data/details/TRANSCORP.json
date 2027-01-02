@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 31 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "TRANSCORP",
   "name": "Transnational Corporation Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 46509967.85,
   "market_cap": 339410718971.6,
-  "rsi": 25.833333331826395,
-  "volatility": 82.20090610930025,
+  "rsi": 38.65671641629494,
+  "volatility": 105.07859770818821,
+  "history_days": 31,
   "recommendation": "Watch",
   "overall_rating": 4,
   "technical_score": 4,
@@ -24,8 +29,33 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 25.83; annualised volatility: 82.20%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Tony O. Elumelu, CFR\n- Google News \u00b7 2027-01-01: Nigeria\u2019s Worst-Performing Stocks of 2026\n- Google News \u00b7 2027-01-01: Elumelu assumes office as Seplat Energy chairman\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2027-01-01: NGX: Investors Gain N131trn In 2026\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 38.66; annualised volatility: 105.08%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Tony O. Elumelu, CFR\n- Google News \u00b7 2027-01-01: Nigeria\u2019s Worst-Performing Stocks of 2026\n- Google News \u00b7 2027-01-01: Elumelu assumes office as Seplat Energy chairman\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2027-01-01: NGX: Investors Gain N131trn In 2026\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 46.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 46.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 44.85,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 45.9,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 46.0,
@@ -132,36 +162,91 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 45.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 46.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 45.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 45.0,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 33.4,
       "Volume": 1437348.0
     }
   ],
   "technical": {
-    "history_days": 22,
+    "history_days": 31,
     "returns_pct": {
-      "1d": -16.29,
+      "1d": -25.78,
       "7d": -19.52,
-      "30d": null,
+      "30d": -27.39,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": -21.89,
+      "sma_20": -22.17,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 0.0,
       "resistance_90d": -28.78
     },
-    "atr_14": 0.7535714285714289,
+    "atr_14": 0.0,
     "volume_latest": 1437348.0,
     "volume_avg_20": 1437348,
     "drawdown_from_90d_high_pct": -28.78,
     "interpretation": [
-      "Price is 21.89% below SMA20",
-      "RSI oversold zone (<30): falling-knife check",
+      "Price is 22.17% below SMA20",
+      "RSI neutral (30-70)",
       "Range position: 0% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 46.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 46.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 44.85,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 43.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 45.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 46.0,
@@ -264,35 +349,35 @@
         "date": "2026-06-22",
         "close": 41.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 44.527499999999996,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 43.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 44.3775,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 43.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 44.2275,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 40.05,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 43.9875,
         "sma_50": null
       },
       {
         "date": "2026-06-26",
         "close": 41.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 43.9125,
         "sma_50": null
       },
       {
@@ -310,22 +395,50 @@
         "sma_50": null
       },
       {
+        "date": "2026-08-06",
+        "close": 45.9,
+        "volume": 0.0,
+        "sma_20": 43.3825,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 46.9,
+        "volume": 0.0,
+        "sma_20": 43.485,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 45.0,
+        "volume": 0.0,
+        "sma_20": 43.584999999999994,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 45.0,
+        "volume": 0.0,
+        "sma_20": 43.54,
+        "sma_50": null
+      },
+      {
         "date": "2026-12-31",
         "close": 33.4,
         "volume": 1437348.0,
-        "sma_20": 42.7575,
+        "sma_20": 42.915,
         "sma_50": null
       }
     ],
     "current_price": 33.4,
-    "sma_20": 42.7575,
+    "sma_20": 42.915,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 25.833333331826395,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 82.20090610930025,
+    "rsi_14": 38.65671641629494,
+    "macd": -0.9511212249025647,
+    "macd_signal": -0.650674705643449,
+    "macd_hist": -0.3004465192591157,
+    "volatility_pct": 105.07859770818821,
     "support_90d": 33.4,
     "resistance_90d": 46.9,
     "low_30d": 33.4,
@@ -511,12 +624,12 @@
         "stale": false
       },
       {
-        "title": "Nigeria\u2019s PMI Climbs to 54.6 Points in December 2026 as Industry Drives Seventh Month of Expansion",
+        "title": "NNPC Delivers First Gas To Abuja Through AKK Pipeline, Signs 430MW Power Deals -",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHFnRHJFTl84TzZFSmxyTnozNUFyQk5TV2U3RU5rNFB4aTN3ZUZKaUcxX0tvdjVtVjFqRzJPWGFIa0ZjV0x1QmhGUnB0VkdZWmNVUi1Hb1Y2RjFSX3ZkampuelVHV1pDeVhXd3dZNE1yNEI5OTZSdXgtWEVpZVhZVG1ESXptNldpR2p3Z3FIeUVwREdPQ2poS0xLQkdWM0k3SVd2al9QcF9QU3FkcUc4ODZmcExqUDUzS2tqNjNndGEwQ0Y1dHc?oc=5",
-        "published_at": "2026-12-23T22:20:36Z",
-        "date": "2026-12-23",
+        "publisher": "TVC News",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWxMbFdHNHQ2S0ItQlRPOFFLLW1SZjJkdkxBQWRxM0Vla0YtdjJIQVluWEJnS1l5MEduOWZ0UDNCeVFydEJQUEd0UldnbkpzbkZlMmlhRWVJbmdTN1UtOTItdlJPa2FmMEE5RkZyVzVHNnNGV09jem05LXhmVWZDSl9yTjQ5RUE2S2pqbHFBc09yMGVMQXpMRDF6M0VBYlNEVEl3?oc=5",
+        "published_at": "2026-12-24T08:00:00Z",
+        "date": "2026-12-24",
         "age_days": 9,
         "stale": false
       }
@@ -527,7 +640,7 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -539,6 +652,7 @@
       "PM News Nigeria",
       "Proshare",
       "Punch Newspapers",
+      "TVC News",
       "The Nation Newspaper",
       "The Tony Elumelu Foundation"
     ],
@@ -623,7 +737,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:39.476071Z",
+    "generated_at": "2027-01-02T12:22:40.434532Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

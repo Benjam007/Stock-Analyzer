@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Thin price history: 1 session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "STANBIC",
   "name": "Stanbic IBTC Holdings Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 1023701324.4,
   "market_cap": 2623791925590.0,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": null,
+  "volatility": null,
+  "history_days": 1,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 6,
@@ -24,7 +29,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## STANBIC research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 165.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,023,701,324.40\n\n### Fundamental evidence\n- Price: NGN 165.00 (sources kobo: 165.0; ngn_market: 165.0, spread 0.00%, confidence Medium)\n- Change: 3.77% | 7d: 3.77% | YTD: not available\n- Volume (conservative): 6,214,929.00 | Value traded NGN: 1,023,701,324.40\n- Market cap NGN: 2,623,791,925,590.00 | Shares outstanding: 15,901,769,246.00\n- Sector: FINANCIAL SERVICES | 52wk range: 96.00 - 188.55\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: How Nigeria\u2019s Stocks Worth Over One Trillion performed in 2026\n- Google News \u00b7 2027-01-01: Equities Rebound As Investors Gain N4.25trn\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n- Google News \u00b7 2026-12-31: Rating Firm Upgrades Stanbic IBTC Insurance To A+\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## STANBIC research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 165.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,023,701,324.40\n\n### Fundamental evidence\n- Price: NGN 165.00 (sources kobo: 165.0; ngn_market: 165.0, spread 0.00%, confidence Medium)\n- Change: 3.77% | 7d: 3.77% | YTD: not available\n- Volume (conservative): 6,214,929.00 | Value traded NGN: 1,023,701,324.40\n- Market cap NGN: 2,623,791,925,590.00 | Shares outstanding: 15,901,769,246.00\n- Sector: FINANCIAL SERVICES | 52wk range: 96.00 - 188.55\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: How Nigeria\u2019s Stocks Worth Over One Trillion performed in 2026\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n- Google News \u00b7 2026-12-31: Rating Firm Upgrades Stanbic IBTC Insurance To A+\n- Google News \u00b7 2026-12-31: Bulls Make Cautious Return As Stock Market Gains N61bn\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -71,7 +76,7 @@
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
+    "volatility_pct": null,
     "support_90d": 165.0,
     "resistance_90d": 165.0,
     "low_30d": 165.0,
@@ -154,16 +159,6 @@
         "published_at": "2027-01-02T09:18:03Z",
         "date": "2027-01-02",
         "age_days": 0,
-        "stale": false
-      },
-      {
-        "title": "Equities Rebound As Investors Gain N4.25trn",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4VmFuZFdRc2JZNFI1cHR4OEs5c2Rvc2VleHlZY2ZIRGM0ZjNpZS13N2xEdnlsS2NuR21xeHNKYWhGQy1PY1ZIOUN1QUM1WGpaUVQxNms1QkRDaVY3UGF3Z2hGMS10LWpnRUJqd2pxMEM1WGJJ?oc=5",
-        "published_at": "2027-01-01T11:39:37Z",
-        "date": "2027-01-01",
-        "age_days": 1,
         "stale": false
       },
       {
@@ -265,6 +260,16 @@
         "date": "2026-12-30",
         "age_days": 3,
         "stale": false
+      },
+      {
+        "title": "Stanbic IBTC Gives Wealth Preservation Strategies for Lasting Generational Legacies",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjR5d2xpMGE5ZEpEdGlHcUUzZHpiWFI5UlR6aU9CUWVYNmF2WTRtcHBWQWc3dUVIUHdFM1VXRXhpNU5DejdGVE5tb3lJM2hRTjFUNVBRdFBybklqRC1fYzFKTGlJSUNZWTdMLXVFYXh2bmgweTN3ZG9KUUNfemZFZGtldHUzLV9QVlRLM0ljZ3ZKLW12RkhyZENKNnQtelFDSWI5NlB4UFBsSTBtdlc5Ny1md0RKV1E?oc=5",
+        "published_at": "2026-12-29T13:52:07Z",
+        "date": "2026-12-29",
+        "age_days": 3,
+        "stale": false
       }
     ],
     "headline_count": 12,
@@ -280,6 +285,7 @@
     ],
     "publishers": [
       "Billionaires.Africa",
+      "Business Post Nigeria",
       "Encomium Magazine",
       "LEADERSHIP Newspapers",
       "Nairametrics",
@@ -327,7 +333,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:37.418649Z",
+    "generated_at": "2027-01-02T12:22:38.426430Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

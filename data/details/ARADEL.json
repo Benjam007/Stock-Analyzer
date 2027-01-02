@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Thin price history: 1 session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "ARADEL",
   "name": "Aradel Holdings Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 1570498373.3,
   "market_cap": 4566431422360.0,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": null,
+  "volatility": null,
+  "history_days": 1,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 6,
@@ -71,7 +76,7 @@
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
+    "volatility_pct": null,
     "support_90d": 1051.0,
     "resistance_90d": 1051.0,
     "low_30d": 1051.0,
@@ -247,6 +252,16 @@
         "stale": false
       },
       {
+        "title": "Aradel Holdings Plc Marks Three Decades of Sustained Growth at 31st Annual General Meeting",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPanB5M01oSEQ2cXZiTXJFYzRYQXBUZFMtNXRsZFhfRElZN0p0eXZOeThqXzhKTUVQUzcwUDVGWU5uWkJBdFJHQk5YcjNWb21zZk9MS3V2SGJnX1RDelFpbFBLYU95OTN2Z3o1bWRyUGF1RUxBeE5BTzMyOC1BMmhxMTk0eV9fQWdUbERTWXdTYlQ0RTJ4UHRtdEJEOWpZbHNWcDVTMTRtU0xTdDVCa3drcHdkajhsa0dnX2hNY1RtVjhRWTg5aWxCRUItWGJTTEZjTlpVbFVQRGh5WXBhQWh2ZE1qcFROQW9QQ1U3MXBhV09sWkVZcmRJRmNCYU9QMzh0ZDUwUHRmaE1Fdw?oc=5",
+        "published_at": "2026-12-25T11:18:38Z",
+        "date": "2026-12-25",
+        "age_days": 8,
+        "stale": false
+      },
+      {
         "title": "Aradel offered at half its peak in NGX midday trading | Kanyi Daily News",
         "source": "Google News",
         "publisher": "Kanyi Daily News",
@@ -254,16 +269,6 @@
         "published_at": "2026-12-23T15:51:13Z",
         "date": "2026-12-23",
         "age_days": 9,
-        "stale": false
-      },
-      {
-        "title": "Nigeria\u2019s Financial Market Offerings this Week from December 23, 2026",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaDFsS0RUcXhTd0Z6ZVV4OHR1TGJiRk9KRTRxdThnMUxlcUZIWTlnc2xZRnRybC1CZmFXaC1vX1kzUmM1QW9ucktHcmpxMktOZWJJaDZmc3pKYzJZd1ZwSHRINnFyQ1NQaVNDb0tLS1NZRVI5WDdHWktjT3RJQUlVRjl6M29LenBZTTRhYmZ1eU9xN1hWNGthQUFXcHBTeXRDZ0ZV?oc=5",
-        "published_at": "2026-12-23T08:00:00Z",
-        "date": "2026-12-23",
-        "age_days": 10,
         "stale": false
       }
     ],
@@ -273,7 +278,7 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -369,7 +374,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:40.379438Z",
+    "generated_at": "2027-01-02T12:22:41.288689Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

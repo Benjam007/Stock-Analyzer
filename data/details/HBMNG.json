@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 31 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "HBMNG",
   "name": "HBM Nigeria Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 528603694.6,
   "market_cap": 5858405221895.2,
-  "rsi": 69.09090908987457,
-  "volatility": 83.04855857303889,
+  "rsi": 67.64397905659999,
+  "volatility": 64.13152674592116,
+  "history_days": 31,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 6,
@@ -24,8 +29,33 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## HBMNG research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 363.70\n- RSI-14: 69.09; annualised volatility: 83.05%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 528,603,694.60\n\n### Fundamental evidence\n- Price: NGN 363.70 (sources kobo: 363.7; ngn_market: 363.7, spread 0.00%, confidence Medium)\n- Change: 5.42% | 7d: 12.74% | YTD: not available\n- Volume (conservative): 1,492,603.00 | Value traded NGN: 528,603,694.60\n- Market cap NGN: 5,858,405,221,895.20 | Shares outstanding: 16,107,795,496.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.00 - 389.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: HBM empowers PWDs with entrepreneurial skills\n- Google News \u00b7 2026-12-30: Market Cap Gains N379bn on Demand for HBM, 28 Others\n- Google News \u00b7 2026-12-28: HBM Nigeria trains 120 persons with disabilities in vocational, entrepreneurial skills\n- Google News \u00b7 2026-12-28: Firm empowers 120 PWDs in vocational skills, others in Lagos\n- Google News \u00b7 2026-12-22: HBM Nigeria Empowers 80 Lagos Women With Construction, Entrepreneurship Skills\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## HBMNG research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 363.70\n- RSI-14: 67.64; annualised volatility: 64.13%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 528,603,694.60\n\n### Fundamental evidence\n- Price: NGN 363.70 (sources kobo: 363.7; ngn_market: 363.7, spread 0.00%, confidence Medium)\n- Change: 5.42% | 7d: 12.74% | YTD: not available\n- Volume (conservative): 1,492,603.00 | Value traded NGN: 528,603,694.60\n- Market cap NGN: 5,858,405,221,895.20 | Shares outstanding: 16,107,795,496.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.00 - 389.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: HBM empowers PWDs with entrepreneurial skills\n- Google News \u00b7 2026-12-30: Market Cap Gains N379bn on Demand for HBM, 28 Others\n- Google News \u00b7 2026-12-28: HBM Nigeria trains 120 persons with disabilities in vocational, entrepreneurial skills\n- Google News \u00b7 2026-12-28: Firm empowers 120 PWDs in vocational skills, others in Lagos\n- Google News \u00b7 2026-12-22: HBM Nigeria Empowers 80 Lagos Women With Construction, Entrepreneurship Skills\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 342.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 342.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 307.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 320.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 342.0,
@@ -132,36 +162,91 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 328.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 363.7,
       "Volume": 1492603.0
     }
   ],
   "technical": {
-    "history_days": 22,
+    "history_days": 31,
     "returns_pct": {
-      "1d": 19.87,
-      "7d": 15.09,
-      "30d": null,
+      "1d": 10.21,
+      "7d": 14.59,
+      "30d": 6.35,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": 12.36,
+      "sma_20": 11.84,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 19.87,
       "resistance_90d": 0.0
     },
-    "atr_14": 2.249999999999996,
+    "atr_14": 0.0,
     "volume_latest": 1492603.0,
     "volume_avg_20": 1492603,
     "drawdown_from_90d_high_pct": 0.0,
     "interpretation": [
-      "Price is 12.36% above SMA20",
+      "Price is 11.84% above SMA20",
       "RSI neutral (30-70)",
       "Range position: 100% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 342.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 342.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 307.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 320.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 342.0,
@@ -264,35 +349,35 @@
         "date": "2026-06-22",
         "close": 316.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 327.645,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 317.4,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 326.415,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 317.4,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 325.185,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 317.4,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 325.66,
         "sma_50": null
       },
       {
         "date": "2026-06-26",
         "close": 317.4,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 325.53000000000003,
         "sma_50": null
       },
       {
@@ -310,22 +395,50 @@
         "sma_50": null
       },
       {
+        "date": "2026-08-06",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": 322.0,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": 323.10499999999996,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 328.0,
+        "volume": 0.0,
+        "sma_20": 323.505,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": 323.505,
+        "sma_50": null
+      },
+      {
         "date": "2026-12-31",
         "close": 363.7,
         "volume": 1492603.0,
-        "sma_20": 323.685,
+        "sma_20": 325.18999999999994,
         "sma_50": null
       }
     ],
     "current_price": 363.7,
-    "sma_20": 323.685,
+    "sma_20": 325.18999999999994,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 69.09090908987457,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 83.04855857303889,
+    "rsi_14": 67.64397905659999,
+    "macd": 1.3949039573550976,
+    "macd_signal": -2.741732597426492,
+    "macd_hist": 4.13663655478159,
+    "volatility_pct": 64.13152674592116,
     "support_90d": 303.4,
     "resistance_90d": 363.7,
     "low_30d": 303.4,
@@ -552,7 +665,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:32.449383Z",
+    "generated_at": "2027-01-02T12:22:33.761703Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

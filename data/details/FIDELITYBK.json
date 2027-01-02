@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 31 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "FIDELITYBK",
   "name": "Fidelity Bank Plc",
   "market": "NGX",
@@ -12,9 +16,10 @@
   ],
   "value_traded": 422932582.20000005,
   "market_cap": 1269797400000.0,
-  "rsi": 52.17391302759927,
-  "volatility": 47.93372970114848,
-  "recommendation": "Entry zone",
+  "rsi": 63.82978721502939,
+  "volatility": 50.967802815541376,
+  "history_days": 31,
+  "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 7,
   "fundamental_score": 6,
@@ -24,8 +29,33 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## FIDELITYBK research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 20.10\n- RSI-14: 52.17; annualised volatility: 47.93%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 422,932,582.20\n\n### Fundamental evidence\n- Price: NGN 20.10 (sources kobo: 20.1; ngn_market: 20.1, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 1.01% | YTD: not available\n- Volume (conservative): 21,041,422.00 | Value traded NGN: 422,932,582.20\n- Market cap NGN: 1,269,797,400,000.00 | Shares outstanding: 63,174,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 17.50 - 24.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Stanley Chiedoziem Amuchie: Fidelity Bank\u2019s Powerful New CEO After 30 Years\n- Google News \u00b7 2027-01-02: FidBank UK Broadens Investment Pathways for Nigerians into the UK Market\n- Google News \u00b7 2027-01-01: Amuchie assumes duty as Fidelity Bank Managing Director and CEO\n- Google News \u00b7 2026-12-30: Obi\u2019s Account Controversy: Rufai Oseni Fires Back at Critics as Fidelity Bank Confirms Letter\n- Google News \u00b7 2026-12-30: Fidelity Bank Restores Power Supply to Charity Home after 18years\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## FIDELITYBK research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 20.10\n- RSI-14: 63.83; annualised volatility: 50.97%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 422,932,582.20\n\n### Fundamental evidence\n- Price: NGN 20.10 (sources kobo: 20.1; ngn_market: 20.1, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 1.01% | YTD: not available\n- Volume (conservative): 21,041,422.00 | Value traded NGN: 422,932,582.20\n- Market cap NGN: 1,269,797,400,000.00 | Shares outstanding: 63,174,000,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 17.50 - 24.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Stanley Chiedoziem Amuchie: Fidelity Bank\u2019s Powerful New CEO After 30 Years\n- Google News \u00b7 2027-01-02: FidBank UK Broadens Investment Pathways for Nigerians into the UK Market\n- Google News \u00b7 2027-01-01: Amuchie assumes duty as Fidelity Bank Managing Director and CEO\n- Google News \u00b7 2026-12-30: Obi\u2019s Account Controversy: Rufai Oseni Fires Back at Critics as Fidelity Bank Confirms Letter\n- Google News \u00b7 2026-12-30: Fidelity Bank Restores Power Supply to Charity Home after 18years\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 20.25,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 21.05,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 20.65,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 20.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 20.7,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 20.25,
@@ -132,36 +162,91 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 20.6,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 20.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 19.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 20.0,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 20.1,
       "Volume": 21041422.0
     }
   ],
   "technical": {
-    "history_days": 22,
+    "history_days": 31,
     "returns_pct": {
-      "1d": 10.14,
-      "7d": 12.29,
-      "30d": null,
+      "1d": 0.5,
+      "7d": 10.44,
+      "30d": -0.74,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": 4.84,
+      "sma_20": 5.13,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 12.29,
       "resistance_90d": -4.51
     },
-    "atr_14": 0.6500000000000006,
+    "atr_14": 0.0,
     "volume_latest": 21041422.0,
     "volume_avg_20": 21041422,
     "drawdown_from_90d_high_pct": -4.51,
     "interpretation": [
-      "Price is 4.84% above SMA20",
+      "Price is 5.13% above SMA20",
       "RSI neutral (30-70)",
       "Range position: 70% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 20.25,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 21.05,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 20.65,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 20.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 20.7,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 20.25,
@@ -264,35 +349,35 @@
         "date": "2026-06-22",
         "close": 17.9,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 19.9,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 18.15,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 19.794999999999998,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 18.15,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 19.65,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 18.2,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 19.5275,
         "sma_50": null
       },
       {
         "date": "2026-06-26",
         "close": 18.2,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 19.4375,
         "sma_50": null
       },
       {
@@ -306,26 +391,54 @@
         "date": "2026-06-30",
         "close": 18.25,
         "volume": 0.0,
-        "sma_20": 19.22,
+        "sma_20": 19.220000000000002,
+        "sma_50": null
+      },
+      {
+        "date": "2026-08-06",
+        "close": 20.6,
+        "volume": 0.0,
+        "sma_20": 19.197499999999998,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 20.4,
+        "volume": 0.0,
+        "sma_20": 19.185,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 19.9,
+        "volume": 0.0,
+        "sma_20": 19.18,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 20.0,
+        "volume": 0.0,
+        "sma_20": 19.145,
         "sma_50": null
       },
       {
         "date": "2026-12-31",
         "close": 20.1,
         "volume": 21041422.0,
-        "sma_20": 19.1725,
+        "sma_20": 19.12,
         "sma_50": null
       }
     ],
     "current_price": 20.1,
-    "sma_20": 19.1725,
+    "sma_20": 19.12,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 52.17391302759927,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 47.93372970114848,
+    "rsi_14": 63.82978721502939,
+    "macd": -0.006725448522033162,
+    "macd_signal": -0.24937289717140307,
+    "macd_hist": 0.2426474486493699,
+    "volatility_pct": 50.967802815541376,
     "support_90d": 17.9,
     "resistance_90d": 21.05,
     "low_30d": 17.9,
@@ -552,7 +665,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:36.385956Z",
+    "generated_at": "2027-01-02T12:22:37.464653Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

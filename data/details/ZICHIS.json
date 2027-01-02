@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Thin price history: 1 session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "ZICHIS",
   "name": "Zichis Agro Allied Industries Plc",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 5460140.0,
   "market_cap": 16800000000.0,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": null,
+  "volatility": null,
+  "history_days": 1,
   "recommendation": "Watch",
   "overall_rating": 5,
   "technical_score": 6,
@@ -71,7 +76,7 @@
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
+    "volatility_pct": null,
     "support_90d": 14.0,
     "resistance_90d": 14.0,
     "low_30d": 14.0,
@@ -183,7 +188,7 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGJQOGFqQ1UzSVoyM1UybzNzYlJBQVA5RTgtaW9maUtxSXFsVzlyS3p6cFl2T25iQkVKWXdLbE5HcXE3di1WUHBERkpWYXQ4N1ZpSjZQN3RhRWJ3R2FsS0duNlhWdWVYaXlGZHVjSjRSMnFQcUlVMjhWemlLSEFLRHh5YUtLbEhoeWFabk0tQQ?oc=5",
         "published_at": "2027-01-01T12:19:27Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -365,7 +370,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:53.215055Z",
+    "generated_at": "2027-01-02T12:22:53.158707Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

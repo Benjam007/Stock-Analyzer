@@ -1,0 +1,162 @@
+{
+  "days": {
+    "2027-01-02": {
+      "ZENITHBANK": {
+        "close": 111.0,
+        "volume": null
+      },
+      "GTCO": {
+        "close": 115.0,
+        "volume": null
+      },
+      "MTNN": {
+        "close": 779.0,
+        "volume": null
+      },
+      "DANGCEM": {
+        "close": 1309.7,
+        "volume": null
+      },
+      "BUACEMENT": {
+        "close": 290.0,
+        "volume": null
+      },
+      "SEPLAT": {
+        "close": 15918.6,
+        "volume": null
+      },
+      "UBA": {
+        "close": 42.05,
+        "volume": null
+      },
+      "FIRSTHOLDCO": {
+        "close": 108.0,
+        "volume": null
+      },
+      "ACCESSCORP": {
+        "close": 24.75,
+        "volume": null
+      },
+      "BUAFOODS": {
+        "close": 760.6,
+        "volume": null
+      },
+      "DANGREF": {
+        "close": 560.3,
+        "volume": null
+      },
+      "NGXGROUP": {
+        "close": 176.7,
+        "volume": null
+      },
+      "HBMNG": {
+        "close": 363.7,
+        "volume": null
+      },
+      "DANGSUGAR": {
+        "close": 68.2,
+        "volume": null
+      },
+      "NASCON": {
+        "close": 159.0,
+        "volume": null
+      },
+      "AIRTELAFRI": {
+        "close": 6258.2,
+        "volume": null
+      },
+      "FIDELITYBK": {
+        "close": 20.1,
+        "volume": null
+      },
+      "STANBIC": {
+        "close": 165.0,
+        "volume": null
+      },
+      "FCMB": {
+        "close": 13.45,
+        "volume": null
+      },
+      "TRANSCORP": {
+        "close": 33.4,
+        "volume": null
+      },
+      "ARADEL": {
+        "close": 1051.0,
+        "volume": null
+      },
+      "OANDO": {
+        "close": 61.5,
+        "volume": null
+      },
+      "NESTLE": {
+        "close": 2650.0,
+        "volume": null
+      },
+      "NB": {
+        "close": 68.0,
+        "volume": null
+      },
+      "GUINNESS": {
+        "close": 399.9,
+        "volume": null
+      },
+      "UNILEVER": {
+        "close": 146.9,
+        "volume": null
+      },
+      "PZ": {
+        "close": 60.0,
+        "volume": null
+      },
+      "PRESCO": {
+        "close": 1620.7,
+        "volume": null
+      },
+      "OKOMUOIL": {
+        "close": 921.1,
+        "volume": null
+      },
+      "INTENEGINS": {
+        "close": 3.46,
+        "volume": null
+      },
+      "AIICO": {
+        "close": 3.93,
+        "volume": null
+      },
+      "MANSARD": {
+        "close": 11.6,
+        "volume": null
+      },
+      "NEM": {
+        "close": 29.1,
+        "volume": null
+      },
+      "ZICHIS": {
+        "close": 14.0,
+        "volume": null
+      },
+      "AAPL": {
+        "close": 337.3299865722656,
+        "volume": null
+      },
+      "MSFT": {
+        "close": 457.30999755859375,
+        "volume": null
+      },
+      "NVDA": {
+        "close": 134.85000610351562,
+        "volume": null
+      },
+      "TSLA": {
+        "close": 389.989990234375,
+        "volume": null
+      },
+      "AMD": {
+        "close": 466.3699951171875,
+        "volume": null
+      }
+    }
+  }
+}

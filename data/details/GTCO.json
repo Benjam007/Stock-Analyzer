@@ -1,4 +1,8 @@
 {
+  "data_gaps": [
+    "Price history is 33 sessions: SMA20/RSI usable, SMA50/MACD still thin.",
+    "Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings."
+  ],
   "symbol": "GTCO",
   "name": "Guaranty Trust Holding Co",
   "market": "NGX",
@@ -12,8 +16,9 @@
   ],
   "value_traded": 1830121080.6,
   "market_cap": 4203276394110.0,
-  "rsi": 31.244404654543573,
-  "volatility": 62.31521893604971,
+  "rsi": 39.610894940771125,
+  "volatility": 68.1960891143328,
+  "history_days": 33,
   "recommendation": "Research deeper",
   "overall_rating": 5,
   "technical_score": 4,
@@ -24,8 +29,33 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## GTCO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 115.00\n- RSI-14: 31.24; annualised volatility: 62.32%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,830,121,080.60\n\n### Fundamental evidence\n- Price: NGN 115.00 (sources kobo: 115.0; ngn_market: 115.0, spread 0.00%, confidence Medium)\n- Change: 0.97% | 7d: -0.43% | YTD: not available\n- Volume (conservative): 16,063,082.00 | Value traded NGN: 1,830,121,080.60\n- Market cap NGN: 4,203,276,394,110.00 | Shares outstanding: 36,550,229,514.00\n- Sector: FINANCIAL SERVICES | 52wk range: 90.00 - 156.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Gastronomy Tourism shines at GTCO Food & Drink Holiday Edition II\n- Google News \u00b7 2027-01-01: Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn\n- Google News \u00b7 2026-12-31: Equities Portfolio Value Rises N131trn In 2026, NGX Delivers 52% Return\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## GTCO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 115.00\n- RSI-14: 39.61; annualised volatility: 68.20%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,830,121,080.60\n\n### Fundamental evidence\n- Price: NGN 115.00 (sources kobo: 115.0; ngn_market: 115.0, spread 0.00%, confidence Medium)\n- Change: 0.97% | 7d: -0.43% | YTD: not available\n- Volume (conservative): 16,063,082.00 | Value traded NGN: 1,830,121,080.60\n- Market cap NGN: 4,203,276,394,110.00 | Shares outstanding: 36,550,229,514.00\n- Sector: FINANCIAL SERVICES | 52wk range: 90.00 - 156.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Gastronomy Tourism shines at GTCO Food & Drink Holiday Edition II\n- Google News \u00b7 2027-01-01: Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn\n- Google News \u00b7 2027-01-01: Equities Rebound As Investors Gain N4.25trn\n- Google News \u00b7 2026-12-31: Equities Portfolio Value Rises N131trn In 2026, NGX Delivers 52% Return\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-01-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-02-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-03-06T00:00:00",
+      "Close": 133.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-04-06T00:00:00",
+      "Close": 135.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-05-06T00:00:00",
+      "Close": 134.7,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-06-01T00:00:00",
       "Close": 136.0,
@@ -137,36 +167,96 @@
       "Volume": 0.0
     },
     {
+      "Date": "2026-08-06T00:00:00",
+      "Close": 135.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-09-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-10-06T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-11-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-12-06T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
       "Date": "2026-12-31T00:00:00",
       "Close": 115.0,
       "Volume": 16063082.0
     }
   ],
   "technical": {
-    "history_days": 23,
+    "history_days": 33,
     "returns_pct": {
-      "1d": -8.0,
-      "7d": -9.52,
-      "30d": null,
+      "1d": -15.41,
+      "7d": -9.45,
+      "30d": -13.79,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": -11.33,
+      "sma_20": -11.41,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 0.0,
       "resistance_90d": -15.44
     },
-    "atr_14": 3.3321428571428533,
+    "atr_14": 0.0,
     "volume_latest": 16063082.0,
     "volume_avg_20": 16063082,
     "drawdown_from_90d_high_pct": -15.44,
     "interpretation": [
-      "Price is 11.33% below SMA20",
+      "Price is 11.41% below SMA20",
       "RSI neutral (30-70)",
       "Range position: 0% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-01-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-02-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-03-06",
+        "close": 133.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-04-06",
+        "close": 135.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-05-06",
+        "close": 134.7,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
       {
         "date": "2026-06-01",
         "close": 136.0,
@@ -269,35 +359,35 @@
         "date": "2026-06-19",
         "close": 115.55,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 133.1825,
         "sma_50": null
       },
       {
         "date": "2026-06-22",
         "close": 127.1,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 132.7375,
         "sma_50": null
       },
       {
         "date": "2026-06-23",
         "close": 129.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 132.3875,
         "sma_50": null
       },
       {
         "date": "2026-06-24",
         "close": 129.8,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 132.20749999999998,
         "sma_50": null
       },
       {
         "date": "2026-06-25",
         "close": 130.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 131.95749999999998,
         "sma_50": null
       },
       {
@@ -322,22 +412,57 @@
         "sma_50": null
       },
       {
+        "date": "2026-08-06",
+        "close": 135.0,
+        "volume": 0.0,
+        "sma_20": 130.6975,
+        "sma_50": null
+      },
+      {
+        "date": "2026-09-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": 130.7475,
+        "sma_50": null
+      },
+      {
+        "date": "2026-10-06",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": 130.8125,
+        "sma_50": null
+      },
+      {
+        "date": "2026-11-06",
+        "close": 135.95,
+        "volume": 0.0,
+        "sma_20": 130.86,
+        "sma_50": null
+      },
+      {
+        "date": "2026-12-06",
+        "close": 135.95,
+        "volume": 0.0,
+        "sma_20": 130.85750000000002,
+        "sma_50": null
+      },
+      {
         "date": "2026-12-31",
         "close": 115.0,
         "volume": 16063082.0,
-        "sma_20": 129.6975,
+        "sma_20": 129.8075,
         "sma_50": null
       }
     ],
     "current_price": 115.0,
-    "sma_20": 129.6975,
+    "sma_20": 129.8075,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 31.244404654543573,
-    "macd": null,
-    "macd_signal": null,
-    "macd_hist": null,
-    "volatility_pct": 62.31521893604971,
+    "rsi_14": 39.610894940771125,
+    "macd": -1.1167492343974175,
+    "macd_signal": -0.9219125643387946,
+    "macd_hist": -0.19483667005862282,
+    "volatility_pct": 68.1960891143328,
     "support_90d": 115.0,
     "resistance_90d": 136.0,
     "low_30d": 115.0,
@@ -433,6 +558,16 @@
         "stale": false
       },
       {
+        "title": "Equities Rebound As Investors Gain N4.25trn",
+        "source": "Google News",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4VmFuZFdRc2JZNFI1cHR4OEs5c2Rvc2VleHlZY2ZIRGM0ZjNpZS13N2xEdnlsS2NuR21xeHNKYWhGQy1PY1ZIOUN1QUM1WGpaUVQxNms1QkRDaVY3UGF3Z2hGMS10LWpnRUJqd2pxMEM1WGJJ?oc=5",
+        "published_at": "2027-01-01T11:39:37Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
         "title": "Equities Portfolio Value Rises N131trn In 2026, NGX Delivers 52% Return",
         "source": "Google News",
         "publisher": "MarketForces Africa",
@@ -521,16 +656,6 @@
         "date": "2026-12-30",
         "age_days": 2,
         "stale": false
-      },
-      {
-        "title": "Quest Merchant Bank appoints Jubril Adeniji as managing director/chief executive officer",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm5GMXZQd2JKd1JtVERDdjdodTYzYV9MeWY1U1FvTnRIN3Z1SzNrOU9SNGR2Y1E2MXZ2NGl5Y3pJaEU5WkdZbFp5NDBBVFd6WnBBNDE4dklVbkxqRnZtNmVGNnJ0bWFfUllPTW1RSXJHYnlHZkxHUVc5a2YtRkwtcU5faWFFdDNscm9QeFBQTnhkOU5BYnpXZTYtNGRKeGFIa1l3a0plNlh2VUxoYmJfb1FnSFg5NzYwSDM3a05wdnZaQUk?oc=5",
-        "published_at": "2026-12-30T06:10:59Z",
-        "date": "2026-12-30",
-        "age_days": 3,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -596,7 +721,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T12:12:20.819715Z",
+    "generated_at": "2027-01-02T12:22:23.438159Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
