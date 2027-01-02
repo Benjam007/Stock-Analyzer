@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## SEPLAT research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 15,918.60\n- RSI-14: 99.40; annualised volatility: 10,144.86%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 479,199,711.50\n\n### Fundamental evidence\n- Price: NGN 15,918.60 (sources kobo: 15918.6; ngn_market: 15918.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 31,218.00 | Value traded NGN: 479,199,711.50\n- Market cap NGN: 9,550,277,488,734.60 | Shares outstanding: 599,944,561.00\n- Sector: OIL AND GAS | 52wk range: 5,610.00 - 16,500.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Seplat Energy Welcomes Tony Elumelu as New Board Chairman\n- Google News \u00b7 2027-01-01: Tony Elumelu Assumes Office As Seplat Energy Chairman\n- Google News \u00b7 2027-01-01: Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05%\n- Google News \u00b7 2027-01-01: Elumelu takes over as Seplat Energy chairman\n- Google News \u00b7 2027-01-01: Elumelu assumes office as Seplat Energy chairman\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## SEPLAT research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 15,918.60\n- RSI-14: 99.40; annualised volatility: 10,144.86%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 479,199,711.50\n\n### Fundamental evidence\n- Price: NGN 15,918.60 (sources kobo: 15918.6; ngn_market: 15918.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 31,218.00 | Value traded NGN: 479,199,711.50\n- Market cap NGN: 9,550,277,488,734.60 | Shares outstanding: 599,944,561.00\n- Sector: OIL AND GAS | 52wk range: 5,610.00 - 16,500.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Oil and gas stocks top NGX sector rankings four times in five years, index up 1,516% since 2021\n- Google News \u00b7 2027-01-01: Seplat Energy Welcomes Tony Elumelu as New Board Chairman\n- Google News \u00b7 2027-01-01: Tony Elumelu Assumes Office As Seplat Energy Chairman\n- Google News \u00b7 2027-01-01: Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05%\n- Google News \u00b7 2027-01-01: Elumelu takes over as Seplat Energy chairman\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -413,6 +413,16 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Oil and gas stocks top NGX sector rankings four times in five years, index up 1,516% since 2021",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWdnd1B6M3VTZ2Z2dW1vQ3h5a1gzdUZ0Wm5DSFhyYkZwZGRxR0xSalYyZWlBdF85M18weUVUeDR2OV9HbElKWGppMlV0bWNfOUxwdVVtOVc0ZjVPamJHXzc4RU95TmgzZ3NjREZOVHFucGZwUU1tdWVpb3g2cHQ1VGw0NlMzM0dKeGYzNUVoZWVYbFQyVFpCOUktZVVHcmQ3ampOTXl5N1ZSUExlU3NVeHp2VkVlR0E2cjRsaGpNYVBmTGYzVGRGbA?oc=5",
+        "published_at": "2027-01-02T11:07:13Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
         "title": "Seplat Energy Welcomes Tony Elumelu as New Board Chairman",
         "source": "Google News",
         "publisher": "Business Post Nigeria",
@@ -439,7 +449,7 @@
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZHhHNks2THV1aFV6dkxXNGQyTUZCN0ZyWjBwVGpHazc2Q0VScC1OMWs1SDJqSkgwR0E4YnJoREJGQzNITnRnZkx3ZFBKdVFhbWhsRHFnMndlaGxjNnVMLWpoYkhZMEMwN2s2a1hPV19adE9DeWpMMXRWVGlzQlV5enU4NnVMUlJPLXdiQ1NXR3d5WVR6ZV9oVGtsWExhZDhScXctdzZMejVpMTRlb1Q4TjQ2Y01sRFJtdzRUTNIBwgFBVV95cUxOa0JnbTc2aVVXQnRqWVlncXNWTm84V1hXNXpNa1k3VEs0NFUyd2FDMUY1RmhIdlg1eEVDRVhiMXpXejRFb015UklxaDFzcEVBYWVTcjZsQjl1MFhldmNtS2tTcU1YS3otX0g2clhuZmJjWmpsZGlLMG9oSnljcEJLVmNQNDROMXhKa1dpZDhtdnZSaUc1dFdtcU5Wajh6ZWg1U0VEZ2I1WTA0N1F3WEtXVGNERGY2Ync1eHJiMmFDNmxUUQ?oc=5",
         "published_at": "2027-01-01T12:04:38Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -449,7 +459,17 @@
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQVpXbmxsVFIwWVNCRE5xRlNpZ1VhZmpDRVBUNUR1bTc2dTZQS0wzazJWb2QxX0xjNHdpcWt0WnRuRG1Wb3IwSTIwWmdONUloOEc5SjBSQ2pIV1NFZE94dGIzS1dZaDNVMktTVXFHelo1WGNJRHVrTk5HQ1ZOcWM0V1lQQkg2OS1E0gGOAUFVX3lxTE9xZEgzZjdZOFA5bEtKbGNLQk9meDd6TEhTb1lDS2RVaXdoejNabC1ZbS03R0JCTUl5akZsNktzME9LcG1yQ0E4RHFwYldXd0pPVFZfTllXZ243NzhmRkUtYzZ0VTNZQ2pfbUFmODdDMURWejMtZXpFTGFsNFVkM2VRaVI5M2psN2VPdWZWMEE?oc=5",
         "published_at": "2027-01-01T10:56:53Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Elumelu officially takes over as Seplat Energy chairman",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXhlbFFPVU93RGJjMThEc3lSTFc1cmNrSW1LcnREWHdFNUtmZm0yNzZDX0ExcHBYVEhMRTdMb2FBTXlEUk9MZ0UxMTh1blpQYTJkTUE2VzBFR3NHZE83SkNFMXlqbWJlV2wwODVRcXAwS1lZS0pUVXYzS3pQSDF3NFFXYVFuZXdTNUUtMg?oc=5",
+        "published_at": "2027-01-01T10:32:50Z",
+        "date": "2027-01-01",
+        "age_days": 1,
         "stale": false
       },
       {
@@ -493,16 +513,6 @@
         "stale": false
       },
       {
-        "title": "Seplat Raises $211m In Cash Proceeds From 10% Sale Of Interest In NNPC JV",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLWN5Y2IwR1BXancyTFJLOFJ1ZGlSUzcxMTl1cmYwUnVlc3gyOFZ2eGVnM1M5c2c1ZVFhVnZwV2RGU1NmNVpVamZsaFVCTlc1Zlg4YVBXNl8xM3FVLVc2YlJ2c3NHLVd6YW5iOVlQdUZCWTdpam0xSWxoTUxFYzNRbzVyQTdvMHcxUEtMZXR1TEc0dk9YZFBBdVpn?oc=5",
-        "published_at": "2026-12-30T10:55:57Z",
-        "date": "2026-12-30",
-        "age_days": 2,
-        "stale": false
-      },
-      {
         "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria",
         "source": "Google News",
         "publisher": "Oil & Gas Journal",
@@ -521,21 +531,11 @@
         "date": "2026-12-21",
         "age_days": 12,
         "stale": false
-      },
-      {
-        "title": "Nigerian Air Force Takes Over Eket Airstrip and Three Beechcraft",
-        "source": "Google News",
-        "publisher": "MiGFlug",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTgxcFN6S0dNaGhEX2FCV2R1WHNrdzJ0S2R6d2QxcklWU2hjaFZweWl2ZXVQTnhSTWk3X2N1NVNCR3BKdzBIV3NPeTRGUDczZi04U1JhYmFiWEdKalFsWTN3VmtBWjFvdG1MSzNDWWwzSHNKMWZaV19PdDhBQ0ZqWDR3THdoYlJZV2EyNmNpcks0VTg1R0sxZElXMFplZw?oc=5",
-        "published_at": "2026-12-21T08:52:01Z",
-        "date": "2026-12-21",
-        "age_days": 12,
-        "stale": false
       }
     ],
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
@@ -548,12 +548,12 @@
       "Avi-Go",
       "Business Post Nigeria",
       "Investors King",
-      "LEADERSHIP Newspapers",
-      "MiGFlug",
+      "Nairametrics",
       "Oil & Gas Journal",
       "Punch Newspapers",
       "THISDAYLIVE",
       "TVC News",
+      "Tribune Online",
       "Vanguard News"
     ],
     "source_mix": {
@@ -576,7 +576,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:18.119893Z",
+    "generated_at": "2027-01-02T12:12:25.467295Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

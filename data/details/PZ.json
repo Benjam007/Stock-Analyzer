@@ -237,16 +237,6 @@
         "stale": false
       },
       {
-        "title": "JAMB lifts December 20 deadline for 2027 mock UTME",
-        "source": "Google News",
-        "publisher": "Financial Watch",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWliM3BQbjhkZ0xPNUNqY2hHbmpKd21vYW5hemMzX3hSYWxTY2ZBN3I1SDFaQWRlVUktSmlQZ3JxMHVmalpSSE8tNHRXVldXUUFLN1dyQkRYb1VvSC11VVMxaW1MZzBsOF9BMjgwbWFlRUpfRUdWdGJoZHUwOFZlemZ1Q2F0QV91YlVwM2hFa2dsUER1U0ZnTnhhRTRyOVXSAacBQVVfeXFMT2szMElhZXRXaHR5WWZQVnYyZmFIcWdmLU9LeWJTdVNORUY3Qy1xVmdqSkhDZ2lweUxPSlJSeUpsamZjcVNwbmFjSTZYNUdPREVtMlE1MHZPZ0lpdDJWM0VxNUxpZVhIcXl4YWNhMnVRRzBWYlREUW05c2Z4cGxtWnVNWU9jVzBlbEdLY09LWXRLbWtMeGREZEhzTk5SUG1Xc0JIbWdLRWM?oc=5",
-        "published_at": "2026-12-23T04:06:00Z",
-        "date": "2026-12-23",
-        "age_days": 10,
-        "stale": false
-      },
-      {
         "title": "PZ Cussons Records \u20a6145.08bn Revenue in H1 FY2027, Gross Profit Rises 33%",
         "source": "Google News",
         "publisher": "Proshare",
@@ -262,6 +252,16 @@
         "publisher": "Punch Newspapers",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnQ3A4a0NzdFh6V0JJaXZpbHVOTTBCOVNWQ3R6R1V1UWlTZm9KR3RJSGZFTTJZTG5DR3g2OEVibDNCXzdRVzJXVzJuUklnZjBHMDMyRHhsUGd0REVoaDJONTJSRC0wSExFeXdqMS1yQmEtMHkzd3c?oc=5",
         "published_at": "2026-12-22T23:50:31Z",
+        "date": "2026-12-22",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "PZ Cussons Nigeria PLC Market Cap \u2013 NSENG:PZ",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUTE9GZ01ZcWdsMmFFQ1JCM24xNFBISWNuNE9DTnV6b18tWkpFNldHcEo3MWFiT002TVBld21LZVdPTTRNVFhyNzlWa0xHV21ZdC1lcVYtN2U2RmFaQWxQNW9INDItY3pkb2tHZ25ySWl5WkVGZmc?oc=5",
+        "published_at": "2026-12-22T17:59:02Z",
         "date": "2026-12-22",
         "age_days": 10,
         "stale": false
@@ -281,13 +281,13 @@
     "publishers": [
       "Business News Nigeria",
       "Businessamlive",
-      "Financial Watch",
       "Independent Newspaper Nigeria",
       "MarketForces Africa",
       "Premium Times Nigeria",
       "Proshare",
       "Punch Newspapers",
       "THISDAYLIVE",
+      "TradingView",
       "Tribune Online"
     ],
     "source_mix": {
@@ -310,7 +310,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:36.215182Z",
+    "generated_at": "2027-01-02T12:12:46.546059Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

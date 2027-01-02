@@ -491,13 +491,23 @@
         "stale": false
       },
       {
-        "title": "FirstBank Extends CEO Olusegun Alebiosu\u2019s Mandate For Three More Years",
+        "title": "Nigerian billionaire Femi Otedola's FirstBank keeps CEO Olusegun Alebiosu for three more years",
         "source": "Google News",
-        "publisher": "P.M.EXPRESS",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjBBdGF3OTNPQnd3UlpUbDJjMlV6c1pYTjM0dGRZQ3lMSTk1dkQyTUR4QkxObWFKLVNVVFdoNzRobk9OWndJWWtZV2xTLU8wME93UnpVd2c4T3RfRnFjTFl1UEhvTVZiZkxvLW50cXNsQk5hdTk3UjdEQjlfaFhaazQyUVRydDVTT3FTQ0ZiS0RSMFg4dVFKUWFR?oc=5",
-        "published_at": "2026-12-26T05:06:06Z",
-        "date": "2026-12-26",
-        "age_days": 7,
+        "publisher": "Billionaires.Africa",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNHF6eGFnSDNwMzUtaEFwVk9ZbUpDbEVSdWJ6dkFVRHlwMHpzVXQ0eWZjTG5EV01hWDdQQm9fa3ZNOGU5bldLRW5ycVNPeG91SERPLVZGaWEtM2VoWm5IdGxLc2RoUHBUMlBTWDd2RnptWWhWSDNYOHdxNFdOQnVpVWhFdFcyaE9GOWxXVnhrXzdmbVhrVElIWFJwcGRUdFpIc1N2SFFzdzhabDFjWTZDT0h4MWdJMVNLMzc3NEhwT2FOc1NuOHdTVlY0eW5QaS1SY1hR?oc=5",
+        "published_at": "2026-12-24T23:05:56Z",
+        "date": "2026-12-24",
+        "age_days": 8,
+        "stale": false
+      },
+      {
+        "title": "FirstBank Renews Olusegun Alebiosu's Term as MD/CEO for Three More Years",
+        "source": "Google News",
+        "publisher": "Nigerian Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVROMWVrYlhZWXBIazlRNndSM2ZpSkRod2EtRnMwSmU2bWxodTlZM2FtMXByTHFvY19PMk1FRHVQRFF1Tlg5QWF2OXR1UV9WZnF1V0xHQl9GU0xjYWpMcFhDZlc3SzI4TXVoRE9uWW5VZlVaNnB6UjdBaEJUZnh3N1pFeEdvanVSbFlXRXZscWlVeFFvY0hjSERraHNqVkdRTUEzRHlIY1NMNE5Ra1BKTg?oc=5",
+        "published_at": "2026-12-24T15:36:53Z",
+        "date": "2026-12-24",
+        "age_days": 8,
         "stale": false
       },
       {
@@ -508,16 +518,6 @@
         "published_at": "2026-12-24T08:00:00Z",
         "date": "2026-12-24",
         "age_days": 9,
-        "stale": false
-      },
-      {
-        "title": "FirstBank extends CEO Olusegun Alebiosu\u2019s tenure by three years",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlVuNVlId05CMnBCNVhyb0lnMjM5N1M2a1BadnliU3pDSnFGM3hucjJOOUtvc1dmcmRFcWg3SHE4U1I3Mi10ZVBTbEdodDBCRnFsa3RTTDJ3V0FYaGxRckpYUmZ1TFM1Mmd0RHgtc1M0aHVjNUt4SWhaX3BsaTFuRGdKVzJKVGh5WWFKMG9lREU0dUJhY0RTRWxwX3Q2Vklk?oc=5",
-        "published_at": "2026-12-23T08:00:00Z",
-        "date": "2026-12-23",
-        "age_days": 10,
         "stale": false
       }
     ],
@@ -537,7 +537,7 @@
       "Daily Report Nigeria",
       "Encomium Magazine",
       "Nairametrics",
-      "P.M.EXPRESS",
+      "Nigerian Bulletin",
       "Premium Times Nigeria",
       "Punch Newspapers",
       "QED.NG",
@@ -624,7 +624,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:19.883780Z",
+    "generated_at": "2027-01-02T12:12:27.537041Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

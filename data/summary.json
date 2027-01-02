@@ -24,7 +24,7 @@
       "ngn_market"
     ],
     "value_traded": 2856409509.0,
-    "generated_at": "2027-01-02T10:44:12.292199Z",
+    "generated_at": "2027-01-02T12:12:19.636685Z",
     "market_cap": 4558751130000.0,
     "headline_count": 8,
     "fresh_headline_count": 8,
@@ -56,7 +56,7 @@
       "ngn_market"
     ],
     "value_traded": 1830121080.6,
-    "generated_at": "2027-01-02T10:44:13.488558Z",
+    "generated_at": "2027-01-02T12:12:20.820696Z",
     "market_cap": 4203276394110.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -88,7 +88,7 @@
       "ngn_market"
     ],
     "value_traded": 1861746993.7,
-    "generated_at": "2027-01-02T10:44:15.255261Z",
+    "generated_at": "2027-01-02T12:12:22.214094Z",
     "market_cap": 16355541320237.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -120,7 +120,7 @@
       "ngn_market"
     ],
     "value_traded": 1388690985.0,
-    "generated_at": "2027-01-02T10:44:16.312186Z",
+    "generated_at": "2027-01-02T12:12:23.378019Z",
     "market_cap": 22099300551034.7,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -152,7 +152,7 @@
       "ngn_market"
     ],
     "value_traded": 35124232.8,
-    "generated_at": "2027-01-02T10:44:17.152767Z",
+    "generated_at": "2027-01-02T12:12:24.313721Z",
     "market_cap": 9820662677400.0,
     "headline_count": 7,
     "fresh_headline_count": 7,
@@ -184,11 +184,11 @@
       "ngn_market"
     ],
     "value_traded": 479199711.5,
-    "generated_at": "2027-01-02T10:44:18.120936Z",
+    "generated_at": "2027-01-02T12:12:25.468277Z",
     "market_cap": 9550277488734.6,
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "crowd_phase": "insufficient evidence"
   },
   {
@@ -216,7 +216,7 @@
       "ngn_market"
     ],
     "value_traded": 8965363474.3,
-    "generated_at": "2027-01-02T10:44:19.077080Z",
+    "generated_at": "2027-01-02T12:12:26.543891Z",
     "market_cap": 1858449171659.3499,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -248,7 +248,7 @@
       "ngn_market"
     ],
     "value_traded": 1211596834.1,
-    "generated_at": "2027-01-02T10:44:19.884864Z",
+    "generated_at": "2027-01-02T12:12:27.538064Z",
     "market_cap": 4911302989116.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -280,7 +280,7 @@
       "ngn_market"
     ],
     "value_traded": 1786070162.25,
-    "generated_at": "2027-01-02T10:44:20.743928Z",
+    "generated_at": "2027-01-02T12:12:28.510616Z",
     "market_cap": 1345800962335.5,
     "headline_count": 9,
     "fresh_headline_count": 9,
@@ -312,10 +312,10 @@
       "ngn_market"
     ],
     "value_traded": 22672093.8,
-    "generated_at": "2027-01-02T10:44:21.571164Z",
+    "generated_at": "2027-01-02T12:12:29.505729Z",
     "market_cap": 13690800000000.0,
-    "headline_count": 6,
-    "fresh_headline_count": 6,
+    "headline_count": 7,
+    "fresh_headline_count": 7,
     "latest_headline_date": "2026-12-31",
     "crowd_phase": "insufficient evidence"
   },
@@ -344,7 +344,7 @@
       "ngn_market"
     ],
     "value_traded": 3098115536.1,
-    "generated_at": "2027-01-02T10:44:22.557583Z",
+    "generated_at": "2027-01-02T12:12:30.626757Z",
     "market_cap": 70294630579330.3,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -376,7 +376,7 @@
       "ngn_market"
     ],
     "value_traded": 137835718.5,
-    "generated_at": "2027-01-02T10:44:23.355581Z",
+    "generated_at": "2027-01-02T12:12:31.525590Z",
     "market_cap": 462745710280.8,
     "headline_count": 8,
     "fresh_headline_count": 8,
@@ -408,7 +408,7 @@
       "ngn_market"
     ],
     "value_traded": 528603694.6,
-    "generated_at": "2027-01-02T10:44:24.106719Z",
+    "generated_at": "2027-01-02T12:12:32.450346Z",
     "market_cap": 5858405221895.2,
     "headline_count": 9,
     "fresh_headline_count": 9,
@@ -440,10 +440,10 @@
       "ngn_market"
     ],
     "value_traded": 83915189.60000001,
-    "generated_at": "2027-01-02T10:44:24.943611Z",
+    "generated_at": "2027-01-02T12:12:33.582035Z",
     "market_cap": 1380695160037.6,
-    "headline_count": 3,
-    "fresh_headline_count": 3,
+    "headline_count": 2,
+    "fresh_headline_count": 2,
     "latest_headline_date": "2026-12-31",
     "crowd_phase": "insufficient evidence"
   },
@@ -472,11 +472,11 @@
       "ngn_market"
     ],
     "value_traded": 20589387.0,
-    "generated_at": "2027-01-02T10:44:25.824753Z",
+    "generated_at": "2027-01-02T12:12:34.517908Z",
     "market_cap": 429685916214.0,
     "headline_count": 5,
     "fresh_headline_count": 5,
-    "latest_headline_date": "2026-12-31",
+    "latest_headline_date": "2027-01-02",
     "crowd_phase": "insufficient evidence"
   },
   {
@@ -504,7 +504,7 @@
       "ngn_market"
     ],
     "value_traded": 209724068.6,
-    "generated_at": "2027-01-02T10:44:26.681185Z",
+    "generated_at": "2027-01-02T12:12:35.483853Z",
     "market_cap": 23519263742332.8,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -536,7 +536,7 @@
       "ngn_market"
     ],
     "value_traded": 422932582.20000005,
-    "generated_at": "2027-01-02T10:44:27.471917Z",
+    "generated_at": "2027-01-02T12:12:36.386949Z",
     "market_cap": 1269797400000.0,
     "headline_count": 9,
     "fresh_headline_count": 9,
@@ -568,7 +568,7 @@
       "ngn_market"
     ],
     "value_traded": 1023701324.4,
-    "generated_at": "2027-01-02T10:44:28.412931Z",
+    "generated_at": "2027-01-02T12:12:37.419387Z",
     "market_cap": 2623791925590.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -600,7 +600,7 @@
       "ngn_market"
     ],
     "value_traded": 709066751.8,
-    "generated_at": "2027-01-02T10:44:29.293465Z",
+    "generated_at": "2027-01-02T12:12:38.375991Z",
     "market_cap": 887089279535.2999,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -632,11 +632,11 @@
       "ngn_market"
     ],
     "value_traded": 46509967.85,
-    "generated_at": "2027-01-02T10:44:30.154395Z",
+    "generated_at": "2027-01-02T12:12:39.477088Z",
     "market_cap": 339410718971.6,
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "crowd_phase": "insufficient evidence"
   },
   {
@@ -664,11 +664,11 @@
       "ngn_market"
     ],
     "value_traded": 1570498373.3,
-    "generated_at": "2027-01-02T10:44:30.980811Z",
+    "generated_at": "2027-01-02T12:12:40.380221Z",
     "market_cap": 4566431422360.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "crowd_phase": "insufficient evidence"
   },
   {
@@ -696,11 +696,11 @@
       "ngn_market"
     ],
     "value_traded": 5562102865.05,
-    "generated_at": "2027-01-02T10:44:31.859412Z",
+    "generated_at": "2027-01-02T12:12:41.363674Z",
     "market_cap": 764531867581.5,
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "crowd_phase": "insufficient evidence"
   },
   {
@@ -728,7 +728,7 @@
       "ngn_market"
     ],
     "value_traded": 8505842.6,
-    "generated_at": "2027-01-02T10:44:32.678172Z",
+    "generated_at": "2027-01-02T12:12:42.630347Z",
     "market_cap": 2100539067800.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -760,7 +760,7 @@
       "ngn_market"
     ],
     "value_traded": 1176585891.95,
-    "generated_at": "2027-01-02T10:44:33.572432Z",
+    "generated_at": "2027-01-02T12:12:43.596490Z",
     "market_cap": 2106845830560.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -792,7 +792,7 @@
       "ngn_market"
     ],
     "value_traded": 44834659.6,
-    "generated_at": "2027-01-02T10:44:34.508057Z",
+    "generated_at": "2027-01-02T12:12:44.679042Z",
     "market_cap": 875934089318.1,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -824,7 +824,7 @@
       "ngn_market"
     ],
     "value_traded": 161112243.5,
-    "generated_at": "2027-01-02T10:44:35.388798Z",
+    "generated_at": "2027-01-02T12:12:45.658179Z",
     "market_cap": 843941295757.3,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -856,7 +856,7 @@
       "ngn_market"
     ],
     "value_traded": 30156050.4,
-    "generated_at": "2027-01-02T10:44:36.215906Z",
+    "generated_at": "2027-01-02T12:12:46.546768Z",
     "market_cap": 238228622700.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -888,7 +888,7 @@
       "ngn_market"
     ],
     "value_traded": 22555878.1,
-    "generated_at": "2027-01-02T10:44:37.012589Z",
+    "generated_at": "2027-01-02T12:12:47.548894Z",
     "market_cap": 1890816667206.9001,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -920,7 +920,7 @@
       "ngn_market"
     ],
     "value_traded": 122115753.60000001,
-    "generated_at": "2027-01-02T10:44:37.825959Z",
+    "generated_at": "2027-01-02T12:12:48.516521Z",
     "market_cap": 878646501000.0,
     "headline_count": 1,
     "fresh_headline_count": 1,
@@ -952,7 +952,7 @@
       "ngn_market"
     ],
     "value_traded": 315444996.04,
-    "generated_at": "2027-01-02T10:44:38.643376Z",
+    "generated_at": "2027-01-02T12:12:49.451354Z",
     "market_cap": 32385183031.94,
     "headline_count": 3,
     "fresh_headline_count": 3,
@@ -984,7 +984,7 @@
       "ngn_market"
     ],
     "value_traded": 17028234.12,
-    "generated_at": "2027-01-02T10:44:39.518872Z",
+    "generated_at": "2027-01-02T12:12:50.440299Z",
     "market_cap": 143858734727.16,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -1016,10 +1016,10 @@
       "ngn_market"
     ],
     "value_traded": 3463957.1999999997,
-    "generated_at": "2027-01-02T10:44:40.328141Z",
+    "generated_at": "2027-01-02T12:12:51.337885Z",
     "market_cap": 104400000000.0,
-    "headline_count": 6,
-    "fresh_headline_count": 6,
+    "headline_count": 5,
+    "fresh_headline_count": 5,
     "latest_headline_date": "2026-12-31",
     "crowd_phase": "insufficient evidence"
   },
@@ -1048,11 +1048,11 @@
       "ngn_market"
     ],
     "value_traded": 298528315.5,
-    "generated_at": "2027-01-02T10:44:41.174994Z",
+    "generated_at": "2027-01-02T12:12:52.288073Z",
     "market_cap": 145979503019.7,
-    "headline_count": 5,
-    "fresh_headline_count": 5,
-    "latest_headline_date": "2026-12-31",
+    "headline_count": 6,
+    "fresh_headline_count": 6,
+    "latest_headline_date": "2027-01-02",
     "crowd_phase": "insufficient evidence"
   },
   {
@@ -1080,7 +1080,7 @@
       "ngn_market"
     ],
     "value_traded": 5460140.0,
-    "generated_at": "2027-01-02T10:44:42.029717Z",
+    "generated_at": "2027-01-02T12:12:53.215809Z",
     "market_cap": 16800000000.0,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -1095,7 +1095,7 @@
     "price": 337.3299865722656,
     "change_pct": 0.0,
     "rsi": 45.259014642589314,
-    "volatility": 29.11749100441352,
+    "volatility": 29.117510330374696,
     "recommendation": "Research deeper",
     "overall_rating": 6,
     "technical_score": 5,
@@ -1109,7 +1109,7 @@
     "confidence": null,
     "sources": [],
     "value_traded": null,
-    "generated_at": "2027-01-02T10:44:42.711940Z",
+    "generated_at": "2027-01-02T12:12:54.287021Z",
     "market_cap": null,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -1124,7 +1124,7 @@
     "price": 457.30999755859375,
     "change_pct": 0.0,
     "rsi": 60.66529513654874,
-    "volatility": 30.28177931522386,
+    "volatility": 30.28178603720007,
     "recommendation": "Entry zone",
     "overall_rating": 6,
     "technical_score": 7,
@@ -1138,7 +1138,7 @@
     "confidence": null,
     "sources": [],
     "value_traded": null,
-    "generated_at": "2027-01-02T10:44:43.415266Z",
+    "generated_at": "2027-01-02T12:12:55.386417Z",
     "market_cap": null,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -1153,7 +1153,7 @@
     "price": 134.85000610351562,
     "change_pct": 0.0,
     "rsi": 58.76795418980259,
-    "volatility": 52.42399423042659,
+    "volatility": 52.42399312948076,
     "recommendation": "Entry zone",
     "overall_rating": 6,
     "technical_score": 7,
@@ -1167,11 +1167,11 @@
     "confidence": null,
     "sources": [],
     "value_traded": null,
-    "generated_at": "2027-01-02T10:44:44.169581Z",
+    "generated_at": "2027-01-02T12:12:56.495163Z",
     "market_cap": null,
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2026-12-31",
+    "latest_headline_date": "2027-01-01",
     "crowd_phase": "insufficient evidence"
   },
   {
@@ -1196,7 +1196,7 @@
     "confidence": null,
     "sources": [],
     "value_traded": null,
-    "generated_at": "2027-01-02T10:44:44.874713Z",
+    "generated_at": "2027-01-02T12:12:57.451618Z",
     "market_cap": null,
     "headline_count": 12,
     "fresh_headline_count": 12,
@@ -1225,7 +1225,7 @@
     "confidence": null,
     "sources": [],
     "value_traded": null,
-    "generated_at": "2027-01-02T10:44:45.586098Z",
+    "generated_at": "2027-01-02T12:12:58.550446Z",
     "market_cap": null,
     "headline_count": 12,
     "fresh_headline_count": 12,

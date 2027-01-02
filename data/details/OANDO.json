@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## OANDO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 61.50\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 5,562,102,865.05\n\n### Fundamental evidence\n- Price: NGN 61.50 (sources kobo: 61.5; ngn_market: 61.5, spread 0.00%, confidence Medium)\n- Change: 9.92% | 7d: 18.27% | YTD: not available\n- Volume (conservative): 95,183,163.00 | Value traded NGN: 5,562,102,865.05\n- Market cap NGN: 764,531,867,581.50 | Shares outstanding: 12,431,412,481.00\n- Sector: OIL AND GAS | 52wk range: 31.00 - 61.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Adewale Tinubu bullish on energy expansion\n- Google News \u00b7 2027-01-01: Nigerian oil tycoon Wale Tinubu's Oando stake jumps 10% to $83 million\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n- Google News \u00b7 2026-12-31: Oando, NNPC partner to sell 430MW electricity\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## OANDO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 61.50\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 5,562,102,865.05\n\n### Fundamental evidence\n- Price: NGN 61.50 (sources kobo: 61.5; ngn_market: 61.5, spread 0.00%, confidence Medium)\n- Change: 9.92% | 7d: 18.27% | YTD: not available\n- Volume (conservative): 95,183,163.00 | Value traded NGN: 5,562,102,865.05\n- Market cap NGN: 764,531,867,581.50 | Shares outstanding: 12,431,412,481.00\n- Sector: OIL AND GAS | 52wk range: 31.00 - 61.50\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Oil and gas stocks top NGX sector rankings four times in five years, index up 1,516% since 2021\n- Google News \u00b7 2027-01-01: Adewale Tinubu bullish on energy expansion\n- Google News \u00b7 2027-01-01: Nigerian oil tycoon Wale Tinubu's Oando stake jumps 10% to $83 million\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,6 +147,16 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Oil and gas stocks top NGX sector rankings four times in five years, index up 1,516% since 2021",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWdnd1B6M3VTZ2Z2dW1vQ3h5a1gzdUZ0Wm5DSFhyYkZwZGRxR0xSalYyZWlBdF85M18weUVUeDR2OV9HbElKWGppMlV0bWNfOUxwdVVtOVc0ZjVPamJHXzc4RU95TmgzZ3NjREZOVHFucGZwUU1tdWVpb3g2cHQ1VGw0NlMzM0dKeGYzNUVoZWVYbFQyVFpCOUktZVVHcmQ3ampOTXl5N1ZSUExlU3NVeHp2VkVlR0E2cjRsaGpNYVBmTGYzVGRGbA?oc=5",
+        "published_at": "2027-01-02T11:07:13Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
         "title": "Adewale Tinubu bullish on energy expansion",
         "source": "Google News",
         "publisher": "The Sun Nigeria",
@@ -217,16 +227,6 @@
         "stale": false
       },
       {
-        "title": "10 listed Nigerian companies to watch in 2027",
-        "source": "Google News",
-        "publisher": "Peoples Gazette Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN1R2VmpkU00tM0VRVzNVekFmLWQzeTk3aWd5a2pRekh4bDdkUF9TWEM3MkljNXVmOXZPc0xFbmhaR0RsSTN3U090TTBsd0Ntd1dLc0wzNGhMSlNRa3UxLXhFWFdtVDllTGlqbzJmb2VWUVYySE8zMA?oc=5",
-        "published_at": "2026-12-30T07:00:01Z",
-        "date": "2026-12-30",
-        "age_days": 3,
-        "stale": false
-      },
-      {
         "title": "Okpai power plant signs 430MW to private buyers for ten years",
         "source": "Google News",
         "publisher": "Energy News Network",
@@ -269,7 +269,7 @@
     ],
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
@@ -284,8 +284,8 @@
       "Business Post Nigeria",
       "Daily Trust",
       "Energy News Network",
+      "Nairametrics",
       "PM News Nigeria",
-      "Peoples Gazette Nigeria",
       "Punch Newspapers",
       "THISDAYLIVE",
       "The Sun Nigeria"
@@ -310,7 +310,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:31.858647Z",
+    "generated_at": "2027-01-02T12:12:41.362996Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

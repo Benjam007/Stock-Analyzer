@@ -193,7 +193,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLS01ZjN5a0t4X2dtNURMVFhwSjBvLXJQbEI1TGl0Q0dQVXducmhHODZXV2R3TF9SbWZaODBaS2ZPcHRVZjN6UmhpRWVEVWFoSW9aZ0RCR0ZmaU5PeGFxcnU5d1FGZFlJbEw2OU5xbk1LdjJkQkpxQkJDejA3N3RSWE1XVFhRVGZjYS0wd3Y1TjBkOThKVTE1ZHBuZUxteDN6WDFWc3lSeFRWTXM?oc=5",
         "published_at": "2027-01-01T12:11:27Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -203,7 +203,17 @@
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTVkUlV6Ulo2NjFYSFVmOWlQTElIbzY3bjViYWVweTlMMGVjcmtKcGJzOC1iSGlsYnJQOHo1VmFCZng1c1JzWW1qckpqNGxWUHBPdWVvYW5VRG1XUVozbkJ3RlRsZWVady1UMUNYSll0WTJNazNFMmRiQXFoWlNwNUpWWjNKenhUQjA3NHhJd1dnV0F5OHFrU01tX0Y?oc=5",
         "published_at": "2027-01-01T12:11:27Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Labour decries FG\u2019s failure to constitute Minimum Wage negotiation committee",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGsxNEJ1SjlFd0xiQl9oQ1JKRUhHMDlwQVdTSE95MHVmajR3R2NibDhObE1icVhLQ1dtbGNxNlNtSUp3ZThNbXZUcGl1U3RWSllCYmthWHhvekhhQTgzMkxKX0NhZEM3TGtTRWstQjJhY3ZHanNaeS1uUzUydVJxeHNyalNJTkdwXy0tQ0xpWmRTNldPa0hjV0dEa1h2LThaLTV4b2hQUWNnbHBXT0I4eC0wV0g?oc=5",
+        "published_at": "2027-01-01T10:50:44Z",
+        "date": "2027-01-01",
+        "age_days": 1,
         "stale": false
       },
       {
@@ -255,16 +265,6 @@
         "date": "2026-12-30",
         "age_days": 3,
         "stale": false
-      },
-      {
-        "title": "Revenue shortfalls, heavy debt service constrained 2026 budget implementation \u2013 Tinubu",
-        "source": "Google News",
-        "publisher": "Business News Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHF1NWJjQ1FxWHdHaVh1aGF5UTBCdlFReGpiSmxhUFVFcFNfM2V6Ym5QV3RKUW9ET3J1aEs2clpHelpwMnl5OUx1RVZfTjRRelc4MXJIaWVaX3AtakV4SDJIcE5tTE9EalVGWjctMTJWajRhRVpzU1ZWd3BSZTZJU3JhNHRnRFM1VlZCYVlkQkZNa2lnU29SbXBqc1FnWTlNS0RKNEJLUkM5bGNUMTVpbHFHTmJ6S29iYUIwNEJpWQ?oc=5",
-        "published_at": "2026-12-29T17:11:48Z",
-        "date": "2026-12-29",
-        "age_days": 3,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -273,7 +273,7 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -1,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -365,7 +365,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:42.028890Z",
+    "generated_at": "2027-01-02T12:12:53.215055Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AIICO research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 3.93\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 17,028,234.12\n\n### Fundamental evidence\n- Price: NGN 3.93 (sources kobo: 3.93; ngn_market: 3.93, spread 0.00%, confidence Medium)\n- Change: 0.26% | 7d: 3.42% | YTD: not available\n- Volume (conservative): 4,332,884.00 | Value traded NGN: 17,028,234.12\n- Market cap NGN: 143,858,734,727.16 | Shares outstanding: 36,605,276,012.00\n- Sector: FINANCIAL SERVICES | 52wk range: 3.34 - 5.21\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: NGX Gains N3.042trn in Three Days as Bullish Run Continues\n- Google News \u00b7 2027-01-01: Insur Investments Acquires 30.53% Stake In AIICO\n- Google News \u00b7 2026-12-31: Cornerstone-backed Insur seals deal for 30.53% AIICO stake\n- Google News \u00b7 2026-12-31: Cornerstone takes 30.53% AIICO stake in N858bn merger plan\n- Google News \u00b7 2026-12-31: NGX ASI Closes 2026 Up 0.57%, Lifting Full-Year Return to 52.33%; Naira Steady at \u20a61,490/US$ at BDC\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## AIICO research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 3.93\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 17,028,234.12\n\n### Fundamental evidence\n- Price: NGN 3.93 (sources kobo: 3.93; ngn_market: 3.93, spread 0.00%, confidence Medium)\n- Change: 0.26% | 7d: 3.42% | YTD: not available\n- Volume (conservative): 4,332,884.00 | Value traded NGN: 17,028,234.12\n- Market cap NGN: 143,858,734,727.16 | Shares outstanding: 36,605,276,012.00\n- Sector: FINANCIAL SERVICES | 52wk range: 3.34 - 5.21\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Cornerstone-backed Insur acquires 30.53% stake in AIICO\n- Google News \u00b7 2027-01-02: 5 best-performing insurance stocks in 2026\n- Google News \u00b7 2027-01-02: NGX Gains N3.042trn in Three Days as Bullish Run Continues\n- Google News \u00b7 2027-01-01: Insur Investments Acquires 30.53% Stake In AIICO\n- Google News \u00b7 2026-12-31: Cornerstone-backed Insur seals deal for 30.53% AIICO stake\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,6 +147,26 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Cornerstone-backed Insur acquires 30.53% stake in AIICO",
+        "source": "Google News",
+        "publisher": "Businessamlive",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzFDa0NLWGdIcjBnOVQwWFdPWjVyWk1ERDdGbDlsTG40Z252LWNPOXpBM29lZGdISko1Vl9IWGNuWHROR2NmVFk4OTg4Q1JTd05NQjNVQTRJMkRoVUNZendEMjFhLXBTeERsblowNDhpS09nREdRbUVjY3BTRFhyQ1NVOUZrbGJXU3c?oc=5",
+        "published_at": "2027-01-02T12:06:45Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "5 best-performing insurance stocks in 2026",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVVlZWxkS2NEaVpvbU5Ea1I2SXB6dFBzWXBsS3RBQlJ6UF8zaGlsalhrMWZIOGlKVF9GUnhsM0ZLZklwUlZuSEE0UW5pRjE3MTEzZ1lJcDFaM1piTTg1U2UyUUNKWkVzN3JTcnpFLXpleW5NZ21RQjFFZmg2anFLVGlheUhYUQ?oc=5",
+        "published_at": "2027-01-02T11:11:37Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
         "title": "NGX Gains N3.042trn in Three Days as Bullish Run Continues",
         "source": "Google News",
         "publisher": "Blueprint Newspapers",
@@ -245,26 +265,6 @@
         "date": "2026-12-31",
         "age_days": 2,
         "stale": false
-      },
-      {
-        "title": "Cornerstone-Backed Insur Buys LeapFrog\u2019s 30.53% Stake in AIICO Insurance &",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0xDdE8wYTNhQWtvSU9yV29qNmtLdWtvVlQtdGhVR2FCVzNMSGF1RkVzZGttMWk3UmhQeVVyYVpxQnZYOWd2Y0gxckh2dXprWUwxaml1azdpZ0tDT2JJLUcxMk9MNnl6OFFMQXFYRHZmRl8zbXMxbjVnZjlrWkpyNkxnSGtMTnY1bndUamI2T184MWxQdDZxWjdPMTBEVUdTNGM1d2tB?oc=5",
-        "published_at": "2026-12-31T09:02:39Z",
-        "date": "2026-12-31",
-        "age_days": 2,
-        "stale": false
-      },
-      {
-        "title": "Cornerstone-Backed Insur Acquires LeapFrog\u2019s 30.53% Stake in AIICO Insurance",
-        "source": "Google News",
-        "publisher": "Arbiterz",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXlBWHQ2MTdBSHVTYllWMGZlQUQzX25jbmkwX21jWFE1am1XQVdfb1VuOXlpNXIyejlTYmE5SXpqV2FPSnk2c0FWU1BBcXFza3NOVl9WOU92eWdEZm5CWGc0V3hJZDhLRTBCTFgwSzUwcE94MVNwcVRBRm1vRlpDZVVzVEhicWlsdWxuOVUyQktXdDJCZkpQNEp5MS0?oc=5",
-        "published_at": "2026-12-31T08:57:22Z",
-        "date": "2026-12-31",
-        "age_days": 2,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -273,16 +273,16 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Arbiterz",
       "Blueprint Newspapers",
       "Business News Nigeria",
       "Business Post Nigeria",
+      "Businessamlive",
       "Head Topics",
       "Nairametrics",
       "New Telegraph",
@@ -310,7 +310,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:39.518155Z",
+    "generated_at": "2027-01-02T12:12:50.439644Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

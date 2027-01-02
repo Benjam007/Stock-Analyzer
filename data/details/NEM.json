@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NEM research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 29.10\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 298,528,315.50\n\n### Fundamental evidence\n- Price: NGN 29.10 (sources kobo: 29.1; ngn_market: 29.1, spread 0.00%, confidence Medium)\n- Change: 3.93% | 7d: 3.93% | YTD: not available\n- Volume (conservative): 10,258,705.00 | Value traded NGN: 298,528,315.50\n- Market cap NGN: 145,979,503,019.70 | Shares outstanding: 5,016,477,767.00\n- Sector: FINANCIAL SERVICES | 52wk range: 25.50 - 36.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Kosovo moves to revive major mining complex Trepca\n- Google News \u00b7 2026-12-29: Four killed in horror plane crash before Jay-Jay Okocha was due to board\n- Google News \u00b7 2026-12-27: Photo: NCRIB holds 2026 Fellows\u2019 Evening\n- Google News \u00b7 2026-12-26: Photos: YIPs Nigeria Chapter celebrates young professionals at CIIN induction\n- Google News \u00b7 2026-12-22: 2019 Audited Financial Statements for the Period ended 31st December 2019 - NEM Insurance Plc\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NEM research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 29.10\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 298,528,315.50\n\n### Fundamental evidence\n- Price: NGN 29.10 (sources kobo: 29.1; ngn_market: 29.1, spread 0.00%, confidence Medium)\n- Change: 3.93% | 7d: 3.93% | YTD: not available\n- Volume (conservative): 10,258,705.00 | Value traded NGN: 298,528,315.50\n- Market cap NGN: 145,979,503,019.70 | Shares outstanding: 5,016,477,767.00\n- Sector: FINANCIAL SERVICES | 52wk range: 25.50 - 36.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: 5 best-performing insurance stocks in 2026\n- Google News \u00b7 2026-12-31: Kosovo moves to revive major mining complex Trepca\n- Google News \u00b7 2026-12-29: Four killed in horror plane crash before Jay-Jay Okocha was due to board\n- Google News \u00b7 2026-12-27: Photo: NCRIB holds 2026 Fellows\u2019 Evening\n- Google News \u00b7 2026-12-26: Photos: YIPs Nigeria Chapter celebrates young professionals at CIIN induction\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,6 +147,16 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "5 best-performing insurance stocks in 2026",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVVlZWxkS2NEaVpvbU5Ea1I2SXB6dFBzWXBsS3RBQlJ6UF8zaGlsalhrMWZIOGlKVF9GUnhsM0ZLZklwUlZuSEE0UW5pRjE3MTEzZ1lJcDFaM1piTTg1U2UyUUNKWkVzN3JTcnpFLXpleW5NZ21RQjFFZmg2anFLVGlheUhYUQ?oc=5",
+        "published_at": "2027-01-02T11:11:37Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
         "title": "Kosovo moves to revive major mining complex Trepca",
         "source": "Google News",
         "publisher": "IntelliNews",
@@ -197,9 +207,9 @@
         "stale": false
       }
     ],
-    "headline_count": 5,
-    "fresh_headline_count": 5,
-    "latest_headline_date": "2026-12-31",
+    "headline_count": 6,
+    "fresh_headline_count": 6,
+    "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
@@ -211,11 +221,12 @@
     "publishers": [
       "Inspenonline",
       "IntelliNews",
+      "Nairametrics",
       "Proshare",
       "The Mirror"
     ],
     "source_mix": {
-      "Google News": 5
+      "Google News": 6
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -234,7 +245,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:41.174367Z",
+    "generated_at": "2027-01-02T12:12:52.287420Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

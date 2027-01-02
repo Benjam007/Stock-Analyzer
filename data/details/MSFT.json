@@ -10,7 +10,7 @@
   "value_traded": null,
   "market_cap": null,
   "rsi": 60.66529513654874,
-  "volatility": 30.28177931522386,
+  "volatility": 30.28178603720007,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -21,7 +21,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## MSFT research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 457.31\n- RSI-14: 60.67; annualised volatility: 30.28%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Microsoft Corporation\n- Sector: Technology\n- Industry: Software - Infrastructure\n- Market Cap: 3396072898560\n- P/E Ratio (Trailing): 23.867954\n- P/E Ratio (Forward): 18.838133\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Dan Ives Says Microsoft Is The \u2018Most Underrated\u2019 Big Tech Stock, Sees Shares Soaring Over 53% To $700\n- Google News \u00b7 2027-01-01: Key facts: MSFT's Fable due 2027; Ives picks it as top AI stock; average target about $635\n- Google News \u00b7 2026-12-31: Microsoft (MSFT) Declines More Than Market: Some Information for Investors\n- Google News \u00b7 2026-12-31: Microsoft Corp (MSFT) Stock Price and Data\n- Google News \u00b7 2026-12-31: Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## MSFT research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 457.31\n- RSI-14: 60.67; annualised volatility: 30.28%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Microsoft Corporation\n- Sector: Technology\n- Industry: Software - Infrastructure\n- Market Cap: 3396072898560\n- P/E Ratio (Trailing): 23.867954\n- P/E Ratio (Forward): 18.875416\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Dan Ives Says Microsoft Is The \u2018Most Underrated\u2019 Big Tech Stock, Sees Shares Soaring Over 53% To $700\n- Google News \u00b7 2027-01-01: Key facts: MSFT's Fable due 2027; Ives picks it as top AI stock; average target about $635\n- Google News \u00b7 2026-12-31: Microsoft Stock Price Forecast. Should You Buy MSFT?\n- Google News \u00b7 2026-12-31: Microsoft (MSFT) Declines More Than Market: Some Information for Investors\n- Google News \u00b7 2026-12-31: Microsoft Corp (MSFT) Stock Price and Data\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-08-11T00:00:00",
@@ -1815,10 +1815,10 @@
     "sma_50": 489.45191772460936,
     "sma_200": 450.36474975585935,
     "rsi_14": 60.66529513654874,
-    "macd": -7.055897345776771,
-    "macd_signal": -11.195012337251153,
-    "macd_hist": 4.139114991474383,
-    "volatility_pct": 30.28177931522386,
+    "macd": -7.055897345777112,
+    "macd_signal": -11.195012337251656,
+    "macd_hist": 4.139114991474544,
+    "volatility_pct": 30.28178603720007,
     "support_90d": 422.2799987792969,
     "resistance_90d": 554.7283935546875,
     "low_30d": 422.2799987792969,
@@ -1852,7 +1852,7 @@
     "high_52wk": null,
     "valuation": {
       "pe": "23.867954",
-      "forward_pe": "18.838133",
+      "forward_pe": "18.875416",
       "price_to_book": "7.2186704",
       "ev_ebitda": "16.848",
       "dividend_yield_pct": "86.0",
@@ -1875,7 +1875,7 @@
       "dividend history & cover",
       "governance / related-party flags"
     ],
-    "raw_summary": "Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.838133\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056"
+    "raw_summary": "Long Name: Microsoft Corporation\nSector: Technology\nIndustry: Software - Infrastructure\nMarket Cap: 3396072898560\nP/E Ratio (Trailing): 23.867954\nP/E Ratio (Forward): 18.875416\nPEG Ratio: 1.45\nPrice-to-Book (P/B): 7.2186704\nEV/EBITDA: 16.848\nBeta: 1.057\nDividend Yield: 86.0\nProfit Margin: 41.169998\nOperating Margin: 47.104\nRevenue Growth (YoY): 18.8\nTotal Debt/Equity: 28.465\nQuick Ratio: 1.068\nCurrent Ratio: 1.225\nFree Cash Flow: 2994125056"
   },
   "sentiment": {
     "headlines": [
@@ -1896,6 +1896,16 @@
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSHBod1llckVCUWZEc21YY3NTalNXSHh1UlotTVVfWV90Smd5SUdzNmtVZmhBaUlqUENJNGVmTVdGcVNQTnBYcGMwSGtEbkFmQ2EtUHV1TGd5ZkNrUDFjOGNtU0ZpT25QanQyUmpHTGZqeVl2bnR5Nlp6ZXVIMnNVZlhzXzNRV2ZBYlZfNFlPV0xGMkNpWUpOcWh4VmNqbUVWYVlkT0p6Y1dsc2NrMzN6dUw4X28yNWRfNlk3R2VNV2ZaZnZRVnJ1Q1Uycmk2V0VISkl2OXcxSC1OTHVUeUkxNzBR?oc=5",
         "published_at": "2027-01-01T08:00:00Z",
         "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Microsoft Stock Price Forecast. Should You Buy MSFT?",
+        "source": "Google News",
+        "publisher": "StockInvest.us",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NY3JNdjlSVG94RGd0ZnlmdTd1S3l1dFEwSFJtaGZUZ0VLZGlZV25hdkdqb0xkMHFRZ29ZYzQ0cEM0TE1fSHZNWA?oc=5",
+        "published_at": "2026-12-31T22:19:55Z",
+        "date": "2026-12-31",
         "age_days": 1,
         "stale": false
       },
@@ -1988,16 +1998,6 @@
         "date": "2026-12-30",
         "age_days": 2,
         "stale": false
-      },
-      {
-        "title": "Microsoft Stock Price Forecast. Should You Buy MSFT?",
-        "source": "Google News",
-        "publisher": "StockInvest.us",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NY3JNdjlSVG94RGd0ZnlmdTd1S3l1dFEwSFJtaGZUZ0VLZGlZV25hdkdqb0xkMHFRZ29ZYzQ0cEM0TE1fSHZNWA?oc=5",
-        "published_at": "2026-12-30T08:00:00Z",
-        "date": "2026-12-30",
-        "age_days": 3,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -2040,7 +2040,7 @@
       "rows": [],
       "locked": false
     },
-    "generated_at": "2027-01-02T10:44:43.412022Z",
+    "generated_at": "2027-01-02T12:12:55.383868Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

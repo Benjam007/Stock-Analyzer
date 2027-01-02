@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## GUINNESS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 399.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 44,834,659.60\n\n### Fundamental evidence\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Nigeria\u2019s Worst-Performing Stocks of 2026\n- Google News \u00b7 2026-12-30: Favour Chibundo Uzokwe on why Nigerian investors should buy what multinationals sell\n- Google News \u00b7 2026-12-30: FRSC, Guinness Launch Campaign Against Overloading, Drunk-Driving\n- Google News \u00b7 2026-12-28: Nigerian Breweries, Guinness Shares Decline Despite Christmas Season\n- Google News \u00b7 2026-12-28: Unilever Nigeria Shares Surge 11.98% to N124.30 Ahead of Year-End\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## GUINNESS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 399.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 44,834,659.60\n\n### Fundamental evidence\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Nigeria\u2019s Worst-Performing Stocks of 2026\n- Google News \u00b7 2026-12-30: Favour Chibundo Uzokwe on why Nigerian investors should buy what multinationals sell\n- Google News \u00b7 2026-12-28: Nigerian Breweries, Guinness Shares Decline Despite Christmas Season\n- Google News \u00b7 2026-12-28: Unilever Nigeria Shares Surge 11.98% to N124.30 Ahead of Year-End\n- Google News \u00b7 2026-12-28: Nigerian Stock Market Rebounds After N14.5 Trillion Losses as Investors Gain N7.8 Trillion\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -153,7 +153,7 @@
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT1BvNEdlbFNqM0tZLXpBbUJueVM5MGpWYVJlX3ZBOG9LTHhIMFluUWVOTlVNa2ZOS1FiTEd6Nmh1dWtNZ3U1V01pSlg2ZVFpWTBkM1I4el9saWpnNEpmZFE2ZjNtV3pYU2xSWUNFLWV3THFLeUNQTkl3NmhIMDllSGJ2cw?oc=5",
         "published_at": "2027-01-01T11:28:22Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -162,16 +162,6 @@
         "publisher": "Business News Nigeria",
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGo3ZkVVMjJKVWVMR3EzMFlTWEtqMW5VelQ4WDcxSHNtZUs0WldhZF93b1d6RG1IeVQ1S3VWblc3MkV4dFcwNEswc2RseHE4cW40NU11UENkSUY5eVAtTmRBak03b0E1TlVvQUJla0d2OWwwaC1vYzhkRnh2UUZZQklza3VtVndBWUNFX1ptQnVaZEVocWJ2N2NnQnZGMVNVN0VpT3U1N3FnMDRXTHFVeXRqRklFN085TjBCOTdieGlhWk5pWG9Vd0xKbU9kdEhXU2lPRzRaZ1BTQUdmMDZtdWVUMGJUTGc?oc=5",
         "published_at": "2026-12-30T20:28:56Z",
-        "date": "2026-12-30",
-        "age_days": 2,
-        "stale": false
-      },
-      {
-        "title": "FRSC, Guinness Launch Campaign Against Overloading, Drunk-Driving",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU19ocXhrY1ZDZk9WM09odVVmajlhTjN5WU1KZW5RdlY1OF9fTEtkeHpEcnVpSUh0WHdKWm9BYzNISEx1b2Q1MERZaTFQc1ozZjNGVE56c3NYNzFkNEhvTlEzUDVXY3lIYzlFbTJrNHJFcW0tYmxuRkhHbzhkZ3F0YjZfM0QyWlV5QXJ3MjQzYw?oc=5",
-        "published_at": "2026-12-30T17:03:06Z",
         "date": "2026-12-30",
         "age_days": 2,
         "stale": false
@@ -265,6 +255,16 @@
         "date": "2026-12-22",
         "age_days": 10,
         "stale": false
+      },
+      {
+        "title": "SEC Strengthens Investor Protection Agenda, Vows Tougher Sanctions for Market Offenders in 2027",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObDcyUXVGTjJIVEhTakdQNGpLUDZUN05XcGR2M1p4bGczNjJQak9MamVPSXZ1bTk2WmU5QXI0X2oyZGdYSlNOam9hWUVxUEZDN2pVSkdEaW9wbzFZc1RnTTU0cV9lbFR1eXpqS1IzbU9nY3BmMmRBeUludDhsVURUcTVESDFmdzFZeVJFS3c3RkFmTjRSaGxuekJHT05fNmRnb2g2bUtHMGdadVlSRy0tRkFIQV8yQ1BmYktvbTl1ZmE?oc=5",
+        "published_at": "2026-12-22T08:08:08Z",
+        "date": "2026-12-22",
+        "age_days": 11,
+        "stale": false
       }
     ],
     "headline_count": 12,
@@ -281,7 +281,6 @@
     "publishers": [
       "Business News Nigeria",
       "Investors King",
-      "LEADERSHIP Newspapers",
       "Nairametrics",
       "Proshare",
       "Punch Newspapers"
@@ -367,7 +366,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:34.507179Z",
+    "generated_at": "2027-01-02T12:12:44.678291Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

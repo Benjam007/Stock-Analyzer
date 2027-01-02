@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGREF research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 560.30\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 3,098,115,536.10\n\n### Fundamental evidence\n- Price: NGN 560.30 (sources kobo: 560.3; ngn_market: 560.3, spread 0.00%, confidence Medium)\n- Change: 0.05% | 7d: -1.70% | YTD: not available\n- Volume (conservative): 5,529,387.00 | Value traded NGN: 3,098,115,536.10\n- Market cap NGN: 70,294,630,579,330.30 | Shares outstanding: 125,458,915,901.00\n- Sector: OIL AND GAS | 52wk range: 525.70 - 640.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Nigeria beyond 2027 elections: Citizens chart path to realising the country of their dreams\n- Google News \u00b7 2027-01-01: Equities Rebound As Investors Gain N4.25trn\n- Google News \u00b7 2027-01-01: Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market\n- Google News \u00b7 2027-01-01: Dangote Refinery Begins Trading on NGX Today, Raises $2bn from IPO\n- Google News \u00b7 2026-12-31: Stock Market Drops by N362.5bn on Profit-taking in Dangote Refinery\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## DANGREF research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 560.30\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 3,098,115,536.10\n\n### Fundamental evidence\n- Price: NGN 560.30 (sources kobo: 560.3; ngn_market: 560.3, spread 0.00%, confidence Medium)\n- Change: 0.05% | 7d: -1.70% | YTD: not available\n- Volume (conservative): 5,529,387.00 | Value traded NGN: 3,098,115,536.10\n- Market cap NGN: 70,294,630,579,330.30 | Shares outstanding: 125,458,915,901.00\n- Sector: OIL AND GAS | 52wk range: 525.70 - 640.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Nigeria beyond 2027 elections: Citizens chart path to realising the country of their dreams\n- Google News \u00b7 2027-01-01: Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market\n- Google News \u00b7 2027-01-01: Dangote Refinery Begins Trading on NGX Today, Raises $2bn from IPO\n- Google News \u00b7 2026-12-31: Stock Market Drops by N362.5bn on Profit-taking in Dangote Refinery\n- Google News \u00b7 2026-12-31: Nigeria's Dangote shares soar after historic IPO\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -157,16 +157,6 @@
         "stale": false
       },
       {
-        "title": "Equities Rebound As Investors Gain N4.25trn",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4VmFuZFdRc2JZNFI1cHR4OEs5c2Rvc2VleHlZY2ZIRGM0ZjNpZS13N2xEdnlsS2NuR21xeHNKYWhGQy1PY1ZIOUN1QUM1WGpaUVQxNms1QkRDaVY3UGF3Z2hGMS10LWpnRUJqd2pxMEM1WGJJ?oc=5",
-        "published_at": "2027-01-01T11:39:37Z",
-        "date": "2027-01-01",
-        "age_days": 0,
-        "stale": false
-      },
-      {
         "title": "Nigerian billionaire Aliko Dangote's two companies now make up 40% of Nigeria's stock market",
         "source": "Google News",
         "publisher": "Billionaires.Africa",
@@ -265,6 +255,16 @@
         "date": "2026-12-30",
         "age_days": 3,
         "stale": false
+      },
+      {
+        "title": "INEC under pressure to postpone 2027 presidential election \u2014 Amupitan",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcmFkTEhXcUdLRXEwVGYxTDlUdUJOMllTS090a1B1b1h1SkF5REpFeWhJbEgtTXRvTTJNc1RuZjNvYktJMmdwSUVaOFhzTFdSS01lLXdtQUt0ay1RRjhsZGJ3clUwbUdtR1RCangxRHZqSklBeXZZR3ZIUzBJVDFobkV1UmVSZzZMWndGVi1QcGFXTktXY3hZTVJUUGNIUQ?oc=5",
+        "published_at": "2026-12-28T19:55:25Z",
+        "date": "2026-12-28",
+        "age_days": 4,
+        "stale": false
       }
     ],
     "headline_count": 12,
@@ -309,7 +309,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:22.556976Z",
+    "generated_at": "2027-01-02T12:12:30.626090Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

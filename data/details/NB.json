@@ -207,16 +207,6 @@
         "stale": false
       },
       {
-        "title": "Phoenix MT Fot vs Falco KC Szombathely on 30 Dec, 16:00 in Hungary NB I. A | Football.com Nigeria Live Betting",
-        "source": "Google News",
-        "publisher": "Football.com",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEdhZDBMOG1fSWJXMURfdmoyazNNTzUxVjhSVG9LS0NvQ1VDTlBtQzB0MmtQSkNMSnZYcUdtNEpvOEw4cFpTc1lvREFJaVk2R0U3UElnOXRybmptdzFyZlhZLVVsRUN2QkxEdTVYYlZqZWJmOE5LVGEwY1lXdjBXeHU4akQ0VUdWeUJ6Rk5pYUVFdUFodlR1UUlvaE43R0d4Tll2SjM2Y1ItdzJzeDlxNlM5c29tU2lZ?oc=5",
-        "published_at": "2026-12-29T03:31:20Z",
-        "date": "2026-12-29",
-        "age_days": 4,
-        "stale": false
-      },
-      {
         "title": "SZTE-Szedeak vs Kaposvari KK on 30 Dec, 18:30 in Hungary NB I. A | Football.com Nigeria Live Betting",
         "source": "Google News",
         "publisher": "Football.com",
@@ -265,6 +255,16 @@
         "date": "2026-12-27",
         "age_days": 5,
         "stale": false
+      },
+      {
+        "title": "We \u2018ve made significant contributions to Nigerian economy, created jobs \u2013 Odenigbo, NB Director",
+        "source": "Google News",
+        "publisher": "Vanguard News",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd3kwY19JTDJLR3hyVS1ILWJpTVdHOTRHUExuRUpKMnNJUEk4a1d5NG5TM08tTXl2akZyZUpqc1NxeTlCZVNTdUc1SEpVMkZCM2wwN3o4SHBIZHpvZU1WbDlHMVVMZHM0WVhqZTFtUGsybXNqSEZoRTJxYjVYZ3Ayem5FejBYdVhXb0xhQm1aM0JBdThtcXZTbW5xZGgxVEpvSGZ4bC1iaFF2ZjI1SWEwVWJHU3ZfTm9NU2F2WlU4T3lFeGN1aGfSAcsBQVVfeXFMTkphcE9pczBFRHJWZDY3bHNCRTVlNnhsSUNEUnhqSUtkcFoxMDRna3VPMTF4d0FJU25nbzZQNVZPUGN1OE5ra2NuQmVOUklTODhpTV9GemJrWlg4eUQ5dTRiOWFYV1RMdXVHWGFTZGh3WWp0RFFGbXMzWFdyWTlOZWlBRjZWaVNUbVljZ0FxRjlfZ3hWa3lQVkQ0R1dPNFozeFlQZW5Rd0o5N3pKOVo4MVNvRzlHWWpDdVZtSzhndDZLQVl1QkF3SlgxSzg?oc=5",
+        "published_at": "2026-12-26T08:33:39Z",
+        "date": "2026-12-26",
+        "age_days": 7,
+        "stale": false
       }
     ],
     "headline_count": 12,
@@ -309,7 +309,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:33.571604Z",
+    "generated_at": "2027-01-02T12:12:43.595788Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

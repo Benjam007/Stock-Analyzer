@@ -237,16 +237,6 @@
         "stale": false
       },
       {
-        "title": "2.37bn shares traded as NGX deal value drops to N25.56bn",
-        "source": "Google News",
-        "publisher": "The Sun Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnZpOGRabWtJSkl6dmh0cHVXYjVYLXV6bGpSbmV4RlRvXzFILWZOdWFaeDNfUFdESG9LWDRTWE9veUlHOGpUZTdCWEtLeDhXMFk5cEVWM213blZpckhlM0VOOGVLVEdEQnRvbHgyVVV6UkZlNk5fcjJYMC1OYi1hMA?oc=5",
-        "published_at": "2026-12-23T08:00:00Z",
-        "date": "2026-12-23",
-        "age_days": 10,
-        "stale": false
-      },
-      {
         "title": "Investors gain N231.83bn as market cap rebounds, 5 stocks lead",
         "source": "Google News",
         "publisher": "Legit.ng",
@@ -263,6 +253,16 @@
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclcyMHp5bnF2Vmt6eHQtZmVqUWo1TFVnZzliTE9CU2ZfaUppaUZEVTNuOWJUT0JZTGphOUlrby1LMDdLVkJwM3JabWtLRXFKOGdtMUtZZjc0NE94aVNwYi1qVzVFTzVLdHllY05LM0EtQ0RVaW9QdkJVdWZHZEFuOE5YeW0?oc=5",
         "published_at": "2026-12-23T06:06:00Z",
         "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "2.37bn shares traded as NGX deal value drops to N25.56bn",
+        "source": "Google News",
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnZpOGRabWtJSkl6dmh0cHVXYjVYLXV6bGpSbmV4RlRvXzFILWZOdWFaeDNfUFdESG9LWDRTWE9veUlHOGpUZTdCWEtLeDhXMFk5cEVWM213blZpckhlM0VOOGVLVEdEQnRvbHgyVVV6UkZlNk5fcjJYMC1OYi1hMA?oc=5",
+        "published_at": "2026-12-22T23:56:00Z",
+        "date": "2026-12-22",
         "age_days": 10,
         "stale": false
       }
@@ -311,7 +311,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:37.011888Z",
+    "generated_at": "2027-01-02T12:12:47.548206Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

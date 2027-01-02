@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 25.83; annualised volatility: 82.20%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Nigeria\u2019s Worst-Performing Stocks of 2026\n- Google News \u00b7 2027-01-01: Elumelu assumes office as Seplat Energy chairman\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2027-01-01: NGX: Investors Gain N131trn In 2026\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 25.83; annualised volatility: 82.20%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Tony O. Elumelu, CFR\n- Google News \u00b7 2027-01-01: Nigeria\u2019s Worst-Performing Stocks of 2026\n- Google News \u00b7 2027-01-01: Elumelu assumes office as Seplat Energy chairman\n- Google News \u00b7 2027-01-01: Customs Street Rebounds 0.57% on Last Trading Session of 2026 |\n- Google News \u00b7 2027-01-01: NGX: Investors Gain N131trn In 2026\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -401,13 +401,23 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Tony O. Elumelu, CFR",
+        "source": "Google News",
+        "publisher": "The Tony Elumelu Foundation",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jU0l0aVZJVkdIZnNWVm45WF93WDRrbzluUnFoV0JaaHdtWFdfWXJUY2xrNmIzUklHZXVkWU1NeWxJTGVkZXR3V0s1UlFhLW5CWWl1dFR5UlBmdDZpaElPZ1hRdHBCQVRVaXMwSkFn?oc=5",
+        "published_at": "2027-01-02T09:24:10Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
         "title": "Nigeria\u2019s Worst-Performing Stocks of 2026",
         "source": "Google News",
         "publisher": "Nairametrics",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT1BvNEdlbFNqM0tZLXpBbUJueVM5MGpWYVJlX3ZBOG9LTHhIMFluUWVOTlVNa2ZOS1FiTEd6Nmh1dWtNZ3U1V01pSlg2ZVFpWTBkM1I4el9saWpnNEpmZFE2ZjNtV3pYU2xSWUNFLWV3THFLeUNQTkl3NmhIMDllSGJ2cw?oc=5",
         "published_at": "2027-01-01T11:28:22Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -467,7 +477,7 @@
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkNVN1BOdFkyVTNqVDdTdHhYVmp6S25tQzYxelZBMU9NQlVpV3VjYkVCaDVUVXJWQldQaHh5aXczaGNwUHZtakY3VGZvN0tWQU1rTXVBdXA3NS0yZjRYckNUY05GTTlSS1l4YzBxQkhxZGF4dy1uT2NmRVJkbENBeGpidUpUdVJ0QVhVVGplVVVuN1poaUEzZGlTdTM3YUdHZWdRUk1ueUc0dlFX?oc=5",
         "published_at": "2026-12-30T10:45:00Z",
         "date": "2026-12-30",
-        "age_days": 2,
+        "age_days": 3,
         "stale": false
       },
       {
@@ -501,21 +511,11 @@
         "stale": false
       },
       {
-        "title": "NNPC Delivers First Gas To Abuja Through AKK Pipeline, Signs 430MW Power Deals -",
+        "title": "Nigeria\u2019s PMI Climbs to 54.6 Points in December 2026 as Industry Drives Seventh Month of Expansion",
         "source": "Google News",
-        "publisher": "TVC News",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWxMbFdHNHQ2S0ItQlRPOFFLLW1SZjJkdkxBQWRxM0Vla0YtdjJIQVluWEJnS1l5MEduOWZ0UDNCeVFydEJQUEd0UldnbkpzbkZlMmlhRWVJbmdTN1UtOTItdlJPa2FmMEE5RkZyVzVHNnNGV09jem05LXhmVWZDSl9yTjQ5RUE2S2pqbHFBc09yMGVMQXpMRDF6M0VBYlNEVEl3?oc=5",
-        "published_at": "2026-12-24T08:00:00Z",
-        "date": "2026-12-24",
-        "age_days": 9,
-        "stale": false
-      },
-      {
-        "title": "Transnational Corporation of Nigeria PLC Market Cap \u2013 NSENG:TRANSCORP",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yWlM5RmRlbW9RVW5TUXRYaURqN3NPN2xqMjlEWGJicFo0RUJGWjF0ajBfUTd3LU5wZnFzYmxESWZYZDJuQzRldWNyM2tKUzJqSlJTNUU0MFV5SWFPSzA4aXpSZFVJZExmR1NkSFlNNXRkSUNXb2JmWUdGOW1hdzQ?oc=5",
-        "published_at": "2026-12-23T17:42:47Z",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHFnRHJFTl84TzZFSmxyTnozNUFyQk5TV2U3RU5rNFB4aTN3ZUZKaUcxX0tvdjVtVjFqRzJPWGFIa0ZjV0x1QmhGUnB0VkdZWmNVUi1Hb1Y2RjFSX3ZkampuelVHV1pDeVhXd3dZNE1yNEI5OTZSdXgtWEVpZVhZVG1ESXptNldpR2p3Z3FIeUVwREdPQ2poS0xLQkdWM0k3SVd2al9QcF9QU3FkcUc4ODZmcExqUDUzS2tqNjNndGEwQ0Y1dHc?oc=5",
+        "published_at": "2026-12-23T22:20:36Z",
         "date": "2026-12-23",
         "age_days": 9,
         "stale": false
@@ -523,11 +523,11 @@
     ],
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -539,9 +539,8 @@
       "PM News Nigeria",
       "Proshare",
       "Punch Newspapers",
-      "TVC News",
       "The Nation Newspaper",
-      "TradingView"
+      "The Tony Elumelu Foundation"
     ],
     "source_mix": {
       "Google News": 12
@@ -624,7 +623,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:30.153273Z",
+    "generated_at": "2027-01-02T12:12:39.476071Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

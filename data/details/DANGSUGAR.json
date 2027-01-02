@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGSUGAR research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 68.20\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 83,915,189.60\n\n### Fundamental evidence\n- Price: NGN 68.20 (sources kobo: 68.2; ngn_market: 68.2, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.07% | YTD: not available\n- Volume (conservative): 1,230,428.00 | Value traded NGN: 83,915,189.60\n- Market cap NGN: 1,380,695,160,037.60 | Shares outstanding: 20,244,797,068.00\n- Sector: CONSUMER GOODS | 52wk range: 58.60 - 95.80\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-29: Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis\n- Google News \u00b7 2026-12-22: Dangote, BUA, Flour Mills sue CBN over FX contracts cancellation, demand N700bn damages\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## DANGSUGAR research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 68.20\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 83,915,189.60\n\n### Fundamental evidence\n- Price: NGN 68.20 (sources kobo: 68.2; ngn_market: 68.2, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.07% | YTD: not available\n- Volume (conservative): 1,230,428.00 | Value traded NGN: 83,915,189.60\n- Market cap NGN: 1,380,695,160,037.60 | Shares outstanding: 20,244,797,068.00\n- Sector: CONSUMER GOODS | 52wk range: 58.60 - 95.80\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-22: Dangote, BUA, Flour Mills sue CBN over FX contracts cancellation, demand N700bn damages\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -157,16 +157,6 @@
         "stale": false
       },
       {
-        "title": "Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis",
-        "source": "Google News",
-        "publisher": "Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VnVE5zYTJQUDB6bm5hbGxGUVdhejVBUmprLWliakgyZkVoc3lWeTU2LVk0REJtX001alF6aE9PMEZHTkFKNG43LVE3N2VrS1paeExqTW9xbjVsT0w0Ql9rZGQzbFctUFAzY0ZvdHdoQnc3bXV3WnE2cUdoRjh5c3FmRTF4WjNkNlJnUi1DcUhacW92Q1JyZ19lamJORjA?oc=5",
-        "published_at": "2026-12-29T08:00:00Z",
-        "date": "2026-12-29",
-        "age_days": 4,
-        "stale": false
-      },
-      {
         "title": "Dangote, BUA, Flour Mills sue CBN over FX contracts cancellation, demand N700bn damages",
         "source": "Google News",
         "publisher": "TheCable",
@@ -177,24 +167,23 @@
         "stale": false
       }
     ],
-    "headline_count": 3,
-    "fresh_headline_count": 3,
+    "headline_count": 2,
+    "fresh_headline_count": 2,
     "latest_headline_date": "2026-12-31",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -1,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
       "Nairametrics",
-      "Simply Wall St",
       "TheCable"
     ],
     "source_mix": {
-      "Google News": 3
+      "Google News": 2
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -234,7 +223,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:24.942983Z",
+    "generated_at": "2027-01-02T12:12:33.581414Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

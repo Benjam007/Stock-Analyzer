@@ -163,7 +163,7 @@
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4VmFuZFdRc2JZNFI1cHR4OEs5c2Rvc2VleHlZY2ZIRGM0ZjNpZS13N2xEdnlsS2NuR21xeHNKYWhGQy1PY1ZIOUN1QUM1WGpaUVQxNms1QkRDaVY3UGF3Z2hGMS10LWpnRUJqd2pxMEM1WGJJ?oc=5",
         "published_at": "2027-01-01T11:39:37Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -194,6 +194,16 @@
         "published_at": "2026-12-31T16:24:48Z",
         "date": "2026-12-31",
         "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Bulls Make Cautious Return As Stock Market Gains N61bn",
+        "source": "Google News",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb2JVMW1DMFJXbjAwN3RBemVDdjZqRjhnQy1ueWpiQjhKNWprellsbUlROE1GQ19SU0UzUjZ0eWR5ZzFia1J0a0VHam90OXJ2YUg1dUFyWnZsemVmZk5GMHNlbUZILTl6QmhJaFJqYXprQlFoZnBlV04ycDQxdzB6RHNfcw?oc=5",
+        "published_at": "2026-12-31T11:17:25Z",
+        "date": "2026-12-31",
+        "age_days": 2,
         "stale": false
       },
       {
@@ -255,16 +265,6 @@
         "date": "2026-12-30",
         "age_days": 3,
         "stale": false
-      },
-      {
-        "title": "Nigeria Eyes $1bn Ukraine Investment in Ajaokuta Steel Revival |",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM1piOFk3OVBSMlFCRWhSWjZwS0ZwTkI1S0ZzbFA0RUhJTVNheG5wSkRPNFcxNFNhY19kT05CTGNKNVRXZnBhWklyXzBXZnprSHBraUw0YWV0TF9HTXpwNHRhV2RsLW9vemp5UFN2UkpwQlU4TzNPR0ZiMlk2a3FVNERiWmZqNGctNEtsMm1ReDR6STBoajB6QnJ3?oc=5",
-        "published_at": "2026-12-29T14:12:06Z",
-        "date": "2026-12-29",
-        "age_days": 3,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -280,7 +280,6 @@
     ],
     "publishers": [
       "Billionaires.Africa",
-      "Business Post Nigeria",
       "Encomium Magazine",
       "LEADERSHIP Newspapers",
       "Nairametrics",
@@ -328,7 +327,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:28.412135Z",
+    "generated_at": "2027-01-02T12:12:37.418649Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

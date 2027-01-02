@@ -195,20 +195,10 @@
         "date": "2026-12-24",
         "age_days": 8,
         "stale": false
-      },
-      {
-        "title": "Nigeria\u2019s Aviation Insurance Market Under Pressure As Listed Insurers Lose N1.3bn In Premiums",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHhvTlJJOGZLNW9lSHZvV0JvZ21maWV0NEpKVlZuU1BsZjhOVms0djh0TmVPdy15dlZ4ZXdwMFpOa3ZaUi1mN21xME9UZDZrUWNkblJsOHZFajRyNkdicDhHbjFhMm1weFRqT3l5ekMwd1M2elFXLUVTXzdVdnI0N21jZ0d5N2pWWXc1N3lVLXdhSXhtYlR6TUE0eUhwQ0VzWHFENlpoM2MxMHdiU2piZDNPV2drV2c?oc=5",
-        "published_at": "2026-12-22T04:53:06Z",
-        "date": "2026-12-22",
-        "age_days": 11,
-        "stale": false
       }
     ],
-    "headline_count": 6,
-    "fresh_headline_count": 6,
+    "headline_count": 5,
+    "fresh_headline_count": 5,
     "latest_headline_date": "2026-12-31",
     "stale": false,
     "stale_headline_count": 0,
@@ -220,14 +210,13 @@
     ],
     "publishers": [
       "Brand Communicator",
-      "Independent Newspaper Nigeria",
       "Marketing Edge",
       "Punch Newspapers",
       "THISDAYLIVE",
       "The Sun Nigeria"
     ],
     "source_mix": {
-      "Google News": 6
+      "Google News": 5
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -267,7 +256,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:40.327424Z",
+    "generated_at": "2027-01-02T12:12:51.337246Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

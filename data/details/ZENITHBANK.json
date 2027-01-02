@@ -473,6 +473,16 @@
         "stale": false
       },
       {
+        "title": "Ikenna Obele Joins Executives, Monarchs At Opening Of Zenith Bank\u2019s Ezinifite Branch",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkJrcEJCS2hqakEzNUhaaEhpMS0wSlgySzNON2Fyc2txdlZoSk15MTlJQU1GbFN5LVlqRzBqN0RrdVo0VksydE5mckNycThlRVhnSzQ0SndqWlZ4ODdJcGZJb3Z6ZXY4NzFQcVV6WlZYMEpRajBTWlZMR1FveUR4dXgtOXJLMzA4Z3FiUE95ek9OUUNQTUdGaW5IOHplVVhhX2tvalhjaTNfQQ?oc=5",
+        "published_at": "2026-12-25T08:35:04Z",
+        "date": "2026-12-25",
+        "age_days": 8,
+        "stale": false
+      },
+      {
         "title": "Zenith Bank PLC (ZENITH.ng)",
         "source": "Google News",
         "publisher": "AfricanFinancials",
@@ -480,16 +490,6 @@
         "published_at": "2026-12-24T08:00:00Z",
         "date": "2026-12-24",
         "age_days": 9,
-        "stale": false
-      },
-      {
-        "title": "Zenith Bank Plc Q3 2019 - Earnings Release",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ya1ZXbXk3bXR3QUxlci1nVjFoM1JxbVFId0d6VHcxUldaYV9vRlRUUDVRT0Y3VGJ3Qk9TNWZud0hFcHRxNWZybVJ5YTBfbzlNM3Y2djJ6ZWs5el91T2p6OVRfVHU3azNSYWVFRXl0bWw1Q2RfdUxnRm9Gel9qdw?oc=5",
-        "published_at": "2026-12-22T08:00:00Z",
-        "date": "2026-12-22",
-        "age_days": 11,
         "stale": false
       }
     ],
@@ -507,8 +507,8 @@
     "publishers": [
       "AfricanFinancials",
       "Blueprint Newspapers",
+      "Independent Newspaper Nigeria",
       "Nigeria Communications Week",
-      "Proshare",
       "Simply Wall St",
       "THISDAYLIVE",
       "The Sun Nigeria"
@@ -594,7 +594,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:12.291074Z",
+    "generated_at": "2027-01-02T12:12:19.635710Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

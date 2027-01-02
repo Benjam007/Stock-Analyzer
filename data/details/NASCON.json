@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NASCON research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 159.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 20,589,387.00\n\n### Fundamental evidence\n- Price: NGN 159.00 (sources kobo: 159.0; ngn_market: 159.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.63% | YTD: not available\n- Volume (conservative): 129,493.00 | Value traded NGN: 20,589,387.00\n- Market cap NGN: 429,685,916,214.00 | Shares outstanding: 2,702,427,146.00\n- Sector: CONSUMER GOODS | 52wk range: 107.50 - 222.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-31: Stock market ends bullish run as investors lose N362bn\n- Google News \u00b7 2026-12-30: McNichols (NGSE:MCNICHOLS) - Stock Analysis\n- Google News \u00b7 2026-12-29: Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis\n- Google News \u00b7 2026-12-22: Analysts say falling inflation is good for these stocks\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NASCON research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 159.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 20,589,387.00\n\n### Fundamental evidence\n- Price: NGN 159.00 (sources kobo: 159.0; ngn_market: 159.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.63% | YTD: not available\n- Volume (conservative): 129,493.00 | Value traded NGN: 20,589,387.00\n- Market cap NGN: 429,685,916,214.00 | Shares outstanding: 2,702,427,146.00\n- Sector: CONSUMER GOODS | 52wk range: 107.50 - 222.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Dangote, Rabiu lead billionaires\u2019 N4.6 trillion gain in last week of 2026\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-31: Stock market ends bullish run as investors lose N362bn\n- Google News \u00b7 2026-12-30: Cadbury Nigeria (NGSE:CADBURY) - Stock Analysis\n- Google News \u00b7 2026-12-30: McNichols (NGSE:MCNICHOLS) - Stock Analysis\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,6 +147,16 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Dangote, Rabiu lead billionaires\u2019 N4.6 trillion gain in last week of 2026",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVFLUTAxTm41SW91MlgwS2RwTWNsQ2cxU25oR3lNNjVOc3FoQVZNUlVCWk5HYkU2WFoyOUd1bnhNOXVqOEs1NzctMHB3dHktak9GTUxfX2Yxamh5WXhvY0VnT194MWt2S0ViUW95eUhJMzdFRzR6TkpZblBlQVVuVWFoQTkzRkdBMDJhY2pMYi1NV1hpWnU4azVzTkdERUUzZVpzQWVIUGVhMm9p?oc=5",
+        "published_at": "2027-01-02T11:50:46Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
         "title": "Tax relief push sets to boost Nigerian stocks",
         "source": "Google News",
         "publisher": "Nairametrics",
@@ -167,6 +177,16 @@
         "stale": false
       },
       {
+        "title": "Cadbury Nigeria (NGSE:CADBURY) - Stock Analysis",
+        "source": "Google News",
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLW1ocDE0a0tCZGMtUXRCRVVsSjZ0TC1jSEE1R1hPb2RjSmF3SHdnNkoyZ2ZHR0t5Rkl0LW51MHprX2tUNTYtRkh4ZUFCaE94LUc0QjdQVHd6b2REM0hIbVgyVU5QWVFCNlFiRW5jZ0NCMVIzVUIxZncxVkRuN3hJcW4xS3lIRzEtSlZKal9mYlg2dmc?oc=5",
+        "published_at": "2026-12-30T08:00:00Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
+      },
+      {
         "title": "McNichols (NGSE:MCNICHOLS) - Stock Analysis",
         "source": "Google News",
         "publisher": "Simply Wall St",
@@ -175,35 +195,15 @@
         "date": "2026-12-30",
         "age_days": 3,
         "stale": false
-      },
-      {
-        "title": "Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis",
-        "source": "Google News",
-        "publisher": "Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VnVE5zYTJQUDB6bm5hbGxGUVdhejVBUmprLWliakgyZkVoc3lWeTU2LVk0REJtX001alF6aE9PMEZHTkFKNG43LVE3N2VrS1paeExqTW9xbjVsT0w0Ql9rZGQzbFctUFAzY0ZvdHdoQnc3bXV3WnE2cUdoRjh5c3FmRTF4WjNkNlJnUi1DcUhacW92Q1JyZ19lamJORjA?oc=5",
-        "published_at": "2026-12-29T08:00:00Z",
-        "date": "2026-12-29",
-        "age_days": 4,
-        "stale": false
-      },
-      {
-        "title": "Analysts say falling inflation is good for these stocks",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPakZjVU5YaGNtQ1lYeTllWU1nTlcxMENNVVQwRmI0OVlhVnFTWFM4cl9qaXFUWmxuczdoVEJ1cjVaNF9MM1FhaGFzTGZXUmotZFdnQWZUZGJqbFlTU0d6NjVobjBORjVjUWstbDJHZ3JkOUxJRlJOTHh4VnI0aFZjZG5QOFQ1Y09lWDRSaXdGbGx2eGpzLXJB?oc=5",
-        "published_at": "2026-12-22T08:00:00Z",
-        "date": "2026-12-22",
-        "age_days": 11,
-        "stale": false
       }
     ],
     "headline_count": 5,
     "fresh_headline_count": 5,
-    "latest_headline_date": "2026-12-31",
+    "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -2,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -264,7 +264,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:25.824020Z",
+    "generated_at": "2027-01-02T12:12:34.517259Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

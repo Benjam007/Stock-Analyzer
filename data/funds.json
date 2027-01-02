@@ -4,7 +4,7 @@
   "workbook_url": "https://sec.gov.ng/documents/1552/Net_Asset_Value_and_Unit_Price_as_at_18th_December_2026.XLSX",
   "week_ended": "2026-12-18",
   "stale": false,
-  "generated_at": "2027-01-02T10:44:45.588540+00:00",
+  "generated_at": "2027-01-02T12:12:58.552488+00:00",
   "funds": [
     {
       "name": "Coronation Money Market Fund",
@@ -765,44 +765,186 @@
   ],
   "count": 54,
   "note": "Yield is the annualised rate each manager reported to SEC for that week. It moves weekly, is not guaranteed, and is not a bank deposit. Verify current yield, fees, minimum and redemption terms with the manager before investing.",
+  "platform_savings_as_of": "2027-01-02",
+  "platform_savings_note": "Dated 2 Jan 2027 research snapshot, not live-scraped. Base, locked and promo rates are separated. Verify live rate, cap, lock, fees and tax in app before saving. Interest generally attracts 10% withholding tax. NDIC: commercial banks/mobile money up to \u20a65m per depositor/subscriber; microfinance banks up to \u20a62m, subject to conditions. MMFs and T-bills are not NDIC deposits.",
   "platform_savings": [
+    {
+      "platform": "Cowrywise",
+      "product": "Emergency Fund benchmark",
+      "rate_type": "Flexible benchmark",
+      "rate_label": "11.98% p.a. reported by user 2 Jan 2027",
+      "cap": "Rate can move; aggregator processing fee may apply",
+      "lock": "Withdraw anytime reported",
+      "protection": "SEC-regulated fund access; not NDIC deposit",
+      "source": "User app report; Cowrywise emergency fund page",
+      "note": "Benchmark to beat. Direct SEC MMFs above may yield more, but check redemption time and fees."
+    },
+    {
+      "platform": "Renmoney",
+      "product": "RenFlex",
+      "rate_type": "Base flexible",
+      "rate_label": "Up to 15% p.a.",
+      "cap": "Verify tier/cap in app; start from \u20a61,000 reported",
+      "lock": "Withdraw anytime, daily interest",
+      "protection": "CBN-licensed MFB; NDIC up to \u20a62m",
+      "source": "Renmoney official savings page, checked 2 Jan 2027",
+      "note": "Flexible emergency candidate if app confirms rate for your balance."
+    },
+    {
+      "platform": "FairMoney",
+      "product": "FairSave",
+      "rate_type": "Base flexible",
+      "rate_label": "14% p.a.",
+      "cap": "Verify balance tiers in app",
+      "lock": "Flexible, daily credit reported",
+      "protection": "CBN-licensed MFB; NDIC up to \u20a62m",
+      "source": "FairMoney official FAQ/savings page, checked 2 Jan 2027",
+      "note": "Beats 11.98% flexible benchmark on published rate."
+    },
     {
       "platform": "OPay",
       "product": "OWealth",
       "rate_type": "Base rate (tiered)",
       "rate_label": "Up to 15% p.a. on first \u20a6100,000, lower above (about 5-6% reported)",
-      "cap": "Headline rate capped to first \u20a6100,000; blended rate falls as balance grows. Example: \u20a6500,000 at 15% on first \u20a6100k + 5% on rest blends to about 7% p.a. gross.",
+      "cap": "Headline capped to first \u20a6100,000; \u20a6500,000 blends to about 7% gross if rest earns 5%",
       "lock": "Flexible, instant access reported",
-      "note": "Platform savings with OPay Microfinance Bank, not a money market fund. Rates change; verify tier and current rate in app. Interest may attract withholding tax."
+      "protection": "OPay MFB savings; NDIC MFB limit up to \u20a62m, verify product holder",
+      "source": "Reported app terms, checked 2 Jan 2027",
+      "note": "Good for small buffer, weak for large balance due tier."
+    },
+    {
+      "platform": "PalmPay",
+      "product": "SmartEarn / CashBox",
+      "rate_type": "Advertised, verify terms",
+      "rate_label": "SmartEarn 22% annualised advertised; CashBox up to 20% p.a.",
+      "cap": "Cap, promo end, crediting and balance tier not clear publicly",
+      "lock": "Instant withdrawal claimed for SmartEarn; CashBox maturity rules vary",
+      "protection": "CBN mobile money operator; NDIC pass-through up to \u20a65m subject to conditions",
+      "source": "PalmPay app listing updated Dec 2026",
+      "note": "Headline is high; do not fund serious money until app shows cap, asset/product holder, lock and tax."
+    },
+    {
+      "platform": "Renmoney",
+      "product": "RenVault",
+      "rate_type": "Locked base",
+      "rate_label": "Up to 22% p.a.",
+      "cap": "Longer lock earns top rate; verify amount/tenure ladder",
+      "lock": "Locked, interest upfront or maturity",
+      "protection": "CBN-licensed MFB; NDIC up to \u20a62m",
+      "source": "Renmoney official savings page, checked 2 Jan 2027",
+      "note": "Goal money only, not true emergency money."
+    },
+    {
+      "platform": "FairMoney",
+      "product": "FairLock",
+      "rate_type": "Locked base",
+      "rate_label": "Up to 20% p.a. personal; up to 21% business",
+      "cap": "Tenure ladder 7-365 days",
+      "lock": "Locked to maturity; upfront or maturity interest",
+      "protection": "CBN-licensed MFB; NDIC up to \u20a62m",
+      "source": "FairMoney official savings pages, checked 2 Jan 2027",
+      "note": "Compare actual naira after tax with T-bills/MMFs."
+    },
+    {
+      "platform": "Carbon",
+      "product": "Cash Vault",
+      "rate_type": "Locked base",
+      "rate_label": "12.5% 3m, 14% 6m, 18.5% 9m, 20% 12m p.a.",
+      "cap": "\u20a650,000 to \u20a6100,000,000 reported",
+      "lock": "Cannot break early; maturity only",
+      "protection": "Carbon MFB; NDIC up to \u20a62m; 10% WHT stated",
+      "source": "Carbon official help centre, checked 2 Jan 2027",
+      "note": "12-month rate beats benchmark, but no early exit."
+    },
+    {
+      "platform": "Moniepoint",
+      "product": "Fixed Deposit",
+      "rate_type": "Locked base",
+      "rate_label": "Up to 17.5% p.a. personal",
+      "cap": "From \u20a61,000 reported; tenure/amount ladder in app",
+      "lock": "Early withdrawal loses interest",
+      "protection": "Moniepoint MFB; NDIC up to \u20a62m",
+      "source": "Moniepoint official personal savings page, checked 2 Jan 2027",
+      "note": "Flexible 9.5% and Target 11.5% on same page do not beat 11.98%."
+    },
+    {
+      "platform": "Kuda",
+      "product": "Fixed Pocket",
+      "rate_type": "Locked base",
+      "rate_label": "Up to 16% p.a.",
+      "cap": "Tenure ladder in app",
+      "lock": "Locked until maturity",
+      "protection": "Kuda MFB; NDIC up to \u20a62m",
+      "source": "Kuda official savings guide, checked 2 Jan 2027",
+      "note": "Locked only; Spend+Save 9% Premium does not beat benchmark."
+    },
+    {
+      "platform": "PiggyVest",
+      "product": "SafeLock",
+      "rate_type": "Locked base",
+      "rate_label": "Up to 19.5% p.a. official page",
+      "cap": "Ladder by days; app quote controls, minimum \u20a61,000 reported",
+      "lock": "10-1,000 days; interest upfront or maturity",
+      "protection": "Verify licence/partner bank in app; not presented as NDIC deposit here",
+      "source": "PiggyVest official SafeLock page, checked 2 Jan 2027",
+      "note": "Information only; Benjamin does not like PiggyVest personally."
     },
     {
       "platform": "OPay",
-      "product": "SafeBox",
-      "rate_type": "Base rate",
-      "rate_label": "Around 15-18% p.a. reported, varies by plan",
-      "cap": "Tier/cap may apply above set balances; verify in app",
-      "lock": "Set withdrawal days; breaking fee outside free days reported",
-      "note": "Discipline savings, not an MMF. Check free withdrawal dates and breaking fee before locking rent or fee money."
-    },
-    {
-      "platform": "OPay",
-      "product": "Fixed Savings",
-      "rate_type": "Base rate (tenure ladder)",
-      "rate_label": "Up to about 18% p.a. for longer locks; shorter locks lower (about 15-17%)",
-      "cap": "Higher rate may apply only up to a balance cap, lower rate above; verify in app",
-      "lock": "Locked 7-365+ days; early break can forfeit interest and attract fee",
-      "note": "Only lock money you will not need before maturity. Confirm exact rate for your amount and tenure in app."
+      "product": "Fixed / SafeBox",
+      "rate_type": "Locked/discipline base",
+      "rate_label": "Fixed up to about 18% p.a.; SafeBox around 15-18% reported",
+      "cap": "Tier/cap may apply above set balances",
+      "lock": "Fixed locked; SafeBox set withdrawal days and breaking fee reported",
+      "protection": "OPay MFB savings; NDIC MFB limit up to \u20a62m, verify holder",
+      "source": "Reported app terms, checked 2 Jan 2027",
+      "note": "Confirm exact rate for amount and tenure before locking."
     },
     {
       "platform": "OPay",
       "product": "Big Friday Fixed",
       "rate_type": "PROMO rate, conditional",
       "rate_label": "25% p.a. headline promo reported",
-      "cap": "Limited quota, per-user cap reported (figures vary by cycle, up to \u20a65m in recent cycles); short lock reported 8 or 40 days",
-      "lock": "Friday-only window, locked, early withdrawal may not be allowed",
-      "note": "Promo, not base ROI and not guaranteed to repeat. 25% p.a. for 8 days on \u20a6100,000 is about \u20a6548 gross, not \u20a625,000. Verify live terms, cap, quota and dates in app before joining."
+      "cap": "Limited quota, per-user cap, short lock reported 8 or 40 days",
+      "lock": "Friday window, locked",
+      "protection": "Promo savings; verify holder and NDIC status in app",
+      "source": "Reported promo terms, checked 2 Jan 2027",
+      "note": "25% p.a. for 8 days on \u20a6100,000 is about \u20a6548 gross, not \u20a625,000."
+    },
+    {
+      "platform": "Stanbic IBTC Bank",
+      "product": "MaxYield savings",
+      "rate_type": "Bank savings base",
+      "rate_label": "0.5% + 10% of MPR if conditions met (about 2.8% at 23% MPR)",
+      "cap": "Daily balance over \u20a6100,000 for bonus formula; opening \u20a610,000",
+      "lock": "Interest forfeited at 5th withdrawal in month; monthly less 10% WHT",
+      "protection": "Commercial bank; NDIC up to \u20a65m",
+      "source": "Stanbic IBTC official MaxYield page, checked 2 Jan 2027",
+      "note": "Safe bank account, but rate does not beat 11.98%. Bank fixed deposit needs written quote."
     }
   ],
+  "treasury_bills": {
+    "as_of": "2026-12-23 auction",
+    "source": "CBN/DMO auction as reported 24 Dec 2026; verify next auction with bank/broker",
+    "note": "Stop rate is discount rate. Effective yield is higher because bills are bought below face value. Sovereign obligation, not NDIC deposit. Early exit via secondary sale can change return.",
+    "bills": [
+      {
+        "tenor": "91-day",
+        "stop_rate_pct": 16.49,
+        "effective_yield_pct": 17.2
+      },
+      {
+        "tenor": "182-day",
+        "stop_rate_pct": 16.66,
+        "effective_yield_pct": 18.17
+      },
+      {
+        "tenor": "364-day",
+        "stop_rate_pct": 17.72,
+        "effective_yield_pct": 21.52
+      }
+    ]
+  },
   "platforms": [
     {
       "name": "Cowrywise",

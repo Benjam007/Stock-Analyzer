@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## BUAFOODS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 760.60\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 22,672,093.80\n\n### Fundamental evidence\n- Price: NGN 760.60 (sources kobo: 760.6; ngn_market: 760.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 32,340.00 | Value traded NGN: 22,672,093.80\n- Market cap NGN: 13,690,800,000,000.00 | Shares outstanding: 18,000,000,000.00\n- Sector: CONSUMER GOODS | 52wk range: 760.60 - 967.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-22: MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals\n- Google News \u00b7 2026-12-22: CBN seeks dismissal of Dangote, BUA, MAN\u2019s N700bn FX forward suit\n- Google News \u00b7 2026-12-22: Manufacturers institute N700bn suit over \u2018cancelled\u2019 FX contracts\n- Google News \u00b7 2026-12-22: MAN, 23 leading companies sue CBN over cancelled FX contracts\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## BUAFOODS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 760.60\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 22,672,093.80\n\n### Fundamental evidence\n- Price: NGN 760.60 (sources kobo: 760.6; ngn_market: 760.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 32,340.00 | Value traded NGN: 22,672,093.80\n- Market cap NGN: 13,690,800,000,000.00 | Shares outstanding: 18,000,000,000.00\n- Sector: CONSUMER GOODS | 52wk range: 760.60 - 967.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-22: N700bn FX suit: CBN asks court to dismiss Dangote, BUA, MAN\u2019s claims\n- Google News \u00b7 2026-12-22: MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals\n- Google News \u00b7 2026-12-22: CBN seeks dismissal of Dangote, BUA, MAN\u2019s N700bn FX forward suit\n- Google News \u00b7 2026-12-22: Manufacturers institute N700bn suit over \u2018cancelled\u2019 FX contracts\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -157,6 +157,16 @@
         "stale": false
       },
       {
+        "title": "N700bn FX suit: CBN asks court to dismiss Dangote, BUA, MAN\u2019s claims",
+        "source": "Google News",
+        "publisher": "Business Hallmark",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGVRVUNjZmEtbmg4ZnNuRkFTMndOVDNDbFBnV1BYWFprR2hjWnRVSjJPcFhKWVl5SjFWVEVXb3RLbHliOUFRMmZrMFowY1d2OEc4RERSNXRsLUpicFhvSk5fMkozZ3BLd1hRT0dXTTE2SlNRSVZEYzRqNzRTMnlJWG1vMHA3UWY5djF4UlpQVjlZY0lX0gGUAUFVX3lxTE9YZVFVQ2NmYS1uaDhmc25GQVMyd05UM0NsUGdXUFhYWmtHaGNadFVKMk9wWEpZWXlKMVZURVdvdEtseWI5QVEyZmswWjBjV3Y4RzhERFI1dGwtSmJwWG9KTl8ySjNncEt3WFFPR1dNMTZKU1FJVkRjNGo3NFMyeUlYbW8wcDdRZjl2MXhSWlBWOVljSVc?oc=5",
+        "published_at": "2026-12-22T12:03:19Z",
+        "date": "2026-12-22",
+        "age_days": 11,
+        "stale": false
+      },
+      {
         "title": "MAN, BUA, Dangote, 13 Others Sue CBN for N700bn over Cancelled FX Deals",
         "source": "Google News",
         "publisher": "THISDAYLIVE",
@@ -207,8 +217,8 @@
         "stale": false
       }
     ],
-    "headline_count": 6,
-    "fresh_headline_count": 6,
+    "headline_count": 7,
+    "fresh_headline_count": 7,
     "latest_headline_date": "2026-12-31",
     "stale": false,
     "stale_headline_count": 0,
@@ -219,6 +229,7 @@
       "Google News"
     ],
     "publishers": [
+      "Business Hallmark",
       "Daily Trust",
       "Nairametrics",
       "Punch Newspapers",
@@ -226,7 +237,7 @@
       "The Guardian Nigeria News"
     ],
     "source_mix": {
-      "Google News": 6
+      "Google News": 7
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -245,7 +256,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:21.570593Z",
+    "generated_at": "2027-01-02T12:12:29.505100Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

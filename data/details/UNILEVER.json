@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## UNILEVER research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 146.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 161,112,243.50\n\n### Fundamental evidence\n- Price: NGN 146.90 (sources kobo: 146.9; ngn_market: 146.9, spread 0.00%, confidence Medium)\n- Change: 8.01% | 7d: 18.18% | YTD: not available\n- Volume (conservative): 1,176,585.00 | Value traded NGN: 161,112,243.50\n- Market cap NGN: 843,941,295,757.30 | Shares outstanding: 5,745,005,417.00\n- Sector: CONSUMER GOODS | 52wk range: 72.00 - 172.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: VFD Group Moves to Exit Selected Ghana Investments to Unlock Capital\n- Google News \u00b7 2027-01-01: Cornerstone-Backed Insur Completes Acquisition of 30.53% Stake in AIICO Insurance\n- Google News \u00b7 2027-01-01: NGX: Investors Gain N131trn In 2026\n- Google News \u00b7 2026-12-31: Nigeria\u2019s 20 best performing stocks in 2026\n- Google News \u00b7 2026-12-30: NGXASI Snaps Five-Day Winning Streak, Down 0.16% Despite Positive Breadth; Naira Steady at \u20a61,490/US$ at BDC\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## UNILEVER research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 146.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 161,112,243.50\n\n### Fundamental evidence\n- Price: NGN 146.90 (sources kobo: 146.9; ngn_market: 146.9, spread 0.00%, confidence Medium)\n- Change: 8.01% | 7d: 18.18% | YTD: not available\n- Volume (conservative): 1,176,585.00 | Value traded NGN: 161,112,243.50\n- Market cap NGN: 843,941,295,757.30 | Shares outstanding: 5,745,005,417.00\n- Sector: CONSUMER GOODS | 52wk range: 72.00 - 172.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: VFD Group Moves to Exit Selected Ghana Investments to Unlock Capital\n- Google News \u00b7 2027-01-01: Cornerstone-Backed Insur Completes Acquisition of 30.53% Stake in AIICO Insurance\n- Google News \u00b7 2027-01-01: NGX: Investors Gain N131trn In 2026\n- Google News \u00b7 2026-12-31: Nigeria\u2019s 20 best performing stocks in 2026\n- Google News \u00b7 2026-12-31: Nigerian stocks closes 2026 at record N230.24 trillion after N1.31 trillion final-day gain\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -187,6 +187,16 @@
         "stale": false
       },
       {
+        "title": "Nigerian stocks closes 2026 at record N230.24 trillion after N1.31 trillion final-day gain",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeTViSkprN0RhRmk1QUFFeWVsazBjRmwxVVV2TlRHVFIwVWF6RTZDNy1IbDRsbWZNb2hnT3VlY3hPLXZwUnQ4X0RfNWtIZlJ3WVdzZzhyRTlsOVRpRXdzVVMtdXBCNmRucFR5X0FTamFoRnpYT3RYb3F2VGJPMDQtSmVTa1kzWkt4Q2RuMTh0VHo0aWN3TjQ5Wmt2NThhb3JMZVpHRmtzeGFQNm9wbi1CX0U4YzRSeFdhSlBaendYWGpWT0huSVE?oc=5",
+        "published_at": "2026-12-31T18:01:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
         "title": "NGXASI Snaps Five-Day Winning Streak, Down 0.16% Despite Positive Breadth; Naira Steady at \u20a61,490/US$ at BDC",
         "source": "Google News",
         "publisher": "Proshare",
@@ -255,16 +265,6 @@
         "date": "2026-12-28",
         "age_days": 5,
         "stale": false
-      },
-      {
-        "title": "The CEOs behind Nigeria\u2019s 10 biggest equity raises of 2026",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPai1WbTFNeGdnTm5aTDVwNjVmRzhVOUlueV8weW9wV1phc3JsalhmanQ0MjY4S3FIc3pTWGxYN1lsTmxCNHZ1M20xTllPT0Jhb2NVODRCQ3lvM25VUmtkMUh5VU1PSzBFclhwR2s4NG91VEVFTXdIZmhoT09yV05fMlJnaE9qX19xaWR2alBkXzQ0aEl0Z0RJeC13?oc=5",
-        "published_at": "2026-12-27T17:26:20Z",
-        "date": "2026-12-27",
-        "age_days": 5,
-        "stale": false
       }
     ],
     "headline_count": 12,
@@ -273,7 +273,7 @@
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -2,
+    "tone_score": -1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -305,7 +305,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T10:44:35.388017Z",
+    "generated_at": "2027-01-02T12:12:45.657487Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

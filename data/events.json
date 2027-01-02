@@ -1,6 +1,15 @@
 {
-  "generated_at": "2027-01-02T10:44:45.588191Z",
+  "generated_at": "2027-01-02T12:12:58.552203Z",
   "events": [
+    {
+      "date": "2027-01-02",
+      "tickers": "AIICO",
+      "title": "Cornerstone-backed Insur acquires 30.53% stake in AIICO",
+      "body": "Google News headline, unverified sentiment context. Verify in NGX filing/BusinessDay before acting.",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzFDa0NLWGdIcjBnOVQwWFdPWjVyWk1ERDdGbDlsTG40Z252LWNPOXpBM29lZGdISko1Vl9IWGNuWHROR2NmVFk4OTg4Q1JTd05NQjNVQTRJMkRoVUNZendEMjFhLXBTeERsblowNDhpS09nREdRbUVjY3BTRFhyQ1NVOUZrbGJXU3c?oc=5",
+      "auto": true
+    },
     {
       "date": "2027-01-01",
       "tickers": "SEPLAT",
@@ -35,15 +44,6 @@
       "body": "Google News headline, unverified sentiment context. Verify in NGX filing/BusinessDay before acting.",
       "source": "Google News",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnZadW9DSDV3dGFzQ01Kc0hSajhpS1NydS1aaTFwU0ktUmlOYnRQakh3WGI4dkVwb1BPNXFZSFNmcEk4OXpLTEsxa3h5YmllN3ZCZHktZHd2RHdpc3pwb0hpS1BvTGp1U1dBcWZ2eW1jcy1neU1QM1NwaW9KVV9QNHdPRWFJVTNkUkFRb1MzNFpyMUxUMjIzdzM4ZTh1dU0?oc=5",
-      "auto": true
-    },
-    {
-      "date": "2027-01-01",
-      "tickers": "AIICO",
-      "title": "Insur Investments Acquires 30.53% Stake In AIICO",
-      "body": "Google News headline, unverified sentiment context. Verify in NGX filing/BusinessDay before acting.",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWgyR0VRaVBTQUgyRnUzWGdNRFR0dmQzajVXZk5sOUFVMWJUa1JxTUJ3Mlo3eGNTWlQ3elFDNlZZOXJRMDdlRUF2Mjl2ZTBqRS1LQUdNY1FSSUI2dEdMSXEyODIxemxnRWFKOUdYamNHOGxMaXF3M0hfTHBmZ2x2UA?oc=5",
       "auto": true
     },
     {
