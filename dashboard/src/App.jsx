@@ -343,7 +343,7 @@ function AlertsPanel({stocks}){
 
 function fmtNgn(v){const n=Number(v);if(!Number.isFinite(n))return '—';if(Math.abs(n)>=1e12)return '₦'+(n/1e12).toFixed(2)+'trn';if(Math.abs(n)>=1e9)return '₦'+(n/1e9).toFixed(1)+'bn';if(Math.abs(n)>=1e6)return '₦'+(n/1e6).toFixed(1)+'m';return '₦'+n.toLocaleString('en-NG',{maximumFractionDigits:0});}
 function FundsTab({data}){
- const [q,setQ]=useState(''); const [sort,setSort]=useState('featured');
+ const [q,setQ]=useState(''); const [sort,setSort]=useState('featured'); const [visible,setVisible]=useState(12);
  const [amount,setAmount]=useState('100000'); const [months,setMonths]=useState('12'); const [pick,setPick]=useState('');
  const funds=data?.funds||[];
  const shown=useMemo(()=>{let list=funds.filter(f=>!q||(f.name+' '+f.manager).toLowerCase().includes(q.toLowerCase()));
@@ -357,32 +357,32 @@ function FundsTab({data}){
  if(!data) return <section className="panel"><div className="panel-head"><h3>Funds</h3></div><p className="muted">Fund data loads with the next pipeline run. SEC weekly NAV is the primary source; no yield is shown until it is sourced and dated.</p></section>;
  return <section className="panel funds-panel" aria-label="Money market and mutual funds">
   <div className="panel-head"><div><h3>Money market funds</h3><p className="muted">Nigerian MMFs from SEC weekly NAV. Yield is annualised, moves weekly, and is not guaranteed ROI.</p></div><span>{data.count} funds</span></div>
-  <p className="muted"><b>Source:</b> {data.source} · <b>Week ended {data.week_ended}</b>{data.stale?' · STALE, verify before acting':''}. {data.note} {data.source_url&&<a href={data.source_url} target="_blank" rel="noreferrer">SEC source</a>}</p>
+  <p className="muted"><b>Source:</b> {data.source} · <b>Week ended {data.week_ended}</b>{data.stale?' · STALE, verify before acting':''}. SEC publishes weekly with a lag, especially around holidays, so this is the latest sourced week, not necessarily this calendar week. {data.note} {data.source_url&&<a href={data.source_url} target="_blank" rel="noreferrer">SEC source</a>}</p>
   <div className="learn-grid">
    <article className="learn-card"><strong>What is an MMF, in plain English?</strong><p>Many people pool money; a manager buys short-term Treasury bills, commercial paper and bank placements. You earn the pool's income minus fees. It is usually steadier than stocks, but it is not a bank deposit and not NDIC-insured.</p></article>
    <article className="learn-card"><strong>How to read the yield</strong><p>17% p.a. means about ₦17,000 gross in a year on ₦100,000 if that rate held all year. It will not hold exactly: next week's SEC figure can rise or fall. Compare yield with fund size, manager, fees, minimum and redemption terms, not yield alone.</p></article>
   </div>
   <div className="holding-form funds-calc">
-   <label>Calculator fund<select value={chosen?.name||''} onChange={e=>setPick(e.target.value)}>{funds.map(f=><option key={f.name} value={f.name}>{f.name} · {f.yield_pct??'—'}% p.a.</option>)}</select></label>
+   <label>Calculator fund<select value={chosen?.name||''} onChange={e=>setPick(e.target.value)}>{funds.map(f=><option key={f.name} value={f.name}>{f.name} · {f.yield_pct!=null?Number(f.yield_pct).toFixed(2):'—'}% p.a.</option>)}</select></label>
    <label>Amount (₦)<input inputMode="numeric" value={amount} onChange={e=>setAmount(e.target.value.replace(/[^0-9.]/g,''))}/></label>
    <label>Months<input inputMode="numeric" value={months} onChange={e=>setMonths(e.target.value.replace(/[^0-9.]/g,''))}/></label>
   </div>
   <p className="muted"><b>Illustration only:</b> {fmtNgn(amt)} at {y}% p.a. for {m} month{m===1?'':'s'} ≈ <b>{fmtNgn(gross)} gross</b> (about {fmtNgn(m?gross/m:0)}/month) before tax, fees and rate changes. Past SEC yield does not promise this result.</p>
   <label className="search"><span className="sr-only">Search fund or manager</span><Search size={18} aria-hidden="true"/><input type="search" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search fund or manager, e.g. Stanbic, ARM, Coronation"/></label>
   <div className="chips">{[['featured','Featured first'],['yield','Highest yield'],['size','Largest fund']].map(([id,text])=><button key={id} type="button" aria-pressed={sort===id} className={sort===id?'chip active':'chip'} onClick={()=>setSort(id)}>{text}</button>)}</div>
-  <div className="funds-list">{shown.map(f=><article key={f.name} className="fund-card">
-   <div className="fund-head"><div><strong>{f.name}</strong><small>{f.manager}</small></div><div className="fund-yield"><strong>{f.yield_pct!=null?f.yield_pct.toFixed(2)+'%':'—'}</strong><small>p.a. SEC week {data.week_ended}</small></div></div>
-   <div className="fund-meta"><span>Fund size <b>{fmtNgn(f.nav_ngn)}</b></span><span>Unitholders <b>{f.unitholders?f.unitholders.toLocaleString():'—'}</b></span><span>Unit price <b>{f.unit_price??'—'}</b></span></div>
+  <p className="muted">Showing {Math.min(visible,shown.length)} of {shown.length} funds. Featured means familiar/large managers first, not best yield; use Highest yield to rank by SEC yield.</p><div className="funds-list">{shown.slice(0,visible).map(f=><article key={f.name} className="fund-card">
+   <div className="fund-head"><div><strong>{f.name}</strong>{f.featured?<span className="badge">Featured</span>:null}<small>{f.manager}</small></div><div className="fund-yield"><strong>{f.yield_pct!=null?f.yield_pct.toFixed(2)+'%':'—'}</strong><small>p.a. SEC week {data.week_ended}</small></div></div>
+   <div className="fund-meta"><span>Fund size <b>{fmtNgn(f.nav_ngn)}</b></span><span>Unitholders <b>{f.unitholders?Number(f.unitholders).toLocaleString('en-NG'):'—'}</b></span><span>Unit price <b>{f.unit_price!=null?'₦'+Number(f.unit_price).toLocaleString('en-NG',{maximumFractionDigits:4}):'—'}</b></span></div>
    <p><b>Access:</b> {f.access}. <b>Minimum:</b> {f.minimum_note}.</p>
    <p className="muted"><b>Risk:</b> {f.risk} <b>Liquidity:</b> {f.liquidity}</p>
   </article>)}</div>
-  {!shown.length&&<p className="muted">No funds match that search.</p>}
+  {shown.length>visible&&<button type="button" className="chip" onClick={()=>setVisible(v=>v+12)}>Show more funds ({shown.length-visible} remaining)</button>}{!shown.length&&<p className="muted">No funds match that search.</p>}
   <h3 className="funds-subhead">Platforms and access</h3>
   <div className="learn-grid">{(data.platforms||[]).map(p=><article key={p.name} className="learn-card"><strong>{p.name}</strong><p>{p.note}</p></article>)}</div>
   <h3 className="funds-subhead">Platform savings, separate from MMFs</h3>
-  <p className="muted">Dated snapshot {data.platform_savings_as_of||''}. These are app/bank savings products, not SEC money market funds. Base, locked and promo rates are labelled separately. {data.platform_savings_note||''}</p>
+  <p className="muted">Dated snapshot {data.platform_savings_as_of||''}. These are app/bank savings products, not SEC money market funds. Base, locked and promo rates are labelled separately. OPay figures are reported app terms as of {data.platform_savings_as_of||'the snapshot date'}; verify live in the OPay app before depositing. {data.platform_savings_note||''}</p>
   <div className="funds-list">{(data.platform_savings||[]).map(p=><article key={p.platform+p.product} className="fund-card">
-   <div className="fund-head"><div><strong>{p.platform} {p.product}</strong><small>{p.rate_type}</small></div><div className="fund-yield"><strong>{p.rate_label}</strong></div></div>
+   <div className="fund-head"><div><strong>{p.platform} {p.product}</strong><small>{p.rate_type}</small></div><div className={/promo/i.test(p.rate_type||'')?'fund-yield promo-yield':'fund-yield'}><strong>{p.rate_label}</strong>{/promo/i.test(p.rate_type||'')&&<small>PROMO, conditional</small>}</div></div>
    <p><b>Cap/tier:</b> {p.cap}</p><p><b>Lock/access:</b> {p.lock}</p>{p.protection&&<p><b>Protection:</b> {p.protection}</p>}{p.source&&<p className="muted"><b>Source:</b> {p.source}</p>}<p className="muted">{p.note}</p>
   </article>)}</div>
   {data.treasury_bills&&<><h3 className="funds-subhead">Treasury bills</h3><p className="muted">{data.treasury_bills.as_of} · {data.treasury_bills.source}. {data.treasury_bills.note}</p><div className="learn-grid">{data.treasury_bills.bills.map(b=><article key={b.tenor} className="learn-card"><strong>{b.tenor} T-bill</strong><p>Stop rate <b>{b.stop_rate_pct}%</b> · effective yield about <b>{b.effective_yield_pct}%</b>. Locked to maturity unless sold early.</p></article>)}</div></>}
@@ -470,19 +470,19 @@ export default function App(){
         <button type="button" className="icon-btn" onClick={loadSummary} disabled={loading} aria-label={loading?'Refreshing data':'Refresh data' }><RefreshCw size={18} className={loading?'spin':''}/></button>
       </header>
 
-      {dataStatus && dataStatus.status && <div className="error-box" role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : `${dataStatus.status==='fresh'?'Data fresh':'Research data may be stale'} • Last synced ${formatSync(dataStatus.synced_at||dataStatus.generated_at)}${` • Site deployed ${formatSync(dataStatus.deployed_at||document.lastModified)}`} • ${dataStatus.analysed??stocks.length}/${dataStatus.total??stocks.length} analysed. Prices are delayed; NGX trade date is in each stock detail.${dataStatus.status!=='fresh'&&dataStatus.reason?` ${dataStatus.reason}`:''}`}</p></div>}
+      {dataStatus && dataStatus.status && <div className={dataStatus.status==='fresh'?'status-box fresh':'status-box stale'} role="status"><p>{dataStatus.status==='no_data' ? 'No research data yet. The desk is live; cards will appear after the next successful analysis run.' : `${dataStatus.status==='fresh'?'Data fresh':'Research data may be stale'} • Last synced ${formatSync(dataStatus.synced_at||dataStatus.generated_at)}${` • Site deployed ${formatSync(dataStatus.deployed_at||document.lastModified)}`} • ${dataStatus.analysed??stocks.length}/${dataStatus.total??stocks.length} analysed. Prices are delayed; NGX trade date is in each stock detail.${dataStatus.status!=='fresh'&&dataStatus.reason?` ${dataStatus.reason}`:''}`}</p></div>}
       {tab==='home' && <section className="hero">
         <div><span className="pill">Research desk</span><h2>See the crowd before you join it.</h2>
         <p>Fundamentals for <b>what</b>, technicals for <b>when</b>, sentiment and insider flow for <b>who</b>.</p></div>
         <div className="hero-stats">
-          <div><span>Stocks in data file</span><strong>{stocks.length}</strong></div>
-          <div><span>Research deeper</span><strong>{counts['Research deeper']||0}</strong></div>
-          <div><span>Entry zone</span><strong>{counts['Entry zone']||0}</strong></div>
+          <div><span>Stocks in data file</span><strong>{loading&&!stocks.length?'—':stocks.length}</strong></div>
+          <div><span>Research deeper</span><strong>{loading&&!stocks.length?'—':(counts['Research deeper']||0)}</strong></div>
+          <div><span>Entry zone</span><strong>{loading&&!stocks.length?'—':(counts['Entry zone']||0)}</strong></div>
         </div>
       </section>}
 
       {tab==='home' && <section className="index-strip" aria-label="Market overview from Equity Lens data">
-        <article className="index-card"><span>NGX watchlist breadth</span><strong>{marketOverview.advancers} up · {marketOverview.decliners} down</strong><small>{marketOverview.unchanged} unchanged of {marketOverview.ngxCount} NGX names; median change {fmt(marketOverview.median,'%')}</small></article>
+        <article className="index-card"><span>NGX watchlist breadth</span><strong>{loading&&!stocks.length?'Loading…':`${marketOverview.advancers} up · ${marketOverview.decliners} down`}</strong><small>{marketOverview.unchanged} unchanged of {marketOverview.ngxCount} NGX names; median change {fmt(marketOverview.median,'%')}</small></article>
         <article className="index-card"><span>Watchlist value traded</span><strong>{marketOverview.valueTraded?'₦'+fmt(marketOverview.valueTraded):'—'}</strong><small>Sum of NGX names in this data file, not whole-market turnover</small></article>
         <article className="index-card"><span>Data consensus</span><strong>{marketOverview.medium}/{marketOverview.ngxCount} Medium</strong><small>{marketOverview.conflicts} conflict flag{marketOverview.conflicts===1?'':'s'} · Kobo/Mansa + NGN Market</small></article>
         <article className="index-card"><span>Latest headline in file</span><strong>{marketOverview.latestHeadline||'—'}</strong><small>BusinessDay first, Google News second; filings remain truth</small></article>
