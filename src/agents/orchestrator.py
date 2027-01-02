@@ -507,7 +507,7 @@ state that NGX filings must be checked.
             return f"Error fetching US fundamental data: {e}"
 
 
-    def build_detail_tabs(self, symbol, name, df, is_ngx, snapshot, sector, tech, fundamental_summary, headlines, news_items=None, insider=None):
+    def build_detail_tabs(self, symbol, name, df, is_ngx, snapshot, sector, tech, fundamental_summary, headlines, news_items=None, insider=None, enrichment=None):
         snap=snapshot or {}; tech=tech or {}
         def num(v):
             try:
@@ -561,16 +561,26 @@ state that NGX filings must be checked.
             for line in str(fundamental_summary or '').splitlines():
                 if ': ' in line:
                     k,v=line.split(': ',1); us[k]=v
+        enr=enrichment or {}; div=enr.get('dividends') or {}; disc=enr.get('disclosures') or {}; sec=enr.get('us_sec') or {}
+        dps_ttm=div.get('dps_ttm'); div_yield=round(dps_ttm/cp*100,2) if dps_ttm and cp else None
+        sec_eps=((sec.get('eps_diluted_annual') or {}).get('value'))
+        sec_shares=((sec.get('shares_outstanding') or {}).get('value'))
+        sec_equity=((sec.get('equity') or {}).get('value'))
+        sec_bvps=(sec_equity/sec_shares) if sec_equity and sec_shares else None
         fundamental={"sector":sector or snap.get('sector'),"market_cap":snap.get('market_cap'),
           "shares_outstanding":snap.get('shares_outstanding'),"value_traded":snap.get('value_traded'),
           "volume":snap.get('volume'),"change_pct":snap.get('change_pct'),"change_7d_pct":snap.get('change_7d_pct'),
-          "change_ytd_pct":snap.get('change_ytd_pct'),"low_52wk":snap.get('low_52wk'),"high_52wk":snap.get('high_52wk'),
-          "valuation":{"pe":us.get('P/E Ratio (Trailing)'),"forward_pe":us.get('P/E Ratio (Forward)'),
-            "price_to_book":us.get('Price-to-Book (P/B)'),"ev_ebitda":us.get('EV/EBITDA'),
-            "dividend_yield_pct":us.get('Dividend Yield'),"profit_margin_pct":us.get('Profit Margin'),
+          "change_ytd_pct":snap.get('change_ytd_pct'),"change_1m_pct":snap.get('change_1m_pct'),"change_52w_pct":snap.get('change_52w_pct'),"low_52wk":snap.get('low_52wk'),"high_52wk":snap.get('high_52wk'),
+          "valuation":{"pe":(round(cp/sec_eps,2) if cp and sec_eps and sec_eps>0 else us.get('P/E Ratio (Trailing)')),
+            "pe_basis":("price / latest annual diluted EPS (SEC)" if sec_eps else "vendor snapshot"),
+            "eps_diluted_annual":sec_eps,"forward_pe":us.get('P/E Ratio (Forward)'),
+            "price_to_book":(round(cp/sec_bvps,2) if cp and sec_bvps else us.get('Price-to-Book (P/B)')),
+            "book_value_per_share":round(sec_bvps,2) if sec_bvps else None,"ev_ebitda":us.get('EV/EBITDA'),
+            "dps_ttm":dps_ttm,"dividend_yield_pct":div_yield if div_yield is not None else us.get('Dividend Yield'),"profit_margin_pct":us.get('Profit Margin'),
             "revenue_growth_pct":us.get('Revenue Growth (YoY)'),"debt_to_equity":us.get('Total Debt/Equity')},
-          "source":"NGX/company filings first; vendor snapshot for price/market cap only" if is_ngx else "yfinance snapshot; verify in filings",
-          "missing":(["EPS/P/E","book value/P/B","dividend history & cover","operating cash flow","debt & finance costs"] if is_ngx else []),
+          "dividends":div or None,"disclosures":disc or None,"sec_fundamentals":sec or None,
+          "source":("NGX filings first; Kobo dividends + NGN disclosure links, vendor price/market cap" if is_ngx else "SEC EDGAR filing fundamentals; Yahoo history for price (personal-use data, verify)"),
+          "missing":(["EPS/P/E","book value/P/B","dividend cover (needs EPS)","operating cash flow","debt & finance costs"] if is_ngx else ([] if sec else ["SEC fundamentals this run"])),
           "note":"Missing means not in feed, not zero. Do not invent valuation or yield; verify in latest filing/results." if is_ngx else "Snapshot ratios can be stale; verify in filings.",
           "derived":{"turnover_pct_of_market_cap":(round(snap['value_traded']/snap['market_cap']*100,3) if snap.get('value_traded') and snap.get('market_cap') else None),
             "position_in_52wk_pct":(round((cp-snap['low_52wk'])/(snap['high_52wk']-snap['low_52wk'])*100) if cp and snap.get('low_52wk') and snap.get('high_52wk') and snap['high_52wk']>snap['low_52wk'] else None),
@@ -586,7 +596,8 @@ state that NGX filings must be checked.
                 if line.startswith('- ['):
                     heads.append({"source":line[3:].split(']')[0],"title":line.split('] ',1)[-1]})
         heads=normalize_headlines(heads,12)
-        ytd=num(snap.get('change_ytd_pct')); rsi=num(tech.get('rsi'))
+        ytd=num(snap.get('change_ytd_pct')); ch52=num(snap.get('change_52w_pct')); rsi=num(tech.get('rsi'))
+        crowd_ret=ytd if ytd is not None else ch52; crowd_label='YTD' if ytd is not None else '52-week'
         pos_w=("buy","accumulat","profit","growth","dividend","record","upgrade","expansion","approval","surge")
         neg_w=("sell","loss","decline","suspend","probe","fine","default","downgrade","warning","fall")
         tone=0
@@ -600,22 +611,22 @@ state that NGX filings must be checked.
         ins.setdefault("note","Verify director dealings in NGX disclosures.")
         net=ins.get('net_shares') if isinstance(ins,dict) else None
         phase="insufficient evidence"
-        if ytd is not None:
-            phase="popularity / crowding risk" if ytd>100 and (rsi or 0)>65 else "recognition" if ytd>30 else "quiet / neglect" if ytd<0 else "early recognition"
-            if net is not None and net<0 and ytd>30: phase="distribution risk (preview net selling)"
-            if net is not None and net>0 and ytd<=30: phase="accumulation watch (preview net buying)"
+        if crowd_ret is not None:
+            phase="popularity / crowding risk" if crowd_ret>100 and (rsi or 0)>65 else "recognition" if crowd_ret>30 else "quiet / neglect" if crowd_ret<0 else "early recognition"
+            if net is not None and net<0 and crowd_ret>30: phase="distribution risk (preview net selling)"
+            if net is not None and net>0 and crowd_ret<=30: phase="accumulation watch (preview net buying)"
         sentiment={"headlines":heads,"headline_count":len(heads),"fresh_headline_count":len(fresh),
           "latest_headline_date":max([h['date'] for h in heads if h.get('date')],default=None),
           "stale":bool(heads and not fresh),"stale_headline_count":sum(1 for h in heads if h.get("stale")),"undated_headline_count":sum(1 for h in heads if not h.get("date")),"tone_score":tone,
           "tone_note":"Transparent keyword tone only; read the article and filing, tone is not evidence.",
           "sources":sorted(set(h.get("source") for h in heads if h.get("source"))),"publishers":sorted(set(h.get("publisher") for h in heads if h.get("publisher"))),"source_mix":{src:sum(1 for h in heads if h.get("source")==src) for src in sorted(set(h.get("source") for h in heads if h.get("source")))},
-          "crowd_phase":phase,"crowd_evidence":(f"YTD {ytd}%, RSI {rsi:.1f}" if ytd is not None and rsi is not None else f"YTD {ytd}%" if ytd is not None else "No YTD/consensus evidence in feed"),
+          "crowd_phase":phase,"crowd_evidence":(f"{crowd_label} {crowd_ret}%, RSI {rsi:.1f}" if crowd_ret is not None and rsi is not None else f"{crowd_label} {crowd_ret}%" if crowd_ret is not None else "No YTD/52-week evidence in feed"),
           "insider":ins,
           "generated_at":datetime.now(timezone.utc).isoformat().replace("+00:00","Z"),
           "note":"BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."}
         return {"technical":technical,"fundamental":fundamental,"sentiment":sentiment}
 
-    def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None, use_llm: bool = True, sector: str = None, fallback_headlines=None) -> Dict[str, Any]:
+    def run_stock_analysis(self, symbol: str, name: str, df: pd.DataFrame, is_ngx: bool, snapshot=None, use_llm: bool = True, sector: str = None, fallback_headlines=None, enrichment=None) -> Dict[str, Any]:
         """Run the full multi-agent pipeline on a stock."""
         print(f"\nAnalyzing stock: {symbol} - {name}...")
         
@@ -687,9 +698,9 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
         _gaps=[]
         if len(df)<20: _gaps.append(f"Thin price history: {len(df)} session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.")
         elif len(df)<50: _gaps.append(f"Price history is {len(df)} sessions: SMA20/RSI usable, SMA50/MACD still thin.")
-        if is_ngx: _gaps.append("Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings.")
+        if is_ngx: _gaps.append("Dividend history and filing links are in feed; EPS/P/E, book value, dividend cover, cash flow and debt still need the NGX filing itself (paid vendor ratios not used).")
         if not (snapshot or {}).get("confidence") and is_ngx: _gaps.append("No vendor consensus confidence this run: price is single-source or conflicted, recheck at close.")
-        if not is_ngx: _gaps.append("US lane has no NGX-style consensus/value-traded feed here; ratios are a yfinance snapshot, verify in filings.")
+        if not is_ngx: _gaps.append("US price is single-source Yahoo history (personal-use terms); fundamentals are SEC filing data. No second price witness yet.")
         if not news_items: _gaps.append("No fresh headlines this run: sentiment is insufficient evidence until a dated item or filing is checked.")
         # Create standard detail response
         return {
@@ -716,7 +727,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             "stop_loss": json_meta.get("stop_loss", "N/A"),
             "report_md": narrative_report,
             "price_history": df.tail(100)[['Date', 'Close', 'Volume']].to_dict('records'),
-            **self.build_detail_tabs(symbol,name,df,is_ngx,snapshot,sector,tech_metrics,fundamental_summary,news_headlines,news_items,insider)
+            **self.build_detail_tabs(symbol,name,df,is_ngx,snapshot,sector,tech_metrics,fundamental_summary,news_headlines,news_items,insider,enrichment)
         }
         
     def _write_status(self, output_folder, status, analysed, total, reason=""):
@@ -728,7 +739,7 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                            "autonomy":"Scheduled GitHub Actions runs gather prices, BusinessDay/Google news and Kobo insider previews automatically; LLM synthesis once daily post-close, deterministic fallback otherwise; last-good data with stale banner if a run fails."},f,indent=2)
         except Exception as e: print(f"[WARNING] Could not write status.json: {e}")
 
-    def batch_process(self, stocks_list: List[Dict[str, Any]], data_folder: str, output_folder: str, ngx_consensus=None):
+    def batch_process(self, stocks_list: List[Dict[str, Any]], data_folder: str, output_folder: str, ngx_consensus=None, enrichment=None):
         """Batch process a list of stocks, generating JSON files for the dashboard."""
         os.makedirs(os.path.join(output_folder, "details"), exist_ok=True)
         
@@ -818,8 +829,26 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     if col not in df.columns: df[col] = df.get('Close', 0)
                     df[col] = pd.to_numeric(df[col], errors='coerce').ffill().fillna(0)
 
+                enr={}
+                if enrichment:
+                    enr={"dividends":(enrichment.get("dividends") or {}).get(ngx_canonical(symbol)),
+                         "disclosures":(enrichment.get("disclosures") or {}).get(ngx_canonical(symbol)),
+                         "us_sec":(enrichment.get("us_sec") or {}).get(symbol)}
+                if not is_ngx and len(df):
+                    _sec=enr.get("us_sec") or {}; _shares=((_sec.get("shares_outstanding") or {}).get("value"))
+                    _close=float(df['Close'].iloc[-1]); _vol=float(df['Volume'].iloc[-1]) if 'Volume' in df else None
+                    _dates=pd.to_datetime(df['Date']); _yr=_dates.iloc[-1].year
+                    _prior=df[_dates.dt.year<_yr]; _base=float(_prior['Close'].iloc[-1]) if len(_prior) else None
+                    snapshot={"price":_close,"volume":_vol,"value_traded":(_close*_vol if _vol else None),
+                      "market_cap":(_close*_shares if _shares else None),"shares_outstanding":_shares,
+                      "change_ytd_pct":(round((_close/_base-1)*100,2) if _base else None),
+                      "change_52w_pct":(round((_close/float(df['Close'].tail(252).iloc[0])-1)*100,2) if len(df)>20 else None),
+                      "low_52wk":float(df['Close'].tail(252).min()),"high_52wk":float(df['Close'].tail(252).max()),
+                      "confidence":"Single-source price + SEC filings","sources":["yahoo_history","sec_edgar"],
+                      "source_prices":{"yahoo_history":_close},"trade_date":str(_dates.iloc[-1])[:10],
+                      "sector":stock.get('sector')}
                 # Run full analysis
-                stock_result = self.run_stock_analysis(symbol, name, df, is_ngx, snapshot, use_llm=idx < llm_top, sector=stock.get('sector'), fallback_headlines=prev_headlines)
+                stock_result = self.run_stock_analysis(symbol, name, df, is_ngx, snapshot, use_llm=idx < llm_top, sector=stock.get('sector'), fallback_headlines=prev_headlines, enrichment=enr)
                 
                 # Write individual details json
                 detail_filepath = os.path.join(output_folder, "details", f"{symbol}.json")

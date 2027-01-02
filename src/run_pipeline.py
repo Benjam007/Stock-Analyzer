@@ -12,6 +12,7 @@ from stock_downloader import StockDownloader, NGX_STOCKS, normalize_stock_symbol
 from src.agents.orchestrator import Orchestrator
 from src.research.data_sources import fetch_ngx_consensus, canonical as ngx_canonical
 from src.research.funds import write_funds
+from src.research.enrichment import get_enrichment
 
 # Default stocks list
 # Diversified general watchlist. Order = LLM priority: deterministic
@@ -267,11 +268,13 @@ def main():
     
     # 3. Run multi-agent pipeline
     orchestrator = Orchestrator()
+    enrichment = get_enrichment(args.output_folder, ngx_symbols, us_symbols)
     orchestrator.batch_process(
         stocks_list=stocks_list,
         data_folder=args.data_folder,
         output_folder=args.output_folder,
-        ngx_consensus=ngx_consensus
+        ngx_consensus=ngx_consensus,
+        enrichment=enrichment
     )
     
     write_funds(args.output_folder)

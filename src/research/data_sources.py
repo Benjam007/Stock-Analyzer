@@ -90,7 +90,9 @@ def _norm(vendor: str, r: Dict[str, Any]) -> Dict[str, Any]:
         "trade_date": str(r.get("trade_date") or r.get("last_updated")
                           or r.get("as_of") or "")[:10],
         "change_7d_pct": _num(r.get("pct_change_7d", r.get("change_7d_percent"))),
-        "change_ytd_pct": _num(r.get("change_ytd_percent")),
+        "change_ytd_pct": _num(r.get("change_ytd_percent", r.get("change_ytd_pct"))),
+        "change_1m_pct": _num(r.get("change_1m_percent")),
+        "change_52w_pct": _num(r.get("change_52w_percent")),
         "high_52wk": _num(r.get("high_52wk")), "low_52wk": _num(r.get("low_52wk")),
     }
 
