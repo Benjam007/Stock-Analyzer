@@ -321,27 +321,26 @@ Also, you MUST output a final JSON metadata block at the very end of your respon
         """Structured headlines: BusinessDay first for NGX, Google second.
         Dates parsed, duplicates removed by normalised title/link, newest
         first, stale (>21d) flagged. Filings remain truth."""
-        feeds=[]
-        if is_ngx:
-            q=requests.utils.quote(name)
-            feeds+=[f"https://businessday.ng/?s={q}&feed=rss2","https://businessday.ng/markets/feed/"]
-        query=f'"{name}" OR {symbol}'+(" NGX OR Nigeria" if is_ngx else " stock")
-        feeds.append(f"https://news.google.com/rss/search?q={requests.utils.quote(query)}&hl=en-NG&gl=NG&ceid=NG:en")
-        raw=[]
+        # Autonomy/freshness: shared BusinessDay markets feed (cached once
+        # per run) + Google News restricted to last 14 days first. The old
+        # per-stock BusinessDay search returned old articles and hammered
+        # the site 34x/run; use it only when fresh coverage is thin.
         keys=[symbol.lower(),name.split()[0].lower()] if name else [symbol.lower()]
-        for url in feeds:
-            for it in self._fetch_feed(url):
-                t=it["title"].lower()
-                if url.endswith("/markets/feed/") and not any(k in t for k in keys):
-                    continue
-                raw.append(it)
+        raw=[]
+        if is_ngx:
+            for it in self._fetch_feed("https://businessday.ng/markets/feed/"):
+                if any(k in it["title"].lower() for k in keys): raw.append(it)
+        query=f'"{name}" OR {symbol}'+(" NGX OR Nigeria when:14d" if is_ngx else " stock when:14d")
+        raw.extend(self._fetch_feed(f"https://news.google.com/rss/search?q={requests.utils.quote(query)}&hl=en-NG&gl=NG&ceid=NG:en"))
         heads=normalize_headlines(raw,12)
+        fresh=[h for h in heads if h.get("age_days") is not None and h["age_days"]<=14]
+        if is_ngx and len(fresh)<2:
+            q=requests.utils.quote(name)
+            raw.extend(self._fetch_feed(f"https://businessday.ng/?s={q}&feed=rss2"))
+            heads=normalize_headlines(raw,12)
         if not heads:
-            # Fallback variants: unquoted name, symbol-only, BusinessDay
-            # symbol search. A blocked/empty primary query must not
-            # silently publish headline_count=0 (run 22 regression).
-            alt=[f"https://news.google.com/rss/search?q={requests.utils.quote(name+' Nigeria stock')}&hl=en-NG&gl=NG&ceid=NG:en",
-                 f"https://news.google.com/rss/search?q={requests.utils.quote(symbol+' NGX')}&hl=en-NG&gl=NG&ceid=NG:en"]
+            alt=[f"https://news.google.com/rss/search?q={requests.utils.quote(name+' Nigeria stock when:30d')}&hl=en-NG&gl=NG&ceid=NG:en",
+                 f"https://news.google.com/rss/search?q={requests.utils.quote(symbol+' NGX when:30d')}&hl=en-NG&gl=NG&ceid=NG:en"]
             if is_ngx:
                 alt.append(f"https://businessday.ng/?s={requests.utils.quote(symbol)}&feed=rss2")
             for url in alt:
@@ -715,7 +714,8 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             os.makedirs(output_folder, exist_ok=True)
             with open(os.path.join(output_folder,"status.json"),"w",encoding="utf-8") as f:
                 json.dump({"status":status,"analysed":analysed,"total":total,"reason":reason,
-                           "generated_at":(now:=datetime.now(timezone.utc).isoformat().replace("+00:00","Z")),"synced_at":now},f,indent=2)
+                           "generated_at":(now:=datetime.now(timezone.utc).isoformat().replace("+00:00","Z")),"synced_at":now,
+                           "autonomy":"Scheduled GitHub Actions runs gather prices, BusinessDay/Google news and Kobo insider previews automatically; LLM synthesis once daily post-close, deterministic fallback otherwise; last-good data with stale banner if a run fails."},f,indent=2)
         except Exception as e: print(f"[WARNING] Could not write status.json: {e}")
 
     def batch_process(self, stocks_list: List[Dict[str, Any]], data_folder: str, output_folder: str, ngx_consensus=None):
@@ -723,10 +723,20 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
         os.makedirs(os.path.join(output_folder, "details"), exist_ok=True)
         
         summary_items = []
+        auto_events = []
         try:
             llm_top = max(0, int(os.getenv("LLM_TOP_N", "12")))
         except ValueError:
             llm_top = 12
+        # Autonomy quota guard: with several scheduled runs/day, LLM
+        # synthesis runs once daily in the post-close window (>=14:00 UTC
+        # = 15:00 WAT) unless LLM_FORCE=1. Other runs are deterministic:
+        # fresh prices/news/insider still publish, memos use the clean
+        # deterministic fallback, free-tier quotas survive unattended.
+        _now=datetime.now(timezone.utc)
+        if os.getenv("LLM_FORCE")!="1" and _now.hour<14:
+            print(f"[LLM BUDGET] {_now:%H:%M} UTC pre-close run: deterministic memos, LLM reserved for post-close run")
+            llm_top=0
         print(f"[LLM BUDGET] synthesis for top {llm_top} of {len(stocks_list)}; deterministic for the rest")
         for idx, stock in enumerate(stocks_list):
             symbol = stock['symbol']
@@ -791,6 +801,22 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     json.dump(cleaned_result, f, indent=2, default=str)
                 print(f"  [SAVED] {detail_filepath}")
                 
+                # Auto events: insider dealings + material fresh headlines,
+                # generated every run so Events updates without Muse.
+                _ins=(stock_result.get("sentiment") or {}).get("insider") or {}
+                _lat=_ins.get("latest") or {}
+                if _lat.get("dealing_date"):
+                    auto_events.append({"date":str(_lat["dealing_date"])[:10],"tickers":symbol,
+                      "title":f"Insider {str(_lat.get('transaction_type') or 'dealing').lower()}: {symbol}",
+                      "body":f"{_lat.get('insider_name') or 'Insider'} ({_lat.get('role') or 'role n/a'}) {str(_lat.get('transaction_type') or '').lower()} {float(_lat.get('volume') or 0):,.0f} shares at {float(_lat.get('price') or 0):,.2f}. Kobo preview; verify in NGX disclosure PDF before acting.",
+                      "source":"Kobo insider preview","auto":True})
+                for _h in ((stock_result.get("sentiment") or {}).get("headlines") or []):
+                    if (_h.get("age_days") is not None and _h["age_days"]<=7 and
+                        any(k in _h["title"].lower() for k in ("dividend","results","profit","acqui","stake","rights issue","offer","suspend","appoint","resign","approval","listing"))):
+                        auto_events.append({"date":_h.get("date") or "","tickers":symbol,
+                          "title":_h["title"],"body":f"{_h.get('source') or 'News'} headline, unverified sentiment context. Verify in NGX filing/BusinessDay before acting.",
+                          "source":_h.get("source"),"link":_h.get("link"),"auto":True})
+                        break
                 # Add to batch summary list
                 summary_items.append({
                     "symbol": stock_result["symbol"],
@@ -881,3 +907,16 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             json.dump(cleaned_summary, f, indent=2)
         os.replace(tmp_filepath, summary_filepath)
         print(f"\n[SUMMARY SAVED] {summary_filepath}")
+        # Publish auto events (newest first, deduped, capped).
+        try:
+            seen=set(); ev=[]
+            for e in sorted(auto_events,key=lambda x:x.get("date") or "",reverse=True):
+                k=(e["date"],e["tickers"],e["title"].lower()[:80])
+                if k in seen: continue
+                seen.add(k); ev.append(e)
+            with open(os.path.join(output_folder,"events.json"),"w",encoding="utf-8") as f:
+                json.dump({"generated_at":datetime.now(timezone.utc).isoformat().replace("+00:00","Z"),
+                           "events":ev[:30]},f,indent=2)
+            print(f"[EVENTS] published {len(ev[:30])} auto events")
+        except Exception as e:
+            print(f"[WARNING] events.json not written: {e}")

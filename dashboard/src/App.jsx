@@ -351,7 +351,7 @@ export default function App(){
   const [label,setLabel]=useState('ALL');
   const [sector,setSector]=useState('ALL');
   const [tab,setTab]=useState('home');
-  const [dataStatus,setDataStatus]=useState(null); const [detailTab,setDetailTab]=useState('technical'); const [detailOpen,setDetailOpen]=useState(false);
+  const [dataStatus,setDataStatus]=useState(null); const [autoEvents,setAutoEvents]=useState([]); const [detailTab,setDetailTab]=useState('technical'); const [detailOpen,setDetailOpen]=useState(false);
   const openStock=(symbol)=>{setDetail(null);setSelected(symbol);setDetailTab('technical');setDetailOpen(true);};
   const closeDetail=()=>{setDetailOpen(false);setTab('watchlist');};
   useEffect(()=>{if(!detailOpen)return; const prev=document.body.style.overflow; document.body.style.overflow='hidden'; const onKey=e=>{if(e.key==='Escape')closeDetail();}; window.addEventListener('keydown',onKey); return()=>{document.body.style.overflow=prev;window.removeEventListener('keydown',onKey);};},[detailOpen]);
@@ -363,6 +363,7 @@ export default function App(){
       if(!res.ok) throw new Error('Research data not found yet. Run the daily pipeline first.');
       const data=await res.json();
       try{ const sr=await fetch(`${import.meta.env.BASE_URL}data/status.json?v=${Date.now()}`,{cache:'no-store'}); if(sr.ok) setDataStatus(await sr.json()); }catch{}
+      try{ const er=await fetch(`${import.meta.env.BASE_URL}data/events.json?v=${Date.now()}`,{cache:'no-store'}); if(er.ok){ const ej=await er.json(); setAutoEvents(Array.isArray(ej.events)?ej.events:[]); } }catch{}
       setStocks(Array.isArray(data)?data:[]);
       if(data?.length) setSelected(data[0].symbol);
     }catch(e){ setError(e.message||'Failed to load research data.'); }
@@ -469,7 +470,7 @@ export default function App(){
           <ol className="phases">{['Quiet accumulation','Recognition','Popularity / mania','Distribution','Capitulation / neglect'].map((p,i)=><li key={p}><b>{i+1}</b>{p}</li>)}</ol>
           <p className="muted">Sentiment can raise a name to Research deeper. It cannot override quality, valuation, liquidity or dilution gates.</p></article>
         <article className="panel"><div className="panel-head"><h3><CalendarDays size={17}/> Events to watch</h3></div>
-          {EVENTS.map(e=><div className="event" key={e.title}><span>{e.date} · {e.tickers}</span><strong>{e.title}</strong><p>{e.body}</p></div>)}</article>
+          {[...autoEvents,...EVENTS].filter((e,i,arr)=>arr.findIndex(x=>x.title===e.title&&x.date===e.date)===i).slice(0,20).map(e=><div className="event" key={e.date+e.tickers+e.title}><span>{e.date} · {e.tickers}{e.auto?' · auto-updated':''}</span><strong>{e.title}</strong><p>{e.body}</p></div>)}</article>
       </section>}
 
       {detailOpen && selectedStock && <div className="detail-overlay" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)closeDetail();}}><section className="panel detail detail-drawer" role="dialog" aria-modal="true" aria-label={`${selectedStock.symbol} stock detail`}>
