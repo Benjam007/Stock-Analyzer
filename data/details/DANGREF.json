@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "# DANGREF (Dangote Petroleum Refinery & Petrochemicals) \u2013 Research Memo  \n**Exchange:** NGX | **Currency:** NGN | **As of:** 2026-12-31  \n\n---\n\n## 1. Executive Summary  \n**Research Label: Research deeper**  \n\n- **Price action is effectively flat** across all measured timeframes (20/50/200-day SMAs identical to current price, 0% realized volatility, RSI 50, MACD zero). This pattern is consistent with a **very recent listing** (early December 2026) where insufficient trading history exists to generate meaningful technical signals.  \n- **Fundamental data is skeletal**: no earnings, dividend cover, book value, P/E or yield in the feed. Market cap of ~\u20a670.3 tn on 125.5 bn shares implies the current price, but valuation metrics cannot be verified without NGX filings.  \n- **Sentiment** reflects a strong debut (+19.8% vs IPO) followed by a steady drift lower over the first month, with headlines flagging \u201cworrying slide toward \u20a6525 IPO\u201d and selloff-driven index drag.  \n- **Liquidity** appears modest (5.5 m shares / \u20a63.1 bn in the latest window) for a mega-cap listing, warranting caution on position sizing.  \n\n**Verdict:** Treat as a **new-issue watch-list candidate**. Do not commit capital until audited financials, dividend policy, and at least 3\u20136 months of price discovery are available.\n\n---\n\n## 2. Technical Setup  \n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current Price | \u20a6560.30 | \u2014 |\n| SMA 20 / 50 / 200 | \u20a6560.30 / \u20a6560.30 / \u20a6560.30 | All identical \u2192 insufficient bars for calculation |\n| RSI-14 | 50.00 | Neutral by definition, not by conviction |\n| MACD (Line/Signal/Hist) | 0.00 / 0.00 / 0.00 | No trend information |\n| 30-day Range | \u20a6560.30 \u2013 \u20a6560.30 | Data anomaly or single-print days |\n| Ann. Hist. Volatility | 0.00% | Statistically implausible; reflects data depth issue |\n\n**Entry / Target / Stop:** **N/A** \u2013 No technical evidence supports defined levels.\n\n---\n\n## 3. Fundamental Health vs. Sector  \n- **Sector:** Oil & Gas (Downstream/Integrated)  \n- **Market Cap:** ~\u20a670.3 tn (largest on NGX post-listing)  \n- **Shares Outstanding:** 125.5 bn  \n- **52-week Range:** \u20a6525.70 \u2013 \u20a6640.00 (IPO to post-debut high)  \n- **Missing:** Revenue, EBITDA, net income, leverage, dividend cover, book value, P/E, yield.  \n- **Action Required:** Obtain prospectus, Q4 2026 interim results, and NGX corporate disclosures before any valuation work.\n\n**Relative View:** Cannot benchmark vs peers (SEPLAT, TOTAL, ARDOVA) without comparable multiples.\n\n---\n\n## 4. Sentiment & Market Narrative  \n| Date | Headline Theme | Implied Sentiment |\n|------|----------------|-------------------|\n| 2026-12-02 | Listing day: +19.8% vs IPO, NGX cap record \u20a6229 tn, \u201c\u20a65 tn dividend\u201d talk | **Euphoric** |\n| 2026-12-08/09/11 | Consecutive declines \u20133.5%, \u20132.9%, \u20134.1% | **Concern / Profit-taking** |\n| 2026-12-19/22 | Flat to marginal bounce (+0.38%) | **Stabilisation attempt** |\n| 2026-12-28 | Macro piece: \u201c5 Things To Watch Before The Election\u201d | **Macro overhang** |\n\n**Net Sentiment:** **Cautious / Wait-and-see**. Initial hype has faded; market now pricing execution risk (refinery ramp-up, FX, regulatory) and macro uncertainty (2027 election cycle).\n\n---\n\n## 5. Risk Warnings & Guidelines  \n1. **New-Issue Risk:** < 2 months of trading history; price discovery incomplete.  \n2. **Information Asymmetry:** No audited financials in",
+  "report_md": "## DANGREF research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 560.30\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 3,098,115,536.10\n\n### Fundamental evidence\n- Price: NGN 560.30 (sources kobo: 560.3; ngn_market: 560.3, spread 0.00%, confidence Medium)\n- Change: 0.05% | 7d: -1.70% | YTD: not available\n- Volume (conservative): 5,529,387.00 | Value traded NGN: 3,098,115,536.10\n- Market cap NGN: 70,294,630,579,330.30 | Shares outstanding: 125,458,915,901.00\n- Sector: OIL AND GAS | 52wk range: 525.70 - 640.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-28: NGX 2026 Return Tops 50%: 5 Things To Watch Before The Election - Brand Spur\n- Google News \u00b7 2026-12-22: DANGREF Day 15: Shares Rise 0.38% To \u20a6532, Good News As Christmas Week Opens - Brand Spur\n- Google News \u00b7 2026-12-19: DANGREF Day 14: Shares Slip 0.06% To \u20a6530, Flat For The Week - Brand Spur\n- Google News \u00b7 2026-12-11: DANGREF Day 8: Shares Drop 4.14% To \u20a6532, Worrying Slide Toward \u20a6525 IPO - Brand Spur\n- Google News \u00b7 2026-12-09: DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -183,8 +183,8 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMkh5QllDVmhQbEdwaTY4Z09JR2swNGxGY2dhTy16eFdDd0dWc1VfX0NTSkV2azdkWmgtcVRzWFJOT3VyaV9hRWtEUEpIQ2JhM1hRWW5ROE9rQ3lmT1ROdlFzWjBweUI4RE1EOdIBckFVX3lxTE9rTjF0cTJkSzg2c2JnQmlMVWNWNFVNc2NDSkVWNDk3ZWpfMTRGMjN2SmQyRjB2N19FTll5clROU0JPNDFkX1RwWHhWM1E4b0lhYjE1QW8wRGx1RVBBUDJSOEZRQmZvR3QtTDg2ZGlabHd0UQ?oc=5",
         "published_at": "2026-12-11T08:00:00Z",
         "date": "2026-12-11",
-        "age_days": 21,
-        "stale": false
+        "age_days": 22,
+        "stale": true
       },
       {
         "title": "DANGREF Day 6: Shares Slide 2.93% To \u20a6563.20, A New Low In 6 Sessions - Brand Spur",
@@ -193,7 +193,7 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YN1pQMHB6TnVwejhFRE9FZXlUemFMemJON2NWZjh2Tm1GdGs0UTFOU0pEbkVtWlJ3YnhpQ01iWEpmSzhfTkVQOVhDaGkwS3dQTGRKZnByZjI5WFVFRTBmN2U3bmIzdkJIR3hKNtIBckFVX3lxTE14WmlJRVZDZlhrakg5aHhJSDlickRyVDNlRFdRMUg1a1VKY3Y3Z2FlT2hLbGpMTGlnQkNDcWtSVFZqMWFnVEtmdlNvQnM5Tm4tdHRuMTRNUGRrRTd0RXZKR1p4WllROWVHX3Bibjk3WG4wQQ?oc=5",
         "published_at": "2026-12-09T08:00:00Z",
         "date": "2026-12-09",
-        "age_days": 23,
+        "age_days": 24,
         "stale": true
       },
       {
@@ -243,7 +243,7 @@
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeF9mc2QzZnJ2YUpnNlNSdVZPMHVVR0ROQ2hOYmQtNy11WUQxVVNuNnU2bjhFWHRJb1RSSzdsb3Bmbi11Z296d3dnd2ZRQzRScDhyQ2RtOHpyS2NnbE1sbkhsdmlfRlY1N0Vnc3Ftc2dhajB0cW9QUEY4VElpcVpreWxiX2gtVm0xTmNHTUJKb0NjUnc?oc=5",
         "published_at": "2026-12-02T08:00:00Z",
         "date": "2026-12-02",
-        "age_days": 30,
+        "age_days": 31,
         "stale": true
       },
       {
@@ -253,7 +253,7 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9ydFFlWnVkaEoxemxIRThHYWZlVm9HT3VKczdOUnhjVWVndFJMUlpyLXprSkJjbjlCVjJzN2gtYzNoOHZaanB1enNEb1ZkTERFSUE3XzlWU01fUk50ekV2N1JzOW0wSERoNU43ZURHdndWTWM2SWZOSHdoTllXWWVMV1pNT3dfeWxyUWVFRjJCQ2Z1Mngw?oc=5",
         "published_at": "2026-12-02T08:00:00Z",
         "date": "2026-12-02",
-        "age_days": 30,
+        "age_days": 31,
         "stale": true
       },
       {
@@ -263,15 +263,15 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkhnSWlXZ2JHMzRrMmZRNDZGV2gwMmZtajFQMXppakd5YTBuSXRJZkdsb2tadzIxT2FyNG5Ld3I1THJHVVUzUzQwR1ROOHB2aWg1RVJrZXJXaV9la21yc2U3Y0tuN21RVE51N1FURF9faXg1OG9Vc2VsMWJMcDJEajgzcWNWRWE2M082aWltOHVoMmFVYXpKakpVek1VTXJSbEFGMWluVmlzS2gydmpRQk52UWJaVnU4U083MlR3?oc=5",
         "published_at": "2026-12-02T08:00:00Z",
         "date": "2026-12-02",
-        "age_days": 30,
+        "age_days": 31,
         "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 4,
+    "fresh_headline_count": 3,
     "latest_headline_date": "2026-12-28",
     "stale": false,
-    "stale_headline_count": 8,
+    "stale_headline_count": 9,
     "undated_headline_count": 0,
     "tone_score": -4,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
@@ -306,7 +306,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:37:07.237492Z",
+    "generated_at": "2027-01-02T09:12:54.960054Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

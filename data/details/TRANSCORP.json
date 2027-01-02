@@ -12,8 +12,8 @@
   ],
   "value_traded": 46509967.85,
   "market_cap": 339410718971.6,
-  "rsi": 38.65671641629494,
-  "volatility": 122.61060231622298,
+  "rsi": 25.833333331826395,
+  "volatility": 82.20090610930025,
   "recommendation": "Watch",
   "overall_rating": 4,
   "technical_score": 4,
@@ -24,31 +24,51 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 38.66; annualised volatility: 122.61%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-23: Transnational Corporation of Nigeria PLC Market Cap \u2013 NSENG:TRANSCORP\n- Google News \u00b7 2026-12-18: Powering Nigeria's Future: Transcorp Grooms Next Generation Of Engineers Through Training Programme\n- Google News \u00b7 2026-12-18: Transcorp Power wins 2026 International Safety Performance Award\n- Google News \u00b7 2026-12-18: 20 Young Engineers Emerge from Transcorp\u2019s Drive to Build Nigeria\u2019s Power Future\n- Google News \u00b7 2026-12-18: Transcorp Power wins International Safety Performance Award\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## TRANSCORP research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 33.40\n- RSI-14: 25.83; annualised volatility: 82.20%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 46,509,967.85\n\n### Fundamental evidence\n- Price: NGN 33.40 (sources kobo: 33.4; ngn_market: 33.4, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 7.92% | YTD: not available\n- Volume (conservative): 1,437,348.00 | Value traded NGN: 46,509,967.85\n- Market cap NGN: 339,410,718,971.60 | Shares outstanding: 10,161,997,574.00\n- Sector: CONGLOMERATES | 52wk range: 29.40 - 55.05\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-23: Transnational Corporation of Nigeria PLC Market Cap \u2013 NSENG:TRANSCORP\n- Google News \u00b7 2026-12-18: Transcorp Power wins 2026 International Safety Performance Award\n- Google News \u00b7 2026-12-18: 20 Young Engineers Emerge from Transcorp\u2019s Drive to Build Nigeria\u2019s Power Future\n- Google News \u00b7 2026-12-18: Powering Nigeria's Future: Transcorp Grooms Next Generation Of Engineers Through Training Programme\n- Google News \u00b7 2026-12-18: Transcorp Power wins International Safety Performance Award\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
+      "Date": "2026-06-01T00:00:00",
       "Close": 46.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-06-02T00:00:00",
       "Close": 46.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
+      "Date": "2026-06-03T00:00:00",
       "Close": 44.85,
       "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
+      "Date": "2026-06-04T00:00:00",
       "Close": 43.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
+      "Date": "2026-06-05T00:00:00",
       "Close": 45.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 45.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 46.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 45.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 45.0,
       "Volume": 0.0
     },
     {
@@ -112,26 +132,6 @@
       "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 45.9,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 46.9,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 45.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 45.0,
-      "Volume": 0.0
-    },
-    {
       "Date": "2026-12-31T00:00:00",
       "Close": 33.4,
       "Volume": 1437348.0
@@ -140,7 +140,7 @@
   "technical": {
     "history_days": 22,
     "returns_pct": {
-      "1d": -25.78,
+      "1d": -16.29,
       "7d": -19.52,
       "30d": null,
       "90d": null
@@ -152,47 +152,75 @@
       "support_90d": 0.0,
       "resistance_90d": -28.78
     },
-    "atr_14": 0.5142857142857145,
+    "atr_14": 0.7535714285714289,
     "volume_latest": 1437348.0,
     "volume_avg_20": 1437348,
     "drawdown_from_90d_high_pct": -28.78,
     "interpretation": [
       "Price is 21.89% below SMA20",
-      "RSI neutral (30-70)",
+      "RSI oversold zone (<30): falling-knife check",
       "Range position: 0% of 90d support-resistance range"
     ],
     "series": [
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 46.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 46.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 44.85,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 43.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
         "close": 45.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 45.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 46.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 45.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 45.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
@@ -271,40 +299,12 @@
         "date": "2026-06-29",
         "close": 41.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 43.6925,
         "sma_50": null
       },
       {
         "date": "2026-06-30",
         "close": 39.9,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 45.9,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-09-06",
-        "close": 46.9,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 45.0,
-        "volume": 0.0,
-        "sma_20": 43.4375,
-        "sma_50": null
-      },
-      {
-        "date": "2026-11-06",
-        "close": 45.0,
         "volume": 0.0,
         "sma_20": 43.3875,
         "sma_50": null
@@ -321,11 +321,11 @@
     "sma_20": 42.7575,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 38.65671641629494,
+    "rsi_14": 25.833333331826395,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 122.61060231622298,
+    "volatility_pct": 82.20090610930025,
     "support_90d": 33.4,
     "resistance_90d": 46.9,
     "low_30d": 33.4,
@@ -411,16 +411,6 @@
         "stale": false
       },
       {
-        "title": "Powering Nigeria's Future: Transcorp Grooms Next Generation Of Engineers Through Training Programme",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1owcVo4bkZ2b1l1ZlJValNMd3pXa3BueXR2WEVLQk1nMW1xWFFyU0NSZzBmbUZMVE15dUpDemRaTWs3ZDZGbFVIeHNLQTMyTUluWDBfd1AxT09WVDJtQTU3SzhWQS11OVJZRW9ZT3F1NEFYY3BLckJJS2FSMTNmZG1qU3NpdExWRFhfWk04eC0yMDZQdGpnTjZSVENQanM3M0R2bVpORllPaGxYT0UtRmI4cEc0WFJ6Z0Z1Q2VGTHRuakVE?oc=5",
-        "published_at": "2026-12-18T17:41:04Z",
-        "date": "2026-12-18",
-        "age_days": 14,
-        "stale": false
-      },
-      {
         "title": "Transcorp Power wins 2026 International Safety Performance Award",
         "source": "Google News",
         "publisher": "The Nation Newspaper",
@@ -437,7 +427,17 @@
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0FHNFFCQjdFTE84cnQ5MGJaMWRqaElyNW9JeW0zNV9NQ0JXS2poUTczOFNmbVBpTVY3Uy03TWdKeWZoaFZublVvX1diRlRSMDJrYUVqcXplSGRSZ3JaM1hMUFk2aXhoS0VXVm5PQVJxU280Uzg5NFZlV2h4UDVxenVBcm94cFEwOVd4dmZQWndFYXd1VHF0UjcyQ3VIN0c5c2pUSWV5blV2ZW5XTDdZTHNSVTFQQ1h1dHc?oc=5",
         "published_at": "2026-12-18T08:00:00Z",
         "date": "2026-12-18",
-        "age_days": 14,
+        "age_days": 15,
+        "stale": false
+      },
+      {
+        "title": "Powering Nigeria's Future: Transcorp Grooms Next Generation Of Engineers Through Training Programme",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUThuNnRtM2VnWmFscjFoYmFZV3VuQUx3bkZyX1ZLaHF6Z0wtNmpWU0p1RXY3cGtiUG9TZmRXODZ4S3FEVjhGTnJKMDZTOFFBeGRzOGsyemtwanRTbE42U2VhQzQyUVJwQW1PVGNjbENwTVRYRDhlTFU5MmVaemFrU2p4bTItdW5idkJRM214MnFyR0U5cTNYWG5LNVpSMnIySjZsUW1aSHNtSTdDSmNHNEE3NnRGUzZ1QTdCV2VrS3NkaWdBVzFsd3Zn?oc=5",
+        "published_at": "2026-12-18T08:00:00Z",
+        "date": "2026-12-18",
+        "age_days": 15,
         "stale": false
       },
       {
@@ -447,7 +447,7 @@
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWJRT1FUM3hUX3NCU202ZmJlWElwc25PdklpQ2RmamhlSm12TVIzSk00U29iRXpiZ3JtM0JuaktzVHFjZ2xuLXY4M2NBX214V0NhN2hFMHpmNWtmMmx2Znk0S09KSm9ENzY4LU1TeG80NGJGNXRmUVlhZHluR3F5RmMySkU?oc=5",
         "published_at": "2026-12-18T08:00:00Z",
         "date": "2026-12-18",
-        "age_days": 14,
+        "age_days": 15,
         "stale": false
       },
       {
@@ -457,7 +457,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTE94ZE05LUtUY3hTYmJicjFyYUN3dkpvXzNRelg1VEcwY0FlTVR2UWt0aU03RG84a2RkT0cwZzNqUEp4ek9ELXB3Ul81SGRsWWNKaUxJWkV1ZjgxX3lPaVZyVU5GYklzYzU3UEtBV1BYRlFWVU9nWGtyTWU2NFFGNXJ3VXo2Ykk4OVZTcHNtLVZIQnJSSlFBYzdack03TmpDMktBbFlvMHfSAa4BQVVfeXFMT3QzbEtUak5WZ2ZsNk5wVWR5SG8tT0VKOUhSbUpfRDQ4UlhLWEJXTWRfcWpfektoNWhaLTdDdi1laHZ3NW1PZUczTGIxRHBiclM2RHVWcGtHWXRaUmtfUXJ4QzhxeWlqOVpGejBqa0hiNVlkNllsdEd3Q2FzdGZaOWgxS0ktTlJXTGthbmc4azE5djBpcjNnY3RfR0w3VXJPX0RfQnhnWnJLeC1RMmxn?oc=5",
         "published_at": "2026-12-18T08:00:00Z",
         "date": "2026-12-18",
-        "age_days": 14,
+        "age_days": 15,
         "stale": false
       },
       {
@@ -467,7 +467,7 @@
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYktXaGt6STJUZDJiRVpSMkRIRzZKNHJvc0xzNjJnS0tFRlIwMEdFWVRMZUZsVDR6NE1yS1o3elhvNG5RNEI3eXdodFJtblE5WmFPRHZOQl90R2tkZHlYbUtZTzYyQmY5djRnS252U3g2MmN6Z0xjSTRTQV9sUTRMQzl5Wklha19XQk1HSElRUWZZODNqVlE?oc=5",
         "published_at": "2026-11-10T08:00:00Z",
         "date": "2026-11-10",
-        "age_days": 52,
+        "age_days": 53,
         "stale": true
       },
       {
@@ -477,7 +477,7 @@
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGtXUUxlRmtYNjBYckkydHF0X0ZqUGNCTlBwNERCeDQtSzdzc3VCMUtvZWg5SDVrOXFZdlY4UXMxQnllRl8waFcyYXdPdUZBbjF5TWdQRFJScUwwcWZrTDUtS09CUDBuRVVEVzZiekNHVkprZDVqRnM5dmthcnlRN3BVcHNDRG1KSGVZZnBMY0JKMno3QzJQVldVUmhwY1h6MVdpTDQzMzBSSVR0SnpWelJUZ9IBuAFBVV95cUxOOTBzY1FnclpDRG9zT1JOUVBXbTlNaXQ3ZXhkekZXaF9RRm1iU1hPTjVQX3JLd2h2RmhwUTRndUZ5cWFXeTFoUDFwVlpYQXRQNUp0NC1SVlhna1R6bU82WjNaRWh2OWRza1liWnU3LTVMejdlcFV1MjNlWVJ1U3Y5emxsNUxZaV9iVUpQTDFhQnJXQ0JFQnhNc0I0X05WU3p2ajFmRE9nV2hjbURwM1ZzdWp3elE5UV91?oc=5",
         "published_at": "2026-11-06T08:00:00Z",
         "date": "2026-11-06",
-        "age_days": 56,
+        "age_days": 57,
         "stale": true
       },
       {
@@ -487,7 +487,7 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0E0bjlvNXFnLVEyMmZmVk0xS2YtVzIzenpnTU9pNXNGTW9hVFlkSWFWelhEZFVGTl95V00yZ2IxM0pXYmRSbHI5TGZMUkxUUXAwb09ZN1dueEQ0MnppR09sOGxKa3BwSTNYWFRLV0NSSUl1NEdkcURWdmlBSWpuM0p2dWdMQllmY1Q0MA?oc=5",
         "published_at": "2026-11-03T08:00:00Z",
         "date": "2026-11-03",
-        "age_days": 59,
+        "age_days": 60,
         "stale": true
       },
       {
@@ -497,7 +497,7 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa3VYeWVfbzZjNS0xMGNHd2JqVFRqVEVoRElXNlE5Y0d5ejBrOHpnTWZqMmRpUGtkSl9DSkxnYkNlZ2FEZGhwRlhKOVFibjNsZzh3cm81LTRhNDBRaURGLUowZnRLemRQZTNWVC1HSE84elJPZ2tLcWdGcVpVWVk5R3ZyUjAwUEVkWnkzUQ?oc=5",
         "published_at": "2026-10-27T07:00:00Z",
         "date": "2026-10-27",
-        "age_days": 66,
+        "age_days": 67,
         "stale": true
       },
       {
@@ -507,7 +507,7 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWZWbzhZOGJwLW43WHlUeFpLUjRlZmFhd3N1WnljTlluX3lVcDdYY2ZXMWp4X1ZZM3YxMkpmYkQzNkIwS0d3enlNSUdBM0ExWUxtTUV3dU8xdGQtNU9aYUw4azVFTHNuQXZ0SWs0TWhUUnh3VERPYTZqUGxrWWZjT05iWGY5cnQ4eE94aE55eC1qWWtPTnpJMks3TTdXNG9DRERrR9IBqgFBVV95cUxPemNERVpwQ1VBRjBXNnJlVmVpcVpfV1BYOXdlV0tmcXdsUmxmS2J2b2JNWXY5cTZ3LVFYSm9FUGRzQzZnVDU4WGhrZ0UxZHdUSzVGZTZrSjh4MmhzaTNDVVNtWUtqcHV3UzlHWjdwSDhrM24teU1BVlp1Q0VZQjRnUEQwNGlXd1ZnZDF6OHc1MWRoZjR1V1FMVVFBNFpjMTJpZ2UtX1Y0ZWVOdw?oc=5",
         "published_at": "2026-10-26T07:00:00Z",
         "date": "2026-10-26",
-        "age_days": 67,
+        "age_days": 68,
         "stale": true
       },
       {
@@ -517,7 +517,7 @@
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJMDJ1dGlYbURGdFRIRkpmb1htVGg5eW9TQ0tYZExyY3pPekpLVHR0WEdWbTFDWm5MeGRlMFZpeGtlUnVMOTJ0Smx1ZkNZdWpGY2xRYVdHM09qS25LR1JnTF9JQVUzVlFhQk53dHVpbVdKSEl1ZzIzNUVaLXVKZw?oc=5",
         "published_at": "2026-10-25T08:03:50Z",
         "date": "2026-10-25",
-        "age_days": 68,
+        "age_days": 69,
         "stale": true
       }
     ],
@@ -623,7 +623,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:37:57.987651Z",
+    "generated_at": "2027-01-02T09:13:05.668343Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

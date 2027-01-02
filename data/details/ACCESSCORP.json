@@ -12,43 +12,63 @@
   ],
   "value_traded": 1786070162.25,
   "market_cap": 1345800962335.5,
-  "rsi": 61.90476188825397,
-  "volatility": 48.36849002200811,
+  "rsi": 47.96747966387732,
+  "volatility": 51.73503031206358,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
   "fundamental_score": 6,
   "sentiment_score": 6,
   "risk_score": 7,
-  "entry_range": "24.75 NGN",
+  "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
-  "stop_loss": "22.00 NGN",
-  "report_md": "**Executive Summary**  \n**Research label:** **Entry zone** \u2013 The stock is trading just above its 20\u2011day SMA, RSI is in the 60s, and volume is solid. While fundamental details (earnings, P/E, dividend) are missing, the technical picture suggests a short\u2011term buying opportunity near the current price, provided the investor accepts high volatility and limited fundamental visibility.\n\n---\n\n### Technical Setup\n| Metric | Value | Interpretation |\n|--------|-------|----------------|\n| Current price | **24.75 NGN** | Near 30\u2011day high (25.00) |\n| 20\u2011day SMA | 23.71 NGN | Price > SMA \u2192 bullish bias |\n| 50\u2011day SMA | 24.75 NGN | Price \u2248 SMA (flat) |\n| 200\u2011day SMA | 24.75 NGN | Long\u2011term flat |\n| RSI (14) | 61.9 | Above 50, no over\u2011bought signal |\n| MACD | 0 / 0 | Neutral (no clear trend) |\n| 30\u2011day Low / High | 22.00 / 25.00 NGN | Current price sits 7% above low, 1% below high |\n| Annualized Volatility | 48.37% | Very high \u2013 large price swings expected |\n\n**Entry range:** *\u2248\u202f24.75 NGN* (current price) \u2013 the price is already at a technical \u201centry zone\u201d supported by the 20\u2011day SMA and RSI.  \n**Target 1 / Target 2:** *N/A* \u2013 no price\u2011target guidance in the data set.  \n**Stop\u2011loss:** *22.00 NGN* (30\u2011day low) \u2013 serves as a logical technical support level.\n\n---\n\n### Fundamental Health vs. Sector\n- **Market cap:** ~1.35\u202ftrillion NGN, indicating a large\u2011cap financial\u2011services player.  \n- **Liquidity:** Daily volume \u2248\u202f72\u202fmillion shares (\u2248\u202f1.79\u202fbillion NGN) \u2013 ample for position sizing.  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the feed; investors must verify NGX filings before committing capital.  \n- **Sector context:** Financial services on NGX have been relatively resilient, but the lack of earnings visibility adds uncertainty.\n\n*Verdict:* **Moderately strong balance\u2011sheet signal (size) but fundamentally opaque.**  \n\n---\n\n### Sentiment & Market Narrative\n- Recent headlines highlight **board approvals of H1\u202f2026 financials**, a **regulatory delay** for audited results (pushed to Sep\u202f30), and **positive market commentary** linking AccessCorp with broader NGX rebounds (e.g., Seplat, Transcorp).  \n- A **tribute to the chairman** suggests stable leadership perception.  \n- No overt negative news (e.g., litigation outcomes) dominates the flow.  \n- Overall sentiment is **neutral\u2011to\u2011slightly positive**, reinforcing the technical entry bias.\n\n---\n\n### Risk Warnings & Guidelines\n- **High volatility (\u2248\u202f48%)** can produce rapid price swings; position sizing should be conservative (\u2264\u202f2\u20113% of portfolio).  \n- **Fundamental opacity** \u2013 absence of earnings and valuation metrics means reliance on technicals and market sentiment; monitor NGX filings for H1\u202f2026 results.  \n- **Regulatory delay** may trigger short\u2011term price pressure if results miss expectations.  \n- **Stop\u2011loss enforcement** at 22.00 NGN is essential to protect against downside breaches.  \n\n*Execution tip:* Use limit orders near the current price (24.70\u201124.80 NGN) and set a stop\u2011loss order at 22.00 NGN. Consider scaling in gradually to manage execution risk in a thin\u2011liquidity environment.\n\n---",
+  "stop_loss": "N/A",
+  "report_md": "## ACCESSCORP research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 24.75\n- RSI-14: 47.97; annualised volatility: 51.74%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,786,070,162.25\n\n### Fundamental evidence\n- Price: NGN 24.75 (sources kobo: 24.75; ngn_market: 24.75, spread 0.00%, confidence Medium)\n- Change: -2.17% | 7d: 1.43% | YTD: not available\n- Volume (conservative): 72,164,451.00 | Value traded NGN: 1,786,070,162.25\n- Market cap NGN: 1,345,800,962,335.50 | Shares outstanding: 54,375,796,458.00\n- Sector: FINANCIAL SERVICES | 52wk range: 21.00 - 36.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-24: Access Holdings Plc (ACCESS.ng)\n- Google News \u00b7 2026-11-08: Access Holdings Plc\n- Google News \u00b7 2026-11-02: Access Holdings Plc (ACCESS.ng) Q32026 Interim Report\n- Google News \u00b7 2026-11-02: Access Holdings Plc (ACCESS.ng) HY2026 Interim Report\n- Google News \u00b7 2026-09-25: Tinubu Eulogises Chairman of Access Holdings Plc, Aigboje Aig-Imoukhuede, at 60\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
+      "Date": "2026-06-01T00:00:00",
       "Close": 24.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-06-02T00:00:00",
       "Close": 24.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
+      "Date": "2026-06-03T00:00:00",
       "Close": 24.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
+      "Date": "2026-06-04T00:00:00",
       "Close": 24.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
+      "Date": "2026-06-05T00:00:00",
       "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 24.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 25.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 24.7,
       "Volume": 0.0
     },
     {
@@ -112,26 +132,6 @@
       "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 24.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 25.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 25.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 24.7,
-      "Volume": 0.0
-    },
-    {
       "Date": "2026-12-31T00:00:00",
       "Close": 24.75,
       "Volume": 72164451.0
@@ -140,8 +140,8 @@
   "technical": {
     "history_days": 22,
     "returns_pct": {
-      "1d": 0.2,
-      "7d": 7.84,
+      "1d": 12.5,
+      "7d": 8.55,
       "30d": null,
       "90d": null
     },
@@ -152,7 +152,7 @@
       "support_90d": 12.5,
       "resistance_90d": -1.0
     },
-    "atr_14": 0.8249999999999998,
+    "atr_14": 0.7928571428571433,
     "volume_latest": 72164451.0,
     "volume_avg_20": 72164451,
     "drawdown_from_90d_high_pct": -1.0,
@@ -163,36 +163,64 @@
     ],
     "series": [
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 24.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 24.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 24.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 24.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
         "close": 25.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 24.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 25.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 24.7,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
@@ -271,40 +299,12 @@
         "date": "2026-06-29",
         "close": 22.9,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 23.775,
         "sma_50": null
       },
       {
         "date": "2026-06-30",
         "close": 22.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 24.5,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-09-06",
-        "close": 25.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 25.0,
-        "volume": 0.0,
-        "sma_20": 23.64,
-        "sma_50": null
-      },
-      {
-        "date": "2026-11-06",
-        "close": 24.7,
         "volume": 0.0,
         "sma_20": 23.675,
         "sma_50": null
@@ -321,11 +321,11 @@
     "sma_20": 23.7125,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 61.90476188825397,
+    "rsi_14": 47.96747966387732,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 48.36849002200811,
+    "volatility_pct": 51.73503031206358,
     "support_90d": 22.0,
     "resistance_90d": 25.0,
     "low_30d": 22.0,
@@ -401,23 +401,13 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Access Holdings (NGSE:ACCESSCORP) - Stock Analysis",
-        "source": "Google News",
-        "publisher": "Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFZWYkx4LVQ3bUYtQzNWa3VKWjNQbGRZeHB0MFdEYjZreFIxT0lnOGdGZU0tREFaMjlWOENadDhMdGRmWWdkNlhFcmFfdWNrQW96WGtkdTJYMVlxR1VmUVJhRWk5dFoyU1pycnV4LUdtNkJGV2VFVkd1cWlBYTB1MWhB?oc=5",
-        "published_at": "2026-12-26T08:00:00Z",
-        "date": "2026-12-26",
-        "age_days": 6,
-        "stale": false
-      },
-      {
         "title": "Access Holdings Plc (ACCESS.ng)",
         "source": "Google News",
         "publisher": "AfricanFinancials",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnaVJxeWRIVjczRG9WQzZBeXZrZ3Vha0lIa05JNkFJRnlkUm9QZnVqaE9DX01ob2t0eWlvbmpoRUY0T2IyZXd3MjExM3JsT083MHp3Y3dmT25WaVgy?oc=5",
         "published_at": "2026-12-24T08:00:00Z",
         "date": "2026-12-24",
-        "age_days": 8,
+        "age_days": 9,
         "stale": false
       },
       {
@@ -427,7 +417,7 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTzUtS2ZxRlZUN0F1MmtQTUJrTGZxSnZpLXBWRGlJYm93dFZDTkkxTlNaTmJ5aUdKVUpPVjg1MXNkUE5QWS13clVzZ09rRXNBQl9WTjJn?oc=5",
         "published_at": "2026-11-08T08:00:00Z",
         "date": "2026-11-08",
-        "age_days": 54,
+        "age_days": 55,
         "stale": true
       },
       {
@@ -437,7 +427,7 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lMHFBVWplS2dhS3gzRFE3UUZUZnF0TFpNYzhBd3Q3eHVuLVROaXBZbDBXVzByMndwbTd3b0pBTFZsbm5ETGZHSWpoZGhFSjdCNmFLMkpGdWlmVGlqbF9tNUc3OVlCdEUzZ2dXcQ?oc=5",
         "published_at": "2026-11-02T08:00:00Z",
         "date": "2026-11-02",
-        "age_days": 60,
+        "age_days": 61,
         "stale": true
       },
       {
@@ -447,7 +437,7 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBZzZ5b0czQm9hLWlXc0Q1TmVOVFd5UTlHODdqVkpsc3locTV4SWhsUVE1b0xUZGs0N0lvTEFlMXZhQ0VZZnVUUUd2SFRpWWhiVy1tdG9tU0Y3cXcxY3VRSzJLYWhFcVZsMEdTWg?oc=5",
         "published_at": "2026-11-02T08:00:00Z",
         "date": "2026-11-02",
-        "age_days": 60,
+        "age_days": 61,
         "stale": true
       },
       {
@@ -457,7 +447,7 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME5JZjhfLWxLYzV1cnM0ZTc4RnRqd0hwTmpvVjBmRDRVNFdxNlNTUU03TktwSkhlY1hkNVhrNzh3bkpNUlJ3N0RvM1M4cXFmZFhKUktQYW9aYTNYNmV4d3kxZUNLck1rN1cyR1RxSVAwdy15TGp4cW5KUWhtVTBxelgtY1g4Z1l4UkFwRlVrUUs4YXEwQ1JkQzRqWG95SW8xZlFoeDcyN3JqbnlNbXNfcGxYUWtQQXdY?oc=5",
         "published_at": "2026-09-25T07:00:00Z",
         "date": "2026-09-25",
-        "age_days": 98,
+        "age_days": 99,
         "stale": true
       },
       {
@@ -477,7 +467,7 @@
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMU9vWTJEUFZJUnZPZjMzN000U3F3eHI0THBvLU1yZkhac0t5U3haN014Si14dGN3aHgyS09ZOWVRV1NCbkU4YkFhNk9DX1pSTEd4c3ZyWGZRQTZPU2NoUmUzR3VWM2FCMjc5QVZEV0w1NmdqUWNxWjF1Nk5yeW5BSXhjblU4OU5EdXVfVWJ2WjZtRlRRdWJrNmJ0NNIBoAFBVV95cUxQOE1mMVVDR0lhZTJpY3NwVmZSbFZNVmdoUDB5bm14dElYY056cjlhOXNZX3A4ejZ5Y3VjLUFjNi11dkM4aTk4NjEteTBDYkMxcGFmOWZmck5rdVhxMWxvcUVFMXlCSllyUV9IX1FtR0ZQbDA0T0YxR1VVcFZhaE0zREQ0bnpValBRQXROTWpiSHdwUk9sU0xQODB4RWYxLXhy?oc=5",
         "published_at": "2026-09-10T07:00:00Z",
         "date": "2026-09-10",
-        "age_days": 113,
+        "age_days": 114,
         "stale": true
       },
       {
@@ -497,7 +487,7 @@
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yQU9PaGlqT3NPc3hpNmd3ZS13UXBCdktlaTZWMHlzdGsxNlA0YnVfamVRZWJZaUxvUVBMekRkaFE0aUZrdzhUV3RpajdLRlBDSi14d0c5c1A3eUJoLUhJYmx5YkE3VDBGb0pNdlBaNjl0NEFuc3V4OGZR?oc=5",
         "published_at": "2026-08-31T07:00:00Z",
         "date": "2026-08-31",
-        "age_days": 123,
+        "age_days": 124,
         "stale": true
       },
       {
@@ -507,7 +497,7 @@
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVhsX2xUSnJlZDRHbzcycHpwOUs0aERweDZBT3Y5dEN2bTZlSkJIRUwtMEF3bmU0UzJCMmhsY2lLcnJKUnBfVzZjY2J0LTdGNFV4blR3bmY1ZVZvcXAwQi1MWTdEZUtqNkw4QTluRUY3WTloeElVbWJta1paa3MwcTdvNWRGNnNMX0w0Y0dZcW1lOXE4Y19hM1Z0ckk5YkQxakpyeEpBUWE4MGlyelM0STI5cjlWY2ptRUJKaQ?oc=5",
         "published_at": "2026-08-18T07:00:00Z",
         "date": "2026-08-18",
-        "age_days": 136,
+        "age_days": 137,
         "stale": true
       },
       {
@@ -519,13 +509,23 @@
         "date": "2026-06-25",
         "age_days": 190,
         "stale": true
+      },
+      {
+        "title": "CardinalStone: Access Holdings Plc: Upward Revision in TP on Improved Funding Outlook",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd29NelN3OUxkcUpVcWJPekt2VGtOX1Y2S2ZRU3ZmR0pGM0hHVmo1dDdtZklVdm80ZXF0c2h0Sk80dGFELTlKTXBLQVhyMENLdXJ5R0hlbU9HOWZ1bkc5ZGJqM2dWdG5KVExkVU1wa0FhRE5iTEhCOGVPQm9ZVTRBT19TMmRYTTJVcnZSbEJQS0JLYVZBVHFHNFBIcm9LMEthMmZJc3ZuelBzenNPZmI1aGhEbWhud1psOWRST09iMFJKTXdhSlRDdGZ0OGppS1BUVGtiSWhPNmNPekZUSHpnSGxTM2ZTUDFzZEdFNnljM3ZTVzBkZXZ1TktRRzJYU3lkVy1FUkdISGdzbEV3T1dPUWJnOA?oc=5",
+        "published_at": "2026-05-15T11:19:20Z",
+        "date": "2026-05-15",
+        "age_days": 231,
+        "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 2,
-    "latest_headline_date": "2026-12-26",
+    "fresh_headline_count": 1,
+    "latest_headline_date": "2026-12-24",
     "stale": false,
-    "stale_headline_count": 10,
+    "stale_headline_count": 11,
     "undated_headline_count": 0,
     "tone_score": 1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
@@ -538,8 +538,8 @@
       "Independent Newspaper Nigeria",
       "Legal 500",
       "Nairametrics",
+      "Proshare",
       "Punch Newspapers",
-      "Simply Wall St",
       "THISDAYLIVE",
       "TradingView",
       "Tribune Online"
@@ -625,7 +625,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:36:44.184062Z",
+    "generated_at": "2027-01-02T09:12:52.474100Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

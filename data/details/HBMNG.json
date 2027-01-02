@@ -12,20 +12,125 @@
   ],
   "value_traded": 528603694.6,
   "market_cap": 5858405221895.2,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": 69.09090908987457,
+  "volatility": 83.04855857303889,
   "recommendation": "Research deeper",
   "overall_rating": 6,
   "technical_score": 6,
   "fundamental_score": 6,
   "sentiment_score": 6,
-  "risk_score": 7,
+  "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## HBMNG research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 363.70\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 528,603,694.60\n\n### Fundamental evidence\n- Price: NGN 363.70 (sources kobo: 363.7; ngn_market: 363.7, spread 0.00%, confidence Medium)\n- Change: 5.42% | 7d: 12.74% | YTD: not available\n- Volume (conservative): 1,492,603.00 | Value traded NGN: 528,603,694.60\n- Market cap NGN: 5,858,405,221,895.20 | Shares outstanding: 16,107,795,496.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.00 - 389.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-25: HBM Nigeria PLC Market Cap \u2013 NSENG:HBMNG\n- Google News \u00b7 2026-12-21: HBM Nigeria trains 120 persons with disabilities in vocational skills, presents toolkits\n- Google News \u00b7 2026-11-02: CardinalStone: HBM Nigeria PLC: Softer Q3 Performance Tempers Earnings Momentum\n- Google News \u00b7 2026-10-29: HBM Nigeria Plc Declares \u20a6272bn PAT in Q3 2026 Unaudited Results; (SP: N350)\n- Google News \u00b7 2026-10-29: HBM Nigeria Plc (HBMNG.ng) Q32026 Interim Report\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## HBMNG research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 363.70\n- RSI-14: 69.09; annualised volatility: 83.05%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 528,603,694.60\n\n### Fundamental evidence\n- Price: NGN 363.70 (sources kobo: 363.7; ngn_market: 363.7, spread 0.00%, confidence Medium)\n- Change: 5.42% | 7d: 12.74% | YTD: not available\n- Volume (conservative): 1,492,603.00 | Value traded NGN: 528,603,694.60\n- Market cap NGN: 5,858,405,221,895.20 | Shares outstanding: 16,107,795,496.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.00 - 389.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-25: HBM Nigeria PLC Market Cap \u2013 NSENG:HBMNG\n- Google News \u00b7 2026-12-21: HBM Nigeria trains 120 persons with disabilities in vocational skills, presents toolkits\n- Google News \u00b7 2026-11-24: HBM Nigeria maintains momentum with 9 months 2026 performance, revenue up 19%, with PAT closing at N272bn representing a 31% growth\n- Google News \u00b7 2026-11-02: CardinalStone: HBM Nigeria PLC: Softer Q3 Performance Tempers Earnings Momentum\n- Google News \u00b7 2026-10-29: HBM Nigeria Plc Declares \u20a6272bn PAT in Q3 2026 Unaudited Results; (SP: N350)\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
+    {
+      "Date": "2026-06-01T00:00:00",
+      "Close": 342.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-02T00:00:00",
+      "Close": 342.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-03T00:00:00",
+      "Close": 307.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-04T00:00:00",
+      "Close": 320.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-05T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 328.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-15T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 330.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 315.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 316.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 317.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 317.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 317.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 317.4,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 310.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 303.4,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-12-31T00:00:00",
       "Close": 363.7,
@@ -33,50 +138,199 @@
     }
   ],
   "technical": {
-    "history_days": 1,
+    "history_days": 22,
     "returns_pct": {
-      "1d": null,
-      "7d": null,
+      "1d": 19.87,
+      "7d": 15.09,
       "30d": null,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": null,
+      "sma_20": 12.36,
       "sma_50": null,
       "sma_200": null,
-      "support_90d": 0.0,
+      "support_90d": 19.87,
       "resistance_90d": 0.0
     },
-    "atr_14": null,
+    "atr_14": 2.249999999999996,
     "volume_latest": 1492603.0,
     "volume_avg_20": 1492603,
     "drawdown_from_90d_high_pct": 0.0,
     "interpretation": [
-      "90d range is flat"
+      "Price is 12.36% above SMA20",
+      "RSI neutral (30-70)",
+      "Range position: 100% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-06-01",
+        "close": 342.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-02",
+        "close": 342.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-03",
+        "close": 307.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-04",
+        "close": 320.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-05",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 328.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 330.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 315.1,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 316.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 317.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 317.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 317.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 317.4,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 310.0,
+        "volume": 0.0,
+        "sma_20": 324.53000000000003,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 303.4,
+        "volume": 0.0,
+        "sma_20": 322.6,
+        "sma_50": null
+      },
       {
         "date": "2026-12-31",
         "close": 363.7,
         "volume": 1492603.0,
-        "sma_20": null,
+        "sma_20": 323.685,
         "sma_50": null
       }
     ],
     "current_price": 363.7,
-    "sma_20": null,
+    "sma_20": 323.685,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": null,
+    "rsi_14": 69.09090908987457,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
-    "support_90d": 363.7,
+    "volatility_pct": 83.04855857303889,
+    "support_90d": 303.4,
     "resistance_90d": 363.7,
-    "low_30d": 363.7,
+    "low_30d": 303.4,
     "high_30d": 363.7,
-    "trend": "insufficient history",
+    "trend": "above SMA20",
     "consensus": {
       "confidence": "Medium",
       "sources": [
@@ -97,7 +351,7 @@
       "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
     },
     "missing": [
-      "20+ sessions for SMA20/RSI reliability"
+      "50+ sessions for SMA50/MACD reliability"
     ]
   },
   "fundamental": {
@@ -163,17 +417,27 @@
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX3JycDZCQk9XeUFkTVRReERhT3JZV1ZXTG9SUTktQV8zNm83M01NSnFUYW9id192QnN0YTVhV0djVVZvOGhPcVBPbW5VY1VqMnNfdmNVdUYxQk1FSk95a0tyUy11WExTcHB3d0xXbURQNGtXUTgtdml4a3ZybkMwTEtndlVOX3k2NWNSa3FZM0ZnbkM2Y2hjRlRzRFgyVTZ5VUkzYU9IanRLSjdsRG1NaXlGRQ?oc=5",
         "published_at": "2026-12-21T08:00:00Z",
         "date": "2026-12-21",
-        "age_days": 11,
+        "age_days": 12,
         "stale": false
+      },
+      {
+        "title": "HBM Nigeria maintains momentum with 9 months 2026 performance, revenue up 19%, with PAT closing at N272bn representing a 31% growth",
+        "source": "Google News",
+        "publisher": "TheCable",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUEyNHZoM1BvSUtQaHhTU3RIazBZeUd3U1RGaTFrODJlMTBCRmZyYUZnWkZ5cFQtcWtLa3dNUS1nZEJIcFZ3MkZ6RW1BM0pTQlAyTkV1Z1diY1M0aDNIZFJpRTdZN0dmcnZURVJMZE1HRE5nM1lqTVhHbzdydldsMk5WN2VUcWhnSm1iT2hXRUZuSzlzSVpkbWxtYVNRWEthRW4tdlFWWDZpZUZuR2k5V0xlZW5KS1NqTjkySFM2allONVdNeWZqc3JoWnNXMEdZZmFyQkdUY2R5WVBWYzJxSmZkbGFLaDg?oc=5",
+        "published_at": "2026-11-24T08:00:00Z",
+        "date": "2026-11-24",
+        "age_days": 39,
+        "stale": true
       },
       {
         "title": "CardinalStone: HBM Nigeria PLC: Softer Q3 Performance Tempers Earnings Momentum",
         "source": "Google News",
         "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYlVzdjhkZ2lWQzU1bUtHRnlIOHlpcFA4ZTdBZFlUUENlQUxBbTJPWmxyRnB1MEx2Wk9HZ3hhdlpBUDRBLTVKd2c1dXp4OXNuOUpiYUFRdEkybUxhcVpScDh4WTZOZUpPU3ptLTAxemFHUGcyNFdTZ2J1TlZyRXM2YzVpdXRGZHpVaWgzNFItWUFuUUs2Z3g4SWI2MzgyRnlhcjdlUEhfN3pndWxwOFRGTmlJSlRZX04tcGZqSTRMUkVsa29rckxxRGtWOTRmclQ2YnlpSzFNaS1tTjJNWmx5N28yaE8yT1pJbF95Zk1Vd08wQXpuY1gtWmQzQkZrT1dSSnZrVTZKbTBYWEE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPemdyVkN1X1hGSDRVSmF6ZW56OEV2ZU1EdzVyQjlDYjZlc3VXNHRoYU94WW5nLW1UeGtyX1hTeDAySFFkZjdUODRWWjVxdzBPTEZ5c2luMTBoTEcyRjVtLVBXbUhHLUFFLW1Cc2tNcUhsTjkyclE3b3dLcHRBMW1NZDRER2stODhZU0U5R1l3Zk92emp3ZGVsMjh6N3lBT01Ycy01TjRsejRzS1RKMTZXYmhadjBBSVlvTFJQSmFLVk1DckV5QmRWQ2NCTWNfMmhTRmZqVUE5SEZsOFMtSmdXdmNWVkowckVhRkF6dXlJMkRET1NFcDljZQ?oc=5",
         "published_at": "2026-11-02T08:00:00Z",
         "date": "2026-11-02",
-        "age_days": 60,
+        "age_days": 61,
         "stale": true
       },
       {
@@ -183,7 +447,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG1haWNNeG0zNFFJOE1zeDhUZXlkbHlUZXg0dEtEbzAybFVpbWJZd2tLRTJweko0WUVQOFFLOFYzbkdQZlZCTlNoeEdtSndPVUM2SFlQbV84bWdMSFJjcWVCNVEzM2o5RWxtNHpZU0pLcWx4WHJMWkhXQjVBbzJGOXcya1hQMmpBaE94UWJ2cENIME1BZjN5Z0dXdnhZLW1VS3NvT0RVTUg?oc=5",
         "published_at": "2026-10-29T07:00:00Z",
         "date": "2026-10-29",
-        "age_days": 64,
+        "age_days": 65,
         "stale": true
       },
       {
@@ -193,7 +457,7 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vejNOdS01ZnUwQl8wMEFSSks5OEplRE9kSlBOMFprcGxxX2RUSENjVkJlOFFkc1gtaFlYYTRUS1YyYjJFNTVXUkFsY3NWbUtnN2xvbzVNSTZJcEtYaU83a3lDM1E0T0xuTlVJ?oc=5",
         "published_at": "2026-10-29T07:00:00Z",
         "date": "2026-10-29",
-        "age_days": 64,
+        "age_days": 65,
         "stale": true
       },
       {
@@ -203,7 +467,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTTBrT0pjaWR3ZDhNRDFjdEdvNGRQM0d3WjJuZjFmLWlnaXNyR3BSbXhIMElyZW1HbUtpU2tUSmZuZkxucEVGUjhiWjh3UW9IanZWbGFOVXZpQjBNRHpHSE92aHY1NGxrTDVWLW02QjluNENsRkRvTmZra2FyZDBXUjZBZDVrMFkxeWlhbmJfMzUyUVdXS3ZsOTJlVDhpTUY4WFBFa1c5X05hX25fUE54T0dDSXZkRlJhdHVidV9jRUI?oc=5",
         "published_at": "2026-10-29T07:00:00Z",
         "date": "2026-10-29",
-        "age_days": 64,
+        "age_days": 65,
         "stale": true
       },
       {
@@ -233,7 +497,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzlKM3NqZE1hWDZRb0UzWjF4OW9tVE5TRDBBS2oyQThiQ0tEb0trWUpMQXJrM0g0emhaRUxwSUlJVmdRakZ6Mkk4UGRkd0JRdDNRZXBfR05DM1FaNldQQVJGanN1SzZsbTNJTUg3WHdsUDY5cTl2ZVpDamM2VWFxUV9uUTZrck9nVmM2LXppOWU1VTRFRWx0d3F4STFRRkVZQ2VvNmZMM2l0V19aeGdTX3hlX1JlZE1oZk1zRnRDNDk?oc=5",
         "published_at": "2026-07-30T07:00:00Z",
         "date": "2026-07-30",
-        "age_days": 155,
+        "age_days": 156,
         "stale": true
       },
       {
@@ -243,7 +507,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzFCU3NSOUVIZDJOcm9zOWppVllVX2VZOWZTRWlhQzYwd1RqcDBNMUlSaFA5b2Fsam16UmxPajFpckY5ODA3LWczb2FRNF9SS0FjQVl0SFFwRFh1QThMSVBYc0txVzlneC1ndjMybmVyQzFyeUlidWhfVzAyT2lqVEFWNjFSUnJfSURfN0FPUGV6eFNyY2Z4UVhnOWJWVjhCbnR1TzNKaUIyb0tfTDBXN09EYzBpalVkWXNhd3NlelI5UQ?oc=5",
         "published_at": "2026-07-28T07:00:00Z",
         "date": "2026-07-28",
-        "age_days": 157,
+        "age_days": 158,
         "stale": true
       },
       {
@@ -253,17 +517,7 @@
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjRyelpna2NfZ3JHcXBVNVNFSGk1emVKNmZkdlEteVRfQ29rN2ljT28zVFAyUlU3MUtDZ2ppVUtBdnVGazRpeU1XT25IQWdJS085TlVxQXpwSEdNcTFtcC1vVDF4U2s4VktibVpZa2JfcGlhdWhZRW9HVVMxTlNJVEJIX2pLMzVJUDQ5REwyRUxrdURrc3c3QzlUQWVENXk20gGmAUFVX3lxTE0walVGZTk2NU1Dc3dDWGszNkh4dHFFdlpZMmU0bWxjdXlSVi1qYTRySm9UUjZ4OVVoZFo1bDU2Q0hWMGpkMUYzUzZEcFU2VGJFVHlwSmhLLVBZWDl0THE4cXowb2c4eGt4YzVZNU9RU25iTmlVZzdCNDRaWDZqMk9HQ0FzU05FcmlfTVB5em1oWFNZNUJ1UDNkOTItcGtxT2NkVWZyZ3c?oc=5",
         "published_at": "2026-07-26T07:00:00Z",
         "date": "2026-07-26",
-        "age_days": 159,
-        "stale": true
-      },
-      {
-        "title": "Technical Analysis of HBM Nigeria PLC (NSENG:HBMNG)",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CaDZGdUtUQWNzd041Z1BKeUdvTy1mb1dXMUl4SUp5QzY3UkRpQmhRT3cydDRnc3czazFrZHdhb25PNmhoMm9rZWREMDQ5ZUFKVjlGMFd2YXJ2SFc3aEZOQm9fdXl1MTRscTdJ?oc=5",
-        "published_at": "2026-07-25T00:12:41Z",
-        "date": "2026-07-25",
-        "age_days": 161,
+        "age_days": 160,
         "stale": true
       }
     ],
@@ -273,7 +527,7 @@
     "stale": false,
     "stale_headline_count": 10,
     "undated_headline_count": 0,
-    "tone_score": 2,
+    "tone_score": 3,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -286,6 +540,7 @@
       "THISDAYLIVE",
       "The Guardian Nigeria News",
       "The Nation Newspaper",
+      "TheCable",
       "TradingView"
     ],
     "source_mix": {
@@ -329,7 +584,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:37:49.454911Z",
+    "generated_at": "2027-01-02T09:12:57.354330Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

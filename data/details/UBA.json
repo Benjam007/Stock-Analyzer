@@ -12,8 +12,8 @@
   ],
   "value_traded": 8965363474.3,
   "market_cap": 1858449171659.3499,
-  "rsi": 58.37563450946944,
-  "volatility": 46.593255454231084,
+  "rsi": 45.02617800387049,
+  "volatility": 35.191131004412476,
   "recommendation": "Entry zone",
   "overall_rating": 6,
   "technical_score": 7,
@@ -24,31 +24,56 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## UBA research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 42.05\n- RSI-14: 58.38; annualised volatility: 46.59%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 8,965,363,474.30\n\n### Fundamental evidence\n- Price: NGN 42.05 (sources kobo: 42.05; ngn_market: 42.05, spread 0.00%, confidence Medium)\n- Change: 2.56% | 7d: 13.34% | YTD: not available\n- Volume (conservative): 214,049,711.00 | Value traded NGN: 8,965,363,474.30\n- Market cap NGN: 1,858,449,171,659.35 | Shares outstanding: 44,196,175,307.00\n- Sector: FINANCIAL SERVICES | 52wk range: 35.10 - 55.20\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: 2027: \u2018Our people are behind You' - Southern Kaduna monarch assures Uba Sani\n- Google News \u00b7 2027-01-01: Tinubu pays tribute to Uba Sani on 56th birthday\n- Google News \u00b7 2027-01-01: Man seeks intervention of Tinubu, Uba Sani, NBA, security agencies over wife\u2019s absence\n- Google News \u00b7 2027-01-01: UBA Locale: How banks can drive SME growth beyond traditional lending\n- Google News \u00b7 2026-12-31: Tinubu Praises Uba Sani\u2019s Contributions To Democracy At 56\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "**Executive Summary**  \n**Research label:** **Entry zone**  \n- Price is marginally above the 20\u2011day SMA and sits on the 50\u2011 and 200\u2011day SMAs, indicating a neutral\u2011to\u2011slightly\u2011bullish technical stance.  \n- RSI at 45 suggests room for upside without being overbought.  \n- Liquidity is solid (\u2248\u202f214\u202fM shares traded daily) and market\u2011cap is sizable.  \n- Fundamental valuation metrics (P/E, dividend yield, book value) are unavailable, limiting depth of financial analysis.  \n- Recent news is dominated by political praise for Uba\u202fSani and a minor regulatory penalty, yielding a mixed\u2011but\u2011overall\u2011neutral sentiment environment.  \n\n**Technical Setup**  \n- **Current price:**\u202f\u20a642.05  \n- **20\u2011day SMA:**\u202f\u20a641.39 (price\u202f>\u202fSMA)  \n- **50\u2011day SMA / 200\u2011day SMA:**\u202f\u20a642.05 (price \u2248 SMA)  \n- **RSI (14):**\u202f45.0 (neutral)  \n- **MACD:**\u202f0 / 0 (flat)  \n- **30\u2011day range:**\u202f\u20a639.05\u202f\u2013\u202f\u20a644.50  \n- **Annualized volatility:**\u202f35.2\u202f% (relatively high)  \n\n*Deterministic view*: The price is perched at a technical \u201cpivot\u201d where short\u2011term momentum is modestly positive. No clear breakout or breakdown is evident, so the setup is best described as an **entry zone** rather than a definitive buy signal.  \n\n**Entry / Target / Stop**: **N/A** (insufficient quantitative trigger for precise levels).  \n\n**Fundamental Health vs. Sector**  \n- **Market cap:**\u202f\u20a61.86\u202ftrillion (large\u2011cap within Nigerian financial services).  \n- **Share liquidity:**\u202f\u2248\u202f214\u202fM shares daily, supporting efficient execution.  \n- **Valuation data:** Earnings, P/E, dividend cover, and book value are not provided in the current feed; therefore a rigorous valuation comparison to peers is not possible.  \n- **Sector positioning:** As a leading commercial bank, UBA benefits from a diversified retail and corporate loan book, but the lack of disclosed profitability metrics prevents a definitive strength assessment.  \n\n*Verdict*: Financially robust in terms of size and liquidity, but **valuation insight is insufficient** for a confident fundamental call.  \n\n**Sentiment & Market Narrative**  \n- Headlines are heavily political, highlighting praise for Uba\u202fSani from former President Tinubu and other figures. This creates a **positive political narrative** that may buoy investor confidence in the short term.  \n- A court order requiring UBA to pay \u20a65\u202fmillion over an ATM rule is a **minor regulatory blemish**; the amount is negligible relative to the bank\u2019s balance sheet.  \n- No material corporate news (e.g., earnings releases, major acquisitions, credit rating changes) is present.  \n\nOverall sentiment leans **neutral\u2011to\u2011slightly\u2011positive**, driven more by political goodwill than by core banking performance.  \n\n**Risk Warnings & Guidelines**  \n- **Volatility:** 35\u202f% annualized implies sizable price swings; position sizing should reflect this risk.  \n- **Liquidity risk:** While daily volume is high, the Nigerian market can experience thin order\u2011book depth during off\u2011hours; use limit orders.  \n- **Information risk:** Absence of key fundamentals (earnings, dividend, book value) means any valuation\u2011based decision is speculative.  \n- **Regulatory/political risk:** The bank operates in a jurisdiction where political developments can affect market perception; monitor any policy shifts or legal actions.  \n\n*Execution guidance*:  \n- Limit exposure to **\u2264\u202f2\u202f% of portfolio capital** for a single NGX equity.  \n- Use **tight stop\u2011losses** relative to volatility (e.g., 2\u20133\u202f\u00d7\u202fdaily ATR) if a price\u2011based trigger is later defined.  \n- Re\u2011evaluate after the next earnings release or when valuation data becomes available.  \n\n---",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
+      "Date": "2026-06-01T00:00:00",
       "Close": 44.3,
       "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-06-02T00:00:00",
       "Close": 44.5,
       "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
+      "Date": "2026-06-03T00:00:00",
       "Close": 43.1,
       "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
+      "Date": "2026-06-04T00:00:00",
       "Close": 43.3,
       "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
+      "Date": "2026-06-05T00:00:00",
       "Close": 43.6,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 43.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 43.3,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 43.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 43.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-12T00:00:00",
+      "Close": 43.0,
       "Volume": 0.0
     },
     {
@@ -112,31 +137,6 @@
       "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 43.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 43.3,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 43.1,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 43.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 43.0,
-      "Volume": 0.0
-    },
-    {
       "Date": "2026-12-31T00:00:00",
       "Close": 42.05,
       "Volume": 214049711.0
@@ -145,8 +145,8 @@
   "technical": {
     "history_days": 23,
     "returns_pct": {
-      "1d": -2.21,
-      "7d": 6.46,
+      "1d": 7.68,
+      "7d": 4.99,
       "30d": null,
       "90d": null
     },
@@ -157,7 +157,7 @@
       "support_90d": 7.68,
       "resistance_90d": -5.51
     },
-    "atr_14": 1.0357142857142863,
+    "atr_14": 1.1142857142857154,
     "volume_latest": 214049711.0,
     "volume_avg_20": 214049711,
     "drawdown_from_90d_high_pct": -5.51,
@@ -168,36 +168,71 @@
     ],
     "series": [
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 44.3,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 44.5,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 43.1,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 43.3,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
         "close": 43.6,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 43.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 43.3,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 43.1,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 43.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-12",
+        "close": 43.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
@@ -269,54 +304,19 @@
         "date": "2026-06-26",
         "close": 39.85,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 41.95,
         "sma_50": null
       },
       {
         "date": "2026-06-29",
         "close": 39.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 41.71,
         "sma_50": null
       },
       {
         "date": "2026-06-30",
         "close": 39.05,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 43.5,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-09-06",
-        "close": 43.3,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 43.1,
-        "volume": 0.0,
-        "sma_20": 41.5775,
-        "sma_50": null
-      },
-      {
-        "date": "2026-11-06",
-        "close": 43.0,
-        "volume": 0.0,
-        "sma_20": 41.5125,
-        "sma_50": null
-      },
-      {
-        "date": "2026-12-06",
-        "close": 43.0,
         "volume": 0.0,
         "sma_20": 41.4375,
         "sma_50": null
@@ -333,11 +333,11 @@
     "sma_20": 41.385000000000005,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 58.37563450946944,
+    "rsi_14": 45.02617800387049,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 46.593255454231084,
+    "volatility_pct": 35.191131004412476,
     "support_90d": 39.05,
     "resistance_90d": 44.5,
     "low_30d": 39.05,
@@ -429,7 +429,7 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xc3VhREZWRVJLaG54Smpyc0NETW9ac0R3OUUzZ0NqV1AwSGl5MG85WXJLeGtpd013R3lHTEYtc1R3Q00tTXFvSnd2c1psREptaS0xZTFESkFwVWhGRWhoeFNpOTVvNkZrWS00azJrMkFIOU1jd1QzZnRlWjQ?oc=5",
         "published_at": "2027-01-01T08:43:21Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -439,7 +439,7 @@
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNE9FUVJFYWRRWHFoc0dhNXhMb2lJSXg4RTd5U1poT0I4eS1Bcmdod0kycFFpYkFndlFYTjA0WXNKQWFQMmd5NEpLcG1ERm5ta0oyVW1rQkNOWlIwMEZ1N3M3dXVtM2VmVUhHcFA3T0M2MnFKUExVWHBGc2dhcERJUFdtTEVWSldIN2lZTmNoZTd0TFVuNWpULVBMV3ZITEpFQVExYTBtRkhsSEp4QVhkckV4Nlh5MXB4X0ZV0gHAAUFVX3lxTFBmeVdYa2NRekYwdHZ5RWdmNjBuSXNjZkdkNHhjZW1wazNja0k4M21JQzF1bFpWYjBZTmEwY0VjMDBnYVhHX1N2UVM1aWhjZnl1QWx0WGRvREY1dEloMlVJdi1HMktHTWpKVE9tOEhQUVBXOVVjcnVCcGlIQmZ1TDFBbTIwY1E4RC1TLXlrNlh5Z0VNOWJiMUY5cGY3ck1WRjJKZU1UVU01UTZLQnhoeTNJRnpldHFHWnBCX1BnYkk3Zw?oc=5",
         "published_at": "2027-01-01T08:18:23Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -449,7 +449,7 @@
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13SkMyR1JwS2RhendyN09IcEJPMjRDaEFRaE9GaF9XTk5IMWNqSjNPdW1oTGlyNURRRHFBZG8xT2ozNDl5Z0lZX3ZNSk9HcVU?oc=5",
         "published_at": "2027-01-01T02:55:00Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -503,16 +503,6 @@
         "stale": false
       },
       {
-        "title": "Uba Sani sets up committee to review sacked monarchs\u2019 appeal",
-        "source": "Google News",
-        "publisher": "Daily Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTElDTklfZG9VREtaSXRrZzIxY1pvNDNWbklVVDR4Rks4ZklUQXZTMG5Od2h2cThFUlVobFhLTlJXaklIaWtaN1lFdXRNMTR5bTBucE5ocHBOZG5yb1ZDSlYycHI2WExmc0FpbC1lemZDUmgtMF9jWlhKcGh6OWNtRFV2ci0yRnlFbFEyMjc3NzZtYm9lbmtN?oc=5",
-        "published_at": "2026-12-31T11:53:33Z",
-        "date": "2026-12-31",
-        "age_days": 1,
-        "stale": false
-      },
-      {
         "title": "From pro-democracy battles to government house: Tinubu celebrates Uba Sani",
         "source": "Google News",
         "publisher": "PM News Nigeria",
@@ -529,7 +519,17 @@
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SSlctblJxcHhpMVFTeXNfLXh4ZGhkakVuYzVtVU40bWhaa0VPUnp2ajhHcThvLTdNZE5yRHpvOUJBZENrakpySF9ObU1wVlJMckhwQzlyd0ZPMk5HUnZfNE1abXJqTmRWVU9RVFI0eFhwN2oyMS1VNG1xcw?oc=5",
         "published_at": "2026-12-31T09:00:28Z",
         "date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "The Architect of a New Kaduna: Uba Sani at 56",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjRvaHJfUVdXZ3ZDQTRIdEVYWEtFX0l5OURxVk9BMndBRENISHFYbmJ1TUJOWkVPWHdueFdFVzRHUFFISlVtOGZ4R2JTRE9ISFYwcDEzdzQwQWwzVldrUk1kRE45V0Flald5VF95ZFNkengyVF8ybVRUSHJ4S19mNElmT3Z2Q2M0?oc=5",
+        "published_at": "2026-12-31T08:07:38Z",
+        "date": "2026-12-31",
+        "age_days": 2,
         "stale": false
       }
     ],
@@ -545,6 +545,7 @@
       "Google News"
     ],
     "publishers": [
+      "Business Post Nigeria",
       "Daily Post Nigeria",
       "Federal Radio Corporation of Nigeria",
       "Legit.ng",
@@ -618,7 +619,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:36:37.670488Z",
+    "generated_at": "2027-01-02T09:12:45.501622Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

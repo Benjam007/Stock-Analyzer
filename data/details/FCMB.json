@@ -153,7 +153,7 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sNER2VXZyYTlIOHpFZExHSE1XVWZrOUVsa05BdzJ6RUtQcU9RLVVVR2NXVjhsT2FNbExBNWxzOHMxYTdWVGx6R2JnTUxEN09tb09EdVZIa0J4cXM0WjFtWmpUZnpUYnR4dmlXNHpPeXctWm1Udmc?oc=5",
         "published_at": "2026-12-25T07:32:27Z",
         "date": "2026-12-25",
-        "age_days": 7,
+        "age_days": 8,
         "stale": false
       },
       {
@@ -173,7 +173,7 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzVEcDBTdTN5bDViYS0wUWdGeVF4LU10UHdjMFJucGFxVFpfeEdLTnRJeDJSSnFTclZvVjFwaUU2amZEVjlPMzQzV2VDcUlocXF3WlQ1Y3l6SGtManVJN041UGNmTEV6ME5WNXpWazVLejV1dUd2ZkNORFQ1WVFmZFJFSWthblk5bFJLbW1vZktJWkht?oc=5",
         "published_at": "2026-12-21T08:00:00Z",
         "date": "2026-12-21",
-        "age_days": 11,
+        "age_days": 12,
         "stale": false
       },
       {
@@ -183,7 +183,7 @@
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlBLTkdQeFhQWkFqTGo2MW9odkk5M1hBWUNIbzhzLUg4ZnF3OUgyNWpROVVfYlUtaVk4dG1JMFBJaHEtOGdoUUN0WHJxQV9tLUdadDVWNi1ZTnVHQTVPT2pHVE1lQUFQNWZJdkdWVmM0RkZhaDYwNExsbF9xRHZZSlJHc0dwMVRuVzdEaXdxV2padnBoQm5ldTYyM2Z1RkZ3Z3BBNEs4UVV3eVJUSWtWWFBxNExXVElGdzJZTk12M0F0bi02SDFvVlM0T2wtcUJXNVE?oc=5",
         "published_at": "2026-12-21T08:00:00Z",
         "date": "2026-12-21",
-        "age_days": 11,
+        "age_days": 12,
         "stale": false
       },
       {
@@ -193,7 +193,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjItTFIxQk1IZHRSeTk5NUg2dWEwUVJYczFVSnZnazlxTW9GZTBTR3ZqN1pVdzdSV1dnMnhuYlFwSW9tck5qMnZ1cjJ2dzFib2M2OXpSUFB4NWdDMzdVT1F6Z09DWUpvdGh0MzBxdzhVWmJYbjJseVBuUTA3T1h1QXNubnRSLTQwNTh5VVRWTVM5Sl9peHhWZlFpQUU3bHRZN1Z2VDZkY0M?oc=5",
         "published_at": "2026-12-12T08:00:00Z",
         "date": "2026-12-12",
-        "age_days": 20,
+        "age_days": 21,
         "stale": false
       },
       {
@@ -203,8 +203,8 @@
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0pjTzczRVdPQ1FjVi1KWmlfQ0FSMTMxMjRtRHR5eUh1S182RkJxRnFKZHRCUWNyYThJcktILTZzTEdJM0dpYTJEbjdGdGQzTUlmMXBEN3YtVmNyOWd1WVNldGNBeGdBZzZKYXNxZ3NOdXJZYXY2TUlhSlQtSU1mZkhCXzUzZmoyZUVhWE9qUFlkWmJCa2pzUnlQQ29LUEtqTGxWLU9GNkdkUzVZUnJVVURhMmNBYXl3S0ZiYdIBwgFBVV95cUxPNDItbmVENlpEaWxnNVlvVjlnLTc0V1hTVWVsTlJaN0xqTVpmM2hlWFgzdVFNWklESUlxQmlNOGVSQkVVMGJtYVduRHc2MDBRaFZyMjY0a1RzQmY3SFpBX1I5SzZYOTFBM3l6TlVUd2stamtNb3RRQ0tqcVlpZUplanpjbHpybHhJZjY3eElkYWhvMnlpUER2c0hscksyOVpkN3Z0Qkw0RVBnaml5ZjJiY2pPVU9md1cxUVU4djZOT1RKZw?oc=5",
         "published_at": "2026-12-11T08:00:00Z",
         "date": "2026-12-11",
-        "age_days": 21,
-        "stale": false
+        "age_days": 22,
+        "stale": true
       },
       {
         "title": "World Bank Partners FCMB to Support MSMEs with $40M Financing",
@@ -213,8 +213,8 @@
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFRGY0dlM0ZneDdqZWlQVmFiWGFYN0lkeGRFTjl5YkFONTFGSm5rZloxQ01wS2JucUZXaml1UE9xQTVhVUJ0VFFudDhOX1d0cHVBUTh6RExsVXJudkF2RGlhY25FUzdIQTJSWVd3c1ZlSnVMVkxXQWJ1SmhpMkFNSG1kYTBwNDdwak9vWk8zdFJteGdkdVk4X1phSUo2b2hjWnc?oc=5",
         "published_at": "2026-12-11T08:00:00Z",
         "date": "2026-12-11",
-        "age_days": 21,
-        "stale": false
+        "age_days": 22,
+        "stale": true
       },
       {
         "title": "FCMB lands $40M IFC facility to double small-business lending in Nigeria",
@@ -233,7 +233,7 @@
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRVGpLZVJPSXBkYUZXdTJDUXN4eHdGaUpsdk40QWR1U2ZYbHlHbGlHbllvQWIxYzJ5bFp6aFVDX1BkaGp5Z1FHSjFHUTU0X2hvSEJqWk0wc2J4MnpnUWpJcno3VmlJMlBOV1JCLW52R3BrZzc2?oc=5",
         "published_at": "2026-12-09T08:00:00Z",
         "date": "2026-12-09",
-        "age_days": 23,
+        "age_days": 24,
         "stale": true
       },
       {
@@ -243,7 +243,7 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHh1Zllvc2tDcFdKRVRYX3JUNTFlblEtWjFOc1puT19QOW1WX1AtanBaVUJaWnBfR3VWUlI4aUlkeVNhc2pFMVJVSkNvdnBCRkY2R05peTNWOGVJMXVNMW5ORFRNZUJ5d21hRGwzcnJ2RHdWUDhYbXVGRlZ1NUlNeGZKZTVXeWZOWFM0cmRzZjFoU1pNZ20tU1J3?oc=5",
         "published_at": "2026-12-03T08:00:00Z",
         "date": "2026-12-03",
-        "age_days": 29,
+        "age_days": 30,
         "stale": true
       },
       {
@@ -253,7 +253,7 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVFsc1VEaUJ3Mlk0bkhJdnBhR1RjcjZKQ2hIaFlfRXJzcEIwckNJS0tBQjBvWU5seHd0Z21ENGVoaGY2M0dhRWdlck1fV3M0WFZlR3N3WnVCMlRROFMzSWN4RWpIdE51UFJfejNQaDdEUWNtME5nQS1WMnFVLXFGYXN0UlNKQ09zQkVjRWhROA?oc=5",
         "published_at": "2026-12-02T08:00:00Z",
         "date": "2026-12-02",
-        "age_days": 30,
+        "age_days": 31,
         "stale": true
       },
       {
@@ -263,15 +263,15 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV05qek9qMlc4bUtKQ1B2OGdVcUtqVVBZdkNyR25Ocm9PZGRQb05tMnUyLVY2SDI5TnpHb0VIdW56TXlSOVFvRnYyUzJYZDdJSFRXWjdhY1BieEdtTW93YU5Wa3FzTWdqckNDa3ZNc0YtY3VISnBpdTdpN0VpRG9fNW8xVlYwWk1xNlJFclpPalA4ZnVBVndhcXc1SkZyMUpxbzlzUm9vRThTYzJYaDQxNQ?oc=5",
         "published_at": "2026-11-30T08:00:00Z",
         "date": "2026-11-30",
-        "age_days": 32,
+        "age_days": 33,
         "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 7,
+    "fresh_headline_count": 5,
     "latest_headline_date": "2026-12-25",
     "stale": false,
-    "stale_headline_count": 5,
+    "stale_headline_count": 7,
     "undated_headline_count": 0,
     "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
@@ -309,7 +309,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:37:56.718509Z",
+    "generated_at": "2027-01-02T09:13:04.129296Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

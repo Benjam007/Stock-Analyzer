@@ -12,20 +12,125 @@
   ],
   "value_traded": 1211596834.1,
   "market_cap": 4911302989116.0,
-  "rsi": 50.0,
-  "volatility": 0.0,
+  "rsi": 77.18478985846485,
+  "volatility": 305.4835620998439,
   "recommendation": "Research deeper",
   "overall_rating": 6,
-  "technical_score": 6,
+  "technical_score": 5,
   "fundamental_score": 6,
   "sentiment_score": 6,
-  "risk_score": 7,
+  "risk_score": 5,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nFirst HoldCo Plc (NGX:\u202fFIRSTHOLDCO) shows a perfectly flat technical profile\u2014price equals its 20\u2011, 50\u2011 and 200\u2011day SMAs, RSI sits at a neutral 50, and MACD lines are zeroed out. Liquidity is decent (\u224811.6\u202fM shares daily) but the price has been static over the past 30\u202fdays, offering no clear entry signal. Fundamental data are sparse: market\u2011cap is sizable (\u2248NGN\u202f4.9\u202ftrn) and volume is healthy, yet earnings, dividend coverage, and book\u2011value metrics are absent, preventing a robust valuation assessment. Recent headlines are mixed\u2014large private\u2011placement share issuances, short\u2011term market\u2011value erosion, and inclusion in the FTSE Frontier 50 index\u2014creating an ambiguous market narrative. Given the lack of decisive technical direction and incomplete fundamentals, a deeper dive into NGX filings and upcoming earnings releases is warranted before any positioning.\n\n---\n\n**Technical Setup**  \n- **Current price vs. SMAs (20/50/200):** 108\u202fNGN = all SMAs \u2192 no trend bias.  \n- **RSI (14):** 50 \u2192 neutral momentum.  \n- **MACD:** All lines at 0 \u2192 no bullish or bearish divergence.  \n- **30\u2011day range:** Low\u202f=\u202fHigh\u202f=\u202f108\u202fNGN \u2192 price has been flat.  \n- **Volatility:** 0\u202f% (historical) \u2192 no price dispersion to model risk\u2011reward.  \n\n*Entry / Target / Stop:* **N/A** \u2013 deterministic metrics provide no actionable levels.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.91\u202ftrn (large\u2011cap within Nigerian Financial Services).  \n- **Shares outstanding:** 45.48\u202fbn \u2013 high dilution risk given recent 2.575\u202fbn\u2011share private placement.  \n- **Liquidity:** ~11.6\u202fM shares traded daily, value \u2248NGN\u202f1.21\u202fbn \u2013 sufficient for sizable orders.  \n- **Valuation:** No P/E, book value, or dividend data available; cannot gauge relative cheapness or growth premium.  \n- **Sector positioning:** Financial Services; inclusion in FTSE Frontier 50 suggests institutional recognition, but recent share\u2011sale activity may pressure valuation.\n\n*Verdict:* **Fundamentally opaque** \u2013 strong balance\u2011sheet size but missing key profitability metrics; dilution from recent placements adds caution.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive cues:** Inclusion in FTSE Frontier 50 (Sept\u202f2026) and robust investor demand for recent share disposals (Oct\u202f2026).  \n- **Negative cues:** Large private\u2011placement of 2.575\u202fbn shares (Dec\u202f2026) and reported loss of NGN\u202f2.5\u202ftrn in market value (Nov\u202f2026).  \n- **Overall tone:** Mixed/volatile \u2013 market enthusiasm for capital\u2011raising is tempered by concerns over dilution and short\u2011term price pressure.  \n\n---\n\n**Risk Warnings & Guidelines**  \n- **Liquidity risk:** While daily volume is respectable, the flat price action suggests limited price discovery; large orders could move the market.  \n- **Dilution risk:** Recent and upcoming share issuances may further dilute existing shareholders and suppress price.  \n- **Information risk:** Absence of earnings, cash\u2011flow, and dividend data hampers valuation; reliance on NGX filings is essential.  \n- **Execution guidance:** If proceeding after deeper analysis, consider a **small\u2011to\u2011moderate** position (\u2264\u202f2\u202f% of portfolio) with tight monitoring of any earnings release or regulatory filing. Use limit orders to avoid slippage in a low\u2011volatility environment.  \n\n---",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \n*Key reasons:*  \n- Price is perched at its 50\u2011day and 200\u2011day SMAs, but the 20\u2011day SMA sits far below, indicating a recent rally from a lower base.  \n- RSI\u202f=\u202f77 (overbought) and annualized volatility >\u202f300\u202f% signal a highly speculative short\u2011term environment.  \n- Fundamental filings lack earnings, dividend\u2011cover and book\u2011value data, preventing a solid valuation assessment.  \n- News flow is mixed: large private\u2011placement dilutes shareholders, yet inclusion in the FTSE Frontier\u202f50 and strong trading volume provide a positive narrative.  \n\n---\n\n**Technical Setup**  \n- **Current price:**\u202f108.00\u202fNGN  \n- **20\u2011day SMA:**\u202f64.21\u202fNGN (well below price)  \n- **50\u2011day SMA / 200\u2011day SMA:**\u202f108.00\u202fNGN (price equals both)  \n- **RSI\u201114:**\u202f77.2\u202f(overbought)  \n- **MACD:**\u202f0 / 0 (flat, no clear momentum)  \n- **30\u2011day range:**\u202f55.00\u202f\u2013\u202f108.00\u202fNGN (price at the high)  \n- **Annualized volatility:**\u202f305\u202f% (extremely high)  \n\n*Interpretation:* The market has driven the stock to its recent high, but technical indicators warn of a potential pull\u2011back. No clear entry, target, or stop\u2011loss can be justified from the deterministic data alone \u2013 **Entry/Target/Stop:** **N/A**.  \n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:**\u202f\u2248\u202f\u20a64.9\u202ftrillion (large\u2011cap within Nigerian Financial Services)  \n- **Shares outstanding:**\u202f\u2248\u202f45.5\u202fbillion  \n- **Average daily volume:**\u202f\u2248\u202f11.6\u202fmillion shares (reasonable liquidity)  \n- **Sector:**\u202fFinancial Services (subject to macro\u2011economic credit risk, regulatory environment)  \n\n*Missing data:* No disclosed earnings, P/E, dividend yield, or book\u2011value in the provided feed. This prevents a concrete valuation or profitability assessment. The company\u2019s size and liquidity are adequate, but the lack of earnings metrics forces a cautious stance.  \n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive drivers:** Inclusion in the FTSE Frontier\u202f50, strong trading volume, and recent appointment of a non\u2011executive director (Gwen\u202fMwaba) suggest institutional confidence.  \n- **Negative drivers:** Multiple large share issuances (2.575\u202fbn and 5.2\u202fbn units) have diluted existing shareholders, and a headline notes a loss of \u20a62.5\u202ftrn in market value as \u201ceuphoria fades.\u201d  \n- **Overall tone:** Mixed \u2013 short\u2011term enthusiasm from the share\u2011sale momentum is tempered by dilution concerns and a recent market\u2011value correction.  \n\n---\n\n**Risk Warnings & Guidelines**  \n- **Volatility risk:** >\u202f300\u202f% annualized volatility implies large price swings; position sizing should be conservative (\u2264\u202f2\u202f% of portfolio).  \n- **Overbought risk:** RSI\u202f>\u202f70 suggests a near\u2011term correction is plausible.  \n- **Dilution risk:** Recent private placements increase share supply; monitor future capital\u2011raising activity.  \n- **Information risk:** Absence of earnings and valuation data means fundamental risk is elevated; verify NGX filings before any commitment.  \n- **Execution guidance:** Use limit orders near current price if entering, and consider tight stop\u2011losses (e.g., 10\u202f% below entry) to protect against rapid downside.  \n\n---",
   "price_history": [
+    {
+      "Date": "2026-06-01T00:00:00",
+      "Close": 67.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-02T00:00:00",
+      "Close": 62.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-03T00:00:00",
+      "Close": 58.25,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-04T00:00:00",
+      "Close": 62.15,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-05T00:00:00",
+      "Close": 62.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 63.6,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 69.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 67.25,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 69.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-15T00:00:00",
+      "Close": 64.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-16T00:00:00",
+      "Close": 63.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-17T00:00:00",
+      "Close": 60.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-18T00:00:00",
+      "Close": 61.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-19T00:00:00",
+      "Close": 55.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-22T00:00:00",
+      "Close": 60.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-23T00:00:00",
+      "Close": 61.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-24T00:00:00",
+      "Close": 61.1,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-25T00:00:00",
+      "Close": 60.9,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-26T00:00:00",
+      "Close": 60.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-29T00:00:00",
+      "Close": 59.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-30T00:00:00",
+      "Close": 58.5,
+      "Volume": 0.0
+    },
     {
       "Date": "2026-12-31T00:00:00",
       "Close": 108.0,
@@ -33,50 +138,199 @@
     }
   ],
   "technical": {
-    "history_days": 1,
+    "history_days": 22,
     "returns_pct": {
-      "1d": null,
-      "7d": null,
+      "1d": 84.62,
+      "7d": 78.51,
       "30d": null,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": null,
+      "sma_20": 68.19,
       "sma_50": null,
       "sma_200": null,
-      "support_90d": 0.0,
+      "support_90d": 96.36,
       "resistance_90d": 0.0
     },
-    "atr_14": null,
+    "atr_14": 2.9857142857142867,
     "volume_latest": 11576251.0,
     "volume_avg_20": 11576251,
     "drawdown_from_90d_high_pct": 0.0,
     "interpretation": [
-      "90d range is flat"
+      "Price is 68.19% above SMA20",
+      "RSI overbought zone (>70): chase risk",
+      "Range position: 100% of 90d support-resistance range"
     ],
     "series": [
+      {
+        "date": "2026-06-01",
+        "close": 67.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-02",
+        "close": 62.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-03",
+        "close": 58.25,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-04",
+        "close": 62.15,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-05",
+        "close": 62.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 63.6,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 69.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 67.25,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 69.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-15",
+        "close": 64.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-16",
+        "close": 63.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-17",
+        "close": 60.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-18",
+        "close": 61.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-19",
+        "close": 55.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-22",
+        "close": 60.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-23",
+        "close": 61.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-24",
+        "close": 61.1,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-25",
+        "close": 60.9,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-26",
+        "close": 60.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-29",
+        "close": 59.0,
+        "volume": 0.0,
+        "sma_20": 62.3625,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-30",
+        "close": 58.5,
+        "volume": 0.0,
+        "sma_20": 61.9375,
+        "sma_50": null
+      },
       {
         "date": "2026-12-31",
         "close": 108.0,
         "volume": 11576251.0,
-        "sma_20": null,
+        "sma_20": 64.2125,
         "sma_50": null
       }
     ],
     "current_price": 108.0,
-    "sma_20": null,
+    "sma_20": 64.2125,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": null,
+    "rsi_14": 77.18478985846485,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 0.0,
-    "support_90d": 108.0,
+    "volatility_pct": 305.4835620998439,
+    "support_90d": 55.0,
     "resistance_90d": 108.0,
-    "low_30d": 108.0,
+    "low_30d": 55.0,
     "high_30d": 108.0,
-    "trend": "insufficient history",
+    "trend": "above SMA20",
     "consensus": {
       "confidence": "Medium",
       "sources": [
@@ -97,7 +351,7 @@
       "note": "No ML probability is shown until walk-forward calibration with fees, spreads, slippage and price limits is recorded in a paper diary."
     },
     "missing": [
-      "20+ sessions for SMA20/RSI reliability"
+      "50+ sessions for SMA50/MACD reliability"
     ]
   },
   "fundamental": {
@@ -153,7 +407,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnhrVXJjdHRoamlDdC1UcFl6UWVvY0dSVnQtRFJ2SGZSSDJ5VHF6LUc1ZVdBUi04RTFmc1k5dDllT09iTFdIQVZXVHo1aXNCcjEyV3FvWGN2cnJtaG5CcEdnekQwSDFGVS1WcE44dVhrUDNHU19URnpRb0FROFFfXzQ1bjFJMUl0ck03bnE4dnowc09kc3dXbDhkM3FGMWVLNFRQVUV6LXlfdw?oc=5",
         "published_at": "2026-12-01T08:00:00Z",
         "date": "2026-12-01",
-        "age_days": 31,
+        "age_days": 32,
         "stale": true
       },
       {
@@ -163,7 +417,7 @@
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMU5XM3k1RFBQc1RIcFQ4aXVKd2s5Rnl3ajRmWm53UlZtYkVwRjJZYXJXUjQwVTctak0wclMwOTltbUxrY0hibGtCSXhZdzRtQmNUZlN2YUdxV3RHTGJKSjBhbS0zbU5pQ3RpcndqR1JkbjcxU1hMR2syRmZ2alBJbFNuZUdQVkJUNFA0Q01waDY?oc=5",
         "published_at": "2026-11-08T08:00:00Z",
         "date": "2026-11-08",
-        "age_days": 54,
+        "age_days": 55,
         "stale": true
       },
       {
@@ -173,7 +427,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejJ0ME9tYUozeDVYd3dxTl9LTEJTRF9vU2xxVE1xc1JMc2hBcWMzZUxXR0V1b2hRZjZnM2h4azNsRXcyWHdOa1RzNjlGSVZEZG54SHVvdjl5Ti1SZTQwWFQ5WjRFNURjT3otNXJJSWJzQkNBSGNOZl9CdlhvVU9TNjZFLXZjaHNZZ3gyZmk0a0VOR2cyVDR1SnR4SldaQmtZeHVJcXlzSlk3N28?oc=5",
         "published_at": "2026-10-31T07:00:00Z",
         "date": "2026-10-31",
-        "age_days": 62,
+        "age_days": 63,
         "stale": true
       },
       {
@@ -183,7 +437,7 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1g2Y1FVYk1IWXpaTERFZTBqVWdjS0NDdWJuaDNqenAteWg4UXc5WkEyaWJseWNmQnhmU1BMY1RLeW4zR0tFQWNtZjBjMlk1a01DZ2sxbjhQa1lfQTQ3bGRvTEpsRkF2RDNnUmVaWV9OT0RxeFd6dWhGeUt5b20xVFZSS2tPMjFlalJzUGdoMTE3MVps0gGaAUFVX3lxTE1IaE9Gc04tdk03NXNlVHZORVVPZmFPdDhTNDh1Yi1fU1hLa1d6bXNKMzZYaEMzX3o5M3hYdzZBeWRsR0xMOEZsYTBjWTZVdlFiMHh3V3dOSGtxeHJHRHpfTG41ZG01SWtUT3RZaUQyZ1IwMlVkbG5kMC1LcjJvdW5XdVU5bFk4bFBfaXBKZU4tN0loTGEtWTFVREE?oc=5",
         "published_at": "2026-10-30T07:00:00Z",
         "date": "2026-10-30",
-        "age_days": 63,
+        "age_days": 64,
         "stale": true
       },
       {
@@ -193,17 +447,7 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHA4dWN1dHpUX0lKcVptSlQtUERxNVJYTjdfWFdfSzRZN1RweEJwREZLeGNZTHJCdlVyTVBwYzI1YmkxQW1ETndKMlNJdGlGTEwtcWJjSGh6Z25JM29Oamh5MGRpTlFySDg2bWtkOHVjVmtubTB0X05lN252dWJERXBoS2dPR0RFOW9jOXZzbw?oc=5",
         "published_at": "2026-10-30T07:00:00Z",
         "date": "2026-10-30",
-        "age_days": 63,
-        "stale": true
-      },
-      {
-        "title": "Equities Investors Lose N719bn As FirstHoldco, GTCO Decline",
-        "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlB1V0NWQ3RkTm9OTEJBeGxmU1BvV0t5eE5HN1M2NVlkRUdLX3NKOVNQcHRoNEZObFlzazJqN2N2VGh5TS1xTTJSOUNoSE9LeGNsLVk1WjFMMjJmekhkeUM1NDd5ajVUUzFvZjBnVXg5YTBsa2xUNkJ6bU44YlFiQXVnRXplVXh5N1pxT2VR?oc=5",
-        "published_at": "2026-10-28T07:00:00Z",
-        "date": "2026-10-28",
-        "age_days": 65,
+        "age_days": 64,
         "stale": true
       },
       {
@@ -213,7 +457,7 @@
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3B5U0h2VWVISVpXaXVJMTFELXdPSUZvRGN6WFp1XzF0M1pPUXdGdS0xSXcwQkhFUEQyMEhKSEFDdVBjY0xMQ0NtVzM4RXBPQ0pQRTNGdXVoOVdicFhBbDJtUUdiS0VaNUJEREpDOC1zNGhaV25GUjBEVUVJWS1GQkVvQmd5aTBVVHY2c3VXc1F2Vms?oc=5",
         "published_at": "2026-10-23T07:00:00Z",
         "date": "2026-10-23",
-        "age_days": 70,
+        "age_days": 71,
         "stale": true
       },
       {
@@ -223,7 +467,7 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzhpeXpSU041THZPRU1YNWxGc0ZsYXNxdlZScm56M1h0S2hYamVzcjFqdnlmSy1qbThWVllfRU1YbUxqeVNpc2ZNbGJ0U18yZEtTMHgyeU5RTDhsaU93bHk3b1l3N25fTDZ2U280NnA5NDNEWGJfaERieG9mSjR1RFNYaHU1Qk1RWnJXcDNhcjdBWEMz?oc=5",
         "published_at": "2026-10-22T07:00:00Z",
         "date": "2026-10-22",
-        "age_days": 71,
+        "age_days": 72,
         "stale": true
       },
       {
@@ -233,7 +477,7 @@
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeEVPaHJldWdKNVphTnRCRjVTc0dFZEgyd19IelhYcG05Y1JZNmlaaG5oNHV5QXdUSkJnbDdPTnlSMGtSU1M0b0hRN3RMeXRkdGdsUXhWc3dGVDU5YUVVOEtVRW5DcDM3Y3EzcnZpVWd0SC10SktibTNXZkI2X3o3Zk9TejNFN1NxSmFJQXpLUnM?oc=5",
         "published_at": "2026-10-21T07:00:00Z",
         "date": "2026-10-21",
-        "age_days": 72,
+        "age_days": 73,
         "stale": true
       },
       {
@@ -243,7 +487,7 @@
         "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzJ4bUVFVDdGR0hmTGROWWVVVkhWZVJKVlducjB6Qmhpc19neDVGVmlxTWNiM1FJdzVDNEF1VVZtZzdwRU1aU3VVMTdZUEtVQ3JKbk1ieThDTnJ3R0JyWVRsMUJtS3BFNFRXWjd4STZWd2MzZHlNSEJrbVhSc3c1TjU0YTJyR2dlaFgwRHlfVVZ1djRzNzN3eExrX3FNcEsyZ19zM19lWmg2cVI0c3FKdWlpRm1nX0JXMFZEcGs4MlczM3lqeGdObTZpNWwzaDUwakEzNm5kNzRpWHlkLUZSd0daaUd5MjlESTl6YWsyaGREQjBmcGc?oc=5",
         "published_at": "2026-09-08T07:00:00Z",
         "date": "2026-09-08",
-        "age_days": 115,
+        "age_days": 116,
         "stale": true
       },
       {
@@ -253,7 +497,7 @@
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGJySTdZQlB0dHQ1aWlvMEktNmkxYXQ1OGJEeW0zNGw3bHdjM3MycURWdHBXRDNNRGFrTWFSZ2Yzdk1wcEJGaXc4Njk2b0ZDdjE2UmUzV0t6UTUzbFpBQTBJZzZuVXFXVGlqSVl5QWhvS3JGRHkwSE9ZU25JY2t0MllJMzFJd1lub2c?oc=5",
         "published_at": "2026-09-08T07:00:00Z",
         "date": "2026-09-08",
-        "age_days": 115,
+        "age_days": 116,
         "stale": true
       },
       {
@@ -263,7 +507,17 @@
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOV9tem5TWnJySEJsR2lsQlltSXZDWEhkRDFpb2VOMm14bEF0TVlNOXNXc2R3Y3dvVFgxZ3BnbmowLU9RT1pRcGMyNzY1WGZoSnk1S3VTcXBNdnhYbGI5OFlnWUo1VmVyODJ4TDVLeGRqMW5qMXpOR191dFlEWTBjcUdVMDVoRWhTNEJFeUNyTWpGUDllNDZUbFc0LWdTSXVaX2VFbk90LU1LTlJvc3RlaHY3dWZyNnc3UnlLUThid3NQc2E0dlJKdFNVNDhFcXFGY1NzaUFZaWFzYlRiTnBnYVRCRFd3Zw?oc=5",
         "published_at": "2026-09-03T07:00:00Z",
         "date": "2026-09-03",
-        "age_days": 120,
+        "age_days": 121,
+        "stale": true
+      },
+      {
+        "title": "First Holdco Plc (FIRSTHOLDCO) \u2014 NGX",
+        "source": "Google News",
+        "publisher": "Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxaUlneDRkalltMHYtdEJJeUVCVmtwaTJMbWpfZ21kb3dUYWN1M3Y0bUh0a2lUWWFWaDlHRHFCQ2hNOVpIbDZfRXZfNWl1MmFrU1ZRUk8wa0FzN083WDFkOFZENWtlTHI4?oc=5",
+        "published_at": "2026-09-03T01:07:12Z",
+        "date": "2026-09-03",
+        "age_days": 121,
         "stale": true
       }
     ],
@@ -273,13 +527,14 @@
     "stale": true,
     "stale_headline_count": 12,
     "undated_headline_count": 0,
-    "tone_score": -2,
+    "tone_score": -1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
       "Business Post Nigeria",
+      "Dabafinance",
       "MarketForces Africa",
       "PM News Nigeria",
       "Proshare",
@@ -367,7 +622,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:36:40.682712Z",
+    "generated_at": "2027-01-02T09:12:50.727242Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

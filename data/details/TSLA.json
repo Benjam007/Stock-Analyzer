@@ -21,15 +21,15 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## TSLA research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 389.99\n- RSI-14: 79.87; annualised volatility: 56.22%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Tesla, Inc.\n- Sector: Consumer Cyclical\n- Industry: Auto Manufacturers\n- Market Cap: 1541536088064\n- P/E Ratio (Trailing): 428.56042\n- P/E Ratio (Forward): 180.52501\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 520.000 call (TSLA270106C00520000) interactive stock chart\n- Google News \u00b7 2027-01-01: Tesla Stock Forecast: How Much Could Optimus Gen 3 Add to TSLA's Valuation?\n- Google News \u00b7 2027-01-01: What Does Tesla (TSLA) Face From The 15 Year China Car Ban?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) interactive stock chart\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## TSLA research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 389.99\n- RSI-14: 79.87; annualised volatility: 56.22%\n- Vendor consensus: not available from Not available in this run; value traded: not available\n\n### Fundamental evidence\n- Long Name: Tesla, Inc.\n- Sector: Consumer Cyclical\n- Industry: Auto Manufacturers\n- Market Cap: 1541536088064\n- P/E Ratio (Trailing): 428.56042\n- P/E Ratio (Forward): 180.52501\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 520.000 call (TSLA270106C00520000) interactive stock chart\n- Google News \u00b7 2027-01-01: What Does Tesla (TSLA) Face From The 15 Year China Car Ban?\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) interactive stock chart\n- Google News \u00b7 2027-01-01: TSLA Jan 2027 357.500 call (TSLA270104C00357500) stock price, news, quote and history\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
-      "Date": "2026-11-08T00:00:00",
+      "Date": "2026-08-11T00:00:00",
       "Close": 332.80999755859375,
       "Volume": 23345200
     },
     {
-      "Date": "2026-12-08T00:00:00",
+      "Date": "2026-08-12T00:00:00",
       "Close": 327.510009765625,
       "Volume": 28698900
     },
@@ -99,27 +99,27 @@
       "Volume": 61732300
     },
     {
-      "Date": "2026-01-09T00:00:00",
+      "Date": "2026-09-01T00:00:00",
       "Close": 356.0899963378906,
       "Volume": 36193900
     },
     {
-      "Date": "2026-02-09T00:00:00",
+      "Date": "2026-09-02T00:00:00",
       "Close": 357.010009765625,
       "Volume": 33951900
     },
     {
-      "Date": "2026-03-09T00:00:00",
+      "Date": "2026-09-03T00:00:00",
       "Close": 376.3699951171875,
       "Volume": 63601000
     },
     {
-      "Date": "2026-04-09T00:00:00",
+      "Date": "2026-09-04T00:00:00",
       "Close": 354.0799865722656,
       "Volume": 65018200
     },
     {
-      "Date": "2026-08-09T00:00:00",
+      "Date": "2026-09-08T00:00:00",
       "Close": 368.1600036621094,
       "Volume": 51078800
     },
@@ -129,12 +129,12 @@
       "Volume": 32564300
     },
     {
-      "Date": "2026-10-09T00:00:00",
+      "Date": "2026-09-10T00:00:00",
       "Close": 363.55999755859375,
       "Volume": 29667200
     },
     {
-      "Date": "2026-11-09T00:00:00",
+      "Date": "2026-09-11T00:00:00",
       "Close": 365.44000244140625,
       "Volume": 30153000
     },
@@ -204,42 +204,42 @@
       "Volume": 39235800
     },
     {
-      "Date": "2026-01-10T00:00:00",
+      "Date": "2026-10-01T00:00:00",
       "Close": 354.1099853515625,
       "Volume": 31080800
     },
     {
-      "Date": "2026-02-10T00:00:00",
+      "Date": "2026-10-02T00:00:00",
       "Close": 370.5899963378906,
       "Volume": 55330100
     },
     {
-      "Date": "2026-05-10T00:00:00",
+      "Date": "2026-10-05T00:00:00",
       "Close": 378.7300109863281,
       "Volume": 42232700
     },
     {
-      "Date": "2026-06-10T00:00:00",
+      "Date": "2026-10-06T00:00:00",
       "Close": 380.67999267578125,
       "Volume": 27735400
     },
     {
-      "Date": "2026-07-10T00:00:00",
+      "Date": "2026-10-07T00:00:00",
       "Close": 377.80999755859375,
       "Volume": 25594600
     },
     {
-      "Date": "2026-08-10T00:00:00",
+      "Date": "2026-10-08T00:00:00",
       "Close": 375.0,
       "Volume": 28394900
     },
     {
-      "Date": "2026-09-10T00:00:00",
+      "Date": "2026-10-09T00:00:00",
       "Close": 382.70001220703125,
       "Volume": 38952400
     },
     {
-      "Date": "2026-12-10T00:00:00",
+      "Date": "2026-10-12T00:00:00",
       "Close": 378.0299987792969,
       "Volume": 20244300
     },
@@ -314,37 +314,37 @@
       "Volume": 41737200
     },
     {
-      "Date": "2026-02-11T00:00:00",
+      "Date": "2026-11-02T00:00:00",
       "Close": 403.82000732421875,
       "Volume": 43141100
     },
     {
-      "Date": "2026-03-11T00:00:00",
+      "Date": "2026-11-03T00:00:00",
       "Close": 398.5,
       "Volume": 26647700
     },
     {
-      "Date": "2026-04-11T00:00:00",
+      "Date": "2026-11-04T00:00:00",
       "Close": 385.19000244140625,
       "Volume": 47805800
     },
     {
-      "Date": "2026-05-11T00:00:00",
+      "Date": "2026-11-05T00:00:00",
       "Close": 343.69000244140625,
       "Volume": 79675500
     },
     {
-      "Date": "2026-06-11T00:00:00",
+      "Date": "2026-11-06T00:00:00",
       "Close": 358.2200012207031,
       "Volume": 36730400
     },
     {
-      "Date": "2026-09-11T00:00:00",
+      "Date": "2026-11-09T00:00:00",
       "Close": 378.04998779296875,
       "Volume": 36341400
     },
     {
-      "Date": "2026-10-11T00:00:00",
+      "Date": "2026-11-10T00:00:00",
       "Close": 379.7799987792969,
       "Volume": 23999800
     },
@@ -354,7 +354,7 @@
       "Volume": 27872700
     },
     {
-      "Date": "2026-12-11T00:00:00",
+      "Date": "2026-11-12T00:00:00",
       "Close": 397.45001220703125,
       "Volume": 29186300
     },
@@ -414,47 +414,47 @@
       "Volume": 46547300
     },
     {
-      "Date": "2026-01-12T00:00:00",
+      "Date": "2026-12-01T00:00:00",
       "Close": 424.4599914550781,
       "Volume": 35038900
     },
     {
-      "Date": "2026-02-12T00:00:00",
+      "Date": "2026-12-02T00:00:00",
       "Close": 424.5899963378906,
       "Volume": 26108400
     },
     {
-      "Date": "2026-03-12T00:00:00",
+      "Date": "2026-12-03T00:00:00",
       "Close": 424.760009765625,
       "Volume": 25044400
     },
     {
-      "Date": "2026-04-12T00:00:00",
+      "Date": "2026-12-04T00:00:00",
       "Close": 410.6499938964844,
       "Volume": 31365800
     },
     {
-      "Date": "2026-07-12T00:00:00",
+      "Date": "2026-12-07T00:00:00",
       "Close": 368.1199951171875,
       "Volume": 73601300
     },
     {
-      "Date": "2026-08-12T00:00:00",
+      "Date": "2026-12-08T00:00:00",
       "Close": 364.70001220703125,
       "Volume": 41199900
     },
     {
-      "Date": "2026-09-12T00:00:00",
+      "Date": "2026-12-09T00:00:00",
       "Close": 349.0199890136719,
       "Volume": 38871000
     },
     {
-      "Date": "2026-10-12T00:00:00",
+      "Date": "2026-12-10T00:00:00",
       "Close": 347.8699951171875,
       "Volume": 32798400
     },
     {
-      "Date": "2026-11-12T00:00:00",
+      "Date": "2026-12-11T00:00:00",
       "Close": 349.1700134277344,
       "Volume": 31249500
     },
@@ -627,14 +627,14 @@
         "sma_50": null
       },
       {
-        "date": "2026-01-05",
+        "date": "2026-05-01",
         "close": 390.82000732421875,
         "volume": 65338300.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-05",
+        "date": "2026-05-04",
         "close": 392.510009765625,
         "volume": 48765100.0,
         "sma_20": null,
@@ -648,35 +648,35 @@
         "sma_50": null
       },
       {
-        "date": "2026-06-05",
+        "date": "2026-05-06",
         "close": 398.7300109863281,
         "volume": 53465400.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-07-05",
+        "date": "2026-05-07",
         "close": 411.7900085449219,
         "volume": 64294200.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-08-05",
+        "date": "2026-05-08",
         "close": 428.3500061035156,
         "volume": 65050000.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-05-11",
         "close": 445.0,
         "volume": 78376100.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-05-12",
         "close": 433.45001220703125,
         "volume": 60569300.0,
         "sma_20": null,
@@ -767,70 +767,70 @@
         "sma_50": null
       },
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 415.8800048828125,
         "volume": 44937900.0,
         "sma_20": 422.6475006103516,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 423.739990234375,
         "volume": 37596000.0,
         "sma_20": 424.20899963378906,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 423.70001220703125,
         "volume": 44500700.0,
         "sma_20": 425.9255004882813,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 418.45001220703125,
         "volume": 35323300.0,
         "sma_20": 426.91150054931643,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
         "close": 391.0,
         "volume": 63420200.0,
         "sma_20": 425.8720001220703,
         "sma_50": null
       },
       {
-        "date": "2026-08-06",
+        "date": "2026-06-08",
         "close": 408.95001220703125,
         "volume": 50328800.0,
         "sma_20": 424.9020004272461,
         "sma_50": null
       },
       {
-        "date": "2026-09-06",
+        "date": "2026-06-09",
         "close": 396.67999267578125,
         "volume": 59940200.0,
         "sma_20": 422.48600006103516,
         "sma_50": null
       },
       {
-        "date": "2026-10-06",
+        "date": "2026-06-10",
         "close": 381.5899963378906,
         "volume": 49695600.0,
         "sma_20": 419.89299926757815,
         "sma_50": null
       },
       {
-        "date": "2026-11-06",
+        "date": "2026-06-11",
         "close": 399.1499938964844,
         "volume": 45324300.0,
         "sma_20": 417.5869995117188,
         "sma_50": null
       },
       {
-        "date": "2026-12-06",
+        "date": "2026-06-12",
         "close": 406.42999267578125,
         "volume": 63514500.0,
         "sma_20": 415.7434997558594,
@@ -914,21 +914,21 @@
         "sma_50": 405.62339965820314
       },
       {
-        "date": "2026-01-07",
+        "date": "2026-07-01",
         "close": 425.29998779296875,
         "volume": 40127900.0,
         "sma_20": 400.66949768066405,
         "sma_50": 406.2793994140625
       },
       {
-        "date": "2026-02-07",
+        "date": "2026-07-02",
         "close": 393.45001220703125,
         "volume": 73717700.0,
         "sma_20": 399.15699768066406,
         "sma_50": 406.4199993896484
       },
       {
-        "date": "2026-06-07",
+        "date": "2026-07-06",
         "close": 419.7699890136719,
         "volume": 54727900.0,
         "sma_20": 399.2229965209961,
@@ -942,21 +942,21 @@
         "sma_50": 407.648798828125
       },
       {
-        "date": "2026-08-07",
+        "date": "2026-07-08",
         "close": 394.05999755859375,
         "volume": 33844900.0,
         "sma_20": 399.07349548339846,
         "sma_50": 408.0039990234375
       },
       {
-        "date": "2026-09-07",
+        "date": "2026-07-09",
         "close": 406.54998779296875,
         "volume": 37835000.0,
         "sma_20": 399.56699523925784,
         "sma_50": 408.5615985107422
       },
       {
-        "date": "2026-10-07",
+        "date": "2026-07-10",
         "close": 407.760009765625,
         "volume": 33410000.0,
         "sma_20": 400.87549591064453,
@@ -1068,56 +1068,56 @@
         "sma_50": 390.7605993652344
       },
       {
-        "date": "2026-03-08",
+        "date": "2026-08-03",
         "close": 322.0799865722656,
         "volume": 38281400.0,
         "sma_20": 359.04599914550784,
         "sma_50": 388.8569989013672
       },
       {
-        "date": "2026-04-08",
+        "date": "2026-08-04",
         "close": 327.3500061035156,
         "volume": 33318300.0,
         "sma_20": 355.26849975585935,
         "sma_50": 387.0469989013672
       },
       {
-        "date": "2026-05-08",
+        "date": "2026-08-05",
         "close": 321.54998779296875,
         "volume": 27820800.0,
         "sma_20": 351.64299926757815,
         "sma_50": 384.9577984619141
       },
       {
-        "date": "2026-06-08",
+        "date": "2026-08-06",
         "close": 319.5299987792969,
         "volume": 26033800.0,
         "sma_20": 347.29199981689453,
         "sma_50": 382.67659851074217
       },
       {
-        "date": "2026-07-08",
+        "date": "2026-08-07",
         "close": 328.5799865722656,
         "volume": 39492300.0,
         "sma_20": 343.33299865722654,
         "sma_50": 380.44099853515627
       },
       {
-        "date": "2026-10-08",
+        "date": "2026-08-10",
         "close": 330.8800048828125,
         "volume": 25003800.0,
         "sma_20": 340.1389984130859,
         "sma_50": 378.2165985107422
       },
       {
-        "date": "2026-11-08",
+        "date": "2026-08-11",
         "close": 332.80999755859375,
         "volume": 23345200.0,
         "sma_20": 336.9704986572266,
         "sma_50": 376.1569982910156
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-08-12",
         "close": 327.510009765625,
         "volume": 28698900.0,
         "sma_20": 333.6229995727539,
@@ -1215,35 +1215,35 @@
         "sma_50": 359.822998046875
       },
       {
-        "date": "2026-01-09",
+        "date": "2026-09-01",
         "close": 356.0899963378906,
         "volume": 36193900.0,
         "sma_20": 342.5494979858398,
         "sma_50": 358.84379821777344
       },
       {
-        "date": "2026-02-09",
+        "date": "2026-09-02",
         "close": 357.010009765625,
         "volume": 33951900.0,
         "sma_20": 344.32249908447267,
         "sma_50": 358.3517987060547
       },
       {
-        "date": "2026-03-09",
+        "date": "2026-09-03",
         "close": 376.3699951171875,
         "volume": 63601000.0,
         "sma_20": 347.1644989013672,
         "sma_50": 358.3685986328125
       },
       {
-        "date": "2026-04-09",
+        "date": "2026-09-04",
         "close": 354.0799865722656,
         "volume": 65018200.0,
         "sma_20": 348.4394989013672,
         "sma_50": 357.9477984619141
       },
       {
-        "date": "2026-08-09",
+        "date": "2026-09-08",
         "close": 368.1600036621094,
         "volume": 51078800.0,
         "sma_20": 350.30349884033205,
@@ -1257,14 +1257,14 @@
         "sma_50": 356.83619873046877
       },
       {
-        "date": "2026-10-09",
+        "date": "2026-09-10",
         "close": 363.55999755859375,
         "volume": 29667200.0,
         "sma_20": 353.85599822998046,
         "sma_50": 355.6953985595703
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-09-11",
         "close": 365.44000244140625,
         "volume": 30153000.0,
         "sma_20": 355.1299987792969,
@@ -1362,56 +1362,56 @@
         "sma_50": 346.96379821777344
       },
       {
-        "date": "2026-01-10",
+        "date": "2026-10-01",
         "close": 354.1099853515625,
         "volume": 31080800.0,
         "sma_20": 365.1549957275391,
         "sma_50": 346.5657977294922
       },
       {
-        "date": "2026-02-10",
+        "date": "2026-10-02",
         "close": 370.5899963378906,
         "volume": 55330100.0,
         "sma_20": 364.8659957885742,
         "sma_50": 347.5837976074219
       },
       {
-        "date": "2026-05-10",
+        "date": "2026-10-05",
         "close": 378.7300109863281,
         "volume": 42232700.0,
         "sma_20": 366.09849700927737,
         "sma_50": 348.8977978515625
       },
       {
-        "date": "2026-06-10",
+        "date": "2026-10-06",
         "close": 380.67999267578125,
         "volume": 27735400.0,
         "sma_20": 366.72449645996096,
         "sma_50": 350.3269976806641
       },
       {
-        "date": "2026-07-10",
+        "date": "2026-10-07",
         "close": 377.80999755859375,
         "volume": 25594600.0,
         "sma_20": 367.22449645996096,
         "sma_50": 351.7343975830078
       },
       {
-        "date": "2026-08-10",
+        "date": "2026-10-08",
         "close": 375.0,
         "volume": 28394900.0,
         "sma_20": 367.79649658203124,
         "sma_50": 353.26799743652344
       },
       {
-        "date": "2026-09-10",
+        "date": "2026-10-09",
         "close": 382.70001220703125,
         "volume": 38952400.0,
         "sma_20": 368.6594970703125,
         "sma_50": 354.74499755859375
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-10-12",
         "close": 378.0299987792969,
         "volume": 20244300.0,
         "sma_20": 369.6124969482422,
@@ -1516,49 +1516,49 @@
         "sma_50": 369.60259826660155
       },
       {
-        "date": "2026-02-11",
+        "date": "2026-11-02",
         "close": 403.82000732421875,
         "volume": 43141100.0,
         "sma_20": 381.9519989013672,
         "sma_50": 370.4217987060547
       },
       {
-        "date": "2026-03-11",
+        "date": "2026-11-03",
         "close": 398.5,
         "volume": 26647700.0,
         "sma_20": 382.84299926757814,
         "sma_50": 371.41279846191406
       },
       {
-        "date": "2026-04-11",
+        "date": "2026-11-04",
         "close": 385.19000244140625,
         "volume": 47805800.0,
         "sma_20": 383.2119995117188,
         "sma_50": 372.11159851074217
       },
       {
-        "date": "2026-05-11",
+        "date": "2026-11-05",
         "close": 343.69000244140625,
         "volume": 79675500.0,
         "sma_20": 381.64649963378906,
         "sma_50": 372.0689984130859
       },
       {
-        "date": "2026-06-11",
+        "date": "2026-11-06",
         "close": 358.2200012207031,
         "volume": 36730400.0,
         "sma_20": 380.42249908447263,
         "sma_50": 372.13719848632815
       },
       {
-        "date": "2026-09-11",
+        "date": "2026-11-09",
         "close": 378.04998779296875,
         "volume": 36341400.0,
         "sma_20": 380.4234985351562,
         "sma_50": 372.7231982421875
       },
       {
-        "date": "2026-10-11",
+        "date": "2026-11-10",
         "close": 379.7799987792969,
         "volume": 23999800.0,
         "sma_20": 380.6509979248047,
@@ -1572,7 +1572,7 @@
         "sma_50": 373.6547979736328
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-11-12",
         "close": 397.45001220703125,
         "volume": 29186300.0,
         "sma_20": 383.585498046875,
@@ -1656,63 +1656,63 @@
         "sma_50": 378.833798828125
       },
       {
-        "date": "2026-01-12",
+        "date": "2026-12-01",
         "close": 424.4599914550781,
         "volume": 35038900.0,
         "sma_20": 383.7104995727539,
         "sma_50": 379.8169989013672
       },
       {
-        "date": "2026-02-12",
+        "date": "2026-12-02",
         "close": 424.5899963378906,
         "volume": 26108400.0,
         "sma_20": 385.01499938964844,
         "sma_50": 380.7307989501953
       },
       {
-        "date": "2026-03-12",
+        "date": "2026-12-03",
         "close": 424.760009765625,
         "volume": 25044400.0,
         "sma_20": 386.9934997558594,
         "sma_50": 381.62359924316405
       },
       {
-        "date": "2026-04-12",
+        "date": "2026-12-04",
         "close": 410.6499938964844,
         "volume": 31365800.0,
         "sma_20": 390.3414993286133,
         "sma_50": 382.2777990722656
       },
       {
-        "date": "2026-07-12",
+        "date": "2026-12-07",
         "close": 368.1199951171875,
         "volume": 73601300.0,
         "sma_20": 390.8364990234375,
         "sma_50": 382.1979992675781
       },
       {
-        "date": "2026-08-12",
+        "date": "2026-12-08",
         "close": 364.70001220703125,
         "volume": 41199900.0,
         "sma_20": 390.16900024414065,
         "sma_50": 382.34299926757814
       },
       {
-        "date": "2026-09-12",
+        "date": "2026-12-09",
         "close": 349.0199890136719,
         "volume": 38871000.0,
         "sma_20": 388.63099975585936,
         "sma_50": 382.26659912109375
       },
       {
-        "date": "2026-10-12",
+        "date": "2026-12-10",
         "close": 347.8699951171875,
         "volume": 32798400.0,
         "sma_20": 386.48249969482424,
         "sma_50": 382.12779907226565
       },
       {
-        "date": "2026-11-12",
+        "date": "2026-12-11",
         "close": 349.1700134277344,
         "volume": 31249500.0,
         "sma_20": 384.06849975585936,
@@ -1900,23 +1900,13 @@
         "stale": false
       },
       {
-        "title": "Tesla Stock Forecast: How Much Could Optimus Gen 3 Add to TSLA's Valuation?",
-        "source": "Google News",
-        "publisher": "Coinpaper",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkJ6QlFpcjFQMGltOFlJRUdZcnM2NGVWcE9IWjVLV2JLbk9jYTkxaDhCZ3ZwN25GOWpvS2JZNFFEcG5yWlhxZmI3Z2NXYmlURE8zcHZ5U1BXT2xCYU8wcERySlBSek9ZOVV4am5ESDNjUUhVUzZLak1Sb29RTmpsRGNVb19IeXlVdXpDZFJZNTNpQWJVcWlBLW5IWWNNMjdDQVRV?oc=5",
-        "published_at": "2027-01-01T11:27:28Z",
-        "date": "2027-01-01",
-        "age_days": 0,
-        "stale": false
-      },
-      {
         "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
         "source": "Google News",
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVBCcVhaSlRuNnVPeDVXYnltVGJwZ3I5MENmWVcwWHhpR2twT2FVTUNleW5hZFRzZTJjeDdrWm5RNzRiLUUtdTNWTVZ4Y3dsUlFhT2ROYmlyYlBXSF9KQWd5SGhOYUUtdzQ5bXdxZ1dIS0dpelJLcE1XWDhHWG1BcmFzUXNhRWM0Y3dicXBiRk01UQ?oc=5",
         "published_at": "2027-01-01T05:28:03Z",
         "date": "2027-01-01",
-        "age_days": 0,
+        "age_days": 1,
         "stale": false
       },
       {
@@ -1960,6 +1950,16 @@
         "stale": false
       },
       {
+        "title": "'The Relationship With Anthropic Is Very Positive,' Says Elon Musk After Tesla Signed a Long-Term Deal. Tesla Stock Is Down 14% in 2026",
+        "source": "Google News",
+        "publisher": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekFIM2dSdXhHUm5rZVUzeUNwQk5OWnZGd2d1YTdnTnRsc1AzZi1JN2NDajFGeXVMcTljeGdYQzV4US1qODJSQjNHMGJOTE9uRU1lT2xUbi1hOHNyXzBHSkk2dGhyQ2VfNkdRYnk2V0g3cWx3RzFTV1ctdXlCV0ZaZzJKblFidGVJZmR5MVMtM3hkN01NRDNMWW9tN3Y2OVJUVXAwOEhXWmFYbGpwS25qbVUya25ZZ2V6bUV4dzAzWm42clZONzhJRVdUbUdXQ21uSkxFcEREN0tHUXREVE5GVmFmLVpLNnI0SjVMZkcyNkgzRnZGVGJQN244TU1RWGVjSTFtag?oc=5",
+        "published_at": "2026-12-31T18:57:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
         "title": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
         "source": "Google News",
         "publisher": "Yahoo Finance",
@@ -1986,14 +1986,14 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SN1JFSEc3elBvQ2xqRWVpaTBybnRLQzcyc3VJTWxsME5XLVVRQXg2ekJJMkJIaXU0YzlmQ1c4MVpOTkc1Q3FjY1V5ckVxbWJiYzU1RXVGS1ZGWVkxUGl5WHFBYUlINTMzZmh4NElmVkFzcjhuS0VFenpHeWNpS28?oc=5",
         "published_at": "2026-12-31T03:00:00Z",
         "date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "stale": false
       },
       {
         "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
         "source": "Google News",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkNoeHVaSmxCVVdtd0tVNFRZQVdLcXdYRTNnWkZManhxLXk0NmEwM0FhRzljVGE5YXY0S3otRFZCckp0T21OOEs3WVNBU29IelZ0dTlYTzd5YW5BT1JsVHNZTGZLVFRCZEEzck9sdG11M0VkRFFOQk10RDBtQVkzRUFwbjJiemIwNHZrZ0JxdGZTUXp2NlRWWXBDUk5hNm8?oc=5",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVWgwcWotWjZXdzIzcVI5WW9XU3ctNDNUVF9pQjdUX0gxLUcxQ09ZcFUzVE5HQ05lZjlqckZQQ1g4OXR1RFExazRvd0UtbjdlaWlqVkVaZXNPQ2xia08xM0Y2aEFxVTVUSFRnbTRWa0hGZHRralJvQ004cW9OaF96RmVuM0JsaVBOTHdMbTUwdEEteHpkSGswUWJJLXRVZHFndTdsbHhmWDhXV005S2s4UzNDYW0wWGpyUU4yLVNxanQxWjUwREVZNXJCSXU3OWtQSVROWTBjcUZjNW9KSTVvTy03UQ?oc=5",
         "published_at": "2026-12-30T23:50:36Z",
         "date": "2026-12-30",
         "age_days": 2,
@@ -2012,11 +2012,12 @@
       "Google News"
     ],
     "publishers": [
+      "24/7 Wall St.",
       "Barchart.com",
       "BeInCrypto",
       "Business Insider",
-      "Coinpaper",
       "Gotrade",
+      "TradingView",
       "Yahoo Finance",
       "Yahoo Finance UK"
     ],
@@ -2040,7 +2041,7 @@
       "rows": [],
       "locked": false
     },
-    "generated_at": "2027-01-02T02:38:19.091452Z",
+    "generated_at": "2027-01-02T09:13:23.215696Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

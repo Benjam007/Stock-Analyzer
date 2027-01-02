@@ -12,43 +12,68 @@
   ],
   "value_traded": 2856409509.0,
   "market_cap": 4558751130000.0,
-  "rsi": 46.153846152741615,
-  "volatility": 78.8433947753241,
+  "rsi": 28.57142857015873,
+  "volatility": 37.641974205263644,
   "recommendation": "Research deeper",
   "overall_rating": 6,
-  "technical_score": 5,
+  "technical_score": 4,
   "fundamental_score": 6,
   "sentiment_score": 6,
-  "risk_score": 5,
+  "risk_score": 7,
   "entry_range": "N/A",
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nZenith Bank Plc (NGX: ZENITHBANK) trades at NGN\u202f111, just above its 30\u2011day low (NGN\u202f110) and below the 20\u2011day SMA (NGN\u202f119.47). Technical indicators are neutral\u2011to\u2011bearish, while volatility is elevated (~79% annualized). Fundamental data are sparse \u2013 market\u2011cap and volume are solid, but earnings, P/E, dividend yield and book\u2011value are missing from the feed. Recent news is overwhelmingly positive (digital\u2011payment rollout, Kenya acquisition, dividend announcement, record market\u2011cap), suggesting a favorable market narrative. Given the mixed technical picture, limited fundamentals, and strong sentiment, a deeper dive is warranted before any positioning.\n\n---\n\n**Technical Setup**  \n- **Price vs. SMAs:** Below 20\u2011day SMA, at 50\u2011day & 200\u2011day SMA (flat).  \n- **RSI (14):** 46\u202f\u2192\u202fneutral, no over\u2011bought/over\u2011sold signal.  \n- **MACD:** Both line and signal are zero \u2013 no clear momentum trend.  \n- **Volatility:** 78.84\u202f% annualized \u2013 high risk of price swings.  \n- **30\u2011day range:** Low\u202fNGN\u202f110 \u2013 High\u202fNGN\u202f129; current price sits near the low.  \n\n*Conclusion:* No clear entry, target, or stop\u2011loss can be justified from the deterministic metrics alone. **Entry/Target/Stop:** **N/A**\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.56\u202ftrn (large\u2011cap within Nigerian financial services).  \n- **Liquidity:** Avg. daily volume \u2248\u202f25.7\u202fm shares (\u2248\u202fNGN\u202f2.86\u202fbn value) \u2013 healthy turnover.  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book\u2011value in the current feed; valuation ratios cannot be computed.  \n- **Sector context:** Nigerian banking sector remains growth\u2011oriented but faces macro\u2011economic headwinds (inflation, FX volatility).  \n\n*Verdict:* Financial strength appears solid, but the lack of key valuation metrics forces a **cautious** stance pending deeper fundamental review.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive catalysts:**  \n  - Launch of Google Pay integration (digital payments).  \n  - Completion of Paramount Bank Kenya acquisition (regional expansion).  \n  - Announcement of dividend payout after a N1\u202ftrn profit.  \n  - Record market\u2011cap milestone (NGN\u202f5\u202ftrn).  \n  - High\u2011profile sponsorships (Canada\u2011Africa Business Conference).  \n- **Corporate governance:** Recent AGM and new chairman appointment signal stable leadership.  \n\nOverall sentiment is **bullish**, driven by growth initiatives and shareholder\u2011friendly actions.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **High volatility** (\u2248\u202f79\u202f% annualized) can produce rapid price moves; position sizing should be conservative (\u2264\u202f2\u202f% of portfolio).  \n- **Technical weakness** (price near 30\u2011day low, below short\u2011term SMA) may trigger further downside if broader market pressure persists.  \n- **Fundamental gaps** (no earnings/book\u2011value data) increase model risk; verify latest NGX filings before committing capital.  \n- **Macro risk:** Nigerian macro\u2011economic variables (inflation, exchange\u2011rate volatility) can materially affect bank earnings and stock performance.  \n\n*Guideline:* Consider a small exploratory position only after confirming earnings, dividend coverage, and balance\u2011sheet strength. Use tight risk controls (stop\u2011loss at a level that limits loss to \u2264\u202f2\u202f% of allocated capital).\n\n---\n\n**Metadata**",
+  "report_md": "# Research Memo: Zenith Bank Plc (NGX: ZENITHBANK)\n\n### 1. Executive Summary\n- **Research Label**: **Research deeper**\n- **Overview**: Zenith Bank Plc trades at NGN 111.00 with a market capitalization of NGN 4.56 trillion, maintaining its status as a premier tier-1 financial institution on the Nigerian Exchange. While short-term technical indicators show oversold conditions (RSI at 28.57) near 30-day support, the absence of verified valuation metrics (P/E, book value, dividend coverage) in the current data pipeline requires mandatory filing verification before capital commitment.\n\n### 2. Technical Setup\n- **Current Price**: NGN 111.00\n- **Trend & Moving Averages**: Price sits below its 20-day SMA (119.47) and precisely at its 50-day and 200-day SMAs (111.00). \n- **Momentum**: RSI-14 is in oversold territory at 28.57. MACD metrics are flat at 0.0000, signaling consolidation or baseline reset rather than directional trend confirmation.\n- **Volatility & Range**: Annualized historical volatility stands at 37.64%. The asset is trading just above its 30-day low of NGN 110.00, well below its 30-day high of NGN 129.00 and 52-week high of NGN 136.90.\n- **Execution Parameters**:\n  - **Entry Range**: N/A (Awaiting fundamental confirmation and technical reversal trigger)\n  - **Target 1**: N/A\n  - **Target 2**: N/A\n  - **Stop Loss**: N/A\n\n### 3. Fundamental Health vs. Sector\n- **Liquidity & Size**: Zenith Bank exhibits robust liquidity with conservative daily volume of 25.73 million shares and NGN 2.86 billion in value traded. Total shares outstanding stand at 41.07 billion.\n- **Valuation Gaps**: Standard valuation metrics including P/E ratio, Price-to-Book (P/B), and dividend cover are absent from the immediate vendor feed. \n- **Sector Context**: The bank operates as a bellwether within the Nigerian financial services sector. Investors must review statutory NGX regulatory filings to confirm asset quality, net interest margins, and capital adequacy ratios prior to entry.\n\n### 4. Sentiment & Market Narrative\n- **Corporate Developments**: Headlines indicate active strategic expansion, highlighted by the acquisition of Paramount Bank Kenya, regional trade finance leadership, and technological enhancements such as Google Pay integration.\n- **Financial Milestones**: Historic reporting references milestone profits reaching the NGN 1 trillion threshold and previous market cap records near NGN 5 trillion, alongside leadership transition with the appointment of Chairman Mustafa Bello.\n- **Sentiment Tone**: Neutral-to-positive corporate tone, offset by recent price stagnation relative to its 52-week peak.\n\n### 5. Risk Warnings & Guidelines\n- **Market & FX Volatility**: Annualized volatility is elevated at 37.64%, consistent with emerging market banking equities subject to domestic macroeconomic and monetary policy shifts.\n- **Data Prerequisite**: Do not execute positions without independently verifying audited earnings, loan loss provisions, and dividend yields via official NGX filings.\n- **Position Sizing**: If an entry thesis develops post-verification, position sizing should reflect emerging-market banking sector risks, with exposure kept within disciplined risk budgets.",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
+      "Date": "2026-06-01T00:00:00",
       "Close": 128.85,
       "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-06-02T00:00:00",
       "Close": 125.95,
       "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
+      "Date": "2026-06-03T00:00:00",
       "Close": 124.9,
       "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
+      "Date": "2026-06-04T00:00:00",
       "Close": 124.9,
       "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
+      "Date": "2026-06-05T00:00:00",
       "Close": 128.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 128.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 129.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 127.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 124.5,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-12T00:00:00",
+      "Close": 124.5,
       "Volume": 0.0
     },
     {
@@ -112,31 +137,6 @@
       "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 128.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 129.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 127.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 124.5,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 124.5,
-      "Volume": 0.0
-    },
-    {
       "Date": "2026-12-31T00:00:00",
       "Close": 111.0,
       "Volume": 25733419.0
@@ -145,8 +145,8 @@
   "technical": {
     "history_days": 23,
     "returns_pct": {
-      "1d": -10.84,
-      "7d": -2.2,
+      "1d": 0.54,
+      "7d": -5.77,
       "30d": null,
       "90d": null
     },
@@ -157,47 +157,82 @@
       "support_90d": 0.91,
       "resistance_90d": -13.95
     },
-    "atr_14": 3.6285714285714294,
+    "atr_14": 4.0357142857142865,
     "volume_latest": 25733419.0,
     "volume_avg_20": 25733419,
     "drawdown_from_90d_high_pct": -13.95,
     "interpretation": [
       "Price is 7.09% below SMA20",
-      "RSI neutral (30-70)",
+      "RSI oversold zone (<30): falling-knife check",
       "Range position: 5% of 90d support-resistance range"
     ],
     "series": [
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 128.85,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 125.95,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 124.9,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 124.9,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
         "close": 128.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 128.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 129.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 127.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 124.5,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-12",
+        "close": 124.5,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
@@ -269,54 +304,19 @@
         "date": "2026-06-26",
         "close": 114.95,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 121.7125,
         "sma_50": null
       },
       {
         "date": "2026-06-29",
         "close": 113.5,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 120.94500000000001,
         "sma_50": null
       },
       {
         "date": "2026-06-30",
         "close": 110.4,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 128.5,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-09-06",
-        "close": 129.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 127.0,
-        "volume": 0.0,
-        "sma_20": 120.45750000000001,
-        "sma_50": null
-      },
-      {
-        "date": "2026-11-06",
-        "close": 124.5,
-        "volume": 0.0,
-        "sma_20": 120.24000000000001,
-        "sma_50": null
-      },
-      {
-        "date": "2026-12-06",
-        "close": 124.5,
         "volume": 0.0,
         "sma_20": 120.16749999999999,
         "sma_50": null
@@ -333,11 +333,11 @@
     "sma_20": 119.47250000000001,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 46.153846152741615,
+    "rsi_14": 28.57142857015873,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 78.8433947753241,
+    "volatility_pct": 37.641974205263644,
     "support_90d": 110.0,
     "resistance_90d": 129.0,
     "low_30d": 110.0,
@@ -419,7 +419,7 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZm9UWFoxTzZsRkZSdEtSekt5Q2Vjc1J5T2ZWSHR2WmhLRGUxU1I2dUhlM19tdXFCNXdWZWhKcU11bGhoZlpnOXppZ0NvdXpRTEFwZDNqMy1yNkdUM0gzLTMzYVJTSEp1bEo5bUZ6UTl6UWJmUGYtWi1DeE9hUEE?oc=5",
         "published_at": "2026-12-26T07:59:32Z",
         "date": "2026-12-26",
-        "age_days": 6,
+        "age_days": 7,
         "stale": false
       },
       {
@@ -429,7 +429,7 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TRVdFc1FLTmhqUFJvZVZQaGp5X085RlZhSldtZWZqNzZ5WWk4NUpETWFrMFVzY2Npcm4xczczTTZSZEUxN3RyNTBfbUxPQTUxLV8zMDE5cnY1OTdV?oc=5",
         "published_at": "2026-12-24T08:00:00Z",
         "date": "2026-12-24",
-        "age_days": 8,
+        "age_days": 9,
         "stale": false
       },
       {
@@ -439,7 +439,7 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03Y0lTajRVTlI5a2NpMmJDQjF2TF9EaHd5OGVnU2YyZjhSMTRmUXhSbmE5SkVEVE1ZTElxQmdOT3M0NHV2b0Jmd2JkbDRTakg0?oc=5",
         "published_at": "2026-11-08T08:00:00Z",
         "date": "2026-11-08",
-        "age_days": 54,
+        "age_days": 55,
         "stale": true
       },
       {
@@ -449,7 +449,7 @@
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQTdncF8zRUp2eTdkclpIN2Uxd29kMzBsLWc2alJhLUtZU296Z3BBSkdZYVQzT0lNSDM4eWNBeDlSbDhtTVFFNjVudFc2TDRaeUI1YXpPOUNFMHZsMnNYLVZ6SmxCZmNqeDNGeEhjR0Q5QWl3RWV2NDZjSGtVaXgxYWYwREpGUFVjN0N0VHZ6SUpJWVBTd3pnbHVMc0JCUzJDT2RDZ0hra01fWDI4bUdmX2VrdEM0dmtEa3c?oc=5",
         "published_at": "2026-10-28T07:00:00Z",
         "date": "2026-10-28",
-        "age_days": 65,
+        "age_days": 66,
         "stale": true
       },
       {
@@ -469,7 +469,7 @@
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1JUZzFWSDBpelQwaEVsc0FqQ3ljXzhHWElLRGl4NEx5Qi0tQ2QxTGM2SHpZeEYwaHJjSWc5RC1kUDF1Y3gwaFVhNFVxTUhmU25QaE9KX21aejhjc2xPWHRGVmozWS1tcDJRTXpSR1RPR1pwVUh5RW5yenpZSG1lYkhyOVR1eUhPb2dRWGRnVWQxcHNwWEdBRHdJTjVuYXRvYWF1WVBkdURudTZybjZzd3lwN0VwTmZFNTc5UEFaeU1pMGpaRU5BRkVmZHk1dDEzcWZCSGR2amdRemI5NXJza2tsVUE1QQ?oc=5",
         "published_at": "2026-08-18T07:00:00Z",
         "date": "2026-08-18",
-        "age_days": 136,
+        "age_days": 137,
         "stale": true
       },
       {
@@ -499,7 +499,7 @@
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWJoR3hobWtrM3hLbWozYVRGQ3pqbkxmMjhyekhfaS13U3lxbnFyclZiblVRZHVQWkxjRU9zNS14ZFRNT1VCT0JNVkhKUzFrblpFRWl6UGFrQzRHZ2s3ZXdDODVtUUxVYUs3U3FyNk1EajlPdDhRbnluSmRZYUEzRU5LcDhJR3dSUXc2aEIwOVpnOVNLc0E?oc=5",
         "published_at": "2026-05-05T07:00:00Z",
         "date": "2026-05-05",
-        "age_days": 241,
+        "age_days": 242,
         "stale": true
       },
       {
@@ -509,7 +509,7 @@
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT0w2ZDFqeWwya2xWak9iaXFQQnVKRzBVQ3V1Z3Z4RzVzcXgxWXR4cUZTX3M3dVExNFRya0Zjd0FJSUVKZDdJV2tMcEJKd3RyMnFLUzFscGdVLU5HSDJldjNLVkhBVkhkM3lxUGdGd1lfYURwWm5xWVU1Ry1aNDRyV1JpZkFiRDQ3Yl9CNUF1VmtYMEYyNkMxWlZOQXhmSWZEVHlJLTZ4dUhlZF9ZNnJ1Mlp5ZS1ySUZmTlJHSW05Zl84U0drOUQ5Y3NMQTBQcUd6N2RWdlpZMHYzWEU?oc=5",
         "published_at": "2026-04-23T07:00:00Z",
         "date": "2026-04-23",
-        "age_days": 253,
+        "age_days": 254,
         "stale": true
       },
       {
@@ -519,7 +519,7 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uY0FOTXVvNmNIOTBGamNuLXZkNmtsUGktc0VwQlc5eXBsMG12a25pdUtPZDVXVHQwdlFoSE9VVloyRkNCWm4tZHhOMy15ZG13QXllQUloaTBQX0w5eGhrUkVwejcydw?oc=5",
         "published_at": "2026-04-09T07:00:00Z",
         "date": "2026-04-09",
-        "age_days": 267,
+        "age_days": 268,
         "stale": true
       },
       {
@@ -529,7 +529,7 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWZ0MVdBRTJyWFZGYzU4M1lBWE9paWhFZlhhQmNRS1F3bmIxZ1ozc0g0THowaWw1bW1PMVhOSk9rRUhGcEczSHo3S1pUUGFqWXl4RThKdmtzTEowRExCbHU0V2lOY3ZGWUtsYXpYLXdJQml3SC1KbHUzSVlFVlotbVlyTjQxQ0ZtWEhrWUxCeWhpTzR5N1M5WklhVHkxZmItcGFvcw?oc=5",
         "published_at": "2026-04-08T07:00:00Z",
         "date": "2026-04-08",
-        "age_days": 268,
+        "age_days": 269,
         "stale": true
       }
     ],
@@ -636,7 +636,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:35:28.427231Z",
+    "generated_at": "2027-01-02T09:08:42.779344Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

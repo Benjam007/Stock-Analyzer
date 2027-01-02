@@ -12,8 +12,8 @@
   ],
   "value_traded": 479199711.5,
   "market_cap": 9550277488734.6,
-  "rsi": 99.7871942529461,
-  "volatility": 9602.497445677047,
+  "rsi": 99.39893028876166,
+  "volatility": 10144.859989630335,
   "recommendation": "Research deeper",
   "overall_rating": 5,
   "technical_score": 5,
@@ -24,31 +24,56 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## SEPLAT research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 15,918.60\n- RSI-14: 99.79; annualised volatility: 9,602.50%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 479,199,711.50\n\n### Fundamental evidence\n- Price: NGN 15,918.60 (sources kobo: 15918.6; ngn_market: 15918.6, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 31,218.00 | Value traded NGN: 479,199,711.50\n- Market cap NGN: 9,550,277,488,734.60 | Shares outstanding: 599,944,561.00\n- Sector: OIL AND GAS | 52wk range: 5,610.00 - 16,500.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Tony Elumelu Takes over as Seplat Energy chairman Following Udoma's Retirement\n- Google News \u00b7 2027-01-01: Seplat Energy Welcomes Tony Elumelu as New Board Chairman\n- Google News \u00b7 2027-01-01: Tony Elumelu Assumes Office as Seplat Energy Chairman After Raising Stake to 22.05%\n- Google News \u00b7 2026-12-31: Seplat Completes $281.6m Sale of 10% Stake in NNPC JV Assets\n- Google News \u00b7 2026-12-21: Nigeria: NNPC, Seplat Hand Over $6.16m Airstrip, Three Aircraft To Air Force\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nSeplat Energy Plc is trading near its 50\u2011day and 200\u2011day moving averages at NGN\u202f15,918.60, but the RSI of 99.4 signals extreme over\u2011bought conditions. Technical indicators are otherwise flat (MACD = 0) and historical volatility is astronomically high (>10,000%). Fundamental data are sparse \u2013 market\u2011cap and share count are known, but earnings, dividend coverage, and book value are missing from the feed. Recent headlines are dominated by a high\u2011profile governance change (Tony\u202fElumelu becoming chairman) and a $281.6\u202fm sale of a 10\u202f% stake, both of which are generally viewed positively. Given the mixed technical picture, limited fundamentals, and elevated risk, a deeper dive is warranted before any trade idea is formed.\n\n---\n\n### Technical Setup  \n- **Current price:** NGN\u202f15,918.60  \n- **20\u2011day SMA:** NGN\u202f1,294.25 (far below price)  \n- **50\u2011day SMA / 200\u2011day SMA:** Both equal current price (flat support)  \n- **RSI\u201114:** **99.4** (extreme over\u2011bought)  \n- **MACD:** Line\u202f=\u202f0, Signal\u202f=\u202f0, Histogram\u202f=\u202f0 (no momentum signal)  \n- **30\u2011day range:** Low\u202fNGN\u202f477.50 \u2013 High\u202fNGN\u202f15,918.60 (price at 30\u2011day high)  \n- **Annualized volatility:** **10,144.86\u202f%** (very high)  \n\n**Interpretation:** The price is perched at a 30\u2011day high with an RSI indicating a likely short\u2011term pull\u2011back. The flat MACD provides no directional bias, and the massive volatility suggests large price swings. No clear entry, target, or stop\u2011loss can be justified from the deterministic data alone. **Entry/Target/Stop:** **N/A**\n\n---\n\n### Fundamental Health vs. Sector  \n- **Market cap:** NGN\u202f9.55\u202ftrillion (large\u2011cap within Nigerian oil & gas)  \n- **Shares outstanding:** ~600\u202fmillion  \n- **Sector:** Oil & Gas (subject to commodity cycles, regulatory risk, and geopolitical factors)  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the supplied feed.  \n\n**Verdict:** While the company sits in a capital\u2011intensive, cash\u2011generating sector, the absence of key financial metrics prevents a robust valuation or health assessment. The recent $281.6\u202fm stake sale could provide liquidity but also signals a reduction in ownership. **Fundamental rating:** **Insufficient quantitative depth** \u2013 further review of NGX filings is required.\n\n---\n\n### Sentiment & Market Narrative  \n- **Governance:** Tony\u202fElumelu, a well\u2011known Nigerian entrepreneur and philanthropist, has taken the chairmanship, raising his stake to 22.05\u202f%. This is being framed as a confidence boost and could attract institutional interest.  \n- **Capital actions:** Sale of a 10\u202f% stake in the NNPC joint\u2011venture for $281.6\u202fm indicates asset monetisation and potential cash generation.  \n- **Corporate citizenship:** Multiple donations of an airstrip and aircraft to the Nigerian Air Force have generated positive PR.  \n\nOverall sentiment is **moderately bullish** on the narrative of stronger leadership and cash\u2011raising, but the technical over\u2011bought condition tempers enthusiasm.\n\n---\n\n### Risk Warnings & Guidelines  \n- **Volatility:** Historical volatility >10,000\u202f% implies the stock can swing dramatically in short periods.  \n- **Technical over\u2011bought:** RSI near 100 suggests a near\u2011term correction is plausible.  \n- **Fundamental opacity:** Lack of earnings, cash\u2011flow, and valuation metrics increases model risk.  \n- **Liquidity:** Average daily volume \u2248\u202f31\u202fk shares; sizable positions may impact price.  \n\n**Guidelines:**  \n1. **Position size:** Limit exposure to \u2264\u202f2\u202f% of portfolio capital.  \n2. **Execution:** Use limit orders and consider scaling in/out to mitigate slippage.  \n3. **Stop\u2011loss:** If a trade is later initiated, place a tight stop (e.g., 5\u202f% below entry) given the over\u2011bought signal.  \n4. **Monitoring:** Track upcoming NGX filings for earnings, dividend, and balance\u2011sheet data; watch for further news on the new chairman\u2019s strategic plans.  \n\n---",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
+      "Date": "2026-06-01T00:00:00",
       "Close": 570.04,
       "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-06-02T00:00:00",
       "Close": 565.07,
       "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
+      "Date": "2026-06-03T00:00:00",
       "Close": 574.02,
       "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
+      "Date": "2026-06-04T00:00:00",
       "Close": 566.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
+      "Date": "2026-06-05T00:00:00",
       "Close": 566.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 568.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 564.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 554.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 550.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-12T00:00:00",
+      "Close": 542.0,
       "Volume": 0.0
     },
     {
@@ -112,31 +137,6 @@
       "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 568.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 564.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 554.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 550.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 542.0,
-      "Volume": 0.0
-    },
-    {
       "Date": "2026-12-31T00:00:00",
       "Close": 15918.6,
       "Volume": 31218.0
@@ -145,8 +145,8 @@
   "technical": {
     "history_days": 23,
     "returns_pct": {
-      "1d": 2837.01,
-      "7d": 3083.72,
+      "1d": 2997.0,
+      "7d": 3093.3,
       "30d": null,
       "90d": null
     },
@@ -157,7 +157,7 @@
       "support_90d": 3233.74,
       "resistance_90d": 0.0
     },
-    "atr_14": 11.642857142857142,
+    "atr_14": 16.321428571428573,
     "volume_latest": 31218.0,
     "volume_avg_20": 31218,
     "drawdown_from_90d_high_pct": 0.0,
@@ -168,36 +168,71 @@
     ],
     "series": [
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 570.04,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 565.07,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 574.02,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 566.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
         "close": 566.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 568.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 564.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 554.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 550.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-12",
+        "close": 542.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
@@ -269,54 +304,19 @@
         "date": "2026-06-26",
         "close": 499.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 533.0815,
         "sma_50": null
       },
       {
         "date": "2026-06-29",
         "close": 500.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 529.5795,
         "sma_50": null
       },
       {
         "date": "2026-06-30",
         "close": 514.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 568.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-09-06",
-        "close": 564.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 554.0,
-        "volume": 0.0,
-        "sma_20": 529.1814999999999,
-        "sma_50": null
-      },
-      {
-        "date": "2026-11-06",
-        "close": 550.0,
-        "volume": 0.0,
-        "sma_20": 528.1795,
-        "sma_50": null
-      },
-      {
-        "date": "2026-12-06",
-        "close": 542.0,
         "volume": 0.0,
         "sma_20": 527.026,
         "sma_50": null
@@ -333,11 +333,11 @@
     "sma_20": 1294.2549999999999,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 99.7871942529461,
+    "rsi_14": 99.39893028876166,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 9602.497445677047,
+    "volatility_pct": 10144.859989630335,
     "support_90d": 477.5,
     "resistance_90d": 15918.6,
     "low_30d": 477.5,
@@ -416,7 +416,7 @@
         "title": "Tony Elumelu Takes over as Seplat Energy chairman Following Udoma's Retirement",
         "source": "Google News",
         "publisher": "Nigeria Communications Week",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3ZNVWdobVBCbWZxWnhmYmN0WkphZHFrUUM2aEdVUmdDSTcwd0otc1JrMk82RnR1aXJxbUNkSExITXRwMmp0OURJeFZ6VnFEbzZOejk1M0x3em9zVUQ1cC1yTlBuZjBrTm01eDRXY05MNElPSUYyd2ZfcXlmdXpnRFhBc1VmVm9icS02dkdLRjVDdExmWHAtV3lNcWFaM21EeW4zdXUwQmdCRWl5Mk9nWjV3bXRXQWl1YVRIMXJkUWJnQV9YSkRfYQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRDlNaFM5MDlYOEVYZDFyQk5yWmEtYlpzNjFQNWlSNEFYOEJKb1JDaUNrNmRyN2dueVVvZ1NzY1pnSXhPaGYzQjc5SmhOQmFtWmZqaS03Tk9EVFhxSTZTVU9MYktFbnlQSE1pc3JSc3RFZmpsdXlUZUdDOFNUSk9iWUV1SlpZRFRkdXlWbUVDemIzb3owLTRycDl0emdoVkd5d0hjYl9FNW9PREFsa0xwSVU2Mjh0VTlwWGc?oc=5",
         "published_at": "2027-01-01T23:16:54Z",
         "date": "2027-01-01",
         "age_days": 0,
@@ -459,7 +459,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1NYNmhHRjc5emRpOFRUdVA5ZG13WXlzWmR3N01kWm1WdmJld3AyS29OSzVCZEFKbjBzUHpiVktvY1NsbzlmY0lrbXlvYlEzQ3ZYUlJKZWdMamZrSGh1UXFRUHlhdGR0Um9kNDlqN2hmY1pVSDNta2tUZThfOUl1UUNfU1EyMmJod09LNGFnVnZreEFqVnBmNkpUWVhDMkNiLVppQXcyVl9JUQ?oc=5",
         "published_at": "2026-12-21T08:00:00Z",
         "date": "2026-12-21",
-        "age_days": 11,
+        "age_days": 12,
         "stale": false
       },
       {
@@ -469,7 +469,7 @@
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdF9TYVd6QmhEVTFTandDUVRyblBtc3VhYlZjcUl0dlRnV0dVdWozQXNmZDRlY09yUUtPZFh0QzJNN1BrLWlXZlZaZG1rQkl5Y0dwcEF6Z0dTVUpSNlduMDVTRS14aHBQZFVOUzdGR2pXVlVrQlRUSWlmaTRBTXkwV3pB?oc=5",
         "published_at": "2026-12-21T08:00:00Z",
         "date": "2026-12-21",
-        "age_days": 11,
+        "age_days": 12,
         "stale": false
       },
       {
@@ -479,7 +479,7 @@
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGl5NURCcDJYYzY1VVREU29pM3JUQk5ObC1rck5fQ0FvYnpYd2RySWJTYmFIc3dLZGlwalZaTHdILWhRSUxqTWg5MldYTjlZaHFOQjM2a25XeDFMVklXU2dmZlVXU01IWk5icUU4SzZrVUptdkNYSTNUaXN2RXNDempnd0JiMnZ1VElYR0FxVmtpWlNfTEpQaDFtUldNU3VVaUhvcHRfRHloMEplY0JVSkhKeVVpanVkLUxocDNza0hzX1AzSUEtV3pfUlMySExnYTFoYXJ4enNaWEdHNV92ODMxLTJveXc?oc=5",
         "published_at": "2026-12-21T03:24:53Z",
         "date": "2026-12-21",
-        "age_days": 11,
+        "age_days": 12,
         "stale": false
       },
       {
@@ -519,7 +519,7 @@
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM09qVkFxOXpUT1MzTG5OOXh1NmdpbG4weWwxMk1UTTBvWnEyUzRNSnBSdlJIMm1vcnVMR3dsYjA0cDJpS2FkWjRZLUtiRUZsYVpEb09fbFVUNUJHYlRtUHJEekFCN0Z5aU9Oc1NjbWFWOVJSWHp6cncyb3h4bHJ3ekt0ZVhVQQ?oc=5",
         "published_at": "2026-12-20T08:00:00Z",
         "date": "2026-12-20",
-        "age_days": 12,
+        "age_days": 13,
         "stale": false
       },
       {
@@ -529,7 +529,7 @@
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM2NBbjJGcGdfYnRSS2xfdFdSelVqQ0RpMmgySGRBRmFwR2lJTkVqWDA3cGxVMEs2NkQ4VWprYXRGNHozanlUMHdRMlRwUk01VC0zbVc4UTlrLUhiWVMtNDR6SWZkR2M4TmlxczM0d21TNm1DR21vTXRkOGcxaEYxOThGZ0FmTGMwN1hJa2hCN09ZdmM1RDlCUEd0Z292dw?oc=5",
         "published_at": "2026-12-20T08:00:00Z",
         "date": "2026-12-20",
-        "age_days": 12,
+        "age_days": 13,
         "stale": false
       }
     ],
@@ -578,7 +578,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:36:18.261697Z",
+    "generated_at": "2027-01-02T09:12:00.078501Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

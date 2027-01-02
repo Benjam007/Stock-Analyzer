@@ -24,30 +24,50 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## DANGCEM research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 1,309.70\n- RSI-14: 93.59; annualised volatility: not available\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,388,690,985.00\n\n### Fundamental evidence\n- Price: NGN 1,309.70 (sources kobo: 1309.7; ngn_market: 1309.7, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 1,177,625.00 | Value traded NGN: 1,388,690,985.00\n- Market cap NGN: 22,099,300,551,034.70 | Shares outstanding: 16,873,559,251.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 635.00 - 1,490.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-27: Dangote Cement Plc: A Visit to Obajana Plant\n- Google News \u00b7 2026-12-22: Dangote Cement Plc Q1 2026 Unaudited Financial Statements for the Period Ended 31st March, 2026\n- Google News \u00b7 2026-10-29: CardinalStone: Dangote Cement PLC: Pricing Uplift and Lower Interest Cost Drive Earnings Expansion\n- Google News \u00b7 2026-10-28: Dangote Cement Profit Surges as Nigeria Firm Eyes London Listing\n- Google News \u00b7 2026-10-28: Dangote Cement Plc (DANGCE.ng) Q32026 Interim Report\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "# Dangote Cement Plc (DANGCEM) \u2014 Research Memo\n\n### 1. Executive Summary\n* **Research Label:** **Research deeper**\n* **Summary:** Dangote Cement Plc represents one of the largest market capitalizations on the Nigerian Exchange (NGX) at approximately NGN 22.10 Trillion. While fundamental news headlines point to earnings expansion driven by pricing uplift, lower interest costs, and a potential London dual listing, current technical feeds show pronounced anomalies (flatlined long-term moving averages, inactive MACD, and an extreme RSI of 93.59). Given the absence of certified earnings multiples and book values in the current automated feed, alongside anomalous technical artifacts, immediate capital deployment is unwarranted until filings and data feeds are reconciled.\n\n---\n\n### 2. Technical Setup\n* **Current Price:** NGN 1,309.70\n* **Moving Averages:** \n  * 20-day SMA: NGN 301.42\n  * 50-day SMA: NGN 1,309.70\n  * 200-day SMA: NGN 1,309.70\n* **Momentum & Volatility:**\n  * RSI (14-day): 93.59 (Extremely overbought / indicative of data distortion)\n  * MACD: 0.0000 across Line, Signal, and Histogram\n  * Annualized Historical Volatility: Not Available (`not available%`)\n  * 30-day Range: NGN 0.00 \u2013 NGN 1,309.70\n* **Technical Verdict:** The technical feed presents significant baseline artifacts\u2014evidenced by the 50-day and 200-day SMAs exactly matching the last price, an artificial zero-value 30-day low, and flat MACD indicators. Because the deterministic metrics do not reflect an organic, validated pricing curve, specific trade levels cannot be defended.\n* **Actionable Levels:**\n  * Entry Range: N/A\n  * Target 1: N/A\n  * Target 2: N/A\n  * Stop Loss: N/A\n\n---\n\n### 3. Fundamental Health vs. Sector\n* **Sector:** Industrial Goods\n* **Scale & Capitalization:** Market capitalization stands at NGN 22,099,300,5",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
+      "Date": "2026-06-01T00:00:00",
       "Close": 0.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-06-02T00:00:00",
       "Close": 0.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
+      "Date": "2026-06-03T00:00:00",
       "Close": 0.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
+      "Date": "2026-06-04T00:00:00",
       "Close": 0.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
+      "Date": "2026-06-05T00:00:00",
+      "Close": 0.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 0.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 0.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 0.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
       "Close": 0.0,
       "Volume": 0.0
     },
@@ -112,26 +132,6 @@
       "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 866.7,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 866.7,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 866.7,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 866.7,
-      "Volume": 0.0
-    },
-    {
       "Date": "2026-12-31T00:00:00",
       "Close": 1309.7,
       "Volume": 1177625.0
@@ -141,57 +141,85 @@
     "history_days": 22,
     "returns_pct": {
       "1d": 51.11,
-      "7d": 36.0,
+      "7d": null,
       "30d": null,
       "90d": null
     },
     "distance_pct": {
-      "sma_20": 175.87,
+      "sma_20": 334.51,
       "sma_50": null,
       "sma_200": null,
       "support_90d": 51.11,
       "resistance_90d": 0.0
     },
-    "atr_14": 11.499999999999975,
+    "atr_14": 2.299999999999995,
     "volume_latest": 1177625.0,
     "volume_avg_20": 1177625,
     "drawdown_from_90d_high_pct": 0.0,
     "interpretation": [
-      "Price is 175.87% above SMA20",
+      "Price is 334.51% above SMA20",
       "RSI overbought zone (>70): chase risk",
       "Range position: 100% of 90d support-resistance range"
     ],
     "series": [
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 0.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 0.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 0.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 0.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
+        "close": 0.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 0.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 0.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 0.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
         "close": 0.0,
         "volume": 0.0,
         "sma_20": null,
@@ -271,54 +299,26 @@
         "date": "2026-06-29",
         "close": 963.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 192.6,
         "sma_50": null
       },
       {
         "date": "2026-06-30",
         "close": 866.7,
         "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 866.7,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-09-06",
-        "close": 866.7,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 866.7,
-        "volume": 0.0,
-        "sma_20": 365.94,
-        "sma_50": null
-      },
-      {
-        "date": "2026-11-06",
-        "close": 866.7,
-        "volume": 0.0,
-        "sma_20": 409.275,
+        "sma_20": 235.935,
         "sma_50": null
       },
       {
         "date": "2026-12-31",
         "close": 1309.7,
         "volume": 1177625.0,
-        "sma_20": 474.76000000000005,
+        "sma_20": 301.41999999999996,
         "sma_50": null
       }
     ],
     "current_price": 1309.7,
-    "sma_20": 474.76000000000005,
+    "sma_20": 301.41999999999996,
     "sma_50": null,
     "sma_200": null,
     "rsi_14": 93.58982892888835,
@@ -411,33 +411,23 @@
         "stale": false
       },
       {
-        "title": "Dangote Cement Plc Q1 2026 Unaudited Financial Statements for the Period Ended 31st March, 2026",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFVFX3hwX0FqOEstc3lXdTEwai1qdkRaQkNnbVhZQ05XN3Z5T3RJVkpKWEs4ZDBWdnN6ZTVDTGsyTy0wSUhBSXk3ZTM3SkFxNjk5Rkw0SEh4WTdIcUdtX3V0ZTc4WE9oOWlzRGQteTNySEFoc2JjY0E0Q1JqWUphQjBOa0JLZlQ0UFoyNUJNTmh5ejY3WFlrQXRKRFY0UWxXNlRqbGl5UlpIQXNGYmlqNWJ2VFFEU2V0NzdGanBCeVdqTjhyeWc?oc=5",
-        "published_at": "2026-12-22T08:00:00Z",
-        "date": "2026-12-22",
-        "age_days": 10,
-        "stale": false
-      },
-      {
         "title": "CardinalStone: Dangote Cement PLC: Pricing Uplift and Lower Interest Cost Drive Earnings Expansion",
         "source": "Google News",
         "publisher": "Proshare",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdS1UMnR0bGtPS1ZKZHVGcUs3VW5oXzBPUlNUTFM4ek42WnBNM0ZNN2M3VDdOMmY3MmpSNVFqRFlHbHhqYzF4RjhlNXpQRERFT1BJZ1lzaVRMT0Z4UERhMmpZalcwUDVScHpUQjdsZDVmNWlrSlNpbVVhNGhNbFYyS2pWQThYZm9oNm9IYS10N05VQ0pQNktWSWE2WEFJWGZGdkVicnZsV0NDanUwRWJ6MDRCVDMtWjlaTFdxWjhwYl9TeElEMWZkZg?oc=5",
         "published_at": "2026-10-29T07:00:00Z",
         "date": "2026-10-29",
-        "age_days": 64,
+        "age_days": 65,
         "stale": true
       },
       {
         "title": "Dangote Cement Profit Surges as Nigeria Firm Eyes London Listing",
         "source": "Google News",
-        "publisher": "Bloomberg",
+        "publisher": "Bloomberg.com",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZE9Ma3pjTEJCdERwWURmVFRrSzVIQzFjZmtCbXpoNUdtVmZKU1BZS2pVWlZNZjZ0Mzhua0wtYlVFN3VJWmdCWjVHMVprT05YMnM4d2JhMHdIcTNnRWlwNHVDVjZGdHF4QmxwRlZ0czgxUEJtYTBwSzJIbUFsRVpFR1IyRUdvRTR0YjI3ZVdZSVJfN19xR3ZJTzZKS0R5SmpGN244alREaHZZUVRoTERJV1JiQmx6QQ?oc=5",
         "published_at": "2026-10-28T07:00:00Z",
         "date": "2026-10-28",
-        "age_days": 65,
+        "age_days": 66,
         "stale": true
       },
       {
@@ -447,7 +437,7 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5acHVFM1dvRmdMaElQZ09YcldQRWZuclZTZ0txOGJhOHBKVnBEVzVHUzR0OXVpZUh0N1l1NWJZZE9oNXk2ZnY3VXF4bkRVWWhVX1VxQmd5c3cteWxaMms4ZDdaQlN0ZGRDamdqTg?oc=5",
         "published_at": "2026-10-28T07:00:00Z",
         "date": "2026-10-28",
-        "age_days": 65,
+        "age_days": 66,
         "stale": true
       },
       {
@@ -457,7 +447,7 @@
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmkwYl9DckZQcFRtQ0gzX3hDcUxNbmRWQVg0YnFOOFdQcElMdEUxMlhGdlV6Rjk4QS12ZlNMekNVWTVpWS1VVVAyTEE2cXI5a0tfR0Fhazdlbko1ak1zWnh1VURNNmVzNWJjLUdEbnN6ejUtUEhlclQ3N3cyREY0TlZpdExFWjNoZG1NbWpZQV9HdXlnREM1dmtUa0lUZw?oc=5",
         "published_at": "2026-10-27T07:00:00Z",
         "date": "2026-10-27",
-        "age_days": 66,
+        "age_days": 67,
         "stale": true
       },
       {
@@ -467,7 +457,7 @@
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDAzenhWamxyR0JXbldCUENhU1BUUlUycDdPS0k4ME9HTU9QcWo2dUNQVjllNU9DMkF5VUhnOWtSTGR2X2g4eFdDaTNEVGM4aVM0cjNTd2IzcVVET3ZJRVdsWmdNTGZES2lHRWM1UTlLMGx0eldRVUNRT0ZDeHpQc01PQ1lwazNpOEdvYTRqbl9OZXF3SkRVUTNHbi03V2o0REo4cUZCOFkzWENEMjQzcHcyOA?oc=5",
         "published_at": "2026-10-21T07:00:00Z",
         "date": "2026-10-21",
-        "age_days": 72,
+        "age_days": 73,
         "stale": true
       },
       {
@@ -477,7 +467,7 @@
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUNFdVpHWWhhM0RkS3Z4c1U3VnB0RG5YdWhmeGhpRHJTNElvSjlOZXZieFo4U2FZbWtvb3c1RXlldDN4S3JRa0FEU0xlLTc5MHFEN3ZqOWdYWi1xZVJwMDM4SHM1N1p6enVKcktfUjRPeWlwSU1ac0FWSDFJQUltTXV5M1N2VWVqcGZMTW1yWnBrZVdteTFYOFVEOWp5QQ?oc=5",
         "published_at": "2026-09-03T07:00:00Z",
         "date": "2026-09-03",
-        "age_days": 120,
+        "age_days": 121,
         "stale": true
       },
       {
@@ -491,23 +481,13 @@
         "stale": true
       },
       {
-        "title": "Dangote Cement Plc H1 2026 Results: Record Profit, Higher Margins and a Swing to Positive Net Cash",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNS3lVQmtBUlo4elQ5OTJ4Q3RrOHNlSjBsZFhUUHBDRXZKUU9EVml1N1JTNHhWcXA5Vy1oWUhpSHcxMW9oZnpyV1hHd1hiNHNPbFN1cUVWeFo2WEl2MGRlQUxvVEVsMEVKdnZDQVFZX1R2elRKZ19CUlhSaGN5TzZBZ1VfZVUtNzlmeGpVb29DQS1TNU9FX3pVVlR0ZTRpRVdKeFpweVJuV21nenV0R29XaVhoQy1fUFJGU0I4c2ljY0JCMTBsVXdOd1BKV3YzVlJYMy1qMFIzMXhkZ2hueWpJMGRBTlBSb2N4cHE4akY5NmlFbjVvSW9GUllWYjNMSEJUU29MeDBSamkyMU01TzVhZFF3?oc=5",
-        "published_at": "2026-08-11T07:00:00Z",
-        "date": "2026-08-11",
-        "age_days": 143,
-        "stale": true
-      },
-      {
         "title": "Dangote Cement Plc (DANGCE.ng) HY2026 Interim Report",
         "source": "Google News",
         "publisher": "AfricanFinancials",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80RVRfM2czWUJGQ0FKbTdTMWhHR1JUaDhxbWNpMEdfSERLcU03Sk55T1pzeFhhZHRRWk43YUU4NmVhR3h0M0hLblcwb1A4bFZ3X2ZELW9BbzhCc3ZIRi1ubm01VFdEOHUxc1VNVA?oc=5",
         "published_at": "2026-07-30T07:00:00Z",
         "date": "2026-07-30",
-        "age_days": 155,
+        "age_days": 156,
         "stale": true
       },
       {
@@ -517,28 +497,49 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lcVBjNVRXNGwyZFVlMVM3eXZWeWtnbmlvNXpWaGFHT2xKRDUyRnExRUhkZWVVMkN2RkhGNkZpX0pzcDBBeVYtdG00N29jWll0S200cmhCTGtsZ0VCcTVMeDY1UXZjX3F2emEybQ?oc=5",
         "published_at": "2026-04-30T07:00:00Z",
         "date": "2026-04-30",
-        "age_days": 246,
+        "age_days": 247,
+        "stale": true
+      },
+      {
+        "title": "DAN2034S1 Bond Yield and Price \u2014 NSENG:DAN2034S1",
+        "source": "Google News",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zMjJWN3d1YjdoQkpISkY3dkVYZlZIZHNPbVFKTTgtamhsdkt0RXBHREVRQUZVTGRnYlFGZnhqNU1QYnBLWTJ6ZXMzdHZBYTZPQS1PSWhuT3VIUkp5Yy1QelJR?oc=5",
+        "published_at": "2025-11-08T21:57:43Z",
+        "date": "2025-11-08",
+        "age_days": 419,
+        "stale": true
+      },
+      {
+        "title": "Dangote Cement Plc Unaudited Financial Statement for the Period Ended 30th September 2025",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUFGUVZrbnRDd0laOWhvNGtkeUs0VTdQUGFTcDdCQWo5Ull1V2d4LU5uTjBJVWIyMzdGRFNxSkRPZGtyV3F2UkNhU2ExMG5xS1BWM0gtUDNCZHdPak56S0REcWdQdTZmckFlTEpydGRMc1pOek1odHB1ZGFldVl1ZUJpaklvbnRNWk5rTG5DT25KNUpVdHVXejRjenlDcFVjc3FOVGt4NndpQjF4RnFTN2JDbGVneUx1YVE?oc=5",
+        "published_at": "2025-10-28T07:00:00Z",
+        "date": "2025-10-28",
+        "age_days": 431,
         "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 2,
+    "fresh_headline_count": 1,
     "latest_headline_date": "2026-12-27",
     "stale": false,
-    "stale_headline_count": 10,
+    "stale_headline_count": 11,
     "undated_headline_count": 0,
-    "tone_score": 5,
+    "tone_score": 3,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
       "AfricanFinancials",
-      "Bloomberg",
+      "Bloomberg.com",
       "Dabafinance",
       "Nigeria Communications Week",
       "Proshare",
-      "The Guardian Nigeria News"
+      "The Guardian Nigeria News",
+      "TradingView"
     ],
     "source_mix": {
       "Google News": 12
@@ -621,7 +622,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:35:47.090722Z",
+    "generated_at": "2027-01-02T09:10:28.876845Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

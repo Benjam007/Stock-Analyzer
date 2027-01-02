@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## ARADEL research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 1,051.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,570,498,373.30\n\n### Fundamental evidence\n- Price: NGN 1,051.00 (sources kobo: 1051.0; ngn_market: 1051.0, spread 0.00%, confidence Medium)\n- Change: 0.77% | 7d: 3.09% | YTD: not available\n- Volume (conservative): 1,499,226.00 | Value traded NGN: 1,570,498,373.30\n- Market cap NGN: 4,566,431,422,360.00 | Shares outstanding: 4,344,844,360.00\n- Sector: OIL AND GAS | 52wk range: 670.00 - 2,024.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-23: Aradel offered at half its peak as selling pressure persists in NGX midday trading\n- Google News \u00b7 2026-12-22: Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle\n- Google News \u00b7 2026-11-23: Aradel, Zenith Bank, NASCON top stock pick this week\n- Google News \u00b7 2026-11-23: Dangote Cement, Aradel Selloff Weighs on NGX as Heavyweights Lose Nearly 10%\n- Google News \u00b7 2026-11-22: FG\u2019s Reforms Push Combined Tax Expenses Of 30 Listed Firms Up 72% To N4.6tn In Nine Months\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## ARADEL research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 1,051.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,570,498,373.30\n\n### Fundamental evidence\n- Price: NGN 1,051.00 (sources kobo: 1051.0; ngn_market: 1051.0, spread 0.00%, confidence Medium)\n- Change: 0.77% | 7d: 3.09% | YTD: not available\n- Volume (conservative): 1,499,226.00 | Value traded NGN: 1,570,498,373.30\n- Market cap NGN: 4,566,431,422,360.00 | Shares outstanding: 4,344,844,360.00\n- Sector: OIL AND GAS | 52wk range: 670.00 - 2,024.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-23: Aradel offered at half its peak as selling pressure persists in NGX midday trading\n- Google News \u00b7 2026-12-22: Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle\n- Google News \u00b7 2026-11-23: Aradel, Zenith Bank, NASCON top stock pick this week\n- Google News \u00b7 2026-11-22: FG\u2019s Reforms Push Combined Tax Expenses Of 30 Listed Firms Up 72% To N4.6tn In Nine Months\n- Google News \u00b7 2026-11-19: Nigerian Exchange Sheds 0.40% as Aradel Closes Worst-Performing Stock\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -173,17 +173,7 @@
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjhnanQybWM3LVl3S0ZIeTNnM3hJX09YMXVEekR4ZlR5NlJlZ01FYzlzbVF2NHZCQzdGc0FselZ2RkJLT29DSnROWWM2bm1XcnZBM19WS2x5NVVjeEo1SzB5RjJCUnZoZFdpcy1lUjdrbUFlTnd5NWJBQWZGN01yTWlDTC1QNzJBbHRJX09yd0JDTFJmLXRUMFVyY0dvYXdMbHBsWFloX0gzRUtUamNYb1hXTzZNaE0?oc=5",
         "published_at": "2026-11-23T08:00:00Z",
         "date": "2026-11-23",
-        "age_days": 39,
-        "stale": true
-      },
-      {
-        "title": "Dangote Cement, Aradel Selloff Weighs on NGX as Heavyweights Lose Nearly 10%",
-        "source": "Google News",
-        "publisher": "Investors King",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVzdTd25yQlF5WEF0eDJhM2pNZGFiODZVM2MxVzByVFFHVlZwNjdnQjdvZTFFQkNFYV8weGJIOFJhWkdrVUxRYzU1T25tUGU2WHpBMmtlazNCMTVINzJSN2VrUnlIOTlMcm5KQUJDRzhDRjVUdWNPLXNZR0N5MV93RTAxSUY5WG9ON0g5cW12alFQcFgtc0lZenNaNDY0X0tQR3ZtMnZpODVxb3R0ODg4QjhR0gG3AUFVX3lxTE1EMlQyZ1FoYVRPeVh1TWIwSG1Tak9xREVLeFpzcFk2X1BpWjA3WXNGa2VfRV9tUmF3VUdBU3ViNmtYTEhTbDlxNEJoWl9fN3ZnbktzbzN3cmNKay1FVW9GdkttX0dhaW9PRm1jUXQ0aHVoQXJsN2xoYmFJZnRkcXNzTmVHQXl5OElRYVBEeWtMNVBwMG5Zbjd5MUEzenpFSmVrQjB5WWo1dWQ5VXVXR3V0aWx6SEx6SQ?oc=5",
-        "published_at": "2026-11-23T08:00:00Z",
-        "date": "2026-11-23",
-        "age_days": 39,
+        "age_days": 40,
         "stale": true
       },
       {
@@ -193,25 +183,25 @@
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2d5S0cyN0E3OG04dVhfQXppdldvMGR3bk4yTWN1cWhNZWVtM3BjR0VFcWdBeVNJZ0lQS3BiLU9ka3JOZGtIZlo3azBWRFJBUGc5cVhJU1NwaWw5YldxamVqODBDVHpiMUtGeUtHVmdPNGY1NE9kSWZtdF9hS3o2VjdleTJWWU5LQURSY1NCN0VOMms4ZjlZaUtBV05xcEd6d1FjLVRmVmVwNmFvOHFN?oc=5",
         "published_at": "2026-11-22T08:00:00Z",
         "date": "2026-11-22",
-        "age_days": 40,
+        "age_days": 41,
         "stale": true
       },
       {
-        "title": "Aradel Leads Losing Stocks on NGX, Shares Fall 10%",
+        "title": "Nigerian Exchange Sheds 0.40% as Aradel Closes Worst-Performing Stock",
         "source": "Google News",
-        "publisher": "Arbiterz",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKLUw4QzRpZ1JtVnpCc0k1TU5hSDRvejg0NUpfX0FSWFFGVWc4a2N6M2U5S0JUczRmUzZ1cmotTGxMeUpkVGxpeFptczMybkpDc05xU3FoRWRLclhEc0g1RGliMFNFaThnWEo4M09jcGVJcm85cm1fbERB?oc=5",
-        "published_at": "2026-11-18T08:00:00Z",
-        "date": "2026-11-18",
+        "publisher": "Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkxrRldyLU02YlEyUkRHOGFvOTdQTE1zTFJCOHROSlNqamcxNElaMGZ2Y3FoRVprWUZPLTRPcWI5cHU3Qjg2TGIwX21NQmlLbktOYVJnbFd0alFPMzA4NDcwdDJBZ3dWenA2cDExZDlsUk1IZ0dlbFB0WmZSUDdqNUtvQmlPSFRiNGlYVkFnQkpodjZ4YTdYWkNBU2ttOGZtUFpJ?oc=5",
+        "published_at": "2026-11-19T08:00:00Z",
+        "date": "2026-11-19",
         "age_days": 44,
         "stale": true
       },
       {
-        "title": "NGA, Aradel push for liberalised gas market",
+        "title": "Nigerian Gas Association Seeks Aradel Holdings Partnership To Advance Gas Sector Development",
         "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlMzlaNkh0ZGxWTU1rbjVmRnhwOUhxM1FYazBKbUZ5dmJzS0lHZE5URm0zTHpFX0tHNnhjNERIRlVsODdFTkdlakZ3RDJLZy1kRnRXTDJjdnFTQzdYUmU0alR6UzJReThkUEVIcnVFMzc?oc=5",
-        "published_at": "2026-11-12T08:00:00Z",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS05RUERvdVZRZU9Oa283MXlDYkkxU3NSVjRjd2dCeExzbG51NTF2QVBNNTNxVm1mWXV5LU5VZTg5WWZPT3JBdW5obmFpSEZpcl9uSzdSNU00alUyS0tNWDI5VDQyd2dLRDBaSXFlaGFrMmI1SDgwVDZCN1djbXlQVHVtZzE1dWJIeHJUOG9KaTNKSmRsdThGc1IwSlNtOGx6akNFQ1VaWTY5UlAtTHlZWmp3R21idw?oc=5",
+        "published_at": "2026-11-12T10:03:07Z",
         "date": "2026-11-12",
         "age_days": 50,
         "stale": true
@@ -223,7 +213,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmtsSHFNUXNYZkU0alYtZ0MtaWRySlo1NzRZSS0yX1g0MG0zX3BZTTVJOEJTN2JBOWU3NUltQl9qXzJzR2NaR21KVzBrNnVTbDd5QW9laW0tMGowcF9ibU9xMU10LVRIUUNsNVRtTjRGQ3V5YW5WZUZNU3ZlWkxmcExwbHF4eUZWVzQ0bzhHekZvZkJQaEJaUnNjV3I3YnlqbmlybkRtelc?oc=5",
         "published_at": "2026-11-05T08:00:00Z",
         "date": "2026-11-05",
-        "age_days": 57,
+        "age_days": 58,
         "stale": true
       },
       {
@@ -233,7 +223,17 @@
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUS0xS3lhVHBwSWFSUkI1N0Iyc2c0WkYzNDFBVEtLcUpBOE1wdkE3N0llREEtMzZWYktxVzM1LWpUMjVHVV9vTWVhOGRMLXFkc1VpdUdmYXFMakhTZ3BTQnFpLVRxNEF3cElrNUx3NmQ2Rm1HZ0kyTDh5aFlMTkpYcXFwNlRJY21jeWo1OVpBb2lVbGtUV1g4alF5VkU3TlRCSHRQMmVtTU1mQjU0b3pPYUpR?oc=5",
         "published_at": "2026-11-03T08:00:00Z",
         "date": "2026-11-03",
-        "age_days": 59,
+        "age_days": 60,
+        "stale": true
+      },
+      {
+        "title": "Aradel Holdings Delivers a Step-Change in Production and Cash as \u20a6529.1bn Renaissance Earnout Charge Cuts 9M 2026 Profit to \u20a643.3bn",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOdTFtV1VxbVdhSmkzUmNHLThDbUg5XzMxX080dFFNLUpFMlNqakhfRVJaNHozOWM5UF8xSzJsbUUwQTBJR0VRYUhHZEJkek1TOEhTdVU0bGtLNGNNdXUtdnJ4YzItMTlhd3RYSnA1YlNyQzZ6eEg0VVItZTBVQVNaMlM5VmxsVUQxTXI1eHFPLWhQZWJNSW1BYXpsSXl3X0ZXcUtjbmRrUjhta3lienRMLWs5bUZzUmNIZXB6UkVnTHJnV0dlOFp3Tm5Wc2hTRXUxODRNazJuUkUwZDI5anhfYXFQNW5oTFpYbS1FWkx6VHhNWVdxNDRVbEY4UU41cDFYY1gtYklETEJKTmxvWnJEOE9XY2k1d3VCa2l0eV9DckdzVVBwaW5NdERtQk5fUXZNSVdtTG9UcVhkOGo0ZVJXZA?oc=5",
+        "published_at": "2026-11-03T08:00:00Z",
+        "date": "2026-11-03",
+        "age_days": 60,
         "stale": true
       },
       {
@@ -243,7 +243,17 @@
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWozYlVZWUo3MC1KOF94Wjdvd0htZlhVanlHbEZnR2kzYWFVeUlDNEdFRl9kZ19DTFV5b2N2MW1FcW1XUGN0ODBMNUxuRG1fRTlpYWRHN285amh3a0hJS3d0OTBGb3dkSTVDRjB2N0VPVDRGN05zWnN6VEhubUV1NFdSeHdBWDFEeEM3UTFITDQtaTDSAZgBQVVfeXFMT19OV0FPV2JCZXBHMkljNjdRV0lXSkVfamFpZG5uck1pbXl6Y0dScUJWSTJaR0gySTlXRnZKNGVoY2NzZmFLOFFSLXNIb2xCb3pVajlQVHNCQjZRUmdlS3ltc1FnRGlxVkxnaVE5NzdQcXdGSWZkNFJvTU5kNnhhZnlaclM0OFBiUkJnR19icWp1UW9xa3l3enI?oc=5",
         "published_at": "2026-11-02T08:00:00Z",
         "date": "2026-11-02",
-        "age_days": 60,
+        "age_days": 61,
+        "stale": true
+      },
+      {
+        "title": "Market Capitalisation Down N210bn WoW on Profit-taking in Aradel, Others",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0tMdWk5cmVscFJWQlJERHd5eFZfaXZrR2YxZmVQS2hadzhtVU5mSnVLYW4xdDNpUnFQVzlZczBBbUNsMENXMEt1SmEzX1daREs3dXNHZU1BdGJ6SVd4NHFCb0pxYnFpRnBRa292dTU5T2tRYzB4X3I0UFhxdS1rNm8zVzJMX21ZMzY5c2JEUHNDVHp3VUlyVXRFaFdMQ2NJTDVKTktGeUZTWGVfclVfUA?oc=5",
+        "published_at": "2026-10-26T07:00:00Z",
+        "date": "2026-10-26",
+        "age_days": 68,
         "stale": true
       },
       {
@@ -253,17 +263,7 @@
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzk2QkxxZ0VlQXFpUWdBVGRnZjdwYnN1dmEyeTZ3amZXMGhJblo2Qmt6dTNhT054dFVXbUFmcE9DNERXNzJlYkstNG10X3lvTjd6M2pIVkU0bXBib3AwRTQ4LWt3dEZnaDZZTHpJMmM5ZlpYVkZFZlE1NVFhdmQ2S0kwTGs?oc=5",
         "published_at": "2026-10-15T07:00:00Z",
         "date": "2026-10-15",
-        "age_days": 78,
-        "stale": true
-      },
-      {
-        "title": "NGX extends rally for second day as Aradel, Oando lift market",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUVsMlY1bXlGYUtWbjh1THZIWk9aeVNWQ0llMmNlSEd4Z3RFT1hiUDZtNUhkeDlPcnZJNjZxTFRtckdjQnBHb3ZKY1F1dlJDY1VBbXNpVUtqMDJQc1p3SEdZeEhYSlI4ZEFyemFxOUJXazdXYklzM2Z2UTRRM3ZqRXN4RXNKY2tGYnVCUmw4ZGV2MGVoeXdVYUs0bFpqdw?oc=5",
-        "published_at": "2026-10-15T07:00:00Z",
-        "date": "2026-10-15",
-        "age_days": 78,
+        "age_days": 79,
         "stale": true
       }
     ],
@@ -273,19 +273,20 @@
     "stale": false,
     "stale_headline_count": 10,
     "undated_headline_count": 0,
-    "tone_score": -1,
+    "tone_score": 3,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
       "AfricanFinancials",
-      "Arbiterz",
       "Arise News",
-      "Investors King",
+      "Business Post Nigeria",
+      "LEADERSHIP Newspapers",
       "Nairametrics",
       "Premium Times Nigeria",
-      "Punch Newspapers",
+      "Proshare",
+      "THISDAYLIVE",
       "TheCable",
       "Tribune Online",
       "Vanguard News"
@@ -371,7 +372,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:37:59.125374Z",
+    "generated_at": "2027-01-02T09:13:06.822341Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

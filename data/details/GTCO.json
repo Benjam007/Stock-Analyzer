@@ -12,8 +12,8 @@
   ],
   "value_traded": 1830121080.6,
   "market_cap": 4203276394110.0,
-  "rsi": 39.610894940771125,
-  "volatility": 82.20684157909265,
+  "rsi": 31.244404654543573,
+  "volatility": 62.31521893604971,
   "recommendation": "Research deeper",
   "overall_rating": 5,
   "technical_score": 4,
@@ -24,31 +24,56 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nGTCO is trading at NGN\u202f115, exactly at its 30\u2011day low and below its 20\u2011day SMA (NGN\u202f129.7). The RSI (39.6) hints at modest oversold pressure, but the MACD is flat and annualized volatility is extremely high (\u2248\u202f82%). Fundamental data are limited to market\u2011cap and share count; earnings, dividend coverage and book value are absent. Recent news is a mix of promotional events (Food & Drink Festival, Google Pay launch) and a notable profit decline, yielding an ambiguous market narrative. Given the data gaps and elevated risk, a deeper dive is warranted before any positioning.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f115.00  \n- **20\u2011day SMA:** NGN\u202f129.70 (price 11% below)  \n- **50\u2011day & 200\u2011day SMA:** NGN\u202f115.00 (price at SMA)  \n- **RSI\u201114:** 39.61 (near oversold threshold)  \n- **MACD:** Line\u202f=\u202f0, Signal\u202f=\u202f0, Histogram\u202f=\u202f0 (no clear momentum)  \n- **Annualized Volatility:** 82.21% (very high)  \n- **30\u2011day range:** Low\u202f=\u202f115.00, High\u202f=\u202f136.00  \n\n*Interpretation:* The price is sitting at the bottom of its recent range and under the short\u2011term SMA, suggesting bearish short\u2011term bias. Lack of momentum signals and extreme volatility advise against setting concrete entry, target, or stop\u2011loss levels at this stage. **Entry/Target/Stop:** **N/A**\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.20\u202ftrillion (large\u2011cap within Nigerian Financial Services)  \n- **Shares outstanding:** 36.55\u202fbillion  \n- **Sector:** Financial Services \u2013 generally resilient but sensitive to macro\u2011economic conditions and regulatory shifts.  \n\n*Missing data:* No disclosed earnings, P/E, dividend yield, or book\u2011value metrics. Without these, valuation and profitability assessment remain incomplete. The company\u2019s size suggests a baseline level of financial stability, yet the absence of key fundamentals limits confidence.\n\n**Verdict:** *Insufficient fundamental detail to form a definitive health judgment; proceed with caution.*\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive cues:** Multiple media pieces highlight GTCO\u2019s community\u2011focused initiatives (Food & Drink Holiday Edition, free stalls, Google Pay launch) and its inclusion among \u201ctop stock picks\u201d for the week.  \n- **Negative cues:** Headlines report a **N614\u202fbn profit drop** and note GTCO contributing to market\u2011wide sell\u2011offs.  \n- **Overall tone:** Mixed \u2013 promotional activities generate short\u2011term goodwill, but underlying earnings weakness tempers optimism.\n\n**Sentiment score:** Moderate (\u2248\u202f5/10).\n\n---\n\n**Risk Warnings & Guidelines**  \n- **High volatility** (\u2248\u202f82% annualized) can produce large intraday swings.  \n- **Liquidity:** Volume ~16\u202fm shares daily, providing reasonable execution but beware of slippage in rapid moves.  \n- **Data gaps:** Absence of earnings, dividend, and book\u2011value data hampers valuation and risk\u2011adjusted return calculations.  \n- **Position sizing:** Limit exposure to \u2264\u202f2\u20113% of portfolio capital on a single trade until further fundamentals are verified.  \n- **Execution:** Use limit orders near the current price; consider a tight stop if entering, but given the lack of clear technical support, a discretionary approach is advised.  \n- **Monitoring:** Watch for upcoming earnings releases, regulatory filings, and any change in the profit trajectory.\n\n---",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nGTCO is trading at NGN\u202f115, well below its 20\u2011day SMA (NGN\u202f129.7) and at a 30\u2011day low, while the RSI (31) signals oversold conditions. Volume has surged in recent weeks and the brand enjoys strong media coverage around its Food & Drink Festival and digital initiatives. However, critical fundamentals (earnings, P/E, dividend yield, book value) are absent from the data set, preventing a robust valuation or credit assessment. The combination of technical weakness, high volatility (\u224862\u202f% annualized) and incomplete fundamentals warrants deeper due\u2011diligence before any positioning.\n\n---\n\n**Technical Setup**  \n- **Price vs. SMAs:** Below 20\u2011day SMA, equal to 50\u2011 and 200\u2011day SMAs \u2013 mixed trend signal.  \n- **RSI (14):** 31\u202f\u2192\u202foversold, potential short\u2011term bounce but also reflects bearish pressure.  \n- **MACD:** Both line and signal at 0, histogram flat \u2013 no clear momentum direction.  \n- **Volatility:** 62\u202f% annualized \u2013 high price swings.  \n- **30\u2011day range:** Low\u202f=\u202f115 (current), High\u202f=\u202f136 \u2013 price at recent trough.  \n\n*Entry/Target/Stop:* **N/A** \u2013 deterministic metrics do not provide a clear entry zone or risk\u2011reward framework at this time.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.2\u202ftrillion (large\u2011cap within Nigerian Financial Services).  \n- **Liquidity:** Average daily volume \u2248\u202f16\u202fmillion shares; recent spikes to >\u202f80\u202fmillion shares indicate strong market interest.  \n- **Missing data:** No disclosed earnings, P/E, dividend cover, or book value in the feed; valuation cannot be quantified.  \n- **Sector context:** Financial services on NGX have been volatile but benefit from macro\u2011driven credit growth; GTCO\u2019s brand extensions (digital payments, festivals) may diversify revenue streams.\n\n*Verdict:* **Neutral to cautiously optimistic** \u2013 strong market presence but insufficient financial metrics to confirm strength or fair valuation.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Brand activation:** Multiple headlines spotlight GTCO\u2019s Food & Drink Festival, free\u2011stall offerings, and digital payment integrations (Google Pay, GTBank app).  \n- **Trading activity:** Reports of volume jumps (\u2248\u202f69\u202f% increase) and high transaction values (NGN\u202f9.7\u202fbn) suggest heightened investor attention.  \n- **Media tone:** Predominantly positive, emphasizing community impact, SME support, and innovative branding.  \n\nOverall sentiment is **bullish on brand perception**, though it does not directly translate to earnings visibility.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **High volatility** (62\u202f% annualized) can produce rapid price swings; position sizing should be limited to \u2264\u202f2\u202f% of portfolio capital.  \n- **Fundamental opacity** \u2013 lack of earnings/book data increases model risk; verify NGX filings before any trade.  \n- **Liquidity risk** \u2013 while average volume is solid, price is at a 30\u2011day low; large orders may move the market.  \n- **Macro risk** \u2013 Nigerian financial sector is sensitive to interest\u2011rate policy, FX volatility, and regulatory changes.  \n\n*Execution guidance:* Use limit orders, monitor volume spikes, and consider a small exploratory position only after obtaining full financial statements.\n\n---",
   "price_history": [
     {
-      "Date": "2026-01-06T00:00:00",
+      "Date": "2026-06-01T00:00:00",
       "Close": 136.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-02-06T00:00:00",
+      "Date": "2026-06-02T00:00:00",
       "Close": 136.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-03-06T00:00:00",
+      "Date": "2026-06-03T00:00:00",
       "Close": 133.4,
       "Volume": 0.0
     },
     {
-      "Date": "2026-04-06T00:00:00",
+      "Date": "2026-06-04T00:00:00",
       "Close": 135.0,
       "Volume": 0.0
     },
     {
-      "Date": "2026-05-06T00:00:00",
+      "Date": "2026-06-05T00:00:00",
       "Close": 134.7,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-08T00:00:00",
+      "Close": 135.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-09T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-10T00:00:00",
+      "Close": 136.0,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-11T00:00:00",
+      "Close": 135.95,
+      "Volume": 0.0
+    },
+    {
+      "Date": "2026-06-12T00:00:00",
+      "Close": 135.95,
       "Volume": 0.0
     },
     {
@@ -112,31 +137,6 @@
       "Volume": 0.0
     },
     {
-      "Date": "2026-08-06T00:00:00",
-      "Close": 135.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-09-06T00:00:00",
-      "Close": 136.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-10-06T00:00:00",
-      "Close": 136.0,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-11-06T00:00:00",
-      "Close": 135.95,
-      "Volume": 0.0
-    },
-    {
-      "Date": "2026-12-06T00:00:00",
-      "Close": 135.95,
-      "Volume": 0.0
-    },
-    {
       "Date": "2026-12-31T00:00:00",
       "Close": 115.0,
       "Volume": 16063082.0
@@ -145,8 +145,8 @@
   "technical": {
     "history_days": 23,
     "returns_pct": {
-      "1d": -15.41,
-      "7d": -9.45,
+      "1d": -8.0,
+      "7d": -9.52,
       "30d": null,
       "90d": null
     },
@@ -157,7 +157,7 @@
       "support_90d": 0.0,
       "resistance_90d": -15.44
     },
-    "atr_14": 2.624999999999998,
+    "atr_14": 3.3321428571428533,
     "volume_latest": 16063082.0,
     "volume_avg_20": 16063082,
     "drawdown_from_90d_high_pct": -15.44,
@@ -168,36 +168,71 @@
     ],
     "series": [
       {
-        "date": "2026-01-06",
+        "date": "2026-06-01",
         "close": 136.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-02-06",
+        "date": "2026-06-02",
         "close": 136.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-03-06",
+        "date": "2026-06-03",
         "close": 133.4,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-04-06",
+        "date": "2026-06-04",
         "close": 135.0,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
       },
       {
-        "date": "2026-05-06",
+        "date": "2026-06-05",
         "close": 134.7,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-08",
+        "close": 135.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-09",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-10",
+        "close": 136.0,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-11",
+        "close": 135.95,
+        "volume": 0.0,
+        "sma_20": null,
+        "sma_50": null
+      },
+      {
+        "date": "2026-06-12",
+        "close": 135.95,
         "volume": 0.0,
         "sma_20": null,
         "sma_50": null
@@ -269,54 +304,19 @@
         "date": "2026-06-26",
         "close": 127.9,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 131.6175,
         "sma_50": null
       },
       {
         "date": "2026-06-29",
         "close": 127.0,
         "volume": 0.0,
-        "sma_20": null,
+        "sma_20": 131.1675,
         "sma_50": null
       },
       {
         "date": "2026-06-30",
         "close": 125.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 135.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-09-06",
-        "close": 136.0,
-        "volume": 0.0,
-        "sma_20": null,
-        "sma_50": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 136.0,
-        "volume": 0.0,
-        "sma_20": 130.6225,
-        "sma_50": null
-      },
-      {
-        "date": "2026-11-06",
-        "close": 135.95,
-        "volume": 0.0,
-        "sma_20": 130.62,
-        "sma_50": null
-      },
-      {
-        "date": "2026-12-06",
-        "close": 135.95,
         "volume": 0.0,
         "sma_20": 130.6175,
         "sma_50": null
@@ -333,11 +333,11 @@
     "sma_20": 129.6975,
     "sma_50": null,
     "sma_200": null,
-    "rsi_14": 39.610894940771125,
+    "rsi_14": 31.244404654543573,
     "macd": null,
     "macd_signal": null,
     "macd_hist": null,
-    "volatility_pct": 82.20684157909265,
+    "volatility_pct": 62.31521893604971,
     "support_90d": 115.0,
     "resistance_90d": 136.0,
     "low_30d": 115.0,
@@ -419,7 +419,17 @@
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1FPYmtPZW9jSktJQjhydExNUWtxOG11ZjFPQlRvblVTdjR5WkpCZnZDRjRRcWR3SU1VQ2RXNUE0bFk2eHJlY0JCeHM3bGw3aW50cTRpMzFuTWxEU1lBeklhM3FqSTQtbHNRc1RrYUR3Nl9OaXpHbEZpbjQ3U0RlZjlWaGtyNGZSQVVSZFVjMkJ2b25LR0FhWEZod21nV2JVRlZKS2I1NEZ0YkVRa056OGNhQU94elRFb1E?oc=5",
         "published_at": "2026-12-19T08:00:00Z",
         "date": "2026-12-19",
-        "age_days": 13,
+        "age_days": 14,
+        "stale": false
+      },
+      {
+        "title": "Beyond the Feast: How GTCO Food & Drink Festival Is Redefining Nigeria\u2019s Soft Power and SME Economy",
+        "source": "Google News",
+        "publisher": "Starconnect Media",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2RvNjdGMkhJcF9WR3JFM2pBMW1pS2hRWV9iNkZqNGtCVkNBdlhpS0dkMW9HNC04MGJMRXRuRXhuYWtLMXBKVnh2al9CQ1Fva3lLVTM4ZUY5QU9HemFXQ0ZKeUZXX0czWGxWajBlX0t5NkhXeWhETHZLMFVIYmxES0NVR2VGN08xU19Pb1FqeEZDLXJGNWhGcV9OQURJcklEbjgzaGtZc21CNjdDNmhmdnhsMUdtSkp6Z1F4MXluMGc5WU3SAcgBQVVfeXFMTUpnZUlWd3RfS2g4ZDlhcUhvUXFvSFJoaEVVSEVqVTJEMnlhaUpwc0lVYW44RjZEQ2k5cmRUWGliTk1VVWtPeEQtUVpuMUlRY0c1dDgzc3BMVTByOEE3eVRmdmhyR1lkaDhNSFRWSWt0UzBDcGJZTFhNUG1kd2M0VnVjZ21JMk5wYmRtZnBvX1p1dFZmWTZLZ3pmZnhST1Y4dERTcDVhalZYemZQbmg3SWFfWEFybmhFejJmemdGbUswWHJ0eGRuY1E?oc=5",
+        "published_at": "2026-12-17T08:00:00Z",
+        "date": "2026-12-17",
+        "age_days": 16,
         "stale": false
       },
       {
@@ -429,7 +439,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHYyY2ZRMFdPNXFOZ010S2xpaEsyTWd6WGJGdWF3aHNHS1AxNnNlU1RCeXF4N0I3OE1TN3ZyZ1RCZzZfMUZLUmRGem02UGU1YWl5THlra0sybDBibjl5amF4UTc2Z3NnV0luS3pHRUxuaER4S1A3VzRyb3h4M3U3aUJuNDZEaE9GWWhIYlZnblM2RWg5amNjbW9tRGVEYzVDdEZCcnFlcDNBUlHSAbABQVVfeXFMUDFLNXFyX0dMWlRfNGdNT1JjZ0ZBZWpSaUotWW5oY2M3SVNNUjhyWU44cFUyc1ZmaWI0d3lJQnRxR1hjMFhudnNySF9mU2h1eXoyVElWakpLMDkwU1FEcU9uZ2RwUmttUHVZLXcwa0FCLUJnajhpSFFtN2FCMnBGVWdQd0xmb1EwREpXNUJXV3ltOUU0Vnd1WUhGVGtTWDNNUDBuaFZLU3JVMzNVLVRZd0Q?oc=5",
         "published_at": "2026-12-17T06:40:20Z",
         "date": "2026-12-17",
-        "age_days": 15,
+        "age_days": 16,
         "stale": false
       },
       {
@@ -439,7 +449,7 @@
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFNxX3Q2d2wyZHp0cHdyTFlfZXNiTHdWSWt2aDZGYW85R3MxUHk4aWhaYUM1bkREeldaaHJFQXBWUWtWRWFNeHhfV3JvME90WktEZGlCMlI5cXBKMzdGQjBCdW04akVhSV9aVGVxT21pcmpnUUJuV2N3c29SUC01UHlzVEtQNUNRZU52UWpOTUxZV3ZoeTF0WWxZY3ZRdTFkR29TXzhvMVRwQUx5UTEtZDIyLUt3c1k3cUdQNVQ5S1I1MG9YbUE?oc=5",
         "published_at": "2026-12-16T08:00:00Z",
         "date": "2026-12-16",
-        "age_days": 16,
+        "age_days": 17,
         "stale": false
       },
       {
@@ -449,7 +459,7 @@
         "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNLWJnMGpULUl1VTY0Ty16LVRyTW9heG11TjFTaHBSWTdNd3E5WXA1Nk54V3VhQzVhTnctZDczT3Q2VXFuYThDeVExblpRVzJwX3l1Z1dGTzZFdDFFZkNtQ3ZxWlBFOEJHTTU0aHNJeWNOZ2JCV0pIYS1SMjZHXzZKVVlRZmFOOU0tT3JaemV1TW8wMVB2N3FNQzFDaHgycHVocFRSekdLQUdLUTVuMkVONzA5ekNScUVFeE92dDl1LWtLM3k5UU1nazhXcjZOcHdMcDM1X014enhXSHlWZGlBdmw1UTRJUWpkT3RrUkNiMzZGZ05YS1o3ZnNXcmZEcXFldzNGTkNTUk4tUjA?oc=5",
         "published_at": "2026-12-12T08:00:00Z",
         "date": "2026-12-12",
-        "age_days": 20,
+        "age_days": 21,
         "stale": false
       },
       {
@@ -459,7 +469,7 @@
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM3NoTzBiS0lCbDMtN2R3YjZ5VzdRTHpoRjljQm02MVBvdW5wTHdtWkllNG9VT2RnQXBBTzZEb3ZfTWs4aXU4ZXJFaXA4TXJrS3Z4Q09SWXFKcnY2V3ZxUXR2czBqalhCTXlMQ2R6TWZXTjA2NGFxVHBVcnBzbVlUei02QkIwREJuN3RNaEtZc3pKRXZ1YmN0dC1jQV96NFhVQlJmQzBHWUJPbHVVTldkOERPTG1ZYjYzZ2Z2R3NWUlYwQUpfMnZOVGo5djdIUUtLdVY0QlQzaXEtU1NPc0E?oc=5",
         "published_at": "2026-12-12T08:00:00Z",
         "date": "2026-12-12",
-        "age_days": 20,
+        "age_days": 21,
         "stale": false
       },
       {
@@ -469,7 +479,27 @@
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sallzQ0tPVnUtUDlJOVE2aWN3ZFRJbmxDN2hrdHAwVllvWWVET1phVDVvaTByN2g4RnNjdXo2SkU1akZWVkxUcGlxM1V3a3MzT1pEUTZDOHlFWE1IMDI1OFVzcnE4djlrZkRpZkx3LXFuOGl1M0k0?oc=5",
         "published_at": "2026-12-10T08:00:00Z",
         "date": "2026-12-10",
-        "age_days": 22,
+        "age_days": 23,
+        "stale": true
+      },
+      {
+        "title": "GTCO Trading Volume Jumps 68.89% to 87.17 Million Shares as Transactions Hit N9.70bn",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnlqM3BIeWFHRFZQdmpLdTJiTk1LdXBlRmhiejRpWmY2cTc0dW03MnR5Z1YyQUZuUEhERHJoR0YyZFVvT2QxSGczai1jSEE2dTJ6NktKUDdiTGhfVFowMmxfd1dCb1BXYV84aGhDNUNnbHBtY3Jsa2g0Ri1YNVpTRERSMUx2dDNrdllfTUVZcTczb2xKT3gyZEFxWG9rYl9wR2ZiSTJoWkhDQ2Q3OHZaNzJjNU9ZZV9FZ3hwaldn0gHDAUFVX3lxTFAxbUN2N0ZTdHoxLXZreVYtZDBPZWl6N1RjbldISmY2XzJteFFKUlI0eDN1T2R0elV5aGNrSHU0UUlGc1MyVDN3aGhiM2FBYzRrTUJuWkduUzBZbW5SdTk5U19odEo5Rm4tUnJ1QlFNeXE4SEpGZmd0WU5nNGlUWjc0a19qbEo2OHVqS08yeF9Wc3ZiTXlXdE1DdmZQSVB2cGNlMWp5WjRfMkF0TzlvWXNiZzcwek04Q0hGV19ZTjdiaDI2WQ?oc=5",
+        "published_at": "2026-12-09T08:00:00Z",
+        "date": "2026-12-09",
+        "age_days": 24,
+        "stale": true
+      },
+      {
+        "title": "GTCO Records N5.76bn Trading Value as Investors Exchange 51.61 Million Shares",
+        "source": "Google News",
+        "publisher": "Investors King",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDJuWEJtalhBVlVpWTlXOThia2MxdmNBb0F2NnRzUm9Bdklpc2lWVWZOSlBXUTNnQWVYUXdIcHVvaTBCaDV0T24tbFIzSVhvTWM1cVRiLVkyZWs1eUdYMElRdGxlbzN0dE5YTWpIMTR1cUg5TlMtSEstSjFwT2w2Q0xFQTJvSjRBbEhpcWF2NGU0VXBnR2gwQ1JsWkpJNU40aFh3SWVna0VXNkFZaGhXT2lBdXNtUdIBuwFBVV95cUxNTC1NTFNBbUJYbHRIdUVjOGFGNmx3ZjhhdVNnXzBxdEhrN19OLXlPb3dwSm1uS0Vjb3lDcWR5MVdLaHAyX1lRdzRiYVNLeHJ6cEZxaWFjZ2I1dnZ5QjNabUlrQVZFUlh1Ylg0MVY5cUV0T2dTcWFhQkJsRHE3Z1FPX2pkaGJNemdXY0dmUVdPQWpfaDd5cU15c05fUHp5RzRueHpkWDdmQlk1U05TNUdmVDkydkRYNTNOSEdj?oc=5",
+        "published_at": "2026-12-08T08:00:00Z",
+        "date": "2026-12-08",
+        "age_days": 25,
         "stale": true
       },
       {
@@ -479,7 +509,7 @@
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFpR2J3UXY3NGR3YndRSzl4cFhEUmM5ZER2TWVQTXI1OEJIa1Z6NE14TC1BcnhweWQyV0YwOWhNOWE4X1ctYXRyMVB2MlZZODg4QXFWUFFsR0NpQWJUSW4xSWx2V2RjQVFNbGw3N3NUVkxXX0JpMVZkci1zeUp2bVdDV0tVSERvdnR1ODB2QmZMYTd0V2lGb1h0RjZsWHBBQWpfYklNX2wtZHpVR3daanhHcw?oc=5",
         "published_at": "2026-12-07T08:00:00Z",
         "date": "2026-12-07",
-        "age_days": 25,
+        "age_days": 26,
         "stale": true
       },
       {
@@ -489,55 +519,25 @@
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVW51LUVxYUI3XzJGYnpZek4td1JtMkJ4OHdkRm9nVFFQZ1Q5akpaZHZDWGZLcUhheWVqQkZiSzcwOV9QbGZtdG9PcEcwTVk5WmNSbzZjWWkxaHVkQlhkYjJGR2QxSUN2amNZb2xWeTFsekF6OHFN?oc=5",
         "published_at": "2026-11-20T08:00:00Z",
         "date": "2026-11-20",
-        "age_days": 42,
+        "age_days": 43,
         "stale": true
       },
       {
-        "title": "NGX sheds another N540 billion as MTN Nigeria, Zenith Bank, GTCO, drag stocks lower",
+        "title": "GTCO Integrates Google Pay Into GTBank And Squad Payment Services",
         "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWd5RFNQSU5KZUxPd3FoanJPRUk1Yl9oWG9udl9QR3JUUTNGTl9OcE5qa3Q5ellqVUJfbV9wVWFJTmZmamJqYVpmT0xubXYzTVBrM0hNbmRZbTZyZGFyRDN2MzI1MVUxUW1wWW5Db1FfQzFTNlVSSzdjelRkYnVFSUdPMElKdVlabjV1ejRFSUc4RnJJMjBJZXRPOE85RzdIek5fNnBtVXdBTXdlWDJiTVdLQzJEcUtL?oc=5",
-        "published_at": "2026-11-06T08:00:00Z",
-        "date": "2026-11-06",
-        "age_days": 56,
-        "stale": true
-      },
-      {
-        "title": "GTCO, Transpower, Zenith Bank lift NGX as equities gain 0.2%",
-        "source": "Google News",
-        "publisher": "Tribune Online",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzM2Y3BCd1ROQ0g2MUYtUDJNeUF2SkZ6VVJHWURHU1RuWGFJY0VfQXZHdnJUMEI5OXNZd05MRkdwTHN5bzhfRmdOQWdkY0RVY3h1Y2VoVXVYeWZRQ2dXelZtcHhxSG5hUjRVaFdjRi1nY2lJYXpHbXpkZlktM1JGa0ZTVThvbmtYM1Y2Skg4RQ?oc=5",
-        "published_at": "2026-11-04T08:00:00Z",
-        "date": "2026-11-04",
-        "age_days": 58,
-        "stale": true
-      },
-      {
-        "title": "GTCO\u2019s N614bn Profit Drop \u2014 What The Numbers Are Not Telling Us",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMm12Q1N0OGtveVBzZjYzWjdtcHV2Y3Y4NlVRTXdNRDZ3Q1A4NUdRVUFGRktuT2ZXaTF1ZjJDWEVPT3dHdzhLUlNDNy1LZHRMTlY5NmlEOWhtRW1ING51Z3BIWWJXLXlCNEpGZ3BOd0VqR05LTERJYnhSZUhlQk1PS2RIU0VVUVI5LWZvRw?oc=5",
-        "published_at": "2026-11-01T07:00:00Z",
-        "date": "2026-11-01",
-        "age_days": 61,
-        "stale": true
-      },
-      {
-        "title": "GTCO launches Google Pay in Nigeria",
-        "source": "Google News",
-        "publisher": "Africa Business Communities",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0Z0aWhrVjFNQWVNMnk5Um13YW5YeTJlbjMtSzhyNC1sX0NOQVJYUVVMRW5VVEpRbF9NeXlWMTZEREd2UjJ6Z0t5bXpUZW4tb0NHUFFCTzBETm1qRDBJbENTQTVQelNXQUZFZXVZMDlsMVZ0R3ZHNHJJUzVLNE1YdGt4Ql9IXzNKb2c?oc=5",
-        "published_at": "2026-10-28T07:00:00Z",
-        "date": "2026-10-28",
-        "age_days": 65,
+        "publisher": "The News",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXE4dlJWRVB3eWJwTHhFanFNT1BadVVrMm5VcDFmYWliSlZFSzJCSjdHM2hKTzBQOG01T0JXaUxIWS1veHo5U2JMODVPVlVSYlVkQkRNT3YtNXNFMzhWMUI2RTF1cHZEUi1EV2wtd290a0daNm8tSVVDbEJGaFRuQV9faWJpeHAzM0V5U0hGVl9Vb05uT3UxQ0NwbzJ0Ty1kdnp6RWFMUHVEWUE?oc=5",
+        "published_at": "2026-11-15T08:00:00Z",
+        "date": "2026-11-15",
+        "age_days": 48,
         "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 5,
+    "fresh_headline_count": 6,
     "latest_headline_date": "2026-12-19",
     "stale": false,
-    "stale_headline_count": 7,
+    "stale_headline_count": 6,
     "undated_headline_count": 0,
     "tone_score": 1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
@@ -545,15 +545,14 @@
       "Google News"
     ],
     "publishers": [
-      "Africa Business Communities",
       "Business News Nigeria",
-      "Independent Newspaper Nigeria",
       "Investors King",
-      "Nairametrics",
       "Premium Times Nigeria",
+      "Starconnect Media",
       "THISDAYLIVE",
       "TechCabal",
       "The Guardian Nigeria News",
+      "The News",
       "Tribune Online",
       "Voice of Nigeria"
     ],
@@ -598,7 +597,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:35:31.891562Z",
+    "generated_at": "2027-01-02T09:09:28.780196Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

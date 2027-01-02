@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nMTN Nigeria Communications Plc (MTNN) sits at NGN\u202f779 with flat technical indicators (price equals 20\u2011, 50\u2011, and 200\u2011day SMAs, RSI\u202f50, MACD neutral). Liquidity is solid (\u22482.4\u202fM shares daily) and consensus pricing is tight. Recent headlines highlight a spectrum acquisition, strong 9\u2011month profit, and dividend activity, but fundamental metrics such as earnings, P/E, and book value are absent from the feed. The mixed narrative (positive operational news vs. broader market sell\u2011offs) warrants deeper due\u2011diligence before any positioning.\n\n---\n\n**Technical Setup**  \n- **Current price vs. SMAs:** 20\u2011, 50\u2011, 200\u2011day SMAs all sit at NGN\u202f779 \u2192 no clear trend bias.  \n- **RSI (14):** 50 \u2192 neutral momentum.  \n- **MACD:** Lines and histogram at 0 \u2192 no bullish or bearish divergence.  \n- **Volatility:** Reported 0\u202f% (likely placeholder) \u2192 cannot gauge price swing risk.  \n- **30\u2011day range:** Low\u202f=\u202fHigh\u202f=\u202fNGN\u202f779 \u2192 data artifact; no support/resistance identified.  \n\n**Entry / Target / Stop:** *N/A* \u2013 deterministic metrics do not provide actionable levels.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f16.36\u202ftrillion (large\u2011cap ICT).  \n- **Shares outstanding:** ~21\u202fbillion.  \n- **Liquidity:** ~2.4\u202fM shares traded daily, value \u2248NGN\u202f1.86\u202fbn \u2013 adequate for sizable positions.  \n- **Missing data:** No disclosed earnings, P/E, dividend yield, or book value in the supplied feed; these must be sourced from NGX filings before valuation can be assessed.  \n- **Sector context:** ICT in Nigeria remains growth\u2011oriented, driven by data consumption and 5G rollout. MTNN\u2019s recent spectrum acquisition aligns with sector tailwinds.\n\n*Verdict:* Financial size is robust, but valuation cannot be judged without earnings/book data. Proceed with caution and obtain full financial statements.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive drivers:**  \n  - Completion of 2.1\u202fGHz & 3.5\u202fGHz spectrum acquisition (potential 5G/4G capacity boost).  \n  - Q3\u202f2026 interim results showing N1.2\u202ftrn net profit over 9\u202fmonths.  \n  - Commentary that the stock may still trade at a premium on cash flow.  \n  - Dividend payout leadership in September.  \n\n- **Negative / neutral factors:**  \n  - NGX-wide sell\u2011off of N1.02\u202ftrn on 8\u202fDec\u202f2026, with MTNN mentioned among laggards.  \n  - Market\u2011wide drag from FirstHoldco affecting NGX index performance.  \n\nOverall sentiment leans **moderately positive** on company\u2011specific fundamentals, but broader market weakness tempers enthusiasm.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Data gaps:** Absence of earnings, P/E, and book value prevents proper valuation; verify latest NGX filings.  \n- **Liquidity risk:** While daily volume is decent, the share float is massive; large orders may move price.  \n- **Market risk:** Nigerian equities are sensitive to macro\u2011economic shocks, FX volatility, and regulatory changes in telecom licensing.  \n- **Execution:** If a position is later taken, limit orders near the current price (NGN\u202f779) are advisable; avoid aggressive market orders.  \n- **Position sizing:** Limit exposure to \u2264\u202f2\u202f% of total portfolio capital for emerging\u2011market telecom equities, given data uncertainty.  \n\n---",
+  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nMTN Nigeria Communications Plc (MTNN) trades at NGN\u202f779 with solid daily volume but deterministic technical indicators are flat (price equals 20\u2011, 50\u2011, and 200\u2011day SMAs; RSI\u202f50; MACD neutral). Fundamental data are limited \u2013 market\u2011cap and liquidity are known, but earnings, valuation multiples, and dividend coverage are absent. Recent news points to a spectrum acquisition, strong Q3 profit, and cash\u2011flow premium narratives, yet broader market sell\u2011offs and a lack of concrete financial metrics temper confidence. Further data gathering (latest filings, P/E, cash\u2011flow statements) is required before any entry decision.\n\n---\n\n**Technical Setup**  \n- **Current price:** NGN\u202f779  \n- **20\u2011day SMA / 50\u2011day SMA / 200\u2011day SMA:** NGN\u202f779 (price exactly on all three averages)  \n- **RSI (14):** 50\u202f\u2192\u202fneutral  \n- **MACD:** line, signal, histogram all zero \u2192 no momentum bias  \n- **30\u2011day range:** low\u202f=\u202fhigh\u202f=\u202fNGN\u202f779 (no price movement captured)  \n- **Annualized volatility:** 0\u202f% (data artifact)  \n\n*Interpretation:* The technical picture is indeterminate; no clear support/resistance, trend, or momentum signals are present. **Entry/Target/Stop:** **N/A**.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f16.36\u202ftrillion (large\u2011cap within the Nigerian ICT sector)  \n- **Shares outstanding:** ~21\u202fbillion  \n- **Average daily volume:** ~2.4\u202fmillion shares (\u2248 NGN\u202f1.86\u202fbillion traded) \u2013 indicates decent liquidity.  \n- **Sector:** ICT \u2013 growth driven by data demand and spectrum expansion.  \n\n*Missing data:* No disclosed earnings, P/E, dividend yield, book value, or cash\u2011flow figures in the provided feed. Without these, valuation and profitability assessment are impossible. The recent Q3 report (Nov\u202f2\u202f2026) reportedly showed a N1.2\u202ftrn net profit, but the exact numbers are not in the dataset. **Verdict:** Fundamental health appears **potentially strong** (large cap, profit headline) but **cannot be confirmed** pending full financial statements.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive drivers:**  \n  - Completion of 2.1\u202fGHz & 3.5\u202fGHz spectrum acquisition (Dec\u202f29\u202f2026) \u2013 expands capacity and future revenue.  \n  - Q3 net profit of N1.2\u202ftrn (Nov\u202f3\u202f2026) \u2013 suggests robust earnings momentum.  \n  - Analyst note (CardinalStone, Dec\u202f21\u202f2026) cites \u201cgrowth normalisation with fundamentals sustained.\u201d  \n  - Cash\u2011flow premium narrative (Nov\u202f18\u202f2026) implies the stock may trade above intrinsic value due to strong cash generation.  \n\n- **Negative / neutral factors:**  \n  - NGX market sell\u2011off of N1.02\u202ftrn (Dec\u202f8\u202f2026) that included MTNN, indicating broader risk appetite concerns.  \n  - \u201cMissed Out On MTN Nigeria?\u201d article (Dec\u202f25\u202f2026) hints at recent under\u2011performance or investor disappointment.  \n\nOverall sentiment is **mixed but leaning mildly bullish** on the basis of operational news, tempered by market\u2011wide volatility.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **Liquidity risk:** While volume is respectable, the NGX can exhibit thin order books for large blocks; use limit orders and consider slicing orders.  \n- **Information risk:** Absence of verified earnings, cash\u2011flow, and valuation multiples makes any price target speculative. Obtain the latest audited financial statements before allocating capital.  \n- **Market risk:** Nigerian equities are sensitive to macro\u2011economic shifts, foreign exchange volatility, and regulatory changes in the telecom sector.  \n- **Execution guideline:** If later analysis justifies a position, limit exposure to \u2264\u202f2\u202f% of portfolio equity, use a tight stop (e.g., 5\u202f% below entry) once a clear technical level is identified, and monitor daily news for regulatory or spectrum\u2011related updates.\n\n---",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -183,7 +183,7 @@
         "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPV2lIdlNlWG9ILWdlNnRaazVLM05PeXA4cUhWRWs2RDNhMXF5Q0JBWXpLaTlZNlNPa1Vpbzh2QzlFZngyWG9BWWYzdEdTenpMRnBINjhIVzNXeHVKMUEyX3c1MEF3ZnZtT1FhenlZUE5VNjYwOVByWUVEbUNvUUtuU1NUOUQ3TjRxcVpkRnE3OHZBTGhYNmNMYmlUanR4UG1USUhpaGtqOGpBMVFCbjdmRDQyQzl4R2FtdFQ1SGs3VGRBR2pyQTBSc255M2lpanQ3M0JfcVY3aENnNHY2LTFoZjhwTDJZS3JHQi1wZ1ktbGt1MnNoTWNuWFFfUG9faWxLM01kekN2RmthTW1KNVhaQVpGZ29HZV9UdGZFaFN2T28?oc=5",
         "published_at": "2026-12-21T05:38:15Z",
         "date": "2026-12-21",
-        "age_days": 11,
+        "age_days": 12,
         "stale": false
       },
       {
@@ -193,7 +193,17 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWkliRDR6WVRKRXhFUEN1Z196bENDNThtVFlTQ3Z6NTV3Zkw4NUlzZUlQZjVWS0JzNjdBTlBLV0JDZ0JqNEtUb0ZQdG1jVkdBMGdYdWhfOVpZbTVFNDRWdVg0WUpCaV9HT1E0Z0FhTE1BRm9lQV9ITXpnNXZnbUJqTzBwZ0dJbUplT1IxdGlHMnllTi1iU2lmWGd6MTF3NFR6emdtV0lOZFJ0V2s?oc=5",
         "published_at": "2026-12-08T08:00:00Z",
         "date": "2026-12-08",
-        "age_days": 24,
+        "age_days": 25,
+        "stale": true
+      },
+      {
+        "title": "MTN Nigeria Comm Number of Employees 2026 | Employee Count & Headcount Data",
+        "source": "Google News",
+        "publisher": "Revelio Labs",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LV0RVUVJkQTBmT0diYS01dWhxNjFJOWVDcFpRN2Z4dVJ0dE5MaVY3d2R4eklwQVA1eUcycnBmM1FHb3lTRlVJdTJSZW9MYkNNajRnVlRESWVNNDFGbzhHVUJZT25jbWpHbmR2blphMFZmdw?oc=5",
+        "published_at": "2026-12-03T08:00:00Z",
+        "date": "2026-12-03",
+        "age_days": 30,
         "stale": true
       },
       {
@@ -203,7 +213,7 @@
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeHlkSE1OQm9sNnhRTmFKMm8tM3dCUW5QbUd5THhhMy1BNF9zOVlMVGJFOUxiTWdKN1Z4NU1rc0t2OFpDMExLR3lmYmtodVI4b2RTNkxDZUQ1NzR2eWFFRHlBbFBfbE12VE9yajA2aEp0SlFjYzVzcEk1VGRPSHJfVEo0VWZJNElGUUtLZVMzbUxZOXJ0cVZXZlhuMjVzME5ES1A0QTVmR082SUFmaVk5NUFSdGJFNThPa0hLVUU2Z3RGajcwallubDBaYUJua1hCanBCZzkyeGxtUHN2U1FlSXB1TdIB6AFBVV95cUxONE51RWVsRUxJRmw4OHZCS3BkSjdLdm5JRDRDdGpXckNnTHZLX1g0c3hOdjE2a1Q4QkdrdGV3UXhCSDA5Q1FjWU9vSF93bHd0S0VzSVlncWtTTWpwOE5qRXgzSkRKTjFCdVhnbENuWTBwb2pPQktJRUZpN09yRldQREZxYjBoQ0VzSUFTVlpXY3Y5UzFnc2VCX1lBTFhmVnRKbkFFekpDcXZjU0NYWVVhLWNHR3FaajJJN3oweDFzM2pXbFdVUFJ4NmpaMWNaQzI2QVR4QjBPSEZIdS01dGFQdTJUNmEyM3la?oc=5",
         "published_at": "2026-11-18T08:00:00Z",
         "date": "2026-11-18",
-        "age_days": 44,
+        "age_days": 45,
         "stale": true
       },
       {
@@ -213,7 +223,7 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRV9pa1NIOUtIZGhsSHR3bVU3U3otMGFjMWxQUmhtV0QxVlBXU00tSmtBemFzSC1janNxR0tlYklTaDd6TmFRaEx4M3FpTEFhczlSZ1RlZFlJMFFvQWVSV3BTcmlfLU8yQ0htT0xPSjNzT1gwTHd5cGUxUm0wZ2xKNkdEWHJPTTdVcTducHdMTHQ1UXdUS0xuMHZ3?oc=5",
         "published_at": "2026-11-03T08:54:16Z",
         "date": "2026-11-03",
-        "age_days": 59,
+        "age_days": 60,
         "stale": true
       },
       {
@@ -233,7 +243,7 @@
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95cXVWNWNPeFJsVlBxeWotMjlYbnNJTl80NzVDbTFaT2J2aU9oNkpxV2RMVl9URmxCVlVVMEhoUGtDWTNJZEJNTE9MeXVvaG9nWDVXMjJ3a3hBeTBJWFdBODgwcVd1VE90?oc=5",
         "published_at": "2026-11-02T08:00:00Z",
         "date": "2026-11-02",
-        "age_days": 60,
+        "age_days": 61,
         "stale": true
       },
       {
@@ -243,7 +253,7 @@
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGJySTdZQlB0dHQ1aWlvMEktNmkxYXQ1OGJEeW0zNGw3bHdjM3MycURWdHBXRDNNRGFrTWFSZ2Yzdk1wcEJGaXc4Njk2b0ZDdjE2UmUzV0t6UTUzbFpBQTBJZzZuVXFXVGlqSVl5QWhvS3JGRHkwSE9ZU25JY2t0MllJMzFJd1lub2c?oc=5",
         "published_at": "2026-09-08T07:00:00Z",
         "date": "2026-09-08",
-        "age_days": 115,
+        "age_days": 116,
         "stale": true
       },
       {
@@ -255,16 +265,6 @@
         "date": "2026-09-03",
         "age_days": 120,
         "stale": true
-      },
-      {
-        "title": "8 NGX stocks set to pay dividends in September, MTN leads",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEtXb2hMelZEc0duQy1fWjdWazlrcHlqSnNKR2lIV3VITm05ZG1UTUprVmcxWXU0dEdMcVByMXV1RWp1bzhxeW5naE9lUW02bjd4aUVVTjdCRG1WcldzaEMwa0NmZTFseG1MN2hYWHAyYVo3OWZiYi01aDU1eElGdGZVUl9JVFl6SnpQTXJLWFBCRjdza3UwdQ?oc=5",
-        "published_at": "2026-09-01T07:00:00Z",
-        "date": "2026-09-01",
-        "age_days": 122,
-        "stale": true
       }
     ],
     "headline_count": 12,
@@ -273,7 +273,7 @@
     "stale": false,
     "stale_headline_count": 8,
     "undated_headline_count": 0,
-    "tone_score": 4,
+    "tone_score": 3,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
@@ -286,6 +286,7 @@
       "MarketForces Africa",
       "Nairametrics",
       "Proshare",
+      "Revelio Labs",
       "Simply Wall St",
       "TradingView"
     ],
@@ -370,7 +371,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:35:34.855960Z",
+    "generated_at": "2027-01-02T09:10:13.800057Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

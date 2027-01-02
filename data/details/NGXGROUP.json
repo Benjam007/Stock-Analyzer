@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "Let me analyze the evidence carefully.\n\nStock: NGXGROUP (Nigerian Exchange Group Plc), market: NGX.\n\nDeterministic technical metrics:\n- Current Price: 176.70\n- 20-day SMA: 176.70\n- 50-day SMA: 176.70\n- 200-day SMA: 176.70\n- RSI-14: 50.00\n- MACD Line: 0.0000, Signal: 0.0000, Histogram: 0.0000\n- Annualized Historical Volatility: 0.00%\n- ML/Monte Carlo: uncalibrated, excluded\n- 30-day Low: 176.70, 30-day High: 176.70\n\nSo price is exactly at the 30-day low, and all SMAs equal current price (flat). RSI 50, MACD flat at zero. This suggests a dead, stuck, range-bound market with no directional signal. Price stuck at 176.70, 30-day range is a single point (low=high=176.70). That's a degenerate technical picture: no trend, no volatility, no momentum. Entry/target/stop cannot be derived from evidence; N/A.\n\nFundamental data:\n- Price NGN 176.70, sources agree (kobo, ngn_market), spread 0.00%, confidence Medium.\n- Change 0.00%, 7d -0.45%, YTD not available.\n- Volume 780,055, value traded NGN 137,835,718.50.\n- Market cap NGN 462,745,710,280.80; shares outstanding 2,618,821,224.\n- Sector: FINANCIAL SERVICES; 52wk range 48.86 - 196.90.\n- Earnings, dividend cover, book value NOT in feed: verify in NGX filings before any entry decision. Do not invent P/E or yield.\n\nSo fundamentals: market cap ~462.7bn NGN, shares ~2.62bn, price 176.70. Sector financial services. But no earnings/dividend/book value \u2192 fundamental health cannot be assessed; must flag as unverified. Valuation: price vs 52wk range (48.86-196.90) \u2192 price 176.70 is within 52-week range, near upper portion (196.90 high; 176.70 is ~89.8% of the way from low to high? (176.70-48.86)/(196.90-48.86)=127.84/148.04=0.863). So near upper range.\n\nHeadlines (unverified sentiment):\n- NGX Group shaping new era for African capital markets.\n- US bank sought to repossess Herbert Wigwe's Miami property (unrelated, but negative news maybe).\n- Elite tier of Nigerian Exchange cements its status.\n- Chairman Kwairanga says Dangote Refinery listing signals new era for Nigerian capital market, hails Dangote's entrepreneurial vision.\n- NGX Group acquires 10% equity stake in Nairobi Exchange (expansion beyond Nigeria).\n- Digital Access Drives NGX Group's profit to N20.6bn in nine months; transaction revenue more than doubled.\n\nSentiment: mostly positive about NGX Group (elite tier, new era, expansion, profit growth), but one negative item (Wigwe repossession) unrelated. Acquisition of Nairobi Exchange stake suggests geographic expansion. Profit N20.6bn nine months (positive earnings signal, though not in fundamental feed).\n\nDeterministic research label: \"Research deeper\" (authoritative, use exactly). So recommendation label must be \"Research deeper\"? The instructions: \"Deterministic research label (authoritative, use exactly this label and no other): Research deeper\". And output JSON recommendation must be one of Watch/Research deeper/Entry zone/Avoid/Insufficient data. So recommendation = \"Research deeper\".\n\nWait, but also the memo says \"Use Watch/Research deeper when price, liquidity and consensus data are present; reserve Insufficient data for genuinely missing evidence.\" Here price, liquidity (volume present), consensus (price sources agree) are present. So label Research deeper.\n\nTechnical score: metrics are flat/dead \u2014 all SMAs equal price, RSI 50, MACD zero, vol 0.00%, 30-day range a single point. This indicates no signal; score low maybe 2-3. But we must output technical_score 1-10. Let's think: technical evidence is degenerate: price pinned at 30-day low, all averages flat, no momentum, no volatility. That suggests weak/no technical signal. Score maybe 2 or 3. Fundamental score: market cap data, sector, price within 52wk range, but earnings/dividend/book missing \u2192 fundamental health cannot be verified; score maybe 3 or 4. Sentiment score: headlines positive about NGX (elite tier, new era, expansion, profit growth) but unverified; mixed with unrelated negative. Score maybe 5. Risk score: high because technical dead (stuck price), missing fundamentals, unverified headlines, single-point range, low liquidity? Volume 780k with value 137.8m NGN \u2014 liquidity present but thin? Risk score maybe 7-8. Overall rating 1-10 maybe 4.\n\nLet me construct the memo.\n\nStructure:\n1. Executive Summary: label \"Research deeper\" (exact). Key reasons: deterministic metrics show a stuck/flat technical state (price pinned at 30-day low, all SMAs equal price, RSI 50, MACD zero, zero vol, degenerate range), fundamentals incomplete (no earnings/dividend/book), price within 52-week range near upper end, headlines mostly positive about NGX (elite tier, Dangote refinery listing, Nairobi Exchange stake, profit growth) but unverified.\n\n2. Technical Setup: describe metrics. Entry/target/stop: N/A because no actionable technical levels (price pinned at 30-day low=high=176.70; all SMAs flat; RSI 50; MACD flat; annualized vol 0.00%; ML/Monte Carlo uncalibrated). Maybe mention 52-week range as context but not as entry/target.\n\n3. Fundamental Health vs. Sector: Sector FINANCIAL SERVICES. Market cap ~NGN 462.7bn, shares ~2.62bn, price consistent across sources (kobo & ngn_market agree, spread 0.00%, confidence Medium). However earnings, dividend cover, book value missing from feed \u2192 fundamental health unverified; do not compute P/E/yield. Price 176.70 within 52-week range (48.86\u2013196.90), near upper portion.\n\n4. Sentiment & Market Narrative: headlines unverified. Positive: \"Elite tier of the Nigerian Exchange cements its status\"; Dangote Refinery listing signals new era; NGX Group acquires 10% stake in Nairobi Exchange (expansion beyond Nigeria); Digital Access drives profit to N20.6bn in nine months, transaction revenue more than doubled. Negative/unrelated: US bank sought to repossess Herbert Wigwe's Miami property. Sentiment constructive but unverified.\n\n5. Risk Warnings & Guidelines: standardized risk description and size/execution guidelines. Risks: technical deadness (no trend, no volatility, price pinned), missing fundamental data (earnings/dividend/book), unverified headlines, low/uncertain liquidity metrics, single-point 30-day range, reliance on unverified sentiment. Guidelines: size small, require NGX filings for fundamental confirmation, avoid entry signals, use limit orders, etc. But \"Do not invent entry/target/stop prices.\" So guidelines should not invent prices.\n\nAlso note: \"Write the memo from this evidence only.\"\n\nNeed to be careful: The deterministic research label is \"Research deeper\" and must be used exactly. In Executive Summary, state label: Research deeper.\n\nAlso the JSON at end:",
+  "report_md": "## NGXGROUP research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 176.70\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 137,835,718.50\n\n### Fundamental evidence\n- Price: NGN 176.70 (sources kobo: 176.7; ngn_market: 176.7, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: -0.45% | YTD: not available\n- Volume (conservative): 780,055.00 | Value traded NGN: 137,835,718.50\n- Market cap NGN: 462,745,710,280.80 | Shares outstanding: 2,618,821,224.00\n- Sector: FINANCIAL SERVICES | 52wk range: 48.86 - 196.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Beyond Market Returns: How NGX Group Is Shaping a New Era for African Capital Markets\n- Google News \u00b7 2026-12-31: REVEALED: How US bank sought to repossess Herbert Wigwe\u2019s Miami property eight months after his death\n- BusinessDay \u00b7 2026-12-29: Elite tier of the Nigerian Exchange cements its status\n- Google News \u00b7 2026-12-02: NGX Group Chairman, Kwairanga, Says Dangote Refinery Listing Signals New Era for Nigerian Capital Market, Hails Dangote\u2019s Entrepreneurial Vision\n- Google News \u00b7 2026-11-17: NGX Group Acquires 10% Equity Stake in Nairobi Exchange\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -163,7 +163,7 @@
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tRWd4X0V1WWI4Ymk2RDhEcV85XzFRVDFyN0ttN0E2dGRpZHUxa3ctY0l0SEFjbk5wWGdXcHRUaE5VZk1BQ3JRa3lPVTdOV3VYZWxNU3BJZS1UeV9SWU5DY0VKVEJJemM5VHZXQ2JaSkFzVWNpRG5IVF83dw?oc=5",
         "published_at": "2026-12-31T03:42:00Z",
         "date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "stale": false
       },
       {
@@ -183,7 +183,7 @@
         "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV2daNzN4WVZvQS1hNTY3SnNFZWFpanpaQUhzbU1Nb2paZnZIZWNQZWx2QVlHMC1BajQ2SG9STDlQdkhuUGg0Z2xwaWxxc0hLM0EzYWF5UzdEbWpsSTZjWnlLeV85SUFkN3JzZjdGYXBLc3lyNWV2SlRiR01mOG1zdTlSbVZHcmtNWmJFaDdSdTBSUWhja2drNlNCOFE3R1FGQmIzOVNxSEpNc0NHdXlHZ2FaODFGN2o5eDNWelNUZWdRYjdXXzVObC02LVpMaUJITlVseW9NZmRuVk1CVEcyTzIwWVNobW9sTFFWSDdCRzBaQjVtNTFNdXFkcnppWmpuaDhJ?oc=5",
         "published_at": "2026-12-02T08:00:00Z",
         "date": "2026-12-02",
-        "age_days": 30,
+        "age_days": 31,
         "stale": true
       },
       {
@@ -193,7 +193,7 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQalpRdDFOM1JiNTRjdlA4b2tab3p2c3o3ektjcXRURFNVX2J6cUdUMGt2OWIwdldYOFh3ZldxWS1YdklNR1p5STIycEhRQ2lWNEJxVHNMVnNuN2F2YVhRdE9WT1lCeU1fQkZnS2toU3Naekt0U2tPcUhoTzhWRV91ZVFRazhncEFVR1lBcUFPLWo1b0R0anJzZUln?oc=5",
         "published_at": "2026-11-17T08:00:00Z",
         "date": "2026-11-17",
-        "age_days": 45,
+        "age_days": 46,
         "stale": true
       },
       {
@@ -203,7 +203,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEYydjE0WUxqb0Q0cVZJZUNCcG1DQ010ZGZ3SVY2RjJRX2ZEbEJXYXNHM0xscjBUZjJJdUVkelNBVlQ4VFlqUTJZTkl2eHo1MERxYWxTcUk2YlA1VTM1dlNaa3NVczNJWDhnT0VNM1NOVnNMN0JXeUxEOVRRS0pQdHZfWWJUb19Wb0txVUo3RGpKZU1vTXhaTGNXdnlhalQ2T2hnTTNGQldCclXSAbABQVVfeXFMTWx2bFRobGtSck44ZjhqSkUzSDNXWEhoWkNzekdmMEVLTXNRTlduZzBLMEdldHRNb3pKQ0ktOUswZFFybk9VMUdlT3JWaDlJcUk5X1JIRTEySjN0LUxvd1ZiQUxrNFBQa1BLLVJPcndKUVBNQ29jV2NKWHc5QzdBd1ppT1FwTG83U3hGdE9CTGg0dGhZZGI1bkZHRnJ6c1hXUXdOMXY0dEZBQ3FOcGJtVHM?oc=5",
         "published_at": "2026-11-17T08:00:00Z",
         "date": "2026-11-17",
-        "age_days": 45,
+        "age_days": 46,
         "stale": true
       },
       {
@@ -213,17 +213,7 @@
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUpPNERCTTZHRVNCOS1nX0lBRHFRa1ItZmNMWWhuZndJV2dYVVlUTHE0aHBnV1pWNExqanpmVDJ5cXRENDRPTEpWZGhCVHIzRVY2QWt3TEZkcEV6MjlxbGs2UkotLTlmNkNXVTNTSTF4TC05OElvTVJFRHk2N3dXcmhZVUNBbFFfeFExUTNpeHZ6djhMRUtXT2xhRk50VGZxejNlM2VB?oc=5",
         "published_at": "2026-11-16T08:00:00Z",
         "date": "2026-11-16",
-        "age_days": 46,
-        "stale": true
-      },
-      {
-        "title": "NGX Group Acquires 10% Stake in Nairobi Securities Exchange to Expand Beyond Nigeria",
-        "source": "Google News",
-        "publisher": "Techeconomy",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1RxdVYwUGVkTzN2WEJ1TDJRR1ZwX0Fqbm5ZcGRNb3RVMDZaMFMtMm9wd2VBOG5tQlNRQkxKX1FaNGZfNk1sR0RXOVNORW1TZUZ1YU4zOEhVMmZCZmxXN3FwYWt5VnpuU1h0WVozeVBoZGpjTHJDcy1ja2cxNEFqMGFJUGNBeUMwWWxTUmxfVQ?oc=5",
-        "published_at": "2026-11-16T08:00:00Z",
-        "date": "2026-11-16",
-        "age_days": 46,
+        "age_days": 47,
         "stale": true
       },
       {
@@ -233,7 +223,17 @@
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE5Ya0Rsb2tfMzV6Rm1ZVS1UcjBmM1NsaVI3emFick83a295bnd0a25tSnpnV3dkNWFzUDdzemh5b2doN0hPNTFtRXVaY0Vvb1hSa3YwYWpPZE1ockRhbndYTHdvc0E3SDNpSm1SRDVMVEh4Q0VsMm5FRDhFSy1MSWx2LUpnRlFJZkVkVm5nb0RBdjFITkFFb3FBcUthUXM?oc=5",
         "published_at": "2026-11-16T08:00:00Z",
         "date": "2026-11-16",
-        "age_days": 46,
+        "age_days": 47,
+        "stale": true
+      },
+      {
+        "title": "NGX Group Acquires 10% Stake in Nairobi Securities Exchange to Expand Beyond Nigeria",
+        "source": "Google News",
+        "publisher": "Techeconomy",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1RxdVYwUGVkTzN2WEJ1TDJRR1ZwX0Fqbm5ZcGRNb3RVMDZaMFMtMm9wd2VBOG5tQlNRQkxKX1FaNGZfNk1sR0RXOVNORW1TZUZ1YU4zOEhVMmZCZmxXN3FwYWt5VnpuU1h0WVozeVBoZGpjTHJDcy1ja2cxNEFqMGFJUGNBeUMwWWxTUmxfVQ?oc=5",
+        "published_at": "2026-11-16T08:00:00Z",
+        "date": "2026-11-16",
+        "age_days": 47,
         "stale": true
       },
       {
@@ -243,7 +243,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbm1ZSkktTUxXbWwyYlo2dU1HVjNDUnU4MDJGTEYzSEhDVENvRVJlazEtUlFvREFWbzBxMWRsbmt4LTFNWXd6cEk1UkIxbWt0dXphRmdNbHhfRmU1cDg5VnE4RGhuU0M1clA4cWFnbTVtSldHNUg4WE85RnBuX2tTZmVrby1VYUNZaVRlSDNLSmxiUXFVTmR6Z3FsbkxseGQxYlhtWGdOZTk?oc=5",
         "published_at": "2026-10-29T07:00:00Z",
         "date": "2026-10-29",
-        "age_days": 64,
+        "age_days": 65,
         "stale": true
       },
       {
@@ -361,7 +361,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T02:37:47.887489Z",
+    "generated_at": "2027-01-02T09:12:56.099585Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
