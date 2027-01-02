@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NESTLE research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 2,650.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 8,505,842.60\n\n### Fundamental evidence\n- Price: NGN 2,650.00 (sources kobo: 2650.0; ngn_market: 2650.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 3,460.00 | Value traded NGN: 8,505,842.60\n- Market cap NGN: 2,100,539,067,800.00 | Shares outstanding: 792,656,252.00\n- Sector: CONSUMER GOODS | 52wk range: 2,153.80 - 3,395.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-24: Nestle Nigeria Plc Market Cap \u2013 NSENG:NESTLE\n- Google News \u00b7 2026-12-21: Nestle Nigeria - In Line to Deliver Strong Earnings Growth In 2017\n- Google News \u00b7 2026-12-05: Nestl\u00e9 Invests N153bn In Nigeria, Opens New MILO, Golden Morn Production Lines In Ogun\n- Google News \u00b7 2026-12-05: Nestle Invests Over N153bn in Nigeria, Inaugurates New Production Facilities\n- Google News \u00b7 2026-11-16: Nestle, HBM Nigeria, Stanbic IBTC Holdings top stock pick this week\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NESTLE research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 2,650.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 8,505,842.60\n\n### Fundamental evidence\n- Price: NGN 2,650.00 (sources kobo: 2650.0; ngn_market: 2650.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 3,460.00 | Value traded NGN: 8,505,842.60\n- Market cap NGN: 2,100,539,067,800.00 | Shares outstanding: 792,656,252.00\n- Sector: CONSUMER GOODS | 52wk range: 2,153.80 - 3,395.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: 2026: Nigerian stocks report strongest performance in 19 years, yielding 52.3%\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-31: Sanwo-Olu, Oyebanji, Fayemi, others pay tribute to consumer rights champion, Sola Salako-Ajulo\n- Google News \u00b7 2026-12-30: Nestl\u00e9 Internships and Apprenticeships 2027: How to Apply\n- Google News \u00b7 2026-12-29: Grow with MILO Reaches Over 2,000 Mai Shayi Entrepreneurs Across Northern Nigeria\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,146 +147,147 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Nestle Nigeria Plc Market Cap \u2013 NSENG:NESTLE",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rME9tUkRnLXhnODZpVzRmN2pGSzdWZlBkUkhhWE1qcEFENy1uQ2laTk1sblFjb3RJTmd4Ny1xS2JUYzY4aXpQb2dQN2ZhOUhKamx4Zks1ZDJmWXlORG10Z1ZCR1VlYS1RRU1xcGF2eUNlS0w0endESFEtRQ?oc=5",
-        "published_at": "2026-12-24T10:22:55Z",
-        "date": "2026-12-24",
-        "age_days": 8,
-        "stale": false
-      },
-      {
-        "title": "Nestle Nigeria - In Line to Deliver Strong Earnings Growth In 2017",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUhfY0NNSjFoT0l3bFNRSEIxWllJZGhJajYxN09PRDV4WnhaS25qa2haeEhJdjNQZWJpNHpnUVl2ZFdra25waEpfSGlNMk5FaWlzc21hOFZoQXkyTGtyYTB0b0k2Vzg4dkJ5Nm56Mzl1dkg3SEJ4eUNCNUNGd0djdkJsWmR0d1dPbUd2bEhuTWN3YVp1LU9pdldySXN2UQ?oc=5",
-        "published_at": "2026-12-21T08:00:00Z",
-        "date": "2026-12-21",
-        "age_days": 12,
-        "stale": false
-      },
-      {
-        "title": "Nestl\u00e9 Invests N153bn In Nigeria, Opens New MILO, Golden Morn Production Lines In Ogun",
-        "source": "Google News",
-        "publisher": "Arise News",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWjRuNkFBNXFWYXJ4NV9zSUVQYjFDT0o3VmJmOXc3SEhJeXVjTDRGUEktQ1V1WTNKcV9zOFA5NnNpQ0RoRjZvQzI5TzhwUVgwTHFCRDdtcE1BejdNV1JwdzBrc1oyT3Fkd0FubV9zZGM0M0t1amJhUlBJVFg2akZxTDN4dnhsZUROTThpZFZTT1dvdXAxWEZobjVtNjI2UUZFYl9tXzBQc3Q4Zw?oc=5",
-        "published_at": "2026-12-05T08:00:00Z",
-        "date": "2026-12-05",
-        "age_days": 28,
-        "stale": true
-      },
-      {
-        "title": "Nestle Invests Over N153bn in Nigeria, Inaugurates New Production Facilities",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjJaSTE2VUZOcHZWZV96cXJTRlJsM09mTTdRNENQQVNvaHNKckN5Vm9tUzVJWjViTTNiT1JSVzJJRTdrRE9lNnRyVDgzZGtici1SNHAtVVM4MGxBSDQ5bnNTSHlHN0xrSkJkUV9wbm15Ymxaa3FyNjQzWEF2V24tTlV2amZCWWJuSTAya1pPb1hveXhFeGpCRGd2SkJBTDdzSnU4NWxQXzRIM2lING1YMkdIVWN3Zw?oc=5",
-        "published_at": "2026-12-05T08:00:00Z",
-        "date": "2026-12-05",
-        "age_days": 28,
-        "stale": true
-      },
-      {
-        "title": "Nestle, HBM Nigeria, Stanbic IBTC Holdings top stock pick this week",
+        "title": "2026: Nigerian stocks report strongest performance in 19 years, yielding 52.3%",
         "source": "Google News",
         "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQW1mMXc4MzV3dEpEQzFULVZxUTM1VEhuVFhnQ2tYYkV0OWhtcFVUUWY4di1MMVFnMzdDQ2s1SjZ4OGZqU2JVejVDWGJvZ29WMk9ybW1ESlVWVE5sVHNFS0IwVDg2emVzRlhPcEtwWXNTMzFQczFBT2J6TmY5YjliSWVXc01XTDljWGd6bXktUWY2VHJIeG1EaTlNYkh0YXBGMXJNb20zTVJLZE80ZUJyZW5pYXByZ0dWeGpsZk4wRQ?oc=5",
-        "published_at": "2026-11-16T08:00:00Z",
-        "date": "2026-11-16",
-        "age_days": 47,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPelppdWxTUmwxbFJuUlZkdW1GTlh5M1RTQ1JpcVdLVnhkRENOQm5Ka2F1eUVrWFdMS3Q2eGJlYUFrUkN1eXBvQzVUWmxPOEp2NkhrR0tlVl9uOURoWjlHQVRtZUtkWmFZbEFWZDBaalhlWGpWejZIa1JNZEZBc0ZLZXRjVEdudlYwSjlIQ2ZKdmhCNVhKRU1JeUZrNXdxTEFzN0ZIQnBHU3JicFhoYWh6aEdzSzBSX1FJSVNzcDc1eDZsMWQxT1NHVGF1cmdyZGtsa3JvRHpmM1k?oc=5",
+        "published_at": "2026-12-31T16:53:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
       },
       {
-        "title": "Nestle to stop making Milo, Nescafe, other beverages, new firm to take over",
+        "title": "Tax relief push sets to boost Nigerian stocks",
         "source": "Google News",
-        "publisher": "Legit.ng",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcmNSd3FqbDhRSVJJdXU5RmF4VkdvZlpUTXNCcUdxYkgzd1l2NWRSYzE2OWgzZnAza1g1T2EzYkVzeDlZcmRzanBmcHZYMDY5c25rWEczaThGNzNPSHJmdFYtNTNXWHg3djZHQlMtemd1eU9tdThBWXM0bmVBeG1sVGxHQk9HU1V2N1I5Unl0Nm9ZcjQxbHNuVUVaQjNrY2NMTnhMa1doem92NU9vYzNTUWNOSFA?oc=5",
-        "published_at": "2026-11-01T07:00:00Z",
-        "date": "2026-11-01",
-        "age_days": 62,
-        "stale": true
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcTRnQ05ZRmZwUUlYdVlhTlVyZGV4SlgzZndkbmdEeDNGM05sX1BhMzFnOVRQb1hKZUV4ZzljVGdDbXBQaHRnSnY0ZXhIVm5yODNKd254YXltZGNBYm1LUTM5SldNSS1OOThoNllzT25ibVVnZU55NUdfMjc2ekcwSUg4TXM4bi1KQ2c?oc=5",
+        "published_at": "2026-12-31T08:47:33Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "Nestle Nigeria Appoints Egbebi Corporate Communications, Sustainability Manager",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUJtWkdsMXNfREJLUUxPcThxWFZ6MFBPaUVaUDlLNmhhUXBLTEVmNjh5N2t5VFFZRjh6cFluVFVxdWRPV21MZklLMlNLUjJOYkVJRWVhZXhGRklOT08xRXdhdjZZb3U5Q2JoT01KVUIxUkxNbHpUemNDRy1BUURab29FYkdia0dGdVZBbjk0TkJubndwRnFPazVZMHp1M2ZKYW0yYnZOM2IxaXB5SUMtb3Rla3BPT0NIS1E?oc=5",
-        "published_at": "2026-10-31T07:00:00Z",
-        "date": "2026-10-31",
-        "age_days": 63,
-        "stale": true
-      },
-      {
-        "title": "Nestl\u00e9 Nigeria moves to transfer water business to new JV",
-        "source": "Google News",
-        "publisher": "Galaxy Television",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTURKYXBHcGZVRTV6WGFPcVdkSk1jZXFVMFVidXp5cGo3MHBTSnd4VHdZUV9GRjIxUGJqaWlMT1llLXp0TkU0ZTFyZUdYc2pLQVQ0cldLdTVBVUgwWWk4NGtIM09LUFJ5VUk4ajZGVXQ4SXJRTlltT3hRZnRCMjVaa3htS016Q1RiWG5xb3M5eGRIb053dHZueGVRY2N2OG9OV3l2aUZnR3Q0ZUdLd2c?oc=5",
-        "published_at": "2026-10-30T07:00:00Z",
-        "date": "2026-10-30",
-        "age_days": 64,
-        "stale": true
-      },
-      {
-        "title": "Victoria Uwadoka retires after a career defined by purpose, reputation and impact",
+        "title": "Sanwo-Olu, Oyebanji, Fayemi, others pay tribute to consumer rights champion, Sola Salako-Ajulo",
         "source": "Google News",
         "publisher": "Marketing Edge",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNelNHak50Mm1iNG5yZEYxd3hfRHMwVi1sV096WHM0SWx2Y3BJbTFCbkwwMWx2eG5YcWNEeVNSX0ZORFZ1b2hSQ0d4ZGtVM1pSZDdKcEp4VDlTUUg1ZVNkVEt1cVF1MkR4ZF9WNDZsLU94bzBGS19QVWVvZUhHNzM0Z2pJRHVQUTUwenN3Tm9wZGo5Q1E4cW9SWDdpRzE5V25ibEkwWW9zaTA3dE45UHVB?oc=5",
-        "published_at": "2026-10-28T14:08:07Z",
-        "date": "2026-10-28",
-        "age_days": 65,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObnd5Z2xidVdvaHphOEJvRm1iaC1kVVVQQmFUUklzckFJRzk2U1JqMDM5RE1La1FSYjRpTFNSOGs5bXJRYzFmcjFYZlhRUmdwUjRMQWdwMzNBYWp1NEZxU2FSeUFpYi02OGlxa1NIdUNBejM5bFVTZFUtcWRBb3FDcjlQMGtJczRwamVKTmlIc1NDeVA4Uy1RRHphdG11TDBMMDJmR1RmTGRETkpwTDVLd1R6WlFfQUZUTjlJXw?oc=5",
+        "published_at": "2026-12-31T04:56:48Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "Nestle Nigeria Inaugurates Climate-smart Boreholes, Water Treatment Plants in Agbara",
+        "title": "Nestl\u00e9 Internships and Apprenticeships 2027: How to Apply",
         "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU24yX0l5S2h0R0E0eWwtYkNOMFFmVU00TU1TYWQ4RXJsQVJtOUhnY1luY0lpbUJObk1vNnlXS2p4LTBEcWNwaWVYRXJTdzZ2aE14bWlLLWZuYTBoX1FUZXpidmx6SmR2QzJhSmdZSEtEU1FhZDVNQzhrRG8zSE83NHJsMnRVbEZsWEF5dmg0MWFSWmpPR0J2RHZlazlqQ0R6WTNlMXYwa0ljOWFNR192eWwzbTBlZW1lM3FWSTRfX2s?oc=5",
-        "published_at": "2026-10-24T07:00:00Z",
-        "date": "2026-10-24",
-        "age_days": 70,
-        "stale": true
+        "publisher": "MSME Africa",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXkxdHlOb2xBb0owX0NLbFJLbHAxZERBeVNneHhFeFZ6WldoWUFxaWxqeHA0RHpWdHZIWDVVbUZqWUNMX1N1c2M2dGtvR2ZoT0NIZW13cGVBSlVLTnUtQkROV2xLTXVRZGNsSjBtNTdHaXAtV3dwT2VHNDZTR1h2ZWdFYnExaFZIbnB0N2hOR3pESktqZnU1UnBXZERsVFYzSEwyT2RMNmJkazlpSHZfYWZQb3R4dUd2SWk3eW13?oc=5",
+        "published_at": "2026-12-30T04:55:22Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
       },
       {
-        "title": "Nestle Nigeria Opens Entries for 2026 Media Awards",
+        "title": "Grow with MILO Reaches Over 2,000 Mai Shayi Entrepreneurs Across Northern Nigeria",
         "source": "Google News",
         "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXJCRnpLbkZSUkxkMVl4RUNkNHd0YUtqZ0pKOTBseTQ2VE9MUHpmdnpKbkJpY2dtUDRFaE9zWFZtOFlGZm52SXVDQWRiSENncGdWZDFRUjcxVndiMzNXUHI4MElTQWoycTFackhxMVN5Q2lYQWUydm9FekExbjZyODlIUGZiTFhZVm5NN3lDbVNHUDhW?oc=5",
-        "published_at": "2026-10-17T07:00:00Z",
-        "date": "2026-10-17",
-        "age_days": 77,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXBWenVhUnpvMTBUa3JDN1JSXy1jV3otdk80Wm9ZTWNPSTQ0Yk95MXM0OElSR3NvY1MwdU5ZdnBrSk9nREtlUVZYQWxRRHVQdm9MZDdmS1J6NVJCQ0VWeHdwQjQtZ0l4RGR2ckN2d1VWSm1zdXJYWEFJUkVjaEROWnVwd05PZ2pVU1l3aUkwTkVTZmNaeWtTOVMtN2ttbk1sSXJXdnBXTkFxWWdVMWlWbG9KT3ROM2xuY2UxcA?oc=5",
+        "published_at": "2026-12-29T08:00:00Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
       },
       {
-        "title": "Stock Market Down 0.06% on Profit-taking in Nestle, 28 Others",
+        "title": "Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis",
         "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV3ZnMHktOHVlQmJLaXlsQk9ySEJ6M3RwMk1ka0J1RTV0bGQ2d0JQR3VnM2NuYmJxMzZ3cFBONU9YSWs5YUZ5UHgxTGlGeXY4YjdpNUVxeHNkWDdxMUNiLTBtRTVoVGUwVTZubkp0VmVOMkxFNThTR0lPT3FUQXZmaEk1dDNpbWlGYUZHSFNCeGlXVzEzVnR4OG1XY2xfOFNB?oc=5",
-        "published_at": "2026-10-06T07:00:00Z",
-        "date": "2026-10-06",
-        "age_days": 88,
-        "stale": true
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VnVE5zYTJQUDB6bm5hbGxGUVdhejVBUmprLWliakgyZkVoc3lWeTU2LVk0REJtX001alF6aE9PMEZHTkFKNG43LVE3N2VrS1paeExqTW9xbjVsT0w0Ql9rZGQzbFctUFAzY0ZvdHdoQnc3bXV3WnE2cUdoRjh5c3FmRTF4WjNkNlJnUi1DcUhacW92Q1JyZ19lamJORjA?oc=5",
+        "published_at": "2026-12-29T08:00:00Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
+      },
+      {
+        "title": "Lauryn Hill, Fola, Oxlade, Ruger join Smirnoff Ice as \u2018Bolder with Ice\u2019 takes over Lagos\u2019 Detty December",
+        "source": "Google News",
+        "publisher": "Marketing Edge",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2R3S2hZWUFacGZ1azdFcmVwa1BuVEdqODhSaTAwLUFNY3k1bjFUYllxTnptRXlPSlJlb3lucmJ4RWl1S0tHd1pFeGp3ZVdFd3pZUUtQU3pZN3QzMlUwaTl2bi1fRzBSY1FueTc4Uk1CaWlJVUQ3LVdBM2Y2LTF4Mmd5X1RFV1FYM1dwRjFfT3p4NVpfSnY3Q1NvMW5PSnhrV0lydGNzZEFBQnRwUmJYdFp0ajZsWHF5MFRRWU9qVUV3RzZLWDI0?oc=5",
+        "published_at": "2026-12-29T02:45:06Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
+      },
+      {
+        "title": "Abimbola Mohammed adds Nestl\u00e9 Business Reporting Prize to four-week award run",
+        "source": "Google News",
+        "publisher": "Marketing Edge",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWF90bzh2Q0ludDQ1ZE1GVE1CRERZWmFfVlI2Sy1NZUw5WTNuQWIybjdabGVTbFk2Zy13bWUwMHdjaW5CSFJhb1MzcFhpYkVDOFJBemNWTW5FYTdQRTltdTJxMmE1Q2pkT2p5SWNidmRla3RYS05ONTZTeVNvS1BUUnFTOEFVT2JpM0s3M0NuVnFpNklvOXdibjM4aFc1NlU4NkZKd1JBUnlBVGc?oc=5",
+        "published_at": "2026-12-26T14:33:56Z",
+        "date": "2026-12-26",
+        "age_days": 6,
+        "stale": false
+      },
+      {
+        "title": "Brand Times\u2019 Azeez Disu Clinches First Prize At 2026 Nestl\u00e9 Nigeria Media Awards",
+        "source": "Google News",
+        "publisher": "BrandTimes",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzJpQlRqSEQ4bU15U2h1X2JERDV0WWczRkVMWVNPdk9OQ1Y0SC1Jd3NVbUg2dUxVU19YbmEyQjdrX1dnUzRnWW9DcWxLa3dlclZwOW1CbkRTSS1hMVBvRTRxUDAzT1BwcFdkemtJX2JBZ0tyUW1LR0kxbDNtZU9CTnFXa1JSZDV0T011YVh3SGJkTGc5T3c4TFJCREE3N1pFWkJYSjBFaTBHZ0M3bXJN?oc=5",
+        "published_at": "2026-12-24T00:07:28Z",
+        "date": "2026-12-24",
+        "age_days": 9,
+        "stale": false
+      },
+      {
+        "title": "Nestl\u00e9, BUA Foods, others slash debt by 44% as balance sheets improve",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTRNTkJrSVZDTnFZU0ZoWFhKTk1xbDV2VWRSajRWZWVWR1JxRDhKcmIxRHpNNzNmVUozenJoc2dCN1hodGs2aWNOMWRrQ3RDcXg0Ui05RGw4WmxNbXdRNE1qQ2dfeTI5elR2bE50dWlXUnEzTTE0aGFneVpmb2NPRG5xaHZoMnAzV01KN2VZem5laGR2QjNvb1pXSnBQN2t6ZmJSRlBKZ2YxZHZE?oc=5",
+        "published_at": "2026-12-23T21:42:21Z",
+        "date": "2026-12-23",
+        "age_days": 9,
+        "stale": false
+      },
+      {
+        "title": "WPP named Kotex global creative partner, expanding its Kimberly-Clark footprint",
+        "source": "Google News",
+        "publisher": "Marketing Edge",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTBsMmFVbWd6SDFzcXNOV1ZlVnk2UElJQnVuaHd3eW5DTy1RLWxmMzRrTDFIM3JTemR1MXRXV0JvN3dOS3ZfUmZQdWswb2JwOGQ0bnNrejhNQTJ4Q2pZbFQ5YlpEcHI1bm40V3FTSTgxa0xmRXBKUHY0ckFxQ0hmVnJjbnQtOXZiTGV3VFE4X080bTd0Y0dlcFBkRkZaQ0dsRmgtbk9vR0tNcDIt?oc=5",
+        "published_at": "2026-12-22T07:51:26Z",
+        "date": "2026-12-22",
+        "age_days": 11,
+        "stale": false
+      },
+      {
+        "title": "Harvest Of Honours: Brand Communicator Sweeps Six Prizes At Nestl\u00e9 Nigeria Media Awards",
+        "source": "Google News",
+        "publisher": "Brand Communicator",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbl9PU0R5RlRnOS03TlZHVjhkWHhnYUFHM1l0MzVPaHhoTlhSRWViQUVXN3ltRDFzU0pXYVpVSGx0ZzZWRmQtSjZ3bm01a3VzUmh6cXMzWklsNVNKZng3aklDY2Zja1Y2c1M3N2xkRVBxUXdYY2dtajB4SmV3Z1p6SnFDV19kSklNUGxlU3N3V1pQblZWTEtFN3BmZzFTbEZKNERvd0VLc0RBM29QMzF2cEZvcDhObjFIdlE?oc=5",
+        "published_at": "2026-12-21T16:40:11Z",
+        "date": "2026-12-21",
+        "age_days": 11,
+        "stale": false
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 2,
-    "latest_headline_date": "2026-12-24",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2026-12-31",
     "stale": false,
-    "stale_headline_count": 10,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": -1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Arise News",
-      "Galaxy Television",
-      "Legit.ng",
+      "Brand Communicator",
+      "BrandTimes",
+      "Business News Nigeria",
+      "MSME Africa",
       "Marketing Edge",
+      "Nairametrics",
       "Premium Times Nigeria",
-      "Proshare",
-      "THISDAYLIVE",
-      "TradingView"
+      "Simply Wall St",
+      "THISDAYLIVE"
     ],
     "source_mix": {
       "Google News": 12
@@ -308,7 +309,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:09.082264Z",
+    "generated_at": "2027-01-02T10:03:16.680650Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

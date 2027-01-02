@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AIICO research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 3.93\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 17,028,234.12\n\n### Fundamental evidence\n- Price: NGN 3.93 (sources kobo: 3.93; ngn_market: 3.93, spread 0.00%, confidence Medium)\n- Change: 0.26% | 7d: 3.42% | YTD: not available\n- Volume (conservative): 4,332,884.00 | Value traded NGN: 17,028,234.12\n- Market cap NGN: 143,858,734,727.16 | Shares outstanding: 36,605,276,012.00\n- Sector: FINANCIAL SERVICES | 52wk range: 3.34 - 5.21\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Cornerstone-Backed Insur Completes Acquisition of 30.53% Stake in AIICO Insurance\n- Google News \u00b7 2026-12-31: Cornerstone-backed Insur seals deal for 30.53% AIICO stake\n- Google News \u00b7 2026-12-31: Cornerstone completes acquisition of 30.53% stake in AIICO Insurance\n- Google News \u00b7 2026-12-31: Cornerstone-Backed Insur Buys LeapFrog\u2019s 30.53% Stake in AIICO Insurance &\n- Google News \u00b7 2026-12-30: Nigerian equities slide 0.16% to N228.93 trillion as AIICO, First HoldCo drive volume surge\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## AIICO research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 3.93\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 17,028,234.12\n\n### Fundamental evidence\n- Price: NGN 3.93 (sources kobo: 3.93; ngn_market: 3.93, spread 0.00%, confidence Medium)\n- Change: 0.26% | 7d: 3.42% | YTD: not available\n- Volume (conservative): 4,332,884.00 | Value traded NGN: 17,028,234.12\n- Market cap NGN: 143,858,734,727.16 | Shares outstanding: 36,605,276,012.00\n- Sector: FINANCIAL SERVICES | 52wk range: 3.34 - 5.21\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: NGX Gains N3.042trn in Three Days as Bullish Run Continues\n- Google News \u00b7 2027-01-01: Insur Investments Acquires 30.53% Stake In AIICO\n- Google News \u00b7 2026-12-31: Cornerstone-backed Insur seals deal for 30.53% AIICO stake\n- Google News \u00b7 2026-12-31: Cornerstone takes 30.53% AIICO stake in N858bn merger plan\n- Google News \u00b7 2026-12-31: NGX ASI Closes 2026 Up 0.57%, Lifting Full-Year Return to 52.33%; Naira Steady at \u20a61,490/US$ at BDC\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,11 +147,21 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Cornerstone-Backed Insur Completes Acquisition of 30.53% Stake in AIICO Insurance",
+        "title": "NGX Gains N3.042trn in Three Days as Bullish Run Continues",
         "source": "Google News",
-        "publisher": "Investors King",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObUhodm5qalM5X01sdTBPbnJoYVVJS1MtWFR6TDJrMEpGQkxEVzJsS0Y4YjlrLXgxbDNGcERWQW9YQWNxSmlSelBVbTg4RjdfOHVVZWdMajhmc3pmNjItdlRSNk55bDAtVlU0N3F6VzdHZ3pvWXFSQWVoSlJhcFJKYWtVdXhZSWRqQnZBaFhWaTlhdVNYcTZaR1VBMEJyTEg2TUN1bFNSLS15aU03OU1BT3JWd1JyMHNiWVHSAb8BQVVfeXFMUEs1aXRKV1M3cllPa0ZjYXJSRlJUaUttZnVfczB3c2tESE90NTEyc0dCZFl6dnNkTHk4WGU3ZmEteEYwZXpmRlRfQXlubnVKV3B1VUpROXpfeHJWTTlsZXM3SFQ5X1RPQUxwTEtjeE5tSWNMUEYyOTFad0pha3BwYmxNR0wxLTg2YzZpaThqRnItTi1qM3YyMFZMVTQ5eFZ5UHNsSV9Ncklfbmp6cGpjejdGaDdacGNoN3R1X3ZMWmM?oc=5",
-        "published_at": "2027-01-01T15:28:56Z",
+        "publisher": "Blueprint Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPenU0b1ozUzVBZFF4RzBCdWdUZk42d01ObFg5Ny1ITlV2WWU5Wjg2OFhiUXFDZVFseG91RzV1cTJpQ1Y3Y0VVcjljVHhsTkVIYnJpRXFDWURVYlpxekZsN0tXdk9QVFphUUN1bzJGY0FLcTRIWFNYZzluX3V2MlgxU3pEWWptUQ?oc=5",
+        "published_at": "2027-01-02T05:58:19Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Insur Investments Acquires 30.53% Stake In AIICO",
+        "source": "Google News",
+        "publisher": "New Telegraph",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWgyR0VRaVBTQUgyRnUzWGdNRFR0dmQzajVXZk5sOUFVMWJUa1JxTUJ3Mlo3eGNTWlQ3elFDNlZZOXJRMDdlRUF2Mjl2ZTBqRS1LQUdNY1FSSUI2dEdMSXEyODIxemxnRWFKOUdYamNHOGxMaXF3M0hfTHBmZ2x2UA?oc=5",
+        "published_at": "2027-01-01T17:25:48Z",
         "date": "2027-01-01",
         "age_days": 0,
         "stale": false
@@ -167,6 +177,26 @@
         "stale": false
       },
       {
+        "title": "Cornerstone takes 30.53% AIICO stake in N858bn merger plan",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM01PMko4SGx5OGREVndTVy1pNkU0Q0EtUFd0eUpvNmUxLUhoWmVfazFYU1M5NEl2b1dUeUNidzB1RzJZNEJOSEdxNjdlbTE4czRCc05Rbi16UTJHTHlNdXV0U1lnY2xQbUdqWHgwRXl5UjJveWhGOGlfZF9kcW9uOEdTdGhkRE1rVkNTclJqdjFITDB4MlRHX2pKN2xXejlR?oc=5",
+        "published_at": "2026-12-31T18:23:56Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "NGX ASI Closes 2026 Up 0.57%, Lifting Full-Year Return to 52.33%; Naira Steady at \u20a61,490/US$ at BDC",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnV3b2FVQS04aDk1OGNtSGVFYllHWGlxVDFqX2xHY0V1RF9ibHU5T1NMQk95bUtpVHBXWWhiaXBsckYtUE9QVUhfZllQV2lnTEZFd1pScGo2TTJlaDV4bUdmYTQ0ZDl0RDBBaWRrRWVQSV9KYWl6Q0lvd2RCdVQxSllrdFROOTQwUVNvcl9DQ0lHWkx1eWlDeF91RmlNd1d6YW1MdzJzdXRGenlLdTNkem1aNkQ2RmhCMFY1R1JEMGptNzJo?oc=5",
+        "published_at": "2026-12-31T17:55:02Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
         "title": "Cornerstone completes acquisition of 30.53% stake in AIICO Insurance",
         "source": "Google News",
         "publisher": "TheCable",
@@ -174,6 +204,46 @@
         "published_at": "2026-12-31T12:52:00Z",
         "date": "2026-12-31",
         "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Cornerstone-backed Insur completes acquisition of 30.53% stake in AIICO Insurance",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWY2YUtOb0tieThJd09zRzhlb1ZtX0xxREJFWWJMWWFYSWNzQThXVVdKTy0wWFpZTHRJYWIwZF9Ic1Iwb0F1LUNXc3FQa1VuWE9tS2xTNVd5bFF4Rm5WTU1weHllVElndG40cERTRmRPYlhvM2JiTDlGVWh0X2R6VFVqaTVMYUNveG1Yb1pxaTVPa0padVc1Z3lLOUhNdjhrVmhTYlZUc0hTekp5RHFqblZ0TGZwQ0o3?oc=5",
+        "published_at": "2026-12-31T12:46:17Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Nigerian Equities Close Lower as NGX All-Share Index Falls 0.16 Per Cent",
+        "source": "Google News",
+        "publisher": "Head Topics",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVFxMmluOTl6RUFHWnVHU1pUZkduS1Y4QW5weGx0S2M4MUFYRnl1Z3c1Q0VjVDUxb2NEWEJwWFN2TXJ2Z2d2a0hBeXI5VHBvOWV4TXU3TTB2Zl9fWV9GU0JOTkpFdmZET0lSV0ZTaW9YeEVyN3ljcTJwcVAyOHBfOFRzLXE0bmQ0bXN2anh1dldPMWJ1MmlublJhNHFvYnc?oc=5",
+        "published_at": "2026-12-31T12:30:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Nigerian Stocks Give up N362bn to Profit-Taking",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVldHNFRDS1BJOGgtblFsUGRhVThvVzQ1VjFFZjd1WFA1Yl9BQ3JJMFhaQXNUTE9kbTNYODVEcEhEQkRodVJ6WE5SUE5yQWZpYWJ3TzNneWpWQ1dzdnJTR3BXZzFPbExVQ1hUWTBGUTBVdG5feU8xTklmc1ppM1pvQTFaMDJsdFU?oc=5",
+        "published_at": "2026-12-31T10:29:35Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Cornerstone-backed Insur acquires 30.53% stake in AIICO Insurance",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWQyc3JDMExxZXBkY3JkTDNvNXowWkhOOG0ydm9zUVFyTGJJTXlzTDZpN3h6SU00cDZ2RHkwSzNwMDlaaHdialJSNWp5bzJLOGduZ2hTQTRlWW9fSnVIY0xHc2xybl9FVzQ5VUVWMVBMZ1ZpcS1SOC1XWVRKRXVMRWRNMURRUWdla3dEdmt1cnJCcjZqWVJ2cDVzbGJzSHBXX2FveHZwWElnQQ?oc=5",
+        "published_at": "2026-12-31T10:00:04Z",
+        "date": "2026-12-31",
+        "age_days": 2,
         "stale": false
       },
       {
@@ -187,106 +257,37 @@
         "stale": false
       },
       {
-        "title": "Nigerian equities slide 0.16% to N228.93 trillion as AIICO, First HoldCo drive volume surge",
+        "title": "Cornerstone-Backed Insur Acquires LeapFrog\u2019s 30.53% Stake in AIICO Insurance",
         "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY3pDUENfLU5iVU02M3ozaWtSLUEwRHhYbHFhWjBRYlNUS1FVMUVldGZEaFNaeW1fR2N0U2ZzZkNvV3J1SEhxcS0tbHpwVmlibFN2YzJmemUtaWtQSC16Skp2ZFpkM1JFRFhXLVZuOWM4T29hWERaWFBTYk5OSVZPQTlWMVFlaUd2N0hsYzF0YzZQX05VQ2wxMGtBVkJNenpEd0czUlpIVElWV0pybDl6VGR0WmdsZUg5N2l5MUd1MnR0MVRk?oc=5",
-        "published_at": "2026-12-30T18:53:07Z",
-        "date": "2026-12-30",
+        "publisher": "Arbiterz",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXlBWHQ2MTdBSHVTYllWMGZlQUQzX25jbmkwX21jWFE1am1XQVdfb1VuOXlpNXIyejlTYmE5SXpqV2FPSnk2c0FWU1BBcXFza3NOVl9WOU92eWdEZm5CWGc0V3hJZDhLRTBCTFgwSzUwcE94MVNwcVRBRm1vRlpDZVVzVEhicWlsdWxuOVUyQktXdDJCZkpQNEp5MS0?oc=5",
+        "published_at": "2026-12-31T08:57:22Z",
+        "date": "2026-12-31",
         "age_days": 2,
         "stale": false
-      },
-      {
-        "title": "Nigeria: AIICO Makes a Bold Move with InsureGo, the Insurance App That Fits in Your Pocket",
-        "source": "Google News",
-        "publisher": "Financial Afrik",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTVlPWGZ3YXotZ3ZnT0U4d3FraGI4Y3B0Wi0zSWhod3Vwam5YcTVURGNROWp5bkhVZ1lNWUliMk5kYlV6bmRxeTdJeHIxSmJtcXBvSVhfX09pZ1Vyd3lDQTdlUThtdmdyRk02T1BiNVhNWVRBNXhncnBKOEJ5RHNhTWt0N29rOTFyY010aVpZTzJSWWlDS3IyajVLelNlbHlXYmpHZ0ZmSnJVSm5IenNXNjkwcGxJeGdNMnpHa3owQk13d0ZyRFlQQkxONk81OGM?oc=5",
-        "published_at": "2026-12-18T08:00:00Z",
-        "date": "2026-12-18",
-        "age_days": 15,
-        "stale": false
-      },
-      {
-        "title": "AIICO-Cornerstone merger raises stakes for Nigeria\u2019s insurers",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUpuUHIwUURzUk1mZUVGNGhUN2hDMVZoQWItMk95TzR5N19iWmtZeHBwdEVNRjFjcC13dFdpLS1SVDhtNEJPUVBmaFRPbm03Tkh0aVB4RFdDUnNjRGhqWDNMdVJFU2pFVm5uTWZrRXFTckdtT2dMNFdLZWRwTm1QZ2JpNXJFZkc3?oc=5",
-        "published_at": "2026-11-30T08:00:00Z",
-        "date": "2026-11-30",
-        "age_days": 33,
-        "stale": true
-      },
-      {
-        "title": "AIICO, Cornerstone Propose Merger With N194bn Shareholder Funds",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMTJMUDBlZ3RrMG1ma1FCSDVwOHlfdER4UVVFaWV0cDFXZWJoSnlmcW54WWNnR0x4VERSSUpOSEFBUzdLWU5rVk00VG9JQ093TWpnN2ZlUVhiOTNXXzZRQy01bmFFYlZkWlBIbXdoUkpqeDZhMDFfYUFsUW1MblVyR3NHSFQwWExSamhoNW8zdmVPeFRqWGdXMXJzdERTUnF0RERhNQ?oc=5",
-        "published_at": "2026-11-25T08:00:00Z",
-        "date": "2026-11-25",
-        "age_days": 38,
-        "stale": true
-      },
-      {
-        "title": "Cornerstone, AIICO plan N858bn merger to create largest listed insurer",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdXZId2RHaFVwWkZBNndndVU1WE9FUG15a0RyQ3p6OEVVSEFuUlIzcHBfZnBtaW9jUjRKdVVuTEQyNFRxYzV1RVV1VkRzaExvamhWRGJ4cTFtSGZCQ1R1QVZpbHhnc0RKc0FLSk1IeUh1enZhZjJUY0tDdXNnamk0Y0g0TTlSdVgwZkc2eU9rT3hCc09V?oc=5",
-        "published_at": "2026-11-25T08:00:00Z",
-        "date": "2026-11-25",
-        "age_days": 38,
-        "stale": true
-      },
-      {
-        "title": "AIICO Insurance Plc and Cornerstone Insurance Plc Announce Proposed Merger",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNelA0UThpc0dEZkJULVVWdFZWd05xTFF2bDFrSGk0RktoajktcnBrYkNudURVUGFoTllLSEZodzNhMUtmdFI0Nk1lMklRbVhGYVZFTjIyLWJ0SFZqMi1PODVTaVMtd1RQc09aUUpaMnp0bEc3QzhwZmRlOERwRkE5NHF3eGUxR2pUVjVNR0ZGNEJfelNFOXF5QU1PSGRBTmxSd0M1QVplYU1uMUVydjRDbnlDRThnTHlJMG0xSEdfbFNDN1NuOThZQ2N5dDV6UThtb1BKWnE0WWxqeUgwb3MzaldYbUhSSzVndXJTQVg2VFU?oc=5",
-        "published_at": "2026-11-24T08:00:00Z",
-        "date": "2026-11-24",
-        "age_days": 39,
-        "stale": true
-      },
-      {
-        "title": "AIICO, Cornerstone Merger To Create N858bn Insurance Group With N194bn Shareholders Funds",
-        "source": "Google News",
-        "publisher": "Arise News",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTlDbERFSnBFQ3RMYkZkUFVMcXBjNWJzRFNaYWkzYzcxdGdSb3ZUSU5ZalNCX2Q0NnRDMnhybHRHR3QxNkRxV2ZkRGxxd1g0SlduSmJZX3ZIN1BEVmRPRy1SY2dxVU54LUpndkZaSUMtSk9hNHZXcXlwZUx4by0tMXp6c0hldVRxaXZfSXc1a3dPWlFRNUFOLTR5ZFlEMWN6dHR0YlZNcWNXUWxha0xv?oc=5",
-        "published_at": "2026-11-24T08:00:00Z",
-        "date": "2026-11-24",
-        "age_days": 39,
-        "stale": true
-      },
-      {
-        "title": "AIICO and Cornerstone Propose Merger with \u20a6858bn in Combined Assets as Nigerian Insurance Moves from Recapitalisation to Scale",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUUJ3RmVTWDR5YzVVXzY2eXZMVW9lUE95ZlQybk9yc3lZZi1tM1NuYVA1WmhDQ3p4ZDJMd1k1UjBobHIyOEhlN2hUcjFmNnRaMXlGMU1LSzNoS0JvbXlyQ3RDSC1US2dJcjV2ZndrU0RfVlRmN1J0NWpGejZoLTJtYnh5anpyT28zclBUbmRjQ0d2ZGhTa2tTek9VdU1HakYwaEFuVlE4Z2NGMHdwdHRNVGZCZDQ5Z2JPSG9QM3hfWXl6dmE4NTA3WktiTnRXemxaNmdZdlBrOGhsQ0lTdmZvR2YyV1o0ZDMzVjgzMW1JZ1E?oc=5",
-        "published_at": "2026-11-24T08:00:00Z",
-        "date": "2026-11-24",
-        "age_days": 39,
-        "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 6,
-    "latest_headline_date": "2027-01-01",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-02",
     "stale": false,
-    "stale_headline_count": 6,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 2,
+    "tone_score": 1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Arise News",
+      "Arbiterz",
+      "Blueprint Newspapers",
+      "Business News Nigeria",
       "Business Post Nigeria",
-      "Financial Afrik",
-      "Investors King",
+      "Head Topics",
       "Nairametrics",
+      "New Telegraph",
       "Proshare",
       "Punch Newspapers",
-      "THISDAYLIVE",
       "TheCable"
     ],
     "source_mix": {
@@ -309,7 +310,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:17.505660Z",
+    "generated_at": "2027-01-02T10:03:23.722404Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## STANBIC research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 165.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,023,701,324.40\n\n### Fundamental evidence\n- Price: NGN 165.00 (sources kobo: 165.0; ngn_market: 165.0, spread 0.00%, confidence Medium)\n- Change: 3.77% | 7d: 3.77% | YTD: not available\n- Volume (conservative): 6,214,929.00 | Value traded NGN: 1,023,701,324.40\n- Market cap NGN: 2,623,791,925,590.00 | Shares outstanding: 15,901,769,246.00\n- Sector: FINANCIAL SERVICES | 52wk range: 96.00 - 188.55\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-17: Agusto Upgrades Stanbic IBTC Insurance Rating to A+\n- Google News \u00b7 2026-12-12: Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch\n- Google News \u00b7 2026-12-11: Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch.\n- Google News \u00b7 2026-12-11: Stanbic IBTC Revamps New Haven Secondary School Enugu\n- Google News \u00b7 2026-12-03: Wema, Stanbic IBTC and FCMB pair cost discipline with superior returns\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## STANBIC research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 165.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,023,701,324.40\n\n### Fundamental evidence\n- Price: NGN 165.00 (sources kobo: 165.0; ngn_market: 165.0, spread 0.00%, confidence Medium)\n- Change: 3.77% | 7d: 3.77% | YTD: not available\n- Volume (conservative): 6,214,929.00 | Value traded NGN: 1,023,701,324.40\n- Market cap NGN: 2,623,791,925,590.00 | Shares outstanding: 15,901,769,246.00\n- Sector: FINANCIAL SERVICES | 52wk range: 96.00 - 188.55\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: How Nigeria\u2019s Stocks Worth Over One Trillion performed in 2026\n- Google News \u00b7 2027-01-01: Equities Rebound As Investors Gain N4.25trn\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n- Google News \u00b7 2026-12-31: Rating Firm Upgrades Stanbic IBTC Insurance To A+\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,149 +147,145 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Agusto Upgrades Stanbic IBTC Insurance Rating to A+",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejY4MFF0VFg3R05RVG9vcmNmRkw3VVA1UU1DRU5ZcjM2SnNURnlUcXhGUEhpT1NfOHhjOEZRWjZrWHJESVg2bmw5anoxQUJFWWllUi00SUEtWkVCcWc3WlI5dHJteENSZXNXVEhtdHZyU3hNaU1vRktkMzg2ZmFUQTVpQ1pBaDBTbVZ3?oc=5",
-        "published_at": "2026-12-17T08:00:00Z",
-        "date": "2026-12-17",
-        "age_days": 16,
-        "stale": false
-      },
-      {
-        "title": "Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch",
-        "source": "Google News",
-        "publisher": "How we made it in Africa",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWkFUMmtCaEhOanBWMTl0YlZfd2wtREowbWtzTG5GOWFKdk9iNUt3cnJva29TalFfSWI4aTBMOFg1RTMzbzVUa2hudUZJT1c3a3luWFlHcDQ2dDl5UzR2U1BjVGN5bk5mYW16SFh4RlBhTTZLUm5GSVNQWQ?oc=5",
-        "published_at": "2026-12-12T08:00:00Z",
-        "date": "2026-12-12",
-        "age_days": 21,
-        "stale": false
-      },
-      {
-        "title": "Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch.",
-        "source": "Google News",
-        "publisher": "PYMNTS.com",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONG1SVTl5dDhCc0QydldCbWxMeHRYLTlIX1pJZGlSdjFweUNNaHMzcXZlSGlMdjBENUluOGZKMjhodkNRMHVDSEdaX0JWbFQybzdXeEFPTURkcTFOQVJNdHlMamxSWFJ6UlQyaUU2Tk00YTlraHhnX19vQ1YwOFFHRzR5ZmtENnpsWjZSOW4wT1ZkM2M4MHBoMktMRUN2X3p3TXp0SldNQ0M4UEptWm9kNVAzN3R1YXBfTGlmTVdnRjc1aTVMWnVXbw?oc=5",
-        "published_at": "2026-12-11T22:12:03Z",
-        "date": "2026-12-11",
-        "age_days": 21,
-        "stale": false
-      },
-      {
-        "title": "Stanbic IBTC Revamps New Haven Secondary School Enugu",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnE3MjlyYXpGejkwWktWb3hoV05BVkJFT3dJOG9GQkdpQy14em1qb2licHRFRlM2LUFrZFRJNHplUDg1WWtRcXNQSGVjSjhwUkJsRllPZG84TkxIR3kzQ01VTFBCWDNFT0pHSmROd2tpVHhMUVU5dXVvd2NsN2c3dXFoWjk5VWc1ajdfVUFaQi1TZw?oc=5",
-        "published_at": "2026-12-11T08:00:00Z",
-        "date": "2026-12-11",
-        "age_days": 22,
-        "stale": true
-      },
-      {
-        "title": "Wema, Stanbic IBTC and FCMB pair cost discipline with superior returns",
-        "source": "Google News",
-        "publisher": "TheCable",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHh1Zllvc2tDcFdKRVRYX3JUNTFlblEtWjFOc1puT19QOW1WX1AtanBaVUJaWnBfR3VWUlI4aUlkeVNhc2pFMVJVSkNvdnBCRkY2R05peTNWOGVJMXVNMW5ORFRNZUJ5d21hRGwzcnJ2RHdWUDhYbXVGRlZ1NUlNeGZKZTVXeWZOWFM0cmRzZjFoU1pNZ20tU1J3?oc=5",
-        "published_at": "2026-12-03T08:00:00Z",
-        "date": "2026-12-03",
-        "age_days": 30,
-        "stale": true
-      },
-      {
-        "title": "Nestle, HBM Nigeria, Stanbic IBTC Holdings top stock pick this week",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQW1mMXc4MzV3dEpEQzFULVZxUTM1VEhuVFhnQ2tYYkV0OWhtcFVUUWY4di1MMVFnMzdDQ2s1SjZ4OGZqU2JVejVDWGJvZ29WMk9ybW1ESlVWVE5sVHNFS0IwVDg2emVzRlhPcEtwWXNTMzFQczFBT2J6TmY5YjliSWVXc01XTDljWGd6bXktUWY2VHJIeG1EaTlNYkh0YXBGMXJNb20zTVJLZE80ZUJyZW5pYXByZ0dWeGpsZk4wRQ?oc=5",
-        "published_at": "2026-11-16T08:00:00Z",
-        "date": "2026-11-16",
-        "age_days": 47,
-        "stale": true
-      },
-      {
-        "title": "Stanbic IBTC unveils CIPS to cut Nigeria-China payment time",
-        "source": "Google News",
-        "publisher": "Vanguard News",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRG14bmxZN0RrM3JDZ1d0UUlPTHA5aXpXZE8xM3BnRlNHMkFoNEpabjdiVWt4MU9GMVlkLWRPVWRRVlZEa21BN2t1elRvcjFzV2tKU3BMQ19TQXNGcEdrUG1mQXRxajQ1SUtRVEFlWl9RTTgxd3Brc2p5S3kwTHVYU1F0TmI0djV5ZFJOTi10Q1JtaExFVkFaSW8zLTXSAaIBQVVfeXFMTWJmRlQ4NEdodEd6TEQzbE9fbnIxeWxrM3ZDTzFDYVRFZWFVR29vTDJuVkVRYV85ajdhSGhCbU1vek5vdTNCbUh3SUJia2VDY0kxV3hocEhDQ1pYaVdwLVdocnNqa21qanBheVN5Nl9vZDAwcVdQVnp2ZXNKeTJWZ1ozVHhrU2RWTDMtU1lUZUpMM0hBUm1JejRYXzE3a0VGbTV3?oc=5",
-        "published_at": "2026-11-11T08:00:00Z",
-        "date": "2026-11-11",
-        "age_days": 52,
-        "stale": true
-      },
-      {
-        "title": "Stanbic IBTC unveils platform for direct naira-yuan payments",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkFIeUFRa0kwREhUWU05TEtDLUF4Y3VOQ0JIQjZsakFnZVdDOThmR19LLTM3dlVYUGZpdjJ6ekRxM1VuQXVoVlVESlA2SGRQcm9sRE5KcVJkSmZOUUpaODNIMWJ0X2FDSHd4bDhoNTdQMmprcmltMkprMEdfOHZMdm1JRUp6YnBz?oc=5",
-        "published_at": "2026-11-11T08:00:00Z",
-        "date": "2026-11-11",
-        "age_days": 52,
-        "stale": true
-      },
-      {
-        "title": "Stanbic IBTC Bank Rolls Out Naira-RMB Direct Payment Platform",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTVDcUdZVy1SSWxZR04xcmp3dEkwMWxBZmx6ckdkLWRSMWRYdy14M1VpWS1FaW5rV1k2Qm9lY0h2MlZQdHFIVUdpbWt5RFJqbmh2a2x1OWdoZThtblIzWjU4bDVudHJRTHg1SjNiNzBacWFtTzFIZWNXNGlldk42ZEtDOXkyWlMzYS1WTFdrdXFxcUZHRUF6QXJaSGV6SzJSaEtr?oc=5",
-        "published_at": "2026-11-10T08:00:00Z",
-        "date": "2026-11-10",
-        "age_days": 53,
-        "stale": true
-      },
-      {
-        "title": "NGX sheds N93 billion as First HoldCo, Stanbic IBTC, NAHCO drag stocks lower",
+        "title": "How Nigeria\u2019s Stocks Worth Over One Trillion performed in 2026",
         "source": "Google News",
         "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV21YM0c2VFlWUExvUklleFJIVnE1SVZlcmVWUmgwYUVzeDZDbUVYNDlqeXZ2MDJEM0JsMF9MUnpUc3dxZ0k3ZTRlM2UxLXhKalRkUHpCNDdCNVVsOUdyWFFUQ1EtNDhjX3ZLdnZ2clpMT1NWOWl0Y2l5WlZ3YXZHdWNYOVJNSW1vZlViVVR5UHpYLXhuN1BJcm9ENHkzOHlua2hfZmhOUkFoQVBuWG1BSQ?oc=5",
-        "published_at": "2026-11-10T08:00:00Z",
-        "date": "2026-11-10",
-        "age_days": 53,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxSWjRPMzNWcXdlTGZqdzRqMHdNdHR2dnBfdGYzNlFyM2VnY29mQmdsNnROV0UzNU95ODlBQzBHSWRIcWpVSFJ4c0xHd05mLXgtTGRmN25haHFzV1V4bXlKYzlKQWFnNGNFSHlhR2J3dGlSU1ZGYlZXUkhmT0F5RzFnOXdrR3BoWi11MnA3ak40R0xWa2dFSFljZ21UY3c?oc=5",
+        "published_at": "2027-01-02T09:18:03Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
       },
       {
-        "title": "Nigeria\u2019s best transaction bank 2026: Stanbic IBTC Bank",
+        "title": "Equities Rebound As Investors Gain N4.25trn",
         "source": "Google News",
-        "publisher": "Euromoney",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVFRQdGdUdG1ySW9EbDhHeW9xaVZfYlhvOUlHZU5rSTM5LXpzdkpzbnNGSFdqWmpfdlpPb0xnRFo0TXU5cDVvbEZmZXRlb2RoMjdKYWNxX1h2X3hWVG4tY1JJNEYyc0hIdm0xV3Qwd1JYdVZOUl9YTW5BajBLVzJKU055dHFUdmdaU0c2ZUxqaXFaZ3VsZFp2M1RsVHdzUTFXRlM4SFROVldlWlpzVm03djFLRWg?oc=5",
-        "published_at": "2026-11-05T08:00:00Z",
-        "date": "2026-11-05",
-        "age_days": 58,
-        "stale": true
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4VmFuZFdRc2JZNFI1cHR4OEs5c2Rvc2VleHlZY2ZIRGM0ZjNpZS13N2xEdnlsS2NuR21xeHNKYWhGQy1PY1ZIOUN1QUM1WGpaUVQxNms1QkRDaVY3UGF3Z2hGMS10LWpnRUJqd2pxMEM1WGJJ?oc=5",
+        "published_at": "2027-01-01T11:39:37Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
       },
       {
-        "title": "Stanbic IBTC Holdings Plc Q3 2026 Unaudited Financial Statement for the Period Ended 30th September, 2026",
+        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLTN3ZmxYc0dla0x4X3NvNXdHTi0tTnVSZUpUeDVSMVJYUk1aMklfNjgzRXc2dmVXZDFZc0RBZnhzUU1wdTU3YnBJWWtIOXAzbEE4azREeWRkRnVuRWVkSFV2Nk1oSHBoc0ZJVVdNMjNfdThIOVhza1N1Nko5Vkh3Rmo5NDctSXdGeFV3aXZFX1hrNERweWxnN2wwZjlSWHUwc1ZkVXRSWDhuaWgtY0ZxUGFrSnY4TmhsbGxRVXI0d1ZkSFlCTFMzbGRadjR5eVR1dFln?oc=5",
-        "published_at": "2026-10-28T07:00:00Z",
-        "date": "2026-10-28",
-        "age_days": 66,
-        "stale": true
+        "publisher": "Encomium Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3VQc3RWMmZWeElSX0h4SjRZX0RDNWJqcEhKTElsX1BQRVh5azJyU2I4RjFHM0NRZzJiTmdTTVBGcmEyQnp4YlpJV3l6c3U2am9LdXdVVFhJdjhjV3J5cE5LZ1J5UWZEbEoyY1VmNHNkN201bENHMmFuallZaVhRTHAzSDk4YlprZnc?oc=5",
+        "published_at": "2026-12-31T19:45:50Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Sterling Financial closes year among gainers as NGX delivers 52.33% annual return",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzVUaWxjVE9mOWhFRkp3UW5JN2ppejBDTU1OdUQ1S2RvZk5LYUhUMUJGVXJ1aF80bmttNnBJLWxSUUdHRmxCV2Q2TXBLNlExTjRHLVAwVWQ0MmhjTVNIa3V5VFBmbl9tckFIczZkbHpRb0UtTkptZ241dFV1VFZORWR0UGdLN3BOWlNCZjVOdUFuVG84cVVjb0V2NGkxTHRFRF9feWtZT291RWV0Z3ZMNkpTR2x6RkhPVUE?oc=5",
+        "published_at": "2026-12-31T18:13:39Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Rating Firm Upgrades Stanbic IBTC Insurance To A+",
+        "source": "Google News",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pVENqQ0RObk1DRUIxTUJWWFJzdkJwa0M0c01fSWNYaVY3UTBNeFlyTFBkZjliY3FzbEtzdTlpTkM2OEVJSEdONHh2Q0lzYXdoQzg1a3VibC1BM1RRY2U0ZXc1bEJPLUxzYWRWdnhyV1JSVlVsdFBXQmh2NA?oc=5",
+        "published_at": "2026-12-31T16:24:48Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "First Securities Overtakes CardinalStone to Become Nigeria\u2019s Number One Stockbroker",
+        "source": "Google News",
+        "publisher": "Encomium Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHZsLURFZkdLRUlKSlRRWlp6a2N4VHlhbmpBcWZ2YzJTV1NrVVFEUEVOLTZVeG9HT2hQR25xa2JTSGJ1ZzVrMUNhTlhURHphREFuLWJVTmM2LWF3Mk9OaXFid0c3aWlmNUlySVFoZlEyajQ4cHBEbGR6a24xbWNxZVZ6RzJScVp5MUljYWxrM1A4bEo5WHF0a2NuaEZ0VHFFVl9Vb3RYejk?oc=5",
+        "published_at": "2026-12-31T07:51:50Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "First Securities emerges as Nigeria\u2019s top stockbroker by trade value in 2026",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV1BkTEpSUEcwUmFDODR5RVVTY1hEVHFBVnRZMVhaOF9CVy1WNjF1MjktRXhoSFE2V0pTR1FpWG13N0V2amlVUFNQMC1qbU8yYm5VVUVCQWlpYVdCc2NTbXpqZjJ4REFxTDVLWDd1U2Y0VlozamMtX1Fjek5rZ2VwU2NpeDRDYTUtUi1fcXgwNkMzblp4NzBVV3BNYlNrQ2hPd19XR0pLeGVGdWZUVk13a1dPYjFhTEFLdnZV?oc=5",
+        "published_at": "2026-12-31T06:42:00Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Billionaire Femi Otedola's First HoldCo unit becomes Nigeria's top stockbroker",
+        "source": "Google News",
+        "publisher": "Billionaires.Africa",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcmFLUUx5RGVlTHAtNkp2Tm13aVhkNmhKZXpSZ0FnQXZWeHRkZndBaEpEVkRlOHRVdGlWM2FPY2xZZkhOMkVOZmp3SkhxekpTSmZtdExWTEp3ZUpJTTZoaE04SmpLWWVhTVNNUUphQUQ0YUJyYkdydUk0UWhtaWFqNHVxeHExQWpPZnZ5QVVXWXMwR19xb1NOTVBWMUxYNkw2YmRzZzVVbHBHSllPUlo1QU83VllJUzVyYnNrTzdkY2dHcWxRZW9aaw?oc=5",
+        "published_at": "2026-12-30T20:33:32Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Nigerians Get Access To International Card Payments In 183 Countries",
+        "source": "Google News",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWGMxQVJzR3hoVXl2cERTVHNkaWMxcFo3QWJPcEVsYXNpZXVGR1lOSnU1eURKc1ByaExTQ19CVGlJY21LOHNQbUE4N1R5V25rcVZnUXJRc19hREVqTVpyQS1LeERmaG93QS1vR3dpU3hrbzNWTTlWWC1yV1RpMnlRaEZ3N1cwYm9lWFVQU0wyVWZSRmNjM3c?oc=5",
+        "published_at": "2026-12-30T18:13:36Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "FirstTrust Appoints Former FirstBank Executive Jacob Esuga as Executive Director",
+        "source": "Google News",
+        "publisher": "Techeconomy",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQSkF1WFNRYzZReFVxTzlaQVhEMnJDQVVhalN6RHcwbWxDOVJZV1U0RUxVeUgyYW1EcG9xZVItakxqOWI1cV9VYWhZLUhxeXZJYVNDN3lJWGl6TXJzRzB6UlZoQzBuRVJ3SllwY0ZkWUpua0ZSR1dDTXUyVkN4UQ?oc=5",
+        "published_at": "2026-12-30T08:27:34Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
+      },
+      {
+        "title": "Sterling Financial Outpaces Listed Banking HoldCos with 30.4% Asset Growth",
+        "source": "Google News",
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS09LcFZfZjhRckIyNjZCSmZ1ZGRKZzZRRzREN19aNjNtbnFaSEJOOEhpVzAwUXNSUWdWaFZOc1ZwQ1ZQN01aMUtxOHhNUy1YUjFFUHhELTk4T0psOEZtaUdWMWkwWXNrM3A4VkYzWTlsZjBOVDVhVVhjNi1BdXJPRTI4cmxOeWgycWRwUFE2Ql9SSVliV2Nab3ZZYTNpNjNvYnR4aG1kblZLczFUR1FWcQ?oc=5",
+        "published_at": "2026-12-30T08:00:00Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
+      },
+      {
+        "title": "Nigeria Eyes $1bn Ukraine Investment in Ajaokuta Steel Revival |",
+        "source": "Google News",
+        "publisher": "Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM1piOFk3OVBSMlFCRWhSWjZwS0ZwTkI1S0ZzbFA0RUhJTVNheG5wSkRPNFcxNFNhY19kT05CTGNKNVRXZnBhWklyXzBXZnprSHBraUw0YWV0TF9HTXpwNHRhV2RsLW9vemp5UFN2UkpwQlU4TzNPR0ZiMlk2a3FVNERiWmZqNGctNEtsMm1ReDR6STBoajB6QnJ3?oc=5",
+        "published_at": "2026-12-29T14:12:06Z",
+        "date": "2026-12-29",
+        "age_days": 3,
+        "stale": false
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 3,
-    "latest_headline_date": "2026-12-17",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-02",
     "stale": false,
-    "stale_headline_count": 9,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
+      "Billionaires.Africa",
       "Business Post Nigeria",
-      "Euromoney",
-      "How we made it in Africa",
+      "Encomium Magazine",
+      "LEADERSHIP Newspapers",
       "Nairametrics",
-      "PYMNTS.com",
-      "Premium Times Nigeria",
-      "Proshare",
-      "Punch Newspapers",
-      "THISDAYLIVE",
-      "TheCable",
-      "Vanguard News"
+      "PM News Nigeria",
+      "Techeconomy"
     ],
     "source_mix": {
       "Google News": 12
@@ -332,7 +328,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:02.912935Z",
+    "generated_at": "2027-01-02T10:03:11.952502Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \n*Key reasons:*  \n- Price is perched at its 50\u2011day and 200\u2011day SMAs, but the 20\u2011day SMA sits far below, indicating a recent rally from a lower base.  \n- RSI\u202f=\u202f77 (overbought) and annualized volatility >\u202f300\u202f% signal a highly speculative short\u2011term environment.  \n- Fundamental filings lack earnings, dividend\u2011cover and book\u2011value data, preventing a solid valuation assessment.  \n- News flow is mixed: large private\u2011placement dilutes shareholders, yet inclusion in the FTSE Frontier\u202f50 and strong trading volume provide a positive narrative.  \n\n---\n\n**Technical Setup**  \n- **Current price:**\u202f108.00\u202fNGN  \n- **20\u2011day SMA:**\u202f64.21\u202fNGN (well below price)  \n- **50\u2011day SMA / 200\u2011day SMA:**\u202f108.00\u202fNGN (price equals both)  \n- **RSI\u201114:**\u202f77.2\u202f(overbought)  \n- **MACD:**\u202f0 / 0 (flat, no clear momentum)  \n- **30\u2011day range:**\u202f55.00\u202f\u2013\u202f108.00\u202fNGN (price at the high)  \n- **Annualized volatility:**\u202f305\u202f% (extremely high)  \n\n*Interpretation:* The market has driven the stock to its recent high, but technical indicators warn of a potential pull\u2011back. No clear entry, target, or stop\u2011loss can be justified from the deterministic data alone \u2013 **Entry/Target/Stop:** **N/A**.  \n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:**\u202f\u2248\u202f\u20a64.9\u202ftrillion (large\u2011cap within Nigerian Financial Services)  \n- **Shares outstanding:**\u202f\u2248\u202f45.5\u202fbillion  \n- **Average daily volume:**\u202f\u2248\u202f11.6\u202fmillion shares (reasonable liquidity)  \n- **Sector:**\u202fFinancial Services (subject to macro\u2011economic credit risk, regulatory environment)  \n\n*Missing data:* No disclosed earnings, P/E, dividend yield, or book\u2011value in the provided feed. This prevents a concrete valuation or profitability assessment. The company\u2019s size and liquidity are adequate, but the lack of earnings metrics forces a cautious stance.  \n\n---\n\n**Sentiment & Market Narrative**  \n- **Positive drivers:** Inclusion in the FTSE Frontier\u202f50, strong trading volume, and recent appointment of a non\u2011executive director (Gwen\u202fMwaba) suggest institutional confidence.  \n- **Negative drivers:** Multiple large share issuances (2.575\u202fbn and 5.2\u202fbn units) have diluted existing shareholders, and a headline notes a loss of \u20a62.5\u202ftrn in market value as \u201ceuphoria fades.\u201d  \n- **Overall tone:** Mixed \u2013 short\u2011term enthusiasm from the share\u2011sale momentum is tempered by dilution concerns and a recent market\u2011value correction.  \n\n---\n\n**Risk Warnings & Guidelines**  \n- **Volatility risk:** >\u202f300\u202f% annualized volatility implies large price swings; position sizing should be conservative (\u2264\u202f2\u202f% of portfolio).  \n- **Overbought risk:** RSI\u202f>\u202f70 suggests a near\u2011term correction is plausible.  \n- **Dilution risk:** Recent private placements increase share supply; monitor future capital\u2011raising activity.  \n- **Information risk:** Absence of earnings and valuation data means fundamental risk is elevated; verify NGX filings before any commitment.  \n- **Execution guidance:** Use limit orders near current price if entering, and consider tight stop\u2011losses (e.g., 10\u202f% below entry) to protect against rapid downside.  \n\n---",
+  "report_md": "## FIRSTHOLDCO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 108.00\n- RSI-14: 77.18; annualised volatility: 305.48%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,211,596,834.10\n\n### Fundamental evidence\n- Price: NGN 108.00 (sources kobo: 108.0; ngn_market: 108.0, spread 0.00%, confidence Medium)\n- Change: 6.82% | 7d: 4.85% | YTD: not available\n- Volume (conservative): 11,576,251.00 | Value traded NGN: 1,211,596,834.10\n- Market cap NGN: 4,911,302,989,116.00 | Shares outstanding: 45,475,027,677.00\n- Sector: FINANCIAL SERVICES | 52wk range: 40.60 - 165.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Otedola-linked firm buys \u20a612.63bn First HoldCo shares\n- Google News \u00b7 2026-12-31: Otedola acquires additional N12.63bn shares in FirstHoldCo\n- Google News \u00b7 2026-12-31: Otedola Buys Additional N12.63bn First HoldCo Shares\n- Google News \u00b7 2026-12-30: Billionaire Otedola raises First HoldCo stake to 26.95%\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -401,145 +401,147 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "First Holdco Lists New 2.575 billion Shares from Private Placement on NGX",
+        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026",
         "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnhrVXJjdHRoamlDdC1UcFl6UWVvY0dSVnQtRFJ2SGZSSDJ5VHF6LUc1ZVdBUi04RTFmc1k5dDllT09iTFdIQVZXVHo1aXNCcjEyV3FvWGN2cnJtaG5CcEdnekQwSDFGVS1WcE44dVhrUDNHU19URnpRb0FROFFfXzQ1bjFJMUl0ck03bnE4dnowc09kc3dXbDhkM3FGMWVLNFRQVUV6LXlfdw?oc=5",
-        "published_at": "2026-12-01T08:00:00Z",
-        "date": "2026-12-01",
-        "age_days": 32,
-        "stale": true
+        "publisher": "Encomium Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3VQc3RWMmZWeElSX0h4SjRZX0RDNWJqcEhKTElsX1BQRVh5azJyU2I4RjFHM0NRZzJiTmdTTVBGcmEyQnp4YlpJV3l6c3U2am9LdXdVVFhJdjhjV3J5cE5LZ1J5UWZEbEoyY1VmNHNkN201bENHMmFuallZaVhRTHAzSDk4YlprZnc?oc=5",
+        "published_at": "2026-12-31T19:45:50Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
       },
       {
-        "title": "FirstHoldco Loses N2.50trn In Market Value As Euphoria Fades",
+        "title": "Otedola-linked firm buys \u20a612.63bn First HoldCo shares",
         "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMU5XM3k1RFBQc1RIcFQ4aXVKd2s5Rnl3ajRmWm53UlZtYkVwRjJZYXJXUjQwVTctak0wclMwOTltbUxrY0hibGtCSXhZdzRtQmNUZlN2YUdxV3RHTGJKSjBhbS0zbU5pQ3RpcndqR1JkbjcxU1hMR2syRmZ2alBJbFNuZUdQVkJUNFA0Q01waDY?oc=5",
-        "published_at": "2026-11-08T08:00:00Z",
-        "date": "2026-11-08",
-        "age_days": 55,
-        "stale": true
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQXpEMGFQeWxRUzlNQnVYeXREeFRJRi1LQ1ptRFNiWnE3OFpZYW9sTEtCd21KVXRDVXJVdlMzdFdaZTdkcHQtUWNUTEJfRXBmZFBzWmRxQUdzTHMyYWhsdGVqVl9CcjRybjZrS0dhc3gyQzQ4SlNkOFh2U0k1QVJ0dUYyQ2NHZklwNkE?oc=5",
+        "published_at": "2026-12-31T12:53:36Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
       },
       {
-        "title": "FirstHoldCo share sale gains momentum as investors absorb 5.2bn units",
+        "title": "Otedola acquires additional N12.63bn shares in FirstHoldCo",
         "source": "Google News",
-        "publisher": "PM News Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejJ0ME9tYUozeDVYd3dxTl9LTEJTRF9vU2xxVE1xc1JMc2hBcWMzZUxXR0V1b2hRZjZnM2h4azNsRXcyWHdOa1RzNjlGSVZEZG54SHVvdjl5Ti1SZTQwWFQ5WjRFNURjT3otNXJJSWJzQkNBSGNOZl9CdlhvVU9TNjZFLXZjaHNZZ3gyZmk0a0VOR2cyVDR1SnR4SldaQmtZeHVJcXlzSlk3N28?oc=5",
-        "published_at": "2026-10-31T07:00:00Z",
-        "date": "2026-10-31",
-        "age_days": 63,
-        "stale": true
+        "publisher": "QED.NG",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjFUXy1jdWZTZVF2OFZOWXhhTGNOa29abnRPTTZoUkFRTnBEb0V2WE1GUzc0dkU5WTFqZXpoOTdTZWdiR3hJRmV5bEpXTng0VkpzanVRVFRaZGtUcmlHOGw1VVBmSzNRcjhkOENHUERFR25mZ01QUGxOYUYxZVFYZHNtRWE?oc=5",
+        "published_at": "2026-12-31T10:33:24Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
       },
       {
-        "title": "FirstHoldCo, RCIM share disposal gets robust investor demand",
+        "title": "Otedola Buys Additional N12.63bn First HoldCo Shares",
         "source": "Google News",
-        "publisher": "The Nation Newspaper",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1g2Y1FVYk1IWXpaTERFZTBqVWdjS0NDdWJuaDNqenAteWg4UXc5WkEyaWJseWNmQnhmU1BMY1RLeW4zR0tFQWNtZjBjMlk1a01DZ2sxbjhQa1lfQTQ3bGRvTEpsRkF2RDNnUmVaWV9OT0RxeFd6dWhGeUt5b20xVFZSS2tPMjFlalJzUGdoMTE3MVps0gGaAUFVX3lxTE1IaE9Gc04tdk03NXNlVHZORVVPZmFPdDhTNDh1Yi1fU1hLa1d6bXNKMzZYaEMzX3o5M3hYdzZBeWRsR0xMOEZsYTBjWTZVdlFiMHh3V3dOSGtxeHJHRHpfTG41ZG01SWtUT3RZaUQyZ1IwMlVkbG5kMC1LcjJvdW5XdVU5bFk4bFBfaXBKZU4tN0loTGEtWTFVREE?oc=5",
-        "published_at": "2026-10-30T07:00:00Z",
-        "date": "2026-10-30",
-        "age_days": 64,
-        "stale": true
+        "publisher": "Daily Report Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUxGTVFyZGNxWUJvZGVWaml0SXlYd0p5MTVNSlNqcENrMjlPUHY1emtmNmM4RDRsVzR4cXJXTjU2S3VtTDdzOU9aeU43a0V5TEZobHRCcy1GRkZUNXVYWkJhRVdLd2dSZVMzMG5CUzdpRzB6b09vZ05rM25aQl91LXVR?oc=5",
+        "published_at": "2026-12-31T03:28:54Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "NGX All Share Index Rises, FirstHoldco Drives Trading Volume",
+        "title": "Billionaire Otedola raises First HoldCo stake to 26.95%",
         "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHA4dWN1dHpUX0lKcVptSlQtUERxNVJYTjdfWFdfSzRZN1RweEJwREZLeGNZTHJCdlVyTVBwYzI1YmkxQW1ETndKMlNJdGlGTEwtcWJjSGh6Z25JM29Oamh5MGRpTlFySDg2bWtkOHVjVmtubTB0X05lN252dWJERXBoS2dPR0RFOW9jOXZzbw?oc=5",
-        "published_at": "2026-10-30T07:00:00Z",
-        "date": "2026-10-30",
-        "age_days": 64,
-        "stale": true
+        "publisher": "Billionaires.Africa",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDg1cXJpbGhpRFN3QTVnVWY4OHJBMDZUMnBna2lmaVVlaUpsRTNSdmktUTdaSXdzVzhodnh3c1NpcTVXQndYNy0zTkhNZ1F5Y2o5dWxGMFdRTXJ0ZEx4dWp6NHVkNy1CV0V2RWdTOUFkY0I3OXpZMkxYVHFMR1dhbU8wZ1dhd2pXcm9BQlBmdzdWVmNkeVZhZmE2NExIeFc0VDczN1FNZ3c3SHAxc1BkVWdhRXZBQ243bjhSRTVEcHVrSGtvRXQwcg?oc=5",
+        "published_at": "2026-12-30T23:48:17Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "Dangote, FirstHoldCo Halt NGX Downtrend, Investors Gain N1.47trn",
+        "title": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
         "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3B5U0h2VWVISVpXaXVJMTFELXdPSUZvRGN6WFp1XzF0M1pPUXdGdS0xSXcwQkhFUEQyMEhKSEFDdVBjY0xMQ0NtVzM4RXBPQ0pQRTNGdXVoOVdicFhBbDJtUUdiS0VaNUJEREpDOC1zNGhaV25GUjBEVUVJWS1GQkVvQmd5aTBVVHY2c3VXc1F2Vms?oc=5",
-        "published_at": "2026-10-23T07:00:00Z",
-        "date": "2026-10-23",
-        "age_days": 71,
-        "stale": true
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekxMYXc5T2pvdE9mcnVwOVZxY1dqMGFDM2FoQWt0U0lvU2lpcU9GV3ExQU1UQ09PQUZObFQwZ3FXLXB2U2pSVm5PWHJYNGJKVjJXdHd4TnFkaVoyUE9GQUlKcGdxOXVkUTZYSUNrWWNJQU5xamtYMkhTYkdYU1dKeG1MQmpoSXVkNFZoWV9OX2xsSEhfaFUxR3ZQYVgzSkF6WmZ4ejVPcnJLX3NVMnF2R29PQWRRT3VHNmlsUnA0THAxdzA?oc=5",
+        "published_at": "2026-12-30T22:00:18Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "FirstHoldCo Appoints Gwen Mwaba as Non-Executive Director",
+        "title": "Billionaire Femi Otedola's First HoldCo unit becomes Nigeria's top stockbroker",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzhpeXpSU041THZPRU1YNWxGc0ZsYXNxdlZScm56M1h0S2hYamVzcjFqdnlmSy1qbThWVllfRU1YbUxqeVNpc2ZNbGJ0U18yZEtTMHgyeU5RTDhsaU93bHk3b1l3N25fTDZ2U280NnA5NDNEWGJfaERieG9mSjR1RFNYaHU1Qk1RWnJXcDNhcjdBWEMz?oc=5",
-        "published_at": "2026-10-22T07:00:00Z",
-        "date": "2026-10-22",
-        "age_days": 72,
-        "stale": true
+        "publisher": "Billionaires.Africa",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcmFLUUx5RGVlTHAtNkp2Tm13aVhkNmhKZXpSZ0FnQXZWeHRkZndBaEpEVkRlOHRVdGlWM2FPY2xZZkhOMkVOZmp3SkhxekpTSmZtdExWTEp3ZUpJTTZoaE04SmpLWWVhTVNNUUphQUQ0YUJyYkdydUk0UWhtaWFqNHVxeHExQWpPZnZ5QVVXWXMwR19xb1NOTVBWMUxYNkw2YmRzZzVVbHBHSllPUlo1QU83VllJUzVyYnNrTzdkY2dHcWxRZW9aaw?oc=5",
+        "published_at": "2026-12-30T20:33:32Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "FirstHoldco, Zenith Bank Drag NGX Index, Investors Lose N516bn",
+        "title": "Billionaires Aliko Dangote and Femi Otedola lead Nigeria's most profitable companies in 2026",
         "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeEVPaHJldWdKNVphTnRCRjVTc0dFZEgyd19IelhYcG05Y1JZNmlaaG5oNHV5QXdUSkJnbDdPTnlSMGtSU1M0b0hRN3RMeXRkdGdsUXhWc3dGVDU5YUVVOEtVRW5DcDM3Y3EzcnZpVWd0SC10SktibTNXZkI2X3o3Zk9TejNFN1NxSmFJQXpLUnM?oc=5",
-        "published_at": "2026-10-21T07:00:00Z",
-        "date": "2026-10-21",
-        "age_days": 73,
-        "stale": true
+        "publisher": "Billionaires.Africa",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc3NKWjdYM2ljNXpzTXY2djZvRlFmMG0tSmozRXhxc2tReDY2a0E4Yk92NDVkanAyYWQ4ZnFVM2loa1ZKeGVQVVN5bzFiMFk3Z3RNNjRrNk9QUEJZdUwxWE1Mblpzbks4NW5SNlg4a1JUdDdYd3N2Q0Y3UFZpZDRMWnZfdkItUkFVYTRjRDNkN00tY1lNUnNfNHloR2hMUGM4ZUJPZHJuWnZNQ1JESm53YTRRX09HR09pOEFldGJEYlRMWVg0bkJhSkQyRnVnZzYx?oc=5",
+        "published_at": "2026-12-27T17:56:10Z",
+        "date": "2026-12-27",
+        "age_days": 5,
+        "stale": false
       },
       {
-        "title": "FirstHoldCo, MTN Nigeria, Dangote Cement, GTCO, Two Others Lead, as Six Nigerian Companies Secure Spot in FTSE Frontier 50 Index \u2013 THISDAYLIVE",
+        "title": "Otedola, Dangote, Elumelu lead wave of insider share buys in 2026",
         "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzJ4bUVFVDdGR0hmTGROWWVVVkhWZVJKVlducjB6Qmhpc19neDVGVmlxTWNiM1FJdzVDNEF1VVZtZzdwRU1aU3VVMTdZUEtVQ3JKbk1ieThDTnJ3R0JyWVRsMUJtS3BFNFRXWjd4STZWd2MzZHlNSEJrbVhSc3c1TjU0YTJyR2dlaFgwRHlfVVZ1djRzNzN3eExrX3FNcEsyZ19zM19lWmg2cVI0c3FKdWlpRm1nX0JXMFZEcGs4MlczM3lqeGdObTZpNWwzaDUwakEzNm5kNzRpWHlkLUZSd0daaUd5MjlESTl6YWsyaGREQjBmcGc?oc=5",
-        "published_at": "2026-09-08T07:00:00Z",
-        "date": "2026-09-08",
-        "age_days": 116,
-        "stale": true
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjhsQ2ZBLUoxNjlkU1pNYVJmZUg1bWZlY0dLVXdsWWNZQWZVc2pKVFhzOWl4S2ttNklKTmY2dmd2LVdoNFlsejdjaG8zcFhQMkh0SUZ2dnQwZlBkX2FHT08wcEJZSURmWXZmV3BpUGRHVGhyWkpzRkJMMGlRMjFaUEdfTVhSa01FbTVaWlNPYjVIYklReXVWaHhzaV9TVzNjUlE?oc=5",
+        "published_at": "2026-12-26T13:22:51Z",
+        "date": "2026-12-26",
+        "age_days": 6,
+        "stale": false
       },
       {
-        "title": "MTNN, FirstHoldco Drag NGX Index, Investors Lose N1.88trn",
+        "title": "FirstBank Extends CEO Olusegun Alebiosu\u2019s Mandate For Three More Years",
         "source": "Google News",
-        "publisher": "MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGJySTdZQlB0dHQ1aWlvMEktNmkxYXQ1OGJEeW0zNGw3bHdjM3MycURWdHBXRDNNRGFrTWFSZ2Yzdk1wcEJGaXc4Njk2b0ZDdjE2UmUzV0t6UTUzbFpBQTBJZzZuVXFXVGlqSVl5QWhvS3JGRHkwSE9ZU25JY2t0MllJMzFJd1lub2c?oc=5",
-        "published_at": "2026-09-08T07:00:00Z",
-        "date": "2026-09-08",
-        "age_days": 116,
-        "stale": true
+        "publisher": "P.M.EXPRESS",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjBBdGF3OTNPQnd3UlpUbDJjMlV6c1pYTjM0dGRZQ3lMSTk1dkQyTUR4QkxObWFKLVNVVFdoNzRobk9OWndJWWtZV2xTLU8wME93UnpVd2c4T3RfRnFjTFl1UEhvTVZiZkxvLW50cXNsQk5hdTk3UjdEQjlfaFhaazQyUVRydDVTT3FTQ0ZiS0RSMFg4dVFKUWFR?oc=5",
+        "published_at": "2026-12-26T05:06:06Z",
+        "date": "2026-12-26",
+        "age_days": 7,
+        "stale": false
       },
       {
-        "title": "FTSE Russell Names Dangote Cement, FirstHoldCo, GTCO, MTN Nigeria and Zenith Bank Among 10 Newly Eligible Nigerian Stocks",
+        "title": "FirstBank extends CEO\u2019s tenure by 3 years",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOV9tem5TWnJySEJsR2lsQlltSXZDWEhkRDFpb2VOMm14bEF0TVlNOXNXc2R3Y3dvVFgxZ3BnbmowLU9RT1pRcGMyNzY1WGZoSnk1S3VTcXBNdnhYbGI5OFlnWUo1VmVyODJ4TDVLeGRqMW5qMXpOR191dFlEWTBjcUdVMDVoRWhTNEJFeUNyTWpGUDllNDZUbFc0LWdTSXVaX2VFbk90LU1LTlJvc3RlaHY3dWZyNnc3UnlLUThid3NQc2E0dlJKdFNVNDhFcXFGY1NzaUFZaWFzYlRiTnBnYVRCRFd3Zw?oc=5",
-        "published_at": "2026-09-03T07:00:00Z",
-        "date": "2026-09-03",
-        "age_days": 121,
-        "stale": true
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UaTh3bXJPWU5lOGZHbEFheHBFdVU0MTg4ZENidGFPYjFTR1hYeUlsRWFrN1h2TGg5MDBXU010OGQ5Y2FTczJzdVpQTE1GbTRzX3diSElEZVVaQWVkY3dDRXlCdjJvMkYyTWdR?oc=5",
+        "published_at": "2026-12-24T08:00:00Z",
+        "date": "2026-12-24",
+        "age_days": 9,
+        "stale": false
       },
       {
-        "title": "First Holdco Plc (FIRSTHOLDCO) \u2014 NGX",
+        "title": "FirstBank extends CEO Olusegun Alebiosu\u2019s tenure by three years",
         "source": "Google News",
-        "publisher": "Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxaUlneDRkalltMHYtdEJJeUVCVmtwaTJMbWpfZ21kb3dUYWN1M3Y0bUh0a2lUWWFWaDlHRHFCQ2hNOVpIbDZfRXZfNWl1MmFrU1ZRUk8wa0FzN083WDFkOFZENWtlTHI4?oc=5",
-        "published_at": "2026-09-03T01:07:12Z",
-        "date": "2026-09-03",
-        "age_days": 121,
-        "stale": true
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlVuNVlId05CMnBCNVhyb0lnMjM5N1M2a1BadnliU3pDSnFGM3hucjJOOUtvc1dmcmRFcWg3SHE4U1I3Mi10ZVBTbEdodDBCRnFsa3RTTDJ3V0FYaGxRckpYUmZ1TFM1Mmd0RHgtc1M0aHVjNUt4SWhaX3BsaTFuRGdKVzJKVGh5WWFKMG9lREU0dUJhY0RTRWxwX3Q2Vklk?oc=5",
+        "published_at": "2026-12-23T08:00:00Z",
+        "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 0,
-    "latest_headline_date": "2026-12-01",
-    "stale": true,
-    "stale_headline_count": 12,
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2026-12-31",
+    "stale": false,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -1,
+    "tone_score": 4,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Business Post Nigeria",
-      "Dabafinance",
-      "MarketForces Africa",
-      "PM News Nigeria",
-      "Proshare",
-      "THISDAYLIVE",
-      "The Nation Newspaper"
+      "Billionaires.Africa",
+      "Daily Report Nigeria",
+      "Encomium Magazine",
+      "Nairametrics",
+      "P.M.EXPRESS",
+      "Premium Times Nigeria",
+      "Punch Newspapers",
+      "QED.NG",
+      "The Sun Nigeria"
     ],
     "source_mix": {
       "Google News": 12
@@ -622,7 +624,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:12:50.727242Z",
+    "generated_at": "2027-01-02T10:03:02.300905Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

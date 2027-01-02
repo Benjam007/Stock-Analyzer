@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## GUINNESS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 399.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 44,834,659.60\n\n### Fundamental evidence\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-28: Nigerian Breweries, Guinness Shares Decline Despite Christmas Season\n- Google News \u00b7 2026-12-26: Diageo Plc Announces Intention to Increase Equity Stake in Guinness Nigeria Plc to 70%\n- Google News \u00b7 2026-12-23: Guinness Nigeria PLC Market Cap \u2013 NSENG:GUINNESS\n- Google News \u00b7 2026-12-22: Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle\n- Google News \u00b7 2026-12-22: Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## GUINNESS research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 399.90\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 44,834,659.60\n\n### Fundamental evidence\n- Price: NGN 399.90 (sources kobo: 399.9; ngn_market: 399.9, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 121,602.00 | Value traded NGN: 44,834,659.60\n- Market cap NGN: 875,934,089,318.10 | Shares outstanding: 2,190,382,819.00\n- Sector: CONSUMER GOODS | 52wk range: 315.00 - 499.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Nigeria\u2019s Worst-Performing Stocks of 2026\n- Google News \u00b7 2026-12-30: Favour Chibundo Uzokwe on why Nigerian investors should buy what multinationals sell\n- Google News \u00b7 2026-12-30: FRSC, Guinness Launch Campaign Against Overloading, Drunk-Driving\n- Google News \u00b7 2026-12-28: Nigerian Breweries, Guinness Shares Decline Despite Christmas Season\n- Google News \u00b7 2026-12-28: Unilever Nigeria Shares Surge 11.98% to N124.30 Ahead of Year-End\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,6 +147,36 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Nigeria\u2019s Worst-Performing Stocks of 2026",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT1BvNEdlbFNqM0tZLXpBbUJueVM5MGpWYVJlX3ZBOG9LTHhIMFluUWVOTlVNa2ZOS1FiTEd6Nmh1dWtNZ3U1V01pSlg2ZVFpWTBkM1I4el9saWpnNEpmZFE2ZjNtV3pYU2xSWUNFLWV3THFLeUNQTkl3NmhIMDllSGJ2cw?oc=5",
+        "published_at": "2027-01-01T11:28:22Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Favour Chibundo Uzokwe on why Nigerian investors should buy what multinationals sell",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGo3ZkVVMjJKVWVMR3EzMFlTWEtqMW5VelQ4WDcxSHNtZUs0WldhZF93b1d6RG1IeVQ1S3VWblc3MkV4dFcwNEswc2RseHE4cW40NU11UENkSUY5eVAtTmRBak03b0E1TlVvQUJla0d2OWwwaC1vYzhkRnh2UUZZQklza3VtVndBWUNFX1ptQnVaZEVocWJ2N2NnQnZGMVNVN0VpT3U1N3FnMDRXTHFVeXRqRklFN085TjBCOTdieGlhWk5pWG9Vd0xKbU9kdEhXU2lPRzRaZ1BTQUdmMDZtdWVUMGJUTGc?oc=5",
+        "published_at": "2026-12-30T20:28:56Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "FRSC, Guinness Launch Campaign Against Overloading, Drunk-Driving",
+        "source": "Google News",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU19ocXhrY1ZDZk9WM09odVVmajlhTjN5WU1KZW5RdlY1OF9fTEtkeHpEcnVpSUh0WHdKWm9BYzNISEx1b2Q1MERZaTFQc1ozZjNGVE56c3NYNzFkNEhvTlEzUDVXY3lIYzlFbTJrNHJFcW0tYmxuRkhHbzhkZ3F0YjZfM0QyWlV5QXJ3MjQzYw?oc=5",
+        "published_at": "2026-12-30T17:03:06Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
         "title": "Nigerian Breweries, Guinness Shares Decline Despite Christmas Season",
         "source": "Google News",
         "publisher": "Investors King",
@@ -157,138 +187,104 @@
         "stale": false
       },
       {
-        "title": "Diageo Plc Announces Intention to Increase Equity Stake in Guinness Nigeria Plc to 70%",
+        "title": "Unilever Nigeria Shares Surge 11.98% to N124.30 Ahead of Year-End",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0toTUxwN1B3Wkp3cnRndmFSSURiVUVOVXFmbk41YXVoajJhRlNIS3FVeXVKMExwTlpzQVl3ZllRck5XUEpGSEd6Z0xncFBJMzJ4XzRMbEFwc3p3M0owcGZpWHl2OThVNlE3S3JqZkdleEJQZ2h1V0tJQmJDMWhIVFNMbWl1dThoaUpCOUllNTJwTlNwWlR1RlljLWcxQnlkSFJmQjZFemRQY0k1Y0hiUjlWLTZBdU1jaHc?oc=5",
-        "published_at": "2026-12-26T12:13:48Z",
-        "date": "2026-12-26",
-        "age_days": 6,
+        "publisher": "Investors King",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjFVS2lSTkpTV0pNeGNYUzg5TGtUNlNZU0FBQUpxT0tmN29tNDVOVGNqRXlYRXVCMUZGU1ladUtuN0tUeGJwaF9Lbkt1bHYwY3VJSzBtb1JKd25FUG1IdFYtdXU1VUd5NGVmYTV0RGhfb2JvczF5dllNOE1FQTJtT040YndaVmJzUlNpVFpwNW1kWENPUEROeDZHa3dGbXBMblRzONIBqgFBVV95cUxPdVhXLUpoQ0p2V2RnQURMZUtSU3lUZHlHLXVRN2NDZFZLRl9kal9iT2hhZUxwRW9hWjJJT0ZkaDF1NjdEZjZSVzRZTWM0WlBiZ2FLaDl3M3NhdmpvanNVODRBY3N0TjlJUVYzeTlVWFY2b2NmSlVGWWhuTjhRRnUxV2MwTllXTEctejNGelRGQXZyYk8zSWlNYVBxNEFtUHVjNFNnazFkQU5YQQ?oc=5",
+        "published_at": "2026-12-28T06:09:53Z",
+        "date": "2026-12-28",
+        "age_days": 5,
         "stale": false
       },
       {
-        "title": "Guinness Nigeria PLC Market Cap \u2013 NSENG:GUINNESS",
+        "title": "Nigerian Stock Market Rebounds After N14.5 Trillion Losses as Investors Gain N7.8 Trillion",
         "source": "Google News",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UcVJpTmszOWI5dGxlX0hlNnVxOU1UQWQwbjI4a3BIWmZDaDFockRUX21GdzA3UklGSWpfZnVVTUpiTENlMTJrbXFfS3ZvbWdkdldwaXlRWlhnU0xHdXZyS0RPa1NMSTVad0NWdWg5YjB5em5peFBRR3g5SGRRZw?oc=5",
-        "published_at": "2026-12-23T23:42:35Z",
-        "date": "2026-12-23",
+        "publisher": "Investors King",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0RkOVR5ZU1zejRsdDAyYTRBSDhPM1RPNlZ1SXd2eU5yUTcyWkxDOE9qbkJfTlVXSFMwMVJGc0gtdWhDNFJCcjU1Zm0xMzYyZHpfM0F0Yk9wMURBb0lXVjc2cVVpSTJQX1NzS21ySG5DT0M0X1Bzb1JpVmdKdU5TTmxtcGJYdUxiQjhrWVVmcFpDUkczMUtrTUdNNU5rSU5EdzZBV21nU2RGU2lzR1UxUncxSVFkMWtGM3hyZ2JBR0xxZTZRZU5z0gHMAUFVX3lxTFBVaDI0WmNJNEtNZHJWYjZLUV9CbjZfZkVDQnJDVVpPTndRclNRX2hRWnF2Tk1pT1Qxc0xTQmNEUF9iM0FERlJVX3RNaHNYUDNMTDB2M1VudDhONGFUcVYwSTdydTRTSmhtLXNyZ2Z0QTBHOXE2eU84d2pWbW9DcVZLcE90T2NjbFBoUm9xTzVYNkthemdvSElLNUlZc2JBb2V0TFNxRHllaXREaThlb1NHcXNUYlNzMUpKUjY0YU0yaldlOEVnejBZOTFXTQ?oc=5",
+        "published_at": "2026-12-28T05:58:31Z",
+        "date": "2026-12-28",
+        "age_days": 5,
+        "stale": false
+      },
+      {
+        "title": "Stocks gain 3.59% in shortened Christmas week on NGX",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aclFNMFVxNS1KdFFiaUVTRGpDbHZGbE5kT0xrZWtWNlY4ZGFsREwzQlR0bG5rLWhQMTlxRWhxN2pGVDBZUXd5cXMwS01DbTlpOTNlM0tQWHljenkzRW5ka2diNFpUWjNXRk5fbEtpTENxQVU?oc=5",
+        "published_at": "2026-12-28T00:41:11Z",
+        "date": "2026-12-28",
+        "age_days": 5,
+        "stale": false
+      },
+      {
+        "title": "GUINNESS acquires exclusive distribution rights to Diageo International Premium Spirits brands",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzdtdnFFZ3o3VGlZQzh6bEVUSmxRR0lhWjBFVlJFY1lOX2E5VjdwZlBFd2xNMno5V2Fyc01WMDlyRk8wMEpPazRRTGd2NUVUQVJIZERFc1RvOFh2N1BuMnY1LXYwbGVlYng1ZktiY0docEZMejZUOEY2aVJ2c0tSbVIxU3FDTGFNU1VfMk9YV1dLQmlTZHM5aWo4Y3R5VW5uV09MS1QtRC1nQnBGQ19DSFZ5YmY2eUt1VUhVOVJ5SzFGVnNpYmc?oc=5",
+        "published_at": "2026-12-25T22:09:47Z",
+        "date": "2026-12-25",
+        "age_days": 7,
+        "stale": false
+      },
+      {
+        "title": "UK-based Nigerian photographer sets Guinness World Record for largest mother-child photoshoot",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnQtZUNoNlFud292U3RmTHFIUzkzTnp0UG1jbHAzQkVCZFc1U29rck4wNUI3dDQ3bHpuc1BkSzBJQ3dKbjdLMldPTXRhakR0MmlMRHp5QmtZSzhINU15Q0ZkRFhCUUtVd1NaTHZJSmVPZEhIUno0Q1Y2U2gyaFdQNTNkQ0hqYlhibC16a3J6dXgwRWx2RXg1QlRmVmh0MUp3RlhjdEZOenJpYnRuZGNDUExZbFU?oc=5",
+        "published_at": "2026-12-24T08:00:00Z",
+        "date": "2026-12-24",
         "age_days": 9,
         "stale": false
       },
       {
-        "title": "Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle",
+        "title": "Manufacturers\u2019 tax bills surge 57% to N1.05tn",
         "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV3ZjZGxaVmF0Q1pIZTd6alZOVERtX0FfM1NrMUZ6LWVPcWZYOTZDYVZjcEdWM2VNNlV1TF9DUVd6N01JOFdIQmlUMncwZm1XaUoxQkdQMlVZbmpGVmpMUXlyc3d1SzJJWGIyd3lnSng0VWdwNU9PdDZFQlYtTW56Tm8zZ2tWYWVXNVg3N0lCSUFXdmJJaW5QUWNrSjZEQjNTSDlOQlprU05EN0sycFdWTE9sUmZnbEZMTk93VmJWV2U?oc=5",
-        "published_at": "2026-12-22T12:08:38Z",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4bll3UGQ3a0xBbjEydUNjbHhwN1hCSEI4SktaMFR1akU2SkhyamZvVHM3bDlxX1VpMWxQYjQ0WFR0N2dvSUllU3hIbWhwdWlhVllaWGVpSFpmc1U5UXRtd3RmRlhJeENkVVF3N0NnV2pZdw?oc=5",
+        "published_at": "2026-12-23T03:01:07Z",
+        "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "Building a Developmental State in Nigeria When Powerful Interests Profit From Its Weakness, in Response to Professor Wilson Herbert",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd2N0ZXRyN1MtR1BCN0dMZXBJejRfVEIwdjZ2djVkanJ4V2lFWGVGSVJDWVIxUGtBQjAzSURWd1pwejVLNjlud1pHbVZrNURlUXVrS2Zzc2lzZFBiS1pIRnZqMFlLMW5uTl94Uklhdm1JVDNFOUtpWWVMc1l2dFg2Q1otbV9ud1pKcU84U19ueHlnYnVXNzV2QmV0X1lKcUM3ZUlKWWJuQjgwSk84WjFLSVdEcjdwbnBlX01fVlZ5UWlFanRhVVc0V24wUURDazktLU93YXlIemZHb3ZLd2ltR1BjTEpZX1A1XzJ2V0w1Vno?oc=5",
+        "published_at": "2026-12-22T20:13:14Z",
         "date": "2026-12-22",
         "age_days": 10,
         "stale": false
       },
       {
-        "title": "Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW1OMlVKMmFOU0J2cGxBN2RvMDBwVXlyNHM5T2VfR1dRM2VmOFlNdjREOFdXX1pTTXBBV3Bmb0ZDUUF3ZFJ4THZHcjdQdHhMVjJRSDluRUhZLVVjTXI3QkY1d3g0alZFUEtzQnY1anZOVGtTLVZRMVFGbEF6eEtHdUxKSjdRaTZJSFZHdjd1TmlMcWxsQ01xYlJsQWZRN2NJTU9WaklKWVlBQnlZd3FEYg?oc=5",
-        "published_at": "2026-12-22T07:26:41Z",
-        "date": "2026-12-22",
-        "age_days": 11,
-        "stale": false
-      },
-      {
-        "title": "Guinness Nigeria Reshuffles Board, Appoints Todi Finance, Strategy Director",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbURBMDVaWjhyUkhtU3hvLVAycm50U2gyRzRNSEgwOS05d3B1U0NmZmpCRC1UWGpFQWV1YzRGdTdJMjhnenNyOV9Ka3E4S3RmeVVwM0dBQ3hJbENZZmR4UnNzbTI0dmNOS0RxMDFiOFZ5RzlDVFpXYUlnWEcxZjZRYmdiWGVzVldBZXFvaGtXdUQzenZrazVvbEdnQ0g4dw?oc=5",
-        "published_at": "2026-12-22T06:26:19Z",
-        "date": "2026-12-22",
-        "age_days": 11,
-        "stale": false
-      },
-      {
-        "title": "Guinness Nigeria Appoints Prakash Todi as Finance and Strategy Director, Succeeding Mayank Kabra",
+        "title": "Nigeria\u2019s 2027 Tax Orders Extend VAT Relief, Raise Withholding Threshold to N8m and Reset Tax Rules for Foreign Digital Firms",
         "source": "Google News",
         "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOHBBdGZ0aXQ2RTVETl9vMFVhaEcweDViZHNBMkt6ZDRNWGxsMk5tNnJ5cFFwUVV6aEFxc3daN2FhYUZIQnlhSjZ1ZnN1cE1hVmlibDc1NVNvZmNoTmYwc2xOOHNCejFldnctUDRra09Ubkd5d3BxT3BuTEoyOURFZk9pdVh5Yk0zYzQ3RFVqMjltSlZXZHYzTk00a2lGbWJmcFE4VExNWnJCVDBNVFNJZUJNQlBVUzhYM0ZrSmVtUThkQQ?oc=5",
-        "published_at": "2026-12-21T21:48:53Z",
-        "date": "2026-12-21",
-        "age_days": 11,
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSkN6bEgtZ2JRczI0VVlVTUp6TG1UNnBidzl1LTRMSFpJNHFLUWhqRW5XQmRkbnhEMm04R1lCOUFSWWg2Rjk3T3lZUGx6SktvQ3JadnF6OXVKSmhUdXZBSHdCSkhrakdZbHdmUWZCeW02Y1V3OEE1d3FxbVBBdHJhdnNXejhvcmtsdGx6aXhERHBLZ3NTWFVXR3JUeDRCeVlNUnBRbVV4ZDlrck5ndkFxZW1UVkNOaENUU21VOEpHSzJrYnBNR3NySWtwYmhfblprZGJySkhDY0ZuNENMMU90SkkxVWtUb1U?oc=5",
+        "published_at": "2026-12-22T12:57:14Z",
+        "date": "2026-12-22",
+        "age_days": 10,
         "stale": false
-      },
-      {
-        "title": "Guinness Nigeria Appoints Prakash Todi as Finance Director After 53% Profit Growth",
-        "source": "Google News",
-        "publisher": "Techeconomy",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFFHSERJenJlNFc1RWNpY1pfRnRjSlRjaG5CNm1iQ2FXRmZodWdUWUxRVEpGbDVnV0RqNFhtSmVCVU5ydm1NUFFqcHVsem5KV3ZYaVdRNmMtNk1GLWZtbElLOVMxMG9lbWVOa2UybVNsUThYUlFaTVo2S0lsdy1PQzJmcHY?oc=5",
-        "published_at": "2026-12-21T08:00:00Z",
-        "date": "2026-12-21",
-        "age_days": 12,
-        "stale": false
-      },
-      {
-        "title": "Lagos Hosts Pet Carnival in Guinness World Record Bid",
-        "source": "Google News",
-        "publisher": "Voice of Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EczRrVF8wWldLNkJqTThRTDYwY2pXbDRreUhnZk1nMG5ISmU3VWNxWFp6WUR0b1ZuS1pTaVBuU1BpRHJKY01lclZwbmZWbjk1eldfczRIS1Fkb05tZERzM1NVREtxT05ZMDRTNFdJU3ExM1duWnJWMERLeGVfQQ?oc=5",
-        "published_at": "2026-12-15T08:00:00Z",
-        "date": "2026-12-15",
-        "age_days": 18,
-        "stale": false
-      },
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "source": "Google News",
-        "publisher": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GTG51VUYyVExRT255MnljSXNuSk5SYnUtV1lSWkt6N2FZaTR1UWFtNV9uZXZWUU1XVXJ0UGZBZm5EdzFsU01UYWc5dTREREdBa3luakFRSWxQdzQ?oc=5",
-        "published_at": "2026-12-14T08:00:00Z",
-        "date": "2026-12-14",
-        "age_days": 19,
-        "stale": false
-      },
-      {
-        "title": "Nigerian Chef Seeks Guinness Record with 200-Hour Cookathon",
-        "source": "Google News",
-        "publisher": "Voice of Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2hxaWdSSHJDaVp2MVFaVl8taGRnSHRMZTAzR3FYNGVBc2ctZ0lYOV9nTlZIdUk5REVSb1EzNVVVTlNKbE9OMmt4d29vNzgxNjluRTJPR290RzNCMVFaeTlaNW5ab1NLcFJLeDJJcG9hMFhZZUxLUjRxOGpTWDRzc01GU0ZzQQ?oc=5",
-        "published_at": "2026-12-13T08:00:00Z",
-        "date": "2026-12-13",
-        "age_days": 20,
-        "stale": false
-      },
-      {
-        "title": "Guinness urges local sourcing to strengthen manufacturing competitiveness",
-        "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEcwaVQtMEdseW5qcFZ2eEJkWnRSMnpkWTNkcTBacDVzTUJPUjgtOTNucFdIanRub2hENWMybjVua2dzR0pkbDY1SWxFaVR3XzhHQTBTaUhtY1JzLXVMTTVWMzVFME5nN3BSanlGUXRybG1ZVFE1MkNjUVlTaW9najY2S1hsVllBcEc4bDRDa0ZUYy1kNERFMkN3?oc=5",
-        "published_at": "2026-11-26T08:00:00Z",
-        "date": "2026-11-26",
-        "age_days": 37,
-        "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 11,
-    "latest_headline_date": "2026-12-28",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
     "stale": false,
-    "stale_headline_count": 1,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 5,
+    "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "BBC",
-      "Independent Newspaper Nigeria",
+      "Business News Nigeria",
       "Investors King",
+      "LEADERSHIP Newspapers",
       "Nairametrics",
       "Proshare",
-      "Punch Newspapers",
-      "THISDAYLIVE",
-      "Techeconomy",
-      "TradingView",
-      "Voice of Nigeria"
+      "Punch Newspapers"
     ],
     "source_mix": {
       "Google News": 12
@@ -371,7 +367,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:11.343922Z",
+    "generated_at": "2027-01-02T10:03:18.546919Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

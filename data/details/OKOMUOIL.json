@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## OKOMUOIL research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 921.10\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 122,115,753.60\n\n### Fundamental evidence\n- Price: NGN 921.10 (sources kobo: 921.1; ngn_market: 921.1, spread 0.00%, confidence Medium)\n- Change: -10.00% | 7d: -10.00% | YTD: not available\n- Volume (conservative): 132,576.00 | Value traded NGN: 122,115,753.60\n- Market cap NGN: 878,646,501,000.00 | Shares outstanding: 953,910,000.00\n- Sector: AGRICULTURE | 52wk range: 921.10 - 1,765.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-29: Agribusinesses Where Investors Made Much Money In 2026\n- Google News \u00b7 2026-12-17: Nigeria\u2019s largest listed palm oil producers Okomu Oil Palm Plc (OKOMUOIL) and Presco Plc (PRESCO) face strong headwinds from volatility in international crude palm oil (CPO) prices, elevated input costs and sell-off of the stocks on the Nigerian stock market\n- Google News \u00b7 2026-12-14: Okomu, Presco face more pain amid palm oil supply glut\n- Google News \u00b7 2026-12-05: Listed Palm Oil Firms Post N461.53bn Gross Earnings In 9Months\n- Google News \u00b7 2026-11-25: CardinalStone: Okomu Oil Palm Plc: Pricing Pressure Weighs on TP\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## OKOMUOIL research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 921.10\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 122,115,753.60\n\n### Fundamental evidence\n- Price: NGN 921.10 (sources kobo: 921.1; ngn_market: 921.1, spread 0.00%, confidence Medium)\n- Change: -10.00% | 7d: -10.00% | YTD: not available\n- Volume (conservative): 132,576.00 | Value traded NGN: 122,115,753.60\n- Market cap NGN: 878,646,501,000.00 | Shares outstanding: 953,910,000.00\n- Sector: AGRICULTURE | 52wk range: 921.10 - 1,765.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-29: Agribusinesses Where Investors Made Much Money In 2026\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -155,141 +155,24 @@
         "date": "2026-12-29",
         "age_days": 4,
         "stale": false
-      },
-      {
-        "title": "Nigeria\u2019s largest listed palm oil producers Okomu Oil Palm Plc (OKOMUOIL) and Presco Plc (PRESCO) face strong headwinds from volatility in international crude palm oil (CPO) prices, elevated input costs and sell-off of the stocks on the Nigerian stock market",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSnpLWUx1Z2tuTm54cGd5ZEJDLTVHbHZYNTl4Y0pwdGdfb3V2cUVPdnk0VDdJbVM2Y0IyMkQ0Zjdmc0lhS2pDMENIaUpTbmRpRUd2czdvNFU2cGhJSDZfaDVnUW9ydE1uX1c5XzlTUkpjZVhYT1puak94c2FUcVhtano2ZkdmY0VtRWljcHpaMXRzNmdUV1kwc0NtMUczVUNZUEptaDJuUnRUUW5sYk5NdW5HWU50MlowN21peU1CeVVXSFE3d1JOZktINm9kZEN0VFBMTWphSXBXa3JUVTN3clhJbjRaYk9zclJka3RqR001N2JfNXBLMXFWX1RXdnFvUTVDS1VrNGg0R2xfc1JqWHo2OExzVTRhYUJfV3BDbjZzOElVZmlTenZBVTdESTFKSnc?oc=5",
-        "published_at": "2026-12-17T08:00:00Z",
-        "date": "2026-12-17",
-        "age_days": 16,
-        "stale": false
-      },
-      {
-        "title": "Okomu, Presco face more pain amid palm oil supply glut",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa2l6TEN4cFNkTnFkR3htYldXaVF0TDJyTW1heDZqYlViTTlsS1pEdk1rQk9kNTZaN3FPZ05OOWUtSW5RcEgxRURUdlpUQTlBOHZnd2RpNVVTTGZ2SldmMjhyMFRxa1lOemVWVG15UVMwb3ZUTGRaMUlGZ3NQN1g0MFlKa2ZfY3VDYlRRQzdPZTE5ODJy?oc=5",
-        "published_at": "2026-12-14T08:00:00Z",
-        "date": "2026-12-14",
-        "age_days": 19,
-        "stale": false
-      },
-      {
-        "title": "Listed Palm Oil Firms Post N461.53bn Gross Earnings In 9Months",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmR1eXA2SC0zVXJmbFJGTDBWWHIwSmJPdThCQWJRSUdBNnlDa09zSERRbXlBT0hBd0RXRUg4d0F0ZXlkTzM3UzBIZS1hUmtudm9Xb3ZYZDY0MC1IaVJpTG9KSWNQOWJPQ0FfbGRIYTB6RUtETnVqNDNPTGkwMWlfeExnR0NvVkQ2ZWlWYk10UQ?oc=5",
-        "published_at": "2026-12-05T17:11:25Z",
-        "date": "2026-12-05",
-        "age_days": 27,
-        "stale": true
-      },
-      {
-        "title": "CardinalStone: Okomu Oil Palm Plc: Pricing Pressure Weighs on TP",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmxGXzNBdXM0ZmttSE1NZXZiVnZGSTBfdG96UWxlbmZNbEU0d1dabE5xNGFUdE9lRml4NWhzOGZlQlhtWEhQaGlFWmRwLUpnaHdHODB1OGltUG9xS2dVaElqTGR0RVhNZXhyeWpsYjhId3p3ZzRwSEJqaF9UOW5aMDRWckpMNExJLUpwM0tzVHQyQWF6cVVXVWVBZw?oc=5",
-        "published_at": "2026-11-25T08:00:00Z",
-        "date": "2026-11-25",
-        "age_days": 38,
-        "stale": true
-      },
-      {
-        "title": "PEARL Awards shortlists NGX-listed companies for excellence honours",
-        "source": "Google News",
-        "publisher": "The Sun Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDI2UU8zTV8xT3dvZEpPOWtnUHFZLUpzNXZBY1FXVFYyRzA1QUVKbVdVeExVV2czTWNWdk9KUUdUa0NrNFBFS2JxNk1mRHBMbHFPWGRTSWI3RnA4dVBPLWFfODgwejVGSEV1ZTQ2WThWa0FGVGNPZU1CQUstSG13MVp4OWpiV3FKcjFham9Jbw?oc=5",
-        "published_at": "2026-10-21T07:00:00Z",
-        "date": "2026-10-21",
-        "age_days": 73,
-        "stale": true
-      },
-      {
-        "title": "Presco, Okomu rank among NGX\u2019s top compounders after 62x and 42x returns",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjZfWkVaTDdBTFkydWM1UzJuLWd4bnQyTTBsSFJWUG8zMXI5X2NPT19ZZ3pRVVY4cWFQWXN5MkktMWxibVdKdk1OVFR0R3ZOcHFobi1rblY3ZlRxMW9XS0l0SFR1Vl9RZElza2piRktwb25lUEVSQ1dtREJiY1EzNXBGQWY5c0NxMktkYVJEVDhZbVF0czNuZzgxMUlJclF5azdJbG96WmR3X3c?oc=5",
-        "published_at": "2026-09-25T07:00:00Z",
-        "date": "2026-09-25",
-        "age_days": 99,
-        "stale": true
-      },
-      {
-        "title": "FTSE Russell Adds Wema Bank, Nine Others to Frontier Index Series",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1UyNnFJUjlTYUVadUMwc3VtYXVEMVFzQlpQNXdWalRJdDZCRDJYT2dFQzNZcFVvUUpkcXZQU3JVbFdnaFF1eUZ0dkZsbTc2RV9nXzhmY19yNEoxV0JHa0drMjMxTzctSWpLeHMzblBFamQ2TjlxcFFnd1JrWXpmNmw2MGtMRmdIS3BWMHBoTllkOHg3TFV1SW1pMUV5NlZqTG9RZVJTbw?oc=5",
-        "published_at": "2026-09-08T07:00:00Z",
-        "date": "2026-09-08",
-        "age_days": 116,
-        "stale": true
-      },
-      {
-        "title": "CardinalStone: PRESCO Plc: Greenfield Acquisitions Drive TP Rating",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHBoM1AxY0JocFlFeHZGaUdGYzk2UW5tcDNYMExieURNRTUyd1hHYUZYN3BiLWxDMUJMZXVGRmw5bWt1cVlUVE96VHFMdlM1anZKMkpLUnk5a1ZOTGU5Q0liMTZHTW1pY2NPemt0X1FMTm5FM1hwb3M5enlDSGVmcHEwSEhBUExtTjlqTnVnZ2kwNXBUZHktZWp0bDdFUQ?oc=5",
-        "published_at": "2026-08-25T07:00:00Z",
-        "date": "2026-08-25",
-        "age_days": 130,
-        "stale": true
-      },
-      {
-        "title": "How 24 firms control over 70% of Nigeria\u2019s stock market",
-        "source": "Google News",
-        "publisher": "Vanguard News",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2ptUEE1ZGlwVllRTjFxVmNCWnR0UjNBTktnOEpPRElRb2g1Qk1RdHFqWThrODh5cjYyWW9LZThNc0ViTlpmSmdZd0p4emxqMGxTSDJ2V1dabHpTWDBRLXJoS1BRUTlVUFAyZW1EeDJOVk5ORzJiVUthcjJRb0JKRlJhMkdibEJJT1lOUlpKZFRuelNZ0gGaAUFVX3lxTE51NFNVVFpmTXpMZzdZUE1vYWpnWC01WmIxWHFuUUMwLTVxU3RBQm5TS3dKV21CYTFHaTlfbGV3X005U0NLVXdDci1yNGh3UHkzRW1GeW4xTHlUbnhmSFJHTVBOdEFubEVfUWtqeVJzMWtLaGNiRjJ3a1NVTDlVNHZfanBPVFNHYVE3c1ljNnFhY1ZDTnhiclcxNkE?oc=5",
-        "published_at": "2026-08-18T07:00:00Z",
-        "date": "2026-08-18",
-        "age_days": 137,
-        "stale": true
-      },
-      {
-        "title": "Okomu Oil Palm Plc FY 2025 Audited Financial Statements for the Period Ended 31st December 2025",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmtKMzF4Vzl4UTlrS1BJU2JzVGFORHNjSnpVOWpHaC1ORFRJNE5ldjFwdzg1UlRJQkxQQWI4a3pxSXBTSlNtaVZWV0dTN1lkR1VuMlN0R1htdG5LeE5RWUI2Z1VGd0FKVzBoWHRtWC1DNll1QUNmdEZaVHYwcGFMMnVuZW51R1dRQkZlNFktYXQ4bHU0S2tGc2NOTk5mSmxQWmNoTTVMSFVZcndnSlBINHdnaF85dUhzeTg1amRVaWJycHcyaHRr?oc=5",
-        "published_at": "2026-07-29T07:00:00Z",
-        "date": "2026-07-29",
-        "age_days": 157,
-        "stale": true
-      },
-      {
-        "title": "Okomu Oil Palm Co. Plc Revenue Breakdown \u2013 NSENG:OKOMUOIL",
-        "source": "Google News",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tQXZVN3k3Vk1kd3plVDhZRGd6VFNVTHZzcF9YbV9VZUFmMTFmUGZkSlo3a1Q0T0tFLVpUZVJRVWVobXZmdmlzNWh1V0hWbG52ZWZJU3JubTdYQzFLTkE5T0pSTml4TjRFR254Z1VKdWpzRmxJS055RjQwWQ?oc=5",
-        "published_at": "2026-07-25T16:45:34Z",
-        "date": "2026-07-25",
-        "age_days": 160,
-        "stale": true
       }
     ],
-    "headline_count": 12,
-    "fresh_headline_count": 3,
+    "headline_count": 1,
+    "fresh_headline_count": 1,
     "latest_headline_date": "2026-12-29",
     "stale": false,
-    "stale_headline_count": 9,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -2,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Independent Newspaper Nigeria",
-      "LEADERSHIP Newspapers",
-      "Nairametrics",
-      "Proshare",
-      "THISDAYLIVE",
-      "The Sun Nigeria",
-      "TradingView",
-      "Vanguard News"
+      "Independent Newspaper Nigeria"
     ],
     "source_mix": {
-      "Google News": 12
+      "Google News": 1
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -308,7 +191,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:15.455190Z",
+    "generated_at": "2027-01-02T10:03:21.999945Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

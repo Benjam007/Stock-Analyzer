@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NASCON research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 159.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 20,589,387.00\n\n### Fundamental evidence\n- Price: NGN 159.00 (sources kobo: 159.0; ngn_market: 159.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.63% | YTD: not available\n- Volume (conservative): 129,493.00 | Value traded NGN: 20,589,387.00\n- Market cap NGN: 429,685,916,214.00 | Shares outstanding: 2,702,427,146.00\n- Sector: CONSUMER GOODS | 52wk range: 107.50 - 222.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-07: Dangote\u2019s NASCON Expands Market Footprint, Unveils New Seasoning Products In Kano\n- Google News \u00b7 2026-12-04: Dangote: NASCON Expands Food Market With New Seasoning Products At Kano International Trade Fair\n- Google News \u00b7 2026-12-04: Stakeholders Laud Dangote On New Seasoning Products\n- Google News \u00b7 2026-11-27: NASCON to unveil new Dangote seasoning products at 2026 Kano trade fair\n- Google News \u00b7 2026-11-23: Aradel, Zenith Bank, NASCON top stock pick this week\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NASCON research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 159.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 20,589,387.00\n\n### Fundamental evidence\n- Price: NGN 159.00 (sources kobo: 159.0; ngn_market: 159.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.63% | YTD: not available\n- Volume (conservative): 129,493.00 | Value traded NGN: 20,589,387.00\n- Market cap NGN: 429,685,916,214.00 | Shares outstanding: 2,702,427,146.00\n- Sector: CONSUMER GOODS | 52wk range: 107.50 - 222.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Tax relief push sets to boost Nigerian stocks\n- Google News \u00b7 2026-12-31: Stock market ends bullish run as investors lose N362bn\n- Google News \u00b7 2026-12-30: McNichols (NGSE:MCNICHOLS) - Stock Analysis\n- Google News \u00b7 2026-12-29: Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis\n- Google News \u00b7 2026-12-22: Analysts say falling inflation is good for these stocks\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,152 +147,74 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Dangote\u2019s NASCON Expands Market Footprint, Unveils New Seasoning Products In Kano",
-        "source": "Google News",
-        "publisher": "New National Star",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHdDNlFjQUpqay1iS21GbWpaanNMenpNYTdPaVBRNnZxSkNjenB4Qkxkd3Y0MDBMU2d4dWZ1ZERIYmZWV3hONEZOU2RtRHNTV0sybkI3cGlNMnluWVJXMWVfa3d4TXNIOHlkUzdxd1hCS2NITDJydWhndzFrRURWTnYzQk1seGhrd3RpR2hyc09feGJXd01Lem5fNC1tMDBBRGJZWnNDMzRGR2Nw?oc=5",
-        "published_at": "2026-12-07T08:00:00Z",
-        "date": "2026-12-07",
-        "age_days": 26,
-        "stale": true
-      },
-      {
-        "title": "Dangote: NASCON Expands Food Market With New Seasoning Products At Kano International Trade Fair",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblZHRUF5TEpNTEFVbWwtN3YwLXdZM01uWTM2UjNKd0QxMTFIeC1Hb2JlNlV5VVA0WXVlcF9LUHh4LU5KOXU2dU9BS3RqM19kdHB2NWNjY2ppbk9YR0V4OF82RTBqS0k3QUxDb3Z2ZUtWclFEUFZNV25wcXlqVENvdVdKeHdOT3hSWkdnc0c4eGxtczNkRnhuT0lHdmhrU1QyQWxGMU1SbkNURzZrVmxBa0Y0QlNnVDExZnpN?oc=5",
-        "published_at": "2026-12-04T08:00:00Z",
-        "date": "2026-12-04",
-        "age_days": 29,
-        "stale": true
-      },
-      {
-        "title": "Stakeholders Laud Dangote On New Seasoning Products",
-        "source": "Google News",
-        "publisher": "News Agency of Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZMWR2TG1vNzVNR2ZKenFsMnY1TWo4SnNrZVM3cjFodmlXcURGMzNnOURKNVp1aWp6NzVnREhFQlZiOEkxMzByRVR0cl9tZXdzRXUzU1lBd3Mtak1xOHNSbUdmVFE1NmNXQ1NwcnROQVIxWGY2QURmQXVuOHU?oc=5",
-        "published_at": "2026-12-04T08:00:00Z",
-        "date": "2026-12-04",
-        "age_days": 29,
-        "stale": true
-      },
-      {
-        "title": "NASCON to unveil new Dangote seasoning products at 2026 Kano trade fair",
-        "source": "Google News",
-        "publisher": "The Guardian Nigeria News",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUJ2ZUluYTlCdThvczByNkdNRHdBeVRIeXp1QXh6ajlXU0tzMlducVFINi1TaU5ZZHNvQlh1clJDUzREcnZQU0JsYzMxMm52X05BdlZMVHpTRXl0ZDZrdVE5VHdPVnR1MTljVEVqRllJdHVVc0JyTmRndm4zbk03QmdzNFlQTmlNa0xZTXFjRUxNQzZTbE9WQ3l3RlpuQQ?oc=5",
-        "published_at": "2026-11-27T08:00:00Z",
-        "date": "2026-11-27",
-        "age_days": 36,
-        "stale": true
-      },
-      {
-        "title": "Aradel, Zenith Bank, NASCON top stock pick this week",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjhnanQybWM3LVl3S0ZIeTNnM3hJX09YMXVEekR4ZlR5NlJlZ01FYzlzbVF2NHZCQzdGc0FselZ2RkJLT29DSnROWWM2bm1XcnZBM19WS2x5NVVjeEo1SzB5RjJCUnZoZFdpcy1lUjdrbUFlTnd5NWJBQWZGN01yTWlDTC1QNzJBbHRJX09yd0JDTFJmLXRUMFVyY0dvYXdMbHBsWFloX0gzRUtUamNYb1hXTzZNaE0?oc=5",
-        "published_at": "2026-11-23T08:00:00Z",
-        "date": "2026-11-23",
-        "age_days": 40,
-        "stale": true
-      },
-      {
-        "title": "NASCON Excites Consumers With New Seasoning Products",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYTlmYUtwMXdSRkRiODJIX0lJcE5RZnBON1lVMFRhUWhnbHM4WVduOW1lZnJVYVltdHh6dlUxUXd1dS1sMW9qX09kc3NwSG9lbzB0ZTNUTnVZc0VUblNlQ1lBYzVsaFBCaTkyWTQ3UDlqT2l6Y3B1cmtzdExLemEzUWpKYTdrZVE2VlhpNTFQN0VKZ0ZnUkU1VQ?oc=5",
-        "published_at": "2026-11-11T08:00:00Z",
-        "date": "2026-11-11",
-        "age_days": 52,
-        "stale": true
-      },
-      {
-        "title": "Okomu, Nascon, FUGAZ stocks wipe N293.43 billion off NGX",
+        "title": "Tax relief push sets to boost Nigerian stocks",
         "source": "Google News",
         "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjRQeDB0QmtiOUZVV2YxZjlVVXU2WWdLZTFKcVFFZ2xPanlfcGg4MGVqTnRHWmdwMUE4eW9ELWluYmRRdk9LNzVQUjRfNndfbmZhTGExSnh4aXRjdzJkRmR4WEJ4cUN0NVpQNGRRTm1nZ3pIbWVuQVFPOF9wa1RWbU1faHJGR25lUHFQM1hGS0NXOHpQVlE?oc=5",
-        "published_at": "2026-11-11T08:00:00Z",
-        "date": "2026-11-11",
-        "age_days": 52,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcTRnQ05ZRmZwUUlYdVlhTlVyZGV4SlgzZndkbmdEeDNGM05sX1BhMzFnOVRQb1hKZUV4ZzljVGdDbXBQaHRnSnY0ZXhIVm5yODNKd254YXltZGNBYm1LUTM5SldNSS1OOThoNllzT25ibVVnZU55NUdfMjc2ekcwSUg4TXM4bi1KQ2c?oc=5",
+        "published_at": "2026-12-31T08:47:33Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "NGX sheds 0.2% as Okomu Oil, First HoldCo lead losses",
+        "title": "Stock market ends bullish run as investors lose N362bn",
         "source": "Google News",
-        "publisher": "Tribune Online",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3ByN2FjaWttSUZrTFVNNWoxdC04c0ZxdkNDd3VkR3hueWRFY1RWUENseFJsWW9jX2FBZUlvdkNnTXlUMFpNNGZBYjJhWXZKZUlQd2JIRGYxOFF0dnFPcGFHUGVENFp1OTRrVmsxMTlYYXB5dXpHTm1ONVdWMDVKOWh1dmtHVFE?oc=5",
-        "published_at": "2026-11-11T08:00:00Z",
-        "date": "2026-11-11",
-        "age_days": 52,
-        "stale": true
+        "publisher": "TheStar",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRndnRDJoQzdFcmtCWGpLUnpBRlktaVZsZWRYR2JnckMyellFRy1HS1lvdjFqdGNyRlB1REpoVzhFenp2M1ZqUmpBdjc2TXBjMFZEaGFvYUZEcVBWU3lLTXB2WnlPS3FncVg5VjRMTy0yakNpU3ZNb0VsTk05dzY5Q3IzbUjSAYoBQVVfeXFMUFpJOG5ZRnlHRkExNU9NY2RsdkpxdlJJUVJSaGJGREVSZTNfXzRTMjE1NmNyanRhV0ROaEtwcFdfQkFNbEE2X29FNWYtU1VjUHoyeklGVXhoZ3FnT2FJQ2VORlJnUUpQd21vV01tTTNBSHdObWZkUHY0QUM1Q21Eb0tQaHNoek9sMzJ3?oc=5",
+        "published_at": "2026-12-31T06:58:08Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
       },
       {
-        "title": "NASCON unveils new seasonings as Dangote deepens local production",
+        "title": "McNichols (NGSE:MCNICHOLS) - Stock Analysis",
         "source": "Google News",
-        "publisher": "Blueprint Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcERNbkh6aWVtdmR4UUw2NnpXLW1yX0FtczRWT2JQdm8zc1hHbk9NS3oxY1p0cTJBT09JZTJOeW54Ml9TMDRVV1VidWhOQ1EtbW50QnhfU1hNdnczLXNmbVNDbWhwcHdSb0Z1T2ctNUFPSllCbmRHVnkxR2t0SkVBZVhPXy1Oc28yWUdfWkljOXg?oc=5",
-        "published_at": "2026-11-11T08:00:00Z",
-        "date": "2026-11-11",
-        "age_days": 52,
-        "stale": true
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZG5oZjBNVGlQZmtKS09IUHhfcThwV2xVa29CQnI3S2xCVEhJWXhhMDA3d1NVZGV5YmNfUHVoWGFVQTNnY1F3Z29PT1dSYTBBanhmQk5UOHZ3VEpkV0dHYzZKR3RKLWhPOUdxUTc1S3BkNzJZa3l5cWRiY25Cd2x6cnNQOXpSV3RZekF3S2lB?oc=5",
+        "published_at": "2026-12-30T08:00:00Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
       },
       {
-        "title": "Nascon Allied Industries Plc (NASCON.ng) Q32026 Interim Report",
+        "title": "Dangote Sugar Refinery (NGSE:DANGSUGAR) - Stock Analysis",
         "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vNzVCT2RsaHYwd2FyODFqSm1DY2dCb3Nmd1JJOVBJbVZkNDBjd1dGbGJnYnc1RlBvQXk0WlEyVUpfbXlDTmtXTjVlTmZScF9DZXlEcUUyeUQ5ZkdqdXE0bzJBcnlMRVZtNWk2Qg?oc=5",
-        "published_at": "2026-11-02T08:00:00Z",
-        "date": "2026-11-02",
-        "age_days": 61,
-        "stale": true
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VnVE5zYTJQUDB6bm5hbGxGUVdhejVBUmprLWliakgyZkVoc3lWeTU2LVk0REJtX001alF6aE9PMEZHTkFKNG43LVE3N2VrS1paeExqTW9xbjVsT0w0Ql9rZGQzbFctUFAzY0ZvdHdoQnc3bXV3WnE2cUdoRjh5c3FmRTF4WjNkNlJnUi1DcUhacW92Q1JyZ19lamJORjA?oc=5",
+        "published_at": "2026-12-29T08:00:00Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
       },
       {
-        "title": "Omatek, NASCON, SUNU Assurance Hit 10% Limit as NGX Extends Rally",
+        "title": "Analysts say falling inflation is good for these stocks",
         "source": "Google News",
-        "publisher": "Investors King",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTJ4YjgzcE1ndmJNb2VTajZxU09RdkVPM1VGaFZNTDNWTFBNVGhUWnBKSlFFWWMzYU5vcmRnazhBeGNobUZBM093aW0xUk0wUnpKSzE4QkpPVEVyVTF2aVlMUS1QdFNINnRnTUE0cDY5MndEQ0NIUkQwdllvUzRVMDYtV2lHakVfQmp5TllMSVBhZi1BaVBXeXBNRDJDSzR3V0HSAacBQVVfeXFMUER6S29WVGctMEM4aWdIUlNkYkl1V21PT3o0Y3ZJRjg3bFgxdnlTQ29qbzVxcDFVMkhkcWNDOXNzQXQ1bjhPWUxVT1ZUNTBDYjZnQ0ZIWVJHQnVIRXN1X1FrWkJxXzY0M01Kd1lfRXc0TTl3dHZvX05DZDR1M3pVVXgtOTl3SVZfN2VqNm14RTA0VjBqTEJJeDNtQURvWUFqR1N1NlQ2STQ?oc=5",
-        "published_at": "2026-09-22T07:00:00Z",
-        "date": "2026-09-22",
-        "age_days": 102,
-        "stale": true
-      },
-      {
-        "title": "Nascon, Coronation, Jaiz Bank top stock pick this week",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNEYyN3VZeFMtS3lsd0Vrc296VnF2ZDdUUGVRYlhWclBReDY0UWNJN01Cdk1LTGdrR202ZEM0U1J5aWNELXJqdm1FTDFNTDYxdExWU3EtcTZzWkZ1R2VqdEFHdHZvcUFMeC1QSXdXVDNCSzZ3eVVVREtDcWRrNUUxVUVkMHlXMzBnZlB6RGx4YWo0ZVVZOXp0cVQ4VWx1TnNWR0pwNTBabnpScXh4SGlLRk91bjZaOE5tclE?oc=5",
-        "published_at": "2026-09-21T07:00:00Z",
-        "date": "2026-09-21",
-        "age_days": 103,
-        "stale": true
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPakZjVU5YaGNtQ1lYeTllWU1nTlcxMENNVVQwRmI0OVlhVnFTWFM4cl9qaXFUWmxuczdoVEJ1cjVaNF9MM1FhaGFzTGZXUmotZFdnQWZUZGJqbFlTU0d6NjVobjBORjVjUWstbDJHZ3JkOUxJRlJOTHh4VnI0aFZjZG5QOFQ1Y09lWDRSaXdGbGx2eGpzLXJB?oc=5",
+        "published_at": "2026-12-22T08:00:00Z",
+        "date": "2026-12-22",
+        "age_days": 11,
+        "stale": false
       }
     ],
-    "headline_count": 12,
-    "fresh_headline_count": 0,
-    "latest_headline_date": "2026-12-07",
-    "stale": true,
-    "stale_headline_count": 12,
+    "headline_count": 5,
+    "fresh_headline_count": 5,
+    "latest_headline_date": "2026-12-31",
+    "stale": false,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": -1,
+    "tone_score": -2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "AfricanFinancials",
-      "Blueprint Newspapers",
-      "Business Post Nigeria",
-      "Independent Newspaper Nigeria",
-      "Investors King",
       "Nairametrics",
-      "New National Star",
-      "News Agency of Nigeria",
-      "Premium Times Nigeria",
-      "The Guardian Nigeria News",
-      "Tribune Online"
+      "Simply Wall St",
+      "TheStar"
     ],
     "source_mix": {
-      "Google News": 12
+      "Google News": 5
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -342,7 +264,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:12:59.490287Z",
+    "generated_at": "2027-01-02T10:03:08.454830Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

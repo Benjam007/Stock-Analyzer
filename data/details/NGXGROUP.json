@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## NGXGROUP research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 176.70\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 137,835,718.50\n\n### Fundamental evidence\n- Price: NGN 176.70 (sources kobo: 176.7; ngn_market: 176.7, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: -0.45% | YTD: not available\n- Volume (conservative): 780,055.00 | Value traded NGN: 137,835,718.50\n- Market cap NGN: 462,745,710,280.80 | Shares outstanding: 2,618,821,224.00\n- Sector: FINANCIAL SERVICES | 52wk range: 48.86 - 196.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: Beyond Market Returns: How NGX Group Is Shaping a New Era for African Capital Markets\n- Google News \u00b7 2026-12-31: REVEALED: How US bank sought to repossess Herbert Wigwe\u2019s Miami property eight months after his death\n- BusinessDay \u00b7 2026-12-29: Elite tier of the Nigerian Exchange cements its status\n- Google News \u00b7 2026-12-02: NGX Group Chairman, Kwairanga, Says Dangote Refinery Listing Signals New Era for Nigerian Capital Market, Hails Dangote\u2019s Entrepreneurial Vision\n- Google News \u00b7 2026-11-17: NGX Group Acquires 10% Equity Stake in Nairobi Exchange\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## NGXGROUP research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 176.70\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 137,835,718.50\n\n### Fundamental evidence\n- Price: NGN 176.70 (sources kobo: 176.7; ngn_market: 176.7, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: -0.45% | YTD: not available\n- Volume (conservative): 780,055.00 | Value traded NGN: 137,835,718.50\n- Market cap NGN: 462,745,710,280.80 | Shares outstanding: 2,618,821,224.00\n- Sector: FINANCIAL SERVICES | 52wk range: 48.86 - 196.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Investors gained N52tr in 2026\n- Google News \u00b7 2026-12-31: Stock Market Gains 52.33% YtD as Market Cap Hits N230.24tn\n- Google News \u00b7 2026-12-31: NGX gains 52.3% in 2026 as capitalisation hits N230.24tr mark\n- Google News \u00b7 2026-12-31: 2026: NGX equities market gains 52.33% as capitalisation hits N230.24trn\n- Google News \u00b7 2026-12-31: Beyond Market Returns: How NGX Group Is Shaping a New Era for African Capital Markets\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,6 +147,46 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "Investors gained N52tr in 2026",
+        "source": "Google News",
+        "publisher": "The Nation Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQU53c2JORzFlMjFNTGxrcHhQZEs5ZGdNQ0JENWJac3dnU0pmRXNzR1gzcGVrTlJScFUxM2JzWU5BR1c5b25jYU1NTTJ2Zm0tOTlaWWZPZ014VGFNX1ljTzk0WDYzSGhQZXJ2VEZB0gFzQVVfeXFMT2J6eV9kQ3FDdXJ5ZGZMMHl6eWxRWF9tbUZmVnhZMV9iS0FsNWQxcDNuazNabi1yZnBjY1kzVVlJT0RjZmxhUkVEZ09ScUljY1NCZmR3Wkc4ZFVBRlg3RlZld3R1dnlIRUtzZE9YTWc3VTJMYw?oc=5",
+        "published_at": "2027-01-01T02:55:48Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Stock Market Gains 52.33% YtD as Market Cap Hits N230.24tn",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTNZLUN5V2pUc2JsdjlvUFdCRGwwaWRNUGZkTDc0UXI4djFvb0tnaVVKMjNJVXhkOVItWjRiT2VqVU9JU0t5U1RUUW13dWw5M0w5WThYX0N2eGFPNmtBdkhlcU4zSkFGekpGQWVteU5SNG9taGNVTXpRTnJtTThEYWVYT2JNNFVkQ1hYTjBEZFVKWmdIdjhkUTdmelc0Zw?oc=5",
+        "published_at": "2026-12-31T20:01:01Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "NGX gains 52.3% in 2026 as capitalisation hits N230.24tr mark",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanhULTFubHcyWHBqQjJLOWNndG5GaEVkX0JMSHBCMEdyekw2SGRuaEdSNlFNSEZUcGdZVGlKbXJBZ2cyOUZHQ2Y3RW5Zb3lMLXNmYTdFbmpGVDAwYWxvRW03czhGZk9WWXpMbFZGMnFmRGVwM0pHXzRoMVktSjBJa1c5ZmZTWkUydGVxeWlYOFMzU2dMMVhjU1ItejVhWG1rTm1WSWVYenIxbHR4b0g3TFVlZWI?oc=5",
+        "published_at": "2026-12-31T17:40:37Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "2026: NGX equities market gains 52.33% as capitalisation hits N230.24trn",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa3B6dm9YMlhvN0VLNy16RTVzOENzU04ybVlSQ1dMXzdiMDRHY3daanFjdTlyQjZiaEVZQlI5YTc3anp5Z0U2ZUdlMHo0dGlpNVRzeXF3ZERvLTl3d0ZEOGZ6aXpzTUpCZkt4TTVTb3Z3Uy1xaFg1aDdqVDdINmxndkFWdk9yTkxUMmEzbkdMTnVHaDByaDlyME9NM0Y1eHd3?oc=5",
+        "published_at": "2026-12-31T16:06:56Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
         "title": "Beyond Market Returns: How NGX Group Is Shaping a New Era for African Capital Markets",
         "source": "Google News",
         "publisher": "Nairametrics",
@@ -157,13 +197,23 @@
         "stale": false
       },
       {
+        "title": "Equities Investors Lose N362bn As Dangote Refinery, NGX Group Dip",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHJJWmhVLXotRHdvRTVPRDNQU1J1RUVhaDktaVhUcXpMbHJtZkdsV2U4cTU5QXZ0M0ItV3BRc25xdUVhMFBjaHlHRGpWakF2ektxbzVtVjJJWGotM0QtZXktZ1VWVVlvRVp3TWUyMTJCYW9ENTVUY1ZPMDlVLVRDNnFMMl9OZ1hrTnlQM0txWGJwd0c5Y0E?oc=5",
+        "published_at": "2026-12-30T17:42:14Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
         "title": "REVEALED: How US bank sought to repossess Herbert Wigwe\u2019s Miami property eight months after his death",
         "source": "Google News",
-        "publisher": "Nigerian Eye",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tRWd4X0V1WWI4Ymk2RDhEcV85XzFRVDFyN0ttN0E2dGRpZHUxa3ctY0l0SEFjbk5wWGdXcHRUaE5VZk1BQ3JRa3lPVTdOV3VYZWxNU3BJZS1UeV9SWU5DY0VKVEJJemM5VHZXQ2JaSkFzVWNpRG5IVF83dw?oc=5",
-        "published_at": "2026-12-31T03:42:00Z",
-        "date": "2026-12-31",
-        "age_days": 2,
+        "publisher": "TheCable",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSWx0bFJZdEdITzlHYzhaTnRsb1I0QnhBQnZtaDVQWXBpMHJmVkRNZzQ4NDA5OWNrR2FLM1J1cjlfQTNoRXRuZVd1UURibkRjUUlrTWxCZWNOb1NPT0NfemVRbDc2WEJCdWNramZ1Ylp6YmdEYXZBbG5RQzk4a24yWDYtZjJjazZhNW5ocTRaWXFBZm5pMFktU0p2YkhIQVItTkRQbW94WjFYZTl0MmdxUG8zaUxEbnhzVnh3c0pCd0Jvdw?oc=5",
+        "published_at": "2026-12-30T07:50:00Z",
+        "date": "2026-12-30",
+        "age_days": 3,
         "stale": false
       },
       {
@@ -175,113 +225,32 @@
         "date": "2026-12-29",
         "age_days": 3,
         "stale": false
-      },
-      {
-        "title": "NGX Group Chairman, Kwairanga, Says Dangote Refinery Listing Signals New Era for Nigerian Capital Market, Hails Dangote\u2019s Entrepreneurial Vision",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV2daNzN4WVZvQS1hNTY3SnNFZWFpanpaQUhzbU1Nb2paZnZIZWNQZWx2QVlHMC1BajQ2SG9STDlQdkhuUGg0Z2xwaWxxc0hLM0EzYWF5UzdEbWpsSTZjWnlLeV85SUFkN3JzZjdGYXBLc3lyNWV2SlRiR01mOG1zdTlSbVZHcmtNWmJFaDdSdTBSUWhja2drNlNCOFE3R1FGQmIzOVNxSEpNc0NHdXlHZ2FaODFGN2o5eDNWelNUZWdRYjdXXzVObC02LVpMaUJITlVseW9NZmRuVk1CVEcyTzIwWVNobW9sTFFWSDdCRzBaQjVtNTFNdXFkcnppWmpuaDhJ?oc=5",
-        "published_at": "2026-12-02T08:00:00Z",
-        "date": "2026-12-02",
-        "age_days": 31,
-        "stale": true
-      },
-      {
-        "title": "NGX Group Acquires 10% Equity Stake in Nairobi Exchange",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQalpRdDFOM1JiNTRjdlA4b2tab3p2c3o3ektjcXRURFNVX2J6cUdUMGt2OWIwdldYOFh3ZldxWS1YdklNR1p5STIycEhRQ2lWNEJxVHNMVnNuN2F2YVhRdE9WT1lCeU1fQkZnS2toU3Naekt0U2tPcUhoTzhWRV91ZVFRazhncEFVR1lBcUFPLWo1b0R0anJzZUln?oc=5",
-        "published_at": "2026-11-17T08:00:00Z",
-        "date": "2026-11-17",
-        "age_days": 46,
-        "stale": true
-      },
-      {
-        "title": "NGX Group acquires 10% strategic stake in Nairobi Securities Exchange",
-        "source": "Google News",
-        "publisher": "Vanguard News",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEYydjE0WUxqb0Q0cVZJZUNCcG1DQ010ZGZ3SVY2RjJRX2ZEbEJXYXNHM0xscjBUZjJJdUVkelNBVlQ4VFlqUTJZTkl2eHo1MERxYWxTcUk2YlA1VTM1dlNaa3NVczNJWDhnT0VNM1NOVnNMN0JXeUxEOVRRS0pQdHZfWWJUb19Wb0txVUo3RGpKZU1vTXhaTGNXdnlhalQ2T2hnTTNGQldCclXSAbABQVVfeXFMTWx2bFRobGtSck44ZjhqSkUzSDNXWEhoWkNzekdmMEVLTXNRTlduZzBLMEdldHRNb3pKQ0ktOUswZFFybk9VMUdlT3JWaDlJcUk5X1JIRTEySjN0LUxvd1ZiQUxrNFBQa1BLLVJPcndKUVBNQ29jV2NKWHc5QzdBd1ppT1FwTG83U3hGdE9CTGg0dGhZZGI1bkZHRnJ6c1hXUXdOMXY0dEZBQ3FOcGJtVHM?oc=5",
-        "published_at": "2026-11-17T08:00:00Z",
-        "date": "2026-11-17",
-        "age_days": 46,
-        "stale": true
-      },
-      {
-        "title": "NGX \u200b\u200c\u200c\u200c\u2060\u2060\u200d\u200d\u2060\u2060\u200d\u200d\u200c\u2060\u2060\u200b\u200c\u2060\u200c\u200c\u200bGroup acquires 10% stake in Nairobi Securities Exchange",
-        "source": "Google News",
-        "publisher": "Galaxy Television",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUpPNERCTTZHRVNCOS1nX0lBRHFRa1ItZmNMWWhuZndJV2dYVVlUTHE0aHBnV1pWNExqanpmVDJ5cXRENDRPTEpWZGhCVHIzRVY2QWt3TEZkcEV6MjlxbGs2UkotLTlmNkNXVTNTSTF4TC05OElvTVJFRHk2N3dXcmhZVUNBbFFfeFExUTNpeHZ6djhMRUtXT2xhRk50VGZxejNlM2VB?oc=5",
-        "published_at": "2026-11-16T08:00:00Z",
-        "date": "2026-11-16",
-        "age_days": 47,
-        "stale": true
-      },
-      {
-        "title": "NGX Group Acquires 10% Stake in Kenya\u2019s Nairobi Securities Exchange",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE5Ya0Rsb2tfMzV6Rm1ZVS1UcjBmM1NsaVI3emFick83a295bnd0a25tSnpnV3dkNWFzUDdzemh5b2doN0hPNTFtRXVaY0Vvb1hSa3YwYWpPZE1ockRhbndYTHdvc0E3SDNpSm1SRDVMVEh4Q0VsMm5FRDhFSy1MSWx2LUpnRlFJZkVkVm5nb0RBdjFITkFFb3FBcUthUXM?oc=5",
-        "published_at": "2026-11-16T08:00:00Z",
-        "date": "2026-11-16",
-        "age_days": 47,
-        "stale": true
-      },
-      {
-        "title": "NGX Group Acquires 10% Stake in Nairobi Securities Exchange to Expand Beyond Nigeria",
-        "source": "Google News",
-        "publisher": "Techeconomy",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1RxdVYwUGVkTzN2WEJ1TDJRR1ZwX0Fqbm5ZcGRNb3RVMDZaMFMtMm9wd2VBOG5tQlNRQkxKX1FaNGZfNk1sR0RXOVNORW1TZUZ1YU4zOEhVMmZCZmxXN3FwYWt5VnpuU1h0WVozeVBoZGpjTHJDcy1ja2cxNEFqMGFJUGNBeUMwWWxTUmxfVQ?oc=5",
-        "published_at": "2026-11-16T08:00:00Z",
-        "date": "2026-11-16",
-        "age_days": 47,
-        "stale": true
-      },
-      {
-        "title": "Digital Access Drives NGX Group\u2019s Profit to N20.6bn in Nine Months",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbm1ZSkktTUxXbWwyYlo2dU1HVjNDUnU4MDJGTEYzSEhDVENvRVJlazEtUlFvREFWbzBxMWRsbmt4LTFNWXd6cEk1UkIxbWt0dXphRmdNbHhfRmU1cDg5VnE4RGhuU0M1clA4cWFnbTVtSldHNUg4WE85RnBuX2tTZmVrby1VYUNZaVRlSDNLSmxiUXFVTmR6Z3FsbkxseGQxYlhtWGdOZTk?oc=5",
-        "published_at": "2026-10-29T07:00:00Z",
-        "date": "2026-10-29",
-        "age_days": 65,
-        "stale": true
-      },
-      {
-        "title": "Digital Access Drives NGX Group to \u20a620.6 Billion Nine-Month Profit as Transaction Revenue More Than Double",
-        "source": "Google News",
-        "publisher": "Frontier Africa Reports",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXI5QUp2SF9NRXlZMjFaTzFleldHQVJTUkZvT3ExME9nMThEOWQzZGdpN20zenN5WTZFRVBzeF84MHBrT2dGa2xNTl9ZN29TLUlNeDJtM2Jvc3Y1eUNzT3lUdEREbEN3cHJZdmk2OXNwTUNfTThGbDdjWkhzbDdvaml1OVRWSDdsZVJwbHpFYmNVOWs0SGh3R3FDX0IwTTgtVW5ac3R3?oc=5",
-        "published_at": "2026-10-27T18:15:05Z",
-        "date": "2026-10-27",
-        "age_days": 66,
-        "stale": true
       }
     ],
-    "headline_count": 11,
-    "fresh_headline_count": 3,
-    "latest_headline_date": "2026-12-31",
+    "headline_count": 8,
+    "fresh_headline_count": 8,
+    "latest_headline_date": "2027-01-01",
     "stale": false,
-    "stale_headline_count": 8,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": -1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "BusinessDay",
       "Google News"
     ],
     "publishers": [
-      "Frontier Africa Reports",
-      "Galaxy Television",
+      "MarketForces Africa",
       "Nairametrics",
-      "Nigerian Eye",
-      "Proshare",
       "THISDAYLIVE",
-      "Techeconomy",
-      "Vanguard News"
+      "The Guardian Nigeria News",
+      "The Nation Newspaper",
+      "TheCable",
+      "Tribune Online"
     ],
     "source_mix": {
       "BusinessDay": 1,
-      "Google News": 10
+      "Google News": 7
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -361,7 +330,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:12:56.099585Z",
+    "generated_at": "2027-01-02T10:03:06.024754Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

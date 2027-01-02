@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Entry zone**  \n- Price is marginally above the 20\u2011day SMA and sits on the 50\u2011 and 200\u2011day SMAs, indicating a neutral\u2011to\u2011slightly\u2011bullish technical stance.  \n- RSI at 45 suggests room for upside without being overbought.  \n- Liquidity is solid (\u2248\u202f214\u202fM shares traded daily) and market\u2011cap is sizable.  \n- Fundamental valuation metrics (P/E, dividend yield, book value) are unavailable, limiting depth of financial analysis.  \n- Recent news is dominated by political praise for Uba\u202fSani and a minor regulatory penalty, yielding a mixed\u2011but\u2011overall\u2011neutral sentiment environment.  \n\n**Technical Setup**  \n- **Current price:**\u202f\u20a642.05  \n- **20\u2011day SMA:**\u202f\u20a641.39 (price\u202f>\u202fSMA)  \n- **50\u2011day SMA / 200\u2011day SMA:**\u202f\u20a642.05 (price \u2248 SMA)  \n- **RSI (14):**\u202f45.0 (neutral)  \n- **MACD:**\u202f0 / 0 (flat)  \n- **30\u2011day range:**\u202f\u20a639.05\u202f\u2013\u202f\u20a644.50  \n- **Annualized volatility:**\u202f35.2\u202f% (relatively high)  \n\n*Deterministic view*: The price is perched at a technical \u201cpivot\u201d where short\u2011term momentum is modestly positive. No clear breakout or breakdown is evident, so the setup is best described as an **entry zone** rather than a definitive buy signal.  \n\n**Entry / Target / Stop**: **N/A** (insufficient quantitative trigger for precise levels).  \n\n**Fundamental Health vs. Sector**  \n- **Market cap:**\u202f\u20a61.86\u202ftrillion (large\u2011cap within Nigerian financial services).  \n- **Share liquidity:**\u202f\u2248\u202f214\u202fM shares daily, supporting efficient execution.  \n- **Valuation data:** Earnings, P/E, dividend cover, and book value are not provided in the current feed; therefore a rigorous valuation comparison to peers is not possible.  \n- **Sector positioning:** As a leading commercial bank, UBA benefits from a diversified retail and corporate loan book, but the lack of disclosed profitability metrics prevents a definitive strength assessment.  \n\n*Verdict*: Financially robust in terms of size and liquidity, but **valuation insight is insufficient** for a confident fundamental call.  \n\n**Sentiment & Market Narrative**  \n- Headlines are heavily political, highlighting praise for Uba\u202fSani from former President Tinubu and other figures. This creates a **positive political narrative** that may buoy investor confidence in the short term.  \n- A court order requiring UBA to pay \u20a65\u202fmillion over an ATM rule is a **minor regulatory blemish**; the amount is negligible relative to the bank\u2019s balance sheet.  \n- No material corporate news (e.g., earnings releases, major acquisitions, credit rating changes) is present.  \n\nOverall sentiment leans **neutral\u2011to\u2011slightly\u2011positive**, driven more by political goodwill than by core banking performance.  \n\n**Risk Warnings & Guidelines**  \n- **Volatility:** 35\u202f% annualized implies sizable price swings; position sizing should reflect this risk.  \n- **Liquidity risk:** While daily volume is high, the Nigerian market can experience thin order\u2011book depth during off\u2011hours; use limit orders.  \n- **Information risk:** Absence of key fundamentals (earnings, dividend, book value) means any valuation\u2011based decision is speculative.  \n- **Regulatory/political risk:** The bank operates in a jurisdiction where political developments can affect market perception; monitor any policy shifts or legal actions.  \n\n*Execution guidance*:  \n- Limit exposure to **\u2264\u202f2\u202f% of portfolio capital** for a single NGX equity.  \n- Use **tight stop\u2011losses** relative to volatility (e.g., 2\u20133\u202f\u00d7\u202fdaily ATR) if a price\u2011based trigger is later defined.  \n- Re\u2011evaluate after the next earnings release or when valuation data becomes available.  \n\n---",
+  "report_md": "## UBA research memo\n\n**Research label: Entry zone.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 42.05\n- RSI-14: 45.03; annualised volatility: 35.19%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 8,965,363,474.30\n\n### Fundamental evidence\n- Price: NGN 42.05 (sources kobo: 42.05; ngn_market: 42.05, spread 0.00%, confidence Medium)\n- Change: 2.56% | 7d: 13.34% | YTD: not available\n- Volume (conservative): 214,049,711.00 | Value traded NGN: 8,965,363,474.30\n- Market cap NGN: 1,858,449,171,659.35 | Shares outstanding: 44,196,175,307.00\n- Sector: FINANCIAL SERVICES | 52wk range: 35.10 - 55.20\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Uba Sani: A Transformational Leader at 56\n- Google News \u00b7 2027-01-01: New Year: Uba Sani Pardons Five Inmates, Approves Payment of Fines, Compensation for Over 50 Convicts\n- Google News \u00b7 2027-01-01: Kaduna will reward your performance with re-election, monarch tells Uba Sani\n- Google News \u00b7 2027-01-01: Tinubu pays tribute to Uba Sani on 56th birthday\n- Google News \u00b7 2027-01-01: UBA Locale: How banks can drive SME growth beyond traditional lending\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -413,11 +413,31 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "2027: \u2018Our people are behind You' - Southern Kaduna monarch assures Uba Sani",
+        "title": "Uba Sani: A Transformational Leader at 56",
         "source": "Google News",
-        "publisher": "Daily Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkJNNi1NakZnZTQtSDBFTDNhQ2pyWDdrNlBpN1dUaXpkNUljSEJ4ZVhtZmQ3NjVrdzd4SWNXa0lRQ2pZMjJlYVdlYXBZcHU0cVYyUUw3eTBLRS1zekcyMjdRellRNUREUVdLV2c5RHVSbVdMSzhCS3Z3UVBnTjJYQjhJeXhFdlExclduN08yQzRwWjV5VXoxNENFc1Y2dWZIV2tEdUh6dw?oc=5",
-        "published_at": "2027-01-01T10:48:23Z",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT1BYbWY4OHNURWVLYlhZOWxPWERzYi1TdFFkQ2NObEZHb244U2k4WU5qN3l5dXJkNThRM0phTTVVODhGZzIwSDY5NUNJTUwtU25ucXhjUTFhX3huM1dIVk14QmtueGhmcUFabXJCMWE5dVgybk53d2RqMm9XVjZnYUNMRDlKVGc?oc=5",
+        "published_at": "2027-01-02T01:15:51Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "New Year: Uba Sani Pardons Five Inmates, Approves Payment of Fines, Compensation for Over 50 Convicts",
+        "source": "Google News",
+        "publisher": "PRNigeria News",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BRFFCSmZSdUdZTWJXZ3ZZVmpYM0JEMjZpVHFEM1hTTHV5U002aVFwd1ZvOVJ1M2h6dTNaaUdEeU1jdkhock91THhLclVmX3QweHhRVFBITF96Qmc0ZlVGQXZ0ZXN6U3pXRzFvM1o4Nl9Edw?oc=5",
+        "published_at": "2027-01-01T15:29:35Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Kaduna will reward your performance with re-election, monarch tells Uba Sani",
+        "source": "Google News",
+        "publisher": "TheCable",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORWJ3ZEcydnY3ZXdNRF9vZXdhamJQbUlRQ0tEUTM1WkJEdFJuNkczS3FmZlNKNFlrU1ZMYnZ1bUp5MkYzRUdGRHM1TFR1dDdqZjJJZkpESnY2Z25BRmIwd2NPTzJid0RzWkM1Rll4MEpSdmlUMFhuQUgxeTVUeE9IRXVjTkpOVHdqY0liOW56WnFGdGRxYXhnMEpBWXpKNUFnN0E?oc=5",
+        "published_at": "2027-01-01T13:55:00Z",
         "date": "2027-01-01",
         "age_days": 0,
         "stale": false
@@ -433,32 +453,12 @@
         "stale": false
       },
       {
-        "title": "Man seeks intervention of Tinubu, Uba Sani, NBA, security agencies over wife\u2019s absence",
-        "source": "Google News",
-        "publisher": "Vanguard News",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNE9FUVJFYWRRWHFoc0dhNXhMb2lJSXg4RTd5U1poT0I4eS1Bcmdod0kycFFpYkFndlFYTjA0WXNKQWFQMmd5NEpLcG1ERm5ta0oyVW1rQkNOWlIwMEZ1N3M3dXVtM2VmVUhHcFA3T0M2MnFKUExVWHBGc2dhcERJUFdtTEVWSldIN2lZTmNoZTd0TFVuNWpULVBMV3ZITEpFQVExYTBtRkhsSEp4QVhkckV4Nlh5MXB4X0ZV0gHAAUFVX3lxTFBmeVdYa2NRekYwdHZ5RWdmNjBuSXNjZkdkNHhjZW1wazNja0k4M21JQzF1bFpWYjBZTmEwY0VjMDBnYVhHX1N2UVM1aWhjZnl1QWx0WGRvREY1dEloMlVJdi1HMktHTWpKVE9tOEhQUVBXOVVjcnVCcGlIQmZ1TDFBbTIwY1E4RC1TLXlrNlh5Z0VNOWJiMUY5cGY3ck1WRjJKZU1UVU01UTZLQnhoeTNJRnpldHFHWnBCX1BnYkk3Zw?oc=5",
-        "published_at": "2027-01-01T08:18:23Z",
-        "date": "2027-01-01",
-        "age_days": 1,
-        "stale": false
-      },
-      {
         "title": "UBA Locale: How banks can drive SME growth beyond traditional lending",
         "source": "Google News",
         "publisher": "Tribune Online",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13SkMyR1JwS2RhendyN09IcEJPMjRDaEFRaE9GaF9XTk5IMWNqSjNPdW1oTGlyNURRRHFBZG8xT2ozNDl5Z0lZX3ZNSk9HcVU?oc=5",
         "published_at": "2027-01-01T02:55:00Z",
         "date": "2027-01-01",
-        "age_days": 1,
-        "stale": false
-      },
-      {
-        "title": "Tinubu Praises Uba Sani\u2019s Contributions To Democracy At 56",
-        "source": "Google News",
-        "publisher": "New National Star",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHpOTXBleFhtMkk1NzhTRXdXSVNGUnVfc1hUalF5djU0Rk1ETW5aTjFxMTVXWGZVbW5hMEdsbVBBY3BycTRiQUJ2LXdwak5rcmVzY1ZjSXBOVDNRWDRkd3UxMXlMamV0cTF4VzFHUHZ5YnJMN1RMb1pENnYzOG5sell6TEZtZW5rbFR4QU5fcw?oc=5",
-        "published_at": "2026-12-31T22:26:02Z",
-        "date": "2026-12-31",
         "age_days": 1,
         "stale": false
       },
@@ -475,19 +475,9 @@
       {
         "title": "Uba Sani sets up committee to review 2018 sack of Kaduna district, village heads",
         "source": "Google News",
-        "publisher": "Nigerian Eye",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDFYZFhKTlg2ZFRCakNTSGhiemloblFOQTUxQjlOQzVqanEtZUVhUVlTcnhjV3NVVFhCcUtkaXIwTWFvdFE3YmZVSG5CT21yUy1pSkc5RlRjbUZSSzFDMnd5TzFaRVZUWnp1M1pkbnN0RmNSUXlMNmhUbmdraVFoR1Z5NA?oc=5",
-        "published_at": "2026-12-31T16:38:00Z",
-        "date": "2026-12-31",
-        "age_days": 1,
-        "stale": false
-      },
-      {
-        "title": "Kaduna: Businessman seeks Tinubu's intervention over missing Moroccan wife",
-        "source": "Google News",
-        "publisher": "Legit.ng",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcll2TDR1RDh0M29KUzJ4STlraGtBbDlZcTJBemFMV2ZKUl90ZDhEUUJpU3Nsa2l4eVQ5WXJtN3B0NElZZU5nVEV0bEZoSEU3ZnN4VS1SVjBLQVd1SUdOTG52Q2F6eUdYV05XSHU5MWc2NkxHa2VhelhXSnFCVndXSEhEQjc3RVN1dTVaMndReW5HQkRkTWpLTjZ6OHdhcUMzSHl4anhQRm5ZZzhXa3ZvTkFDVjhRdG13RkE?oc=5",
-        "published_at": "2026-12-31T15:58:25Z",
+        "publisher": "TheCable",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMmZqeWx0cVVJQ09qNUNnVjJKRzB1X0ZlUWs2QnVNZmp3NDF6QTdpLUtFa29jbzU3V3huVTRfSUpOZDZwYmszSzZpcnVrdjFmc2NLSnE4eXFMQUtySGFrMXFzYVV2RDhYSHFNN1JRbzdmdDZHNHA0dUUxUHdEbjUxMnhOdVJ2cHVobmZpUFdkZUp4U2FxeUpXMEx2WVFSU3FJd0hjSmtjVQ?oc=5",
+        "published_at": "2026-12-31T14:33:00Z",
         "date": "2026-12-31",
         "age_days": 1,
         "stale": false
@@ -498,6 +488,26 @@
         "publisher": "The News",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT3RaZlV1MXpPcFlKZkgzYnNqZmhzektlUmdjY25jMkhhVm5TNWs1QlR0bDVTR29TWHdWZmlNcTVLNnI3emxib2R0NGJLTkJfSlhsMXRrVmFFODY5MGxKVS1GTU55UXJfZkxEeXRKdE42QkNCeVJKbGV2czlQbHlYaWpCRGNPTUh1TnA5ZlktZElDUUtVamI5bGhWTDdqWk5JcGVBV3FNLTY0Nm9tRHZ1R3o3UHlySmNoUzZ3eUdOSQ?oc=5",
         "published_at": "2026-12-31T13:22:29Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Kaduna: Uba Sani sets up panel to review sacked traditional rulers\u2019 appeals",
+        "source": "Google News",
+        "publisher": "Daily Nigerian",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kTDNDVmFkU21fWWhrNUdlRXpkcGI2SjlwX0d1WW50OGsyRXBBSVJDRjdHZWJiQS1kRlNMRm9KT2xvQlpLbmNfczJvSnZuLXFCbS1haFVIV2k0UVRla1VVT0hPMA?oc=5",
+        "published_at": "2026-12-31T11:12:47Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Tinubu celebrates Uba Sani at 56, recalls risks of agitation for democratic rule",
+        "source": "Google News",
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGtUbkFtV1F6RHZtQjlZVi1DMVFqRFoxUXB1a1l3XzQ1M05yTDlkbDAxaUFXQTNsUmxWc3JGQ1ZoY1Y5WkRwLWhOYklTNm55WkpramNSR0hzMWFFdjhIQ3JIQ2JOZzU5YjhwMmlmX1lhX0N3ZV9hRTNhaVNNcEEyTDB2S2FCSjc0c2o4d0FSemJJWXQ1V2k3Rzh0Zmt2cWc?oc=5",
+        "published_at": "2026-12-31T11:05:43Z",
         "date": "2026-12-31",
         "age_days": 1,
         "stale": false
@@ -521,42 +531,31 @@
         "date": "2026-12-31",
         "age_days": 2,
         "stale": false
-      },
-      {
-        "title": "The Architect of a New Kaduna: Uba Sani at 56",
-        "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjRvaHJfUVdXZ3ZDQTRIdEVYWEtFX0l5OURxVk9BMndBRENISHFYbmJ1TUJOWkVPWHdueFdFVzRHUFFISlVtOGZ4R2JTRE9ISFYwcDEzdzQwQWwzVldrUk1kRE45V0Flald5VF95ZFNkengyVF8ybVRUSHJ4S19mNElmT3Z2Q2M0?oc=5",
-        "published_at": "2026-12-31T08:07:38Z",
-        "date": "2026-12-31",
-        "age_days": 2,
-        "stale": false
       }
     ],
     "headline_count": 12,
     "fresh_headline_count": 12,
-    "latest_headline_date": "2027-01-01",
+    "latest_headline_date": "2027-01-02",
     "stale": false,
     "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Business Post Nigeria",
-      "Daily Post Nigeria",
+      "Daily Nigerian",
       "Federal Radio Corporation of Nigeria",
-      "Legit.ng",
-      "New National Star",
-      "Nigerian Eye",
       "PM News Nigeria",
+      "PRNigeria News",
       "Peoples Gazette Nigeria",
+      "THISDAYLIVE",
       "TechCabal",
       "The News",
-      "Tribune Online",
-      "Vanguard News"
+      "The Sun Nigeria",
+      "TheCable",
+      "Tribune Online"
     ],
     "source_mix": {
       "Google News": 12
@@ -619,7 +618,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:12:45.501622Z",
+    "generated_at": "2027-01-02T10:03:01.449038Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

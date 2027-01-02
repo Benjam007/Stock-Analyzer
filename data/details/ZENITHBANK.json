@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "# Research Memo: Zenith Bank Plc (NGX: ZENITHBANK)\n\n### 1. Executive Summary\n- **Research Label**: **Research deeper**\n- **Overview**: Zenith Bank Plc trades at NGN 111.00 with a market capitalization of NGN 4.56 trillion, maintaining its status as a premier tier-1 financial institution on the Nigerian Exchange. While short-term technical indicators show oversold conditions (RSI at 28.57) near 30-day support, the absence of verified valuation metrics (P/E, book value, dividend coverage) in the current data pipeline requires mandatory filing verification before capital commitment.\n\n### 2. Technical Setup\n- **Current Price**: NGN 111.00\n- **Trend & Moving Averages**: Price sits below its 20-day SMA (119.47) and precisely at its 50-day and 200-day SMAs (111.00). \n- **Momentum**: RSI-14 is in oversold territory at 28.57. MACD metrics are flat at 0.0000, signaling consolidation or baseline reset rather than directional trend confirmation.\n- **Volatility & Range**: Annualized historical volatility stands at 37.64%. The asset is trading just above its 30-day low of NGN 110.00, well below its 30-day high of NGN 129.00 and 52-week high of NGN 136.90.\n- **Execution Parameters**:\n  - **Entry Range**: N/A (Awaiting fundamental confirmation and technical reversal trigger)\n  - **Target 1**: N/A\n  - **Target 2**: N/A\n  - **Stop Loss**: N/A\n\n### 3. Fundamental Health vs. Sector\n- **Liquidity & Size**: Zenith Bank exhibits robust liquidity with conservative daily volume of 25.73 million shares and NGN 2.86 billion in value traded. Total shares outstanding stand at 41.07 billion.\n- **Valuation Gaps**: Standard valuation metrics including P/E ratio, Price-to-Book (P/B), and dividend cover are absent from the immediate vendor feed. \n- **Sector Context**: The bank operates as a bellwether within the Nigerian financial services sector. Investors must review statutory NGX regulatory filings to confirm asset quality, net interest margins, and capital adequacy ratios prior to entry.\n\n### 4. Sentiment & Market Narrative\n- **Corporate Developments**: Headlines indicate active strategic expansion, highlighted by the acquisition of Paramount Bank Kenya, regional trade finance leadership, and technological enhancements such as Google Pay integration.\n- **Financial Milestones**: Historic reporting references milestone profits reaching the NGN 1 trillion threshold and previous market cap records near NGN 5 trillion, alongside leadership transition with the appointment of Chairman Mustafa Bello.\n- **Sentiment Tone**: Neutral-to-positive corporate tone, offset by recent price stagnation relative to its 52-week peak.\n\n### 5. Risk Warnings & Guidelines\n- **Market & FX Volatility**: Annualized volatility is elevated at 37.64%, consistent with emerging market banking equities subject to domestic macroeconomic and monetary policy shifts.\n- **Data Prerequisite**: Do not execute positions without independently verifying audited earnings, loan loss provisions, and dividend yields via official NGX filings.\n- **Position Sizing**: If an entry thesis develops post-verification, position sizing should reflect emerging-market banking sector risks, with exposure kept within disciplined risk budgets.",
+  "report_md": "## ZENITHBANK research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 111.00\n- RSI-14: 28.57; annualised volatility: 37.64%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 2,856,409,509.00\n\n### Fundamental evidence\n- Price: NGN 111.00 (sources kobo: 111.0; ngn_market: 111.0, spread 0.00%, confidence Medium)\n- Change: 2.78% | 7d: 3.06% | YTD: not available\n- Volume (conservative): 25,733,419.00 | Value traded NGN: 2,856,409,509.00\n- Market cap NGN: 4,558,751,130,000.00 | Shares outstanding: 41,069,830,000.00\n- Sector: FINANCIAL SERVICES | 52wk range: 60.00 - 136.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: Amuchie Assumes Office as Fidelity Bank Managing Director and CEO\n- Google News \u00b7 2027-01-01: Tinubu\u2019s reforms set Nigeria on path to stronger growth in 2027 \u2013 Economist\n- Google News \u00b7 2027-01-01: Why Zenith Bank (NGSE:ZENITHBANK) Doubters Were Wrong Before A 94% Gain\n- Google News \u00b7 2026-12-28: Zenith Bank delivers 74% return to shareholders in 12 months\n- Google News \u00b7 2026-12-27: Zenith Bank, OPay shine as biggest winners at 2026 Netcore Customer Excellence Awards\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -413,13 +413,63 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Zenith Bank Plc: RE- Annual General Meeting",
+        "title": "Amuchie Assumes Office as Fidelity Bank Managing Director and CEO",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZm9UWFoxTzZsRkZSdEtSekt5Q2Vjc1J5T2ZWSHR2WmhLRGUxU1I2dUhlM19tdXFCNXdWZWhKcU11bGhoZlpnOXppZ0NvdXpRTEFwZDNqMy1yNkdUM0gzLTMzYVJTSEp1bEo5bUZ6UTl6UWJmUGYtWi1DeE9hUEE?oc=5",
-        "published_at": "2026-12-26T07:59:32Z",
-        "date": "2026-12-26",
-        "age_days": 7,
+        "publisher": "Nigeria Communications Week",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWY4WDVmZnY5VmlQQmFMR2JobTVwYXZnOUM0dTYzRkVfWF9Id2xUY01temRlaWpPUGJjQjBYSXc5NkZrOGtvWFJEcDBXRDNkdnlrQzl3Z0ZqTnQ4OFE2Z1JQbUJEZXZZTGcwMFZ2cGJjNk5ER1pxN1dQZlJSYXNBVHBVaHhMcW5pQTRuQlFYLWFBQkZFOW80QmVtUzRCRERZQUUtRVNKYTgzZw?oc=5",
+        "published_at": "2027-01-01T23:16:54Z",
+        "date": "2027-01-01",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Tinubu\u2019s reforms set Nigeria on path to stronger growth in 2027 \u2013 Economist",
+        "source": "Google News",
+        "publisher": "Blueprint Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUZhQzNQdGlkaUN2b01DQU54UDhPaXBWX19nM1dGM2UycW5oY1ZmUzdfX3ZYdjdWUzIwYm5ZRDBYRU9kcDVVMmd4SG53MGJ5QmhFMkhzdFo2Wm04SHBMdGlxLUFPQjBNb1pGVXdOVEFFX2c2TlduTnJWWXJsTTlEdFBBbjk2TkZBelR0MWI3QXhXY2l1bXduYkx3?oc=5",
+        "published_at": "2027-01-01T07:37:56Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Why Zenith Bank (NGSE:ZENITHBANK) Doubters Were Wrong Before A 94% Gain",
+        "source": "Google News",
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTVwbkUwNXFKR2UxeS1LMzQwY3BnOWlQMmRubjk1OTFCcEVVTnRqbXoxQm9PMlUyQjlZdmdNTVU1U3RSbzYyX3ZuRnJ4UGg4dUpPVl9NeFdHQi1Db1J2WFlwUDBQa1FDWDZPdDFQWDl2X3NRR1o2VUx1ajljcG9tTXpRbFdvSDl5LWl2dVVka25LeVNKd1lkY0VIUTR2WTUzTGlPMnVGcWc2cUhwT2FoZ2NlbkpvWWRsN1Q5QWcybTRjamI1SWhyMElhY0MtSlRhanVF0gHYAUFVX3lxTE1qM0c0SHpsSmZmMjd6UXBCS3RFY3dtdExnaGhkbE9xQlB6Tk9CQ1JYdDhHYkQwdzVNVXlnY19RbDJDTnpVN0lHS3FpY0dFZEJWTElZTm9JZkpqSG10THRDeFpTSWhxWWlUN3pfdndkT1FxMXp6S0o4TG5NSWNwa3lEMjJ6NzRGdlpoNS1DdkpVTlIzekZVSnFoaWtzMW1yTnRscGFuNXBIMjNsNXIyV09FQVhwVG5hb0gtMmZobnhMQlpDSThKZW9YRUhtcExIYnRQcVRWWFZGUw?oc=5",
+        "published_at": "2027-01-01T06:10:38Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Zenith Bank delivers 74% return to shareholders in 12 months",
+        "source": "Google News",
+        "publisher": "Blueprint Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVBqS2o5aFNFTGp3UklSa2l3SWNsd19tcGtSYjBfQkJEM21EXzlMZ0NOUHVOTE5QeFo1VXNGLU1mUkRXSW9MZ0tZX21qSS1NdG1RemhMNnNZTGZxNXBOZXUxMHlaWFo5N3dweHhWOWVtUXg2RzhsdURqMTItRXpqTmRZX1l5Ujhz?oc=5",
+        "published_at": "2026-12-28T06:06:39Z",
+        "date": "2026-12-28",
+        "age_days": 5,
+        "stale": false
+      },
+      {
+        "title": "Zenith Bank, OPay shine as biggest winners at 2026 Netcore Customer Excellence Awards",
+        "source": "Google News",
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUnJVZmZHUlpBcENodDR1eHFWWFFqTkxhbWtfSk50cE54MW15RFlyTWVoUDlkSmlIOVkzcG1PR2JxR3pHMExJZ2U4RDJnazFMU3VfU080S3M0bHF5V283blVEZktXb0VaTkxBcWlUN1lySURGRm1lTmJNY1d1RkhraEtkTzVHUVZmZ1lBWXdrMXF3d3NRWl85QjNnamhMV09HVFhmZmt3?oc=5",
+        "published_at": "2026-12-27T08:00:00Z",
+        "date": "2026-12-27",
+        "age_days": 6,
+        "stale": false
+      },
+      {
+        "title": "Adaora Umeoji: Nigeria\u2019s Alpha Female Banker Redefining the Heights of Banking Leadership",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSVhHN1Z2d2s3QzVKMW53V1YyWDh0enRhU3ppX2dDV2xBN3dFNHQ2SkstejlIeTRCN05pSU5mcHpRYlR2TmhPTHpFQXJIMXVqSHJBNl9aREExMmMyWjF4aTVLLWw1S3lKMU5ERnVCRVVpQkY4SGszNjVEQ1FmOFdodnhIekhzRFJ6TDVUcEVHM0g0YzItekdqalpHbG5JeWJuMlhKcUNzMGRiZVVoa3RGQTNWcjVrWk1ldWRYSC1kUldLanBCRVE?oc=5",
+        "published_at": "2026-12-27T00:43:28Z",
+        "date": "2026-12-27",
+        "age_days": 6,
         "stale": false
       },
       {
@@ -433,130 +483,38 @@
         "stale": false
       },
       {
-        "title": "ZENITH BANK PLC",
+        "title": "Zenith Bank Plc Q3 2019 - Earnings Release",
         "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03Y0lTajRVTlI5a2NpMmJDQjF2TF9EaHd5OGVnU2YyZjhSMTRmUXhSbmE5SkVEVE1ZTElxQmdOT3M0NHV2b0Jmd2JkbDRTakg0?oc=5",
-        "published_at": "2026-11-08T08:00:00Z",
-        "date": "2026-11-08",
-        "age_days": 55,
-        "stale": true
-      },
-      {
-        "title": "Zenith Bank expands digital payment options with Google Pay launch",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQTdncF8zRUp2eTdkclpIN2Uxd29kMzBsLWc2alJhLUtZU296Z3BBSkdZYVQzT0lNSDM4eWNBeDlSbDhtTVFFNjVudFc2TDRaeUI1YXpPOUNFMHZsMnNYLVZ6SmxCZmNqeDNGeEhjR0Q5QWl3RWV2NDZjSGtVaXgxYWYwREpGUFVjN0N0VHZ6SUpJWVBTd3pnbHVMc0JCUzJDT2RDZ0hra01fWDI4bUdmX2VrdEM0dmtEa3c?oc=5",
-        "published_at": "2026-10-28T07:00:00Z",
-        "date": "2026-10-28",
-        "age_days": 66,
-        "stale": true
-      },
-      {
-        "title": "Zenith International Bank Plc (ZENITHBANK) \u2014 NGX",
-        "source": "Google News",
-        "publisher": "Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYbFB0clBIeWdJbkVDTmFQT285ckNVWjZzUVRxOHRpSUxXc3VWY1F5UTJoNDcxeVBaVEJheUQyMUpGckFSY1U4WkhueHRteGJNV3lLNlFLcWtleDRqUFVPZ2hCQjM5aEU?oc=5",
-        "published_at": "2026-09-03T20:24:41Z",
-        "date": "2026-09-03",
-        "age_days": 120,
-        "stale": true
-      },
-      {
-        "title": "Zenith Bank to host 10th International Trade Seminar on Unlocking Nigeria\u2019s Non-oil Export Potential",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1JUZzFWSDBpelQwaEVsc0FqQ3ljXzhHWElLRGl4NEx5Qi0tQ2QxTGM2SHpZeEYwaHJjSWc5RC1kUDF1Y3gwaFVhNFVxTUhmU25QaE9KX21aejhjc2xPWHRGVmozWS1tcDJRTXpSR1RPR1pwVUh5RW5yenpZSG1lYkhyOVR1eUhPb2dRWGRnVWQxcHNwWEdBRHdJTjVuYXRvYWF1WVBkdURudTZybjZzd3lwN0VwTmZFNTc5UEFaeU1pMGpaRU5BRkVmZHk1dDEzcWZCSGR2amdRemI5NXJza2tsVUE1QQ?oc=5",
-        "published_at": "2026-08-18T07:00:00Z",
-        "date": "2026-08-18",
-        "age_days": 137,
-        "stale": true
-      },
-      {
-        "title": "6th Canada-Africa Business Conference Opens in Lagos, Headline Sponsored by Zenith Bank Plc",
-        "source": "Google News",
-        "publisher": "Africa24 TV",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcG9Ha2UwcTJuUDNOVkh1YlJiZXpZR2N5Uks0NEtTcWVpeExUQ0o3eXctVXVsMk92RnhmTDVLd29xYWROWkNwOUpRTGJtS0tHWFcxQ3FORzZvMXZaT283eEdzbndtalpyWFAyc0RJbzFwTjhTTF90VUZPaFAxbGRQQU5KOVYtYXZQdDVZYXg3YlpST2hXVTA0eUYyR3N5ekxZUnl2WlVTWUtWNzZmNEV4T0NjSmQ?oc=5",
-        "published_at": "2026-06-24T10:56:07Z",
-        "date": "2026-06-24",
-        "age_days": 191,
-        "stale": true
-      },
-      {
-        "title": "6th Canada\u2013Africa Business Conference to take place in Lagos, Nigeria (June 24-25 2026) headline sponsored by Zenith Bank Plc",
-        "source": "Google News",
-        "publisher": "Africa24 TV",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRVZ3VHNacXFMUkJueGU0Z196SUtZYmIzYXlYd09fWTVfVWh5UUwzd3VSVDN2MEFaV25kX1Azb2t4RjVqMHk3em45dndBd0VmZHJacmplUHppQXBfS2RaY2FhQ3NMZ2R2QWJ3RHJWcG1uVHBQM2djTlNzSEN0TzBNR3R5TjNwdGFpcDZ6Ym5odjNzUm5WWkNHQUxobFJkY3VmUi11ZWhGT3NXQ3dFcktMTlB4ZHA3T2FsSFdvUmhmQU1SRDdtU2RVWVQ4YVFQckxMX0RyN1lrTzA1bldYeTR3?oc=5",
-        "published_at": "2026-05-18T11:13:02Z",
-        "date": "2026-05-18",
-        "age_days": 228,
-        "stale": true
-      },
-      {
-        "title": "Meet Mustafa Bello, the new chairman of Zenith Bank Plc",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWJoR3hobWtrM3hLbWozYVRGQ3pqbkxmMjhyekhfaS13U3lxbnFyclZiblVRZHVQWkxjRU9zNS14ZFRNT1VCT0JNVkhKUzFrblpFRWl6UGFrQzRHZ2s3ZXdDODVtUUxVYUs3U3FyNk1EajlPdDhRbnluSmRZYUEzRU5LcDhJR3dSUXc2aEIwOVpnOVNLc0E?oc=5",
-        "published_at": "2026-05-05T07:00:00Z",
-        "date": "2026-05-05",
-        "age_days": 242,
-        "stale": true
-      },
-      {
-        "title": "From N44 to N127: Zenith Bank hits N5trn market cap, sets new record",
-        "source": "Google News",
-        "publisher": "Legit.ng",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT0w2ZDFqeWwya2xWak9iaXFQQnVKRzBVQ3V1Z3Z4RzVzcXgxWXR4cUZTX3M3dVExNFRya0Zjd0FJSUVKZDdJV2tMcEJKd3RyMnFLUzFscGdVLU5HSDJldjNLVkhBVkhkM3lxUGdGd1lfYURwWm5xWVU1Ry1aNDRyV1JpZkFiRDQ3Yl9CNUF1VmtYMEYyNkMxWlZOQXhmSWZEVHlJLTZ4dUhlZF9ZNnJ1Mlp5ZS1ySUZmTlJHSW05Zl84U0drOUQ5Y3NMQTBQcUd6N2RWdlpZMHYzWEU?oc=5",
-        "published_at": "2026-04-23T07:00:00Z",
-        "date": "2026-04-23",
-        "age_days": 254,
-        "stale": true
-      },
-      {
-        "title": "Nigeria's Zenith Bank Completes Paramount Bank Kenya Acquisition",
-        "source": "Google News",
-        "publisher": "The Kenyan Wallstreet",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uY0FOTXVvNmNIOTBGamNuLXZkNmtsUGktc0VwQlc5eXBsMG12a25pdUtPZDVXVHQwdlFoSE9VVloyRkNCWm4tZHhOMy15ZG13QXllQUloaTBQX0w5eGhrUkVwejcydw?oc=5",
-        "published_at": "2026-04-09T07:00:00Z",
-        "date": "2026-04-09",
-        "age_days": 268,
-        "stale": true
-      },
-      {
-        "title": "Zenith Bank announces dividend payout for investors, as profit hits N1trn again",
-        "source": "Google News",
-        "publisher": "Legit.ng",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWZ0MVdBRTJyWFZGYzU4M1lBWE9paWhFZlhhQmNRS1F3bmIxZ1ozc0g0THowaWw1bW1PMVhOSk9rRUhGcEczSHo3S1pUUGFqWXl4RThKdmtzTEowRExCbHU0V2lOY3ZGWUtsYXpYLXdJQml3SC1KbHUzSVlFVlotbVlyTjQxQ0ZtWEhrWUxCeWhpTzR5N1M5WklhVHkxZmItcGFvcw?oc=5",
-        "published_at": "2026-04-08T07:00:00Z",
-        "date": "2026-04-08",
-        "age_days": 269,
-        "stale": true
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ya1ZXbXk3bXR3QUxlci1nVjFoM1JxbVFId0d6VHcxUldaYV9vRlRUUDVRT0Y3VGJ3Qk9TNWZud0hFcHRxNWZybVJ5YTBfbzlNM3Y2djJ6ZWs5el91T2p6OVRfVHU3azNSYWVFRXl0bWw1Q2RfdUxnRm9Gel9qdw?oc=5",
+        "published_at": "2026-12-22T08:00:00Z",
+        "date": "2026-12-22",
+        "age_days": 11,
+        "stale": false
       }
     ],
-    "headline_count": 12,
-    "fresh_headline_count": 2,
-    "latest_headline_date": "2026-12-26",
+    "headline_count": 8,
+    "fresh_headline_count": 8,
+    "latest_headline_date": "2027-01-01",
     "stale": false,
-    "stale_headline_count": 10,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 3,
+    "tone_score": 1,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Africa24 TV",
       "AfricanFinancials",
-      "Dabafinance",
-      "Independent Newspaper Nigeria",
-      "Legit.ng",
-      "Nairametrics",
-      "Premium Times Nigeria",
+      "Blueprint Newspapers",
+      "Nigeria Communications Week",
       "Proshare",
-      "The Kenyan Wallstreet"
+      "Simply Wall St",
+      "THISDAYLIVE",
+      "The Sun Nigeria"
     ],
     "source_mix": {
-      "Google News": 12
+      "Google News": 8
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -636,7 +594,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:08:42.779344Z",
+    "generated_at": "2027-01-02T10:02:55.484767Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## PRESCO research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 1,620.70\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 22,555,878.10\n\n### Fundamental evidence\n- Price: NGN 1,620.70 (sources kobo: 1620.7; ngn_market: 1620.7, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 15,463.00 | Value traded NGN: 22,555,878.10\n- Market cap NGN: 1,890,816,667,206.90 | Shares outstanding: 1,166,666,667.00\n- Sector: AGRICULTURE | 52wk range: 1,491.20 - 2,315.40\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-17: Nigeria\u2019s largest listed palm oil producers Okomu Oil Palm Plc (OKOMUOIL) and Presco Plc (PRESCO) face strong headwinds from volatility in international crude palm oil (CPO) prices, elevated input costs and sell-off of the stocks on the Nigerian stock market\n- Google News \u00b7 2026-12-10: Shetty Is New Presco MD\n- Google News \u00b7 2026-12-01: Presco Plc Appoints Gangadhar Shetty As New Managing Director\n- Google News \u00b7 2026-11-25: Presco Appoints Shetty MD to Lead the Next Phase of Growth\n- Google News \u00b7 2026-11-25: Presco turns to experienced oil palm executive for leadership\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## PRESCO research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 1,620.70\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 22,555,878.10\n\n### Fundamental evidence\n- Price: NGN 1,620.70 (sources kobo: 1620.7; ngn_market: 1620.7, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 15,463.00 | Value traded NGN: 22,555,878.10\n- Market cap NGN: 1,890,816,667,206.90 | Shares outstanding: 1,166,666,667.00\n- Sector: AGRICULTURE | 52wk range: 1,491.20 - 2,315.40\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: 2026: Nigerian stocks report strongest performance in 19 years, yielding 52.3%\n- Google News \u00b7 2026-12-30: Favour Chibundo Uzokwe on why Nigerian investors should buy what multinationals sell\n- Google News \u00b7 2026-12-30: 10 listed Nigerian companies to watch in 2027\n- Google News \u00b7 2026-12-29: Dangote\u2019s $48bn refinery valuation reshapes Nigeria\u2019s stock market\n- Google News \u00b7 2026-12-29: Agribusinesses Where Investors Made Much Money In 2026\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,145 +147,149 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Nigeria\u2019s largest listed palm oil producers Okomu Oil Palm Plc (OKOMUOIL) and Presco Plc (PRESCO) face strong headwinds from volatility in international crude palm oil (CPO) prices, elevated input costs and sell-off of the stocks on the Nigerian stock market",
+        "title": "2026: Nigerian stocks report strongest performance in 19 years, yielding 52.3%",
         "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSnpLWUx1Z2tuTm54cGd5ZEJDLTVHbHZYNTl4Y0pwdGdfb3V2cUVPdnk0VDdJbVM2Y0IyMkQ0Zjdmc0lhS2pDMENIaUpTbmRpRUd2czdvNFU2cGhJSDZfaDVnUW9ydE1uX1c5XzlTUkpjZVhYT1puak94c2FUcVhtano2ZkdmY0VtRWljcHpaMXRzNmdUV1kwc0NtMUczVUNZUEptaDJuUnRUUW5sYk5NdW5HWU50MlowN21peU1CeVVXSFE3d1JOZktINm9kZEN0VFBMTWphSXBXa3JUVTN3clhJbjRaYk9zclJka3RqR001N2JfNXBLMXFWX1RXdnFvUTVDS1VrNGg0R2xfc1JqWHo2OExzVTRhYUJfV3BDbjZzOElVZmlTenZBVTdESTFKSnc?oc=5",
-        "published_at": "2026-12-17T08:00:00Z",
-        "date": "2026-12-17",
-        "age_days": 16,
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPelppdWxTUmwxbFJuUlZkdW1GTlh5M1RTQ1JpcVdLVnhkRENOQm5Ka2F1eUVrWFdMS3Q2eGJlYUFrUkN1eXBvQzVUWmxPOEp2NkhrR0tlVl9uOURoWjlHQVRtZUtkWmFZbEFWZDBaalhlWGpWejZIa1JNZEZBc0ZLZXRjVEdudlYwSjlIQ2ZKdmhCNVhKRU1JeUZrNXdxTEFzN0ZIQnBHU3JicFhoYWh6aEdzSzBSX1FJSVNzcDc1eDZsMWQxT1NHVGF1cmdyZGtsa3JvRHpmM1k?oc=5",
+        "published_at": "2026-12-31T16:53:00Z",
+        "date": "2026-12-31",
+        "age_days": 1,
         "stale": false
       },
       {
-        "title": "Shetty Is New Presco MD",
+        "title": "Favour Chibundo Uzokwe on why Nigerian investors should buy what multinationals sell",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGo3ZkVVMjJKVWVMR3EzMFlTWEtqMW5VelQ4WDcxSHNtZUs0WldhZF93b1d6RG1IeVQ1S3VWblc3MkV4dFcwNEswc2RseHE4cW40NU11UENkSUY5eVAtTmRBak03b0E1TlVvQUJla0d2OWwwaC1vYzhkRnh2UUZZQklza3VtVndBWUNFX1ptQnVaZEVocWJ2N2NnQnZGMVNVN0VpT3U1N3FnMDRXTHFVeXRqRklFN085TjBCOTdieGlhWk5pWG9Vd0xKbU9kdEhXU2lPRzRaZ1BTQUdmMDZtdWVUMGJUTGc?oc=5",
+        "published_at": "2026-12-30T20:28:56Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "10 listed Nigerian companies to watch in 2027",
+        "source": "Google News",
+        "publisher": "Peoples Gazette Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN1R2VmpkU00tM0VRVzNVekFmLWQzeTk3aWd5a2pRekh4bDdkUF9TWEM3MkljNXVmOXZPc0xFbmhaR0RsSTN3U090TTBsd0Ntd1dLc0wzNGhMSlNRa3UxLXhFWFdtVDllTGlqbzJmb2VWUVYySE8zMA?oc=5",
+        "published_at": "2026-12-30T07:00:01Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
+      },
+      {
+        "title": "Dangote\u2019s $48bn refinery valuation reshapes Nigeria\u2019s stock market",
+        "source": "Google News",
+        "publisher": "African Insider",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYS1OQmhUeTd1UXpzMmlPakpwd1JKSUpwNkFLMlQydWZSSFpHQmNJN0MtdE1OelcxaDg0SUZQTXBULTFOQlkzMUpZLWVyVmgzVzdoRU1kMUpkN25Qb016VHdZcUNlQkJSclhSME5Kb05qQnJrMEY4S3FPS3hRT3FETkg1MUJSQUZOSXhaU1lPeEprbHpjQTdNeHNic1pRVUg4X1lBU040UQ?oc=5",
+        "published_at": "2026-12-29T16:40:43Z",
+        "date": "2026-12-29",
+        "age_days": 3,
+        "stale": false
+      },
+      {
+        "title": "Agribusinesses Where Investors Made Much Money In 2026",
         "source": "Google News",
         "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZVQ0M1F6OTNEVjMtYXN5UF9PLXBRdnd0TVJWWl84VDQ2a2NQZWh2NWQzcDY5Vm1JUEYtRXcyMm8teUVPU29INThmNE92Ymx2U0UtbnhHcl9jY3M?oc=5",
-        "published_at": "2026-12-10T08:00:00Z",
-        "date": "2026-12-10",
-        "age_days": 23,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHVJUjdyZ182NXJyb2NZMktEZ1hlOERxeG9RSHV5UUhRYnVUNjFoVm92bExSWHRSUWRyWmRtY0dFSWhnUE1QWUtVLWI0MHlXdC1vVENKalhLSG5lOEh0bFcyQWFEV3VoUU1GdjBucUVnSlFPVExScUZiTkM0OG00Q2tpcVY?oc=5",
+        "published_at": "2026-12-29T00:02:55Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
       },
       {
-        "title": "Presco Plc Appoints Gangadhar Shetty As New Managing Director",
-        "source": "Google News",
-        "publisher": "Independent Newspaper Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzNaUFZ5a3c5bGtoNmtCdDhPbjRwMldabmYxQnlDTFZ2NUt1OWtNVVNRcXdZeWxpUHhKU2Vnd1NKOU9XX1JtcW16NEdLRmVCRkhraGZCeUV6Qnp0UHRGM3R6VTI2UXV3a1dadFNZdFNhVGJhV29GMThYa0pKNnNVY1cwZ2p2cTA5OXBpQk9n?oc=5",
-        "published_at": "2026-12-01T08:00:00Z",
-        "date": "2026-12-01",
-        "age_days": 32,
-        "stale": true
-      },
-      {
-        "title": "Presco Appoints Shetty MD to Lead the Next Phase of Growth",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeHFpVndSel9BZmp5X3pVRjRQUlVoc0xlbzdtbmhYQXhITWVXcUI4Uk93YlM4THBUbi12eTdJZ3lETTRTNjRpSElGaGhGQVdRa3RXRldRRjhXRy1ZMWFYNkhoVUNsXzNzcTNMcDBsY3VpUk8xRjdVRUp1aWJfN3dDSUtnekhGTmwtWll2WWFybEh3UE5iX2lNamx0bF9CSEk?oc=5",
-        "published_at": "2026-11-25T08:00:00Z",
-        "date": "2026-11-25",
-        "age_days": 38,
-        "stale": true
-      },
-      {
-        "title": "Presco turns to experienced oil palm executive for leadership",
-        "source": "Google News",
-        "publisher": "Vanguard News",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTBIU2gzZDFyV24zN3hwbEZIYTRfcERNQ1U1S0puVVhIWjR2RmVtSG1ZV1pQSTVmRkFKRVNuSmxNWkU1QmJNYkZ6d1FXTWQtQVFXVWxKNWgyZUIwcUJxWGhyWElyWnlOejM0ckc2OHltTWNGQl9INXpic2JoWXJfWFVTQ1NpcjFzSEVzNzlJTmtRYnVQc21OSVhWYzZVNVXSAaQBQVVfeXFMT00tcG9KLUxHanFsaHRnaXUwQTZWeF9YRXh4c3E0MTVkOUpaZGJpV3FVRWZpNXFsUUFyamVKZjNpX1FzQkQ5YnMtRlVHUjRidFR3am1nelhLMGRHcDFjWVpTdlNwRE9EczVqR3lTWGpIU2lUSWhjSVhudkprNnJMQk4yOTFPYVRmTkU0ZmZ6TU1XSC0wbFpJb05WdVlZbDhURXZWM1U?oc=5",
-        "published_at": "2026-11-25T08:00:00Z",
-        "date": "2026-11-25",
-        "age_days": 38,
-        "stale": true
-      },
-      {
-        "title": "Presco appoints new MD amid West African expansion",
-        "source": "Google News",
-        "publisher": "The Guardian Nigeria News",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX2VyMW82OW9YSHFVb1lmcnE0eUFKRjg4Z0VkdGJXRzdBREZDbVVLOXF5cTdoM2l4RktZMzhIWlg1bFNsZ3pLSFZpSzFRNU9nVll2WFo5amdCYUxaOXdNWGR1S1VqRDNxRGV5eG8tSmljbjR6SjlTVkVNendLWjExc3RhUUdGQUZTbWIzQVl3bHhmYnM?oc=5",
-        "published_at": "2026-11-25T08:00:00Z",
-        "date": "2026-11-25",
-        "age_days": 38,
-        "stale": true
-      },
-      {
-        "title": "Presco Appoints Gangadhar Shetty As New MD",
-        "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pYlpQYnVSUnAwakctSFdFSnlpRW9BcHVYVjJiZUM0VGJzNXN0VE0xZGEzbEdTbU5kVWZORUxRRXBFdEc1NVdLd3hRLTRUVktSenZGOWVTcGNydm8xM0NjMUhRRVZYeFU0bVptaUJhY0F2a0k?oc=5",
-        "published_at": "2026-11-24T16:17:20Z",
-        "date": "2026-11-24",
-        "age_days": 38,
-        "stale": true
-      },
-      {
-        "title": "Nigeria\u2019s biggest IPOs of the last 30 years: Presco up 33,000%, Seplat 2,720%",
+        "title": "The CEOs behind Nigeria\u2019s 10 biggest equity raises of 2026",
         "source": "Google News",
         "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1dwS1h4eExUSjdJVFkxMFZmajB5LVRoU0RlT2NvWEZxOGVPbWQwV09rODdLY2pQYjBDcGtwWUYzR1VLakU2YjJ0U1FxcmgycG16VHBnQ3VLb08tSmdPUWdGUHBSamNxaFVBSDVpU1Y4bzlDUFBlT3lxZU9FTjZEVVJKaWMyOHc2bGhERDlxVVAzd290MTRCN2ZGMFp5Vm5iMkJ0RFUwSWtFVTg?oc=5",
-        "published_at": "2026-11-20T08:00:00Z",
-        "date": "2026-11-20",
-        "age_days": 43,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPai1WbTFNeGdnTm5aTDVwNjVmRzhVOUlueV8weW9wV1phc3JsalhmanQ0MjY4S3FIc3pTWGxYN1lsTmxCNHZ1M20xTllPT0Jhb2NVODRCQ3lvM25VUmtkMUh5VU1PSzBFclhwR2s4NG91VEVFTXdIZmhoT09yV05fMlJnaE9qX19xaWR2alBkXzQ0aEl0Z0RJeC13?oc=5",
+        "published_at": "2026-12-27T17:26:20Z",
+        "date": "2026-12-27",
+        "age_days": 5,
+        "stale": false
       },
       {
-        "title": "NGX plunges N3.28 trillion as Dangote Cement, Presco, UACN, HBM Nigeria, Tier 1 banks fall",
+        "title": "Presco Plc Downgraded to a Hold by ChapelHill on Strong Price Rally",
         "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0l4bWktVWg2alQ1SmVRRGlyemd1Rmh3UllLRFh6dzhUSGlwM0lKNkhZZjRZOXo2bW1SRjB0eUFPSjFLelktckQ5V2sxclF5c1ZxNjZydHNTejZhSnBIMGZWWWlvU2Y4UUVsYmhvSE01UzNSWnJNUkFvcUYxQS0wdGlzbzEwNUZ4Q2Y0dFhmVVR3LVpuYkx4N3Y5QmxWVF92VXk4cjBNbjBKSUdEaXlFd3h5eDdYaG9RZWlrZUpQYW0?oc=5",
-        "published_at": "2026-11-05T08:00:00Z",
-        "date": "2026-11-05",
-        "age_days": 58,
-        "stale": true
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazgyWnB5TlpzajBtY2pBenJDdnU0RGlVREtuc1NxajVweUU1ajNXeVBsYV9tM1g1ejVkejJ1eDBGbmh4UzJ4c3E2LWlzbFR5M0l5UWp6UXZnamIwdDFVaFBraGhwdU5VbTJ3a05NQzJVcFNOVU5VN0ZmQ1NEVE92ZDNYa2haZmxlMC0xXzdac2FOZVhmdjNMYTJYeExUYTRkOHc?oc=5",
+        "published_at": "2026-12-25T09:55:20Z",
+        "date": "2026-12-25",
+        "age_days": 8,
+        "stale": false
       },
       {
-        "title": "Presco posts N151.5bn profit before tax in nine months",
+        "title": "FCMB backs JB Farms with N7bn ($5.02M) palm oil plant",
+        "source": "Google News",
+        "publisher": "Dealroom",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVMwdkgwaU1DQmxHbzdLWkhmcVhONnItdF9UbkdXNlZTbC1ZTVAxd3l2U3lNNktwcERtMS1yTFBLY2lfZXd6TGVFM1F0enhiU2pjS0QzWU1lakJzdUtpYTVYNWEwU3pBN0t6VnI3T0l6S0Y4T2EtT3V6M2RiS2hQOGRRQTNOR29uU1k4NA?oc=5",
+        "published_at": "2026-12-25T01:14:42Z",
+        "date": "2026-12-25",
+        "age_days": 8,
+        "stale": false
+      },
+      {
+        "title": "From Exit to Reclaim: What the PZ Cussons and Presco Deals Reveal About the Economic Trajectory of Nigeria",
+        "source": "Google News",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHVURGdzYzd2VU9XckZwU2ZQQTVMZ3BVRE16aURkUGRmTHpjekJycF9uZjVVU2hoMmhza1NNVG9icWN4bjQxSmVrVm5MNTQxenJWa1FyUWJOUVZBaXdaWFEwc2p6b3o5dVp5cHE3ZkZtNlM3M2tuU0JET1JyXzcyOUExTVozTGtDLWw3bEt2OU1xQk5SbDFvTmhqVUhnd2g4OG1PaFVqM1h4RUNlTWV5NXBoMkhQQ0lVcUc1eGEwa2JuRXpnVVZnNUVsaWxObVZoWUVzMw?oc=5",
+        "published_at": "2026-12-23T09:32:21Z",
+        "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "NGX equities gain N231.83bn on market rally",
         "source": "Google News",
         "publisher": "Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYnN6MmZEb3NHZVlKa3dqcHlNWUh5MDMwb0NmUG1Db1dLQXRoVmFuZHk2T0x0aU0waFphV29LR2QzdURHOWpwV2pHWHhTbGFaN1lmVGZRTklxWm1WM1BFUTRGTWxPZW1tQ1cxUDVRLW5iVlNJSUo4YUFuU0packxiZA?oc=5",
-        "published_at": "2026-11-03T08:00:00Z",
-        "date": "2026-11-03",
-        "age_days": 60,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwbldVajR0OFBUcXY4enhjY2FOZmVCb0hQUzg1RUtaQUlIeU5ON0YtYUlaRlJXQ0xhWGZrWW9jSEl6R1FtbDh0TVo3dGNWckp2cjF1X2NXX29uWjZsMEVRSlkxeGt6OVR2bG9sMWVkVFNTUQ?oc=5",
+        "published_at": "2026-12-23T08:00:00Z",
+        "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
       },
       {
-        "title": "Presco\u2019s Revenue Rises 12.7% To N222bn In 9 Months",
+        "title": "2.37bn shares traded as NGX deal value drops to N25.56bn",
         "source": "Google News",
-        "publisher": "LEADERSHIP Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLelkzbTVWbDZvZW5OV21kbU1pSFJWN1lwbFBQZFRrX0FNTzJwdmVQWlQ0ZHlKbmExM2pETHlzTWZRbzI3ZXZlMTl5bFA2dVd0em1XRGV5Z0NMTTBpN0FNSVRDSHBrTEJObEtQaTVINmVvTWpUVHEzaE9BRQ?oc=5",
-        "published_at": "2026-11-02T16:56:31Z",
-        "date": "2026-11-02",
-        "age_days": 60,
-        "stale": true
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnZpOGRabWtJSkl6dmh0cHVXYjVYLXV6bGpSbmV4RlRvXzFILWZOdWFaeDNfUFdESG9LWDRTWE9veUlHOGpUZTdCWEtLeDhXMFk5cEVWM213blZpckhlM0VOOGVLVEdEQnRvbHgyVVV6UkZlNk5fcjJYMC1OYi1hMA?oc=5",
+        "published_at": "2026-12-23T08:00:00Z",
+        "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
       },
       {
-        "title": "Presco scales up West African agribusiness training",
+        "title": "Investors gain N231.83bn as market cap rebounds, 5 stocks lead",
         "source": "Google News",
-        "publisher": "Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LOTJIMzVSY3g5ZzFoT3dMNWlNWmVwaE5UV3Y1OFZFc1BpMWN0VDdrd2RRTWRFQWRCcFVyRlV3cVVCb1g0RkJjYktWd3JDQ0Y2V3hHQ2lzaWxKNGhadUY2anBJOTZDVEpjVGFPRkprZ2UwZEJkYUhkZzJXNDg?oc=5",
-        "published_at": "2026-10-16T07:00:00Z",
-        "date": "2026-10-16",
-        "age_days": 78,
-        "stale": true
+        "publisher": "Legit.ng",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanNTQVR2b3p3X2FSS2dfTXlOQ1NiTVZjWjZfbEp5VGlOZTRqVkw3RVJaem5KcVpyaldKSHF2SUt2OWpXTWRLSmZ2YkpyUnl5aVBVUWlabUg3a0kzc2Y3dm1LQk9uTlVSeHdXYm5fSHg5V3pCOTR6bEZ5LWlPbWx0eWNKTGV4dHFtZzVLSDRGSWpQa0VveEs4bTRWaFJxOW9Ec1k5UEttSDJyMnl4Z2cyOUc4Zw?oc=5",
+        "published_at": "2026-12-23T08:00:00Z",
+        "date": "2026-12-23",
+        "age_days": 10,
+        "stale": false
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 1,
-    "latest_headline_date": "2026-12-17",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2026-12-31",
     "stale": false,
-    "stale_headline_count": 11,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": -2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
+      "African Insider",
+      "Business News Nigeria",
+      "Dealroom",
       "Independent Newspaper Nigeria",
-      "LEADERSHIP Newspapers",
+      "Legit.ng",
       "Nairametrics",
+      "Peoples Gazette Nigeria",
+      "Premium Times Nigeria",
+      "Proshare",
       "Punch Newspapers",
-      "THISDAYLIVE",
-      "The Guardian Nigeria News",
-      "Vanguard News"
+      "The Sun Nigeria"
     ],
     "source_mix": {
       "Google News": 12
@@ -307,7 +311,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:14.531417Z",
+    "generated_at": "2027-01-02T10:03:21.118762Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

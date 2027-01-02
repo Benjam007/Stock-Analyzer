@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## PZ research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 60.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 30,156,050.40\n\n### Fundamental evidence\n- Price: NGN 60.00 (sources kobo: 60.0; ngn_market: 60.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 509,154.00 | Value traded NGN: 30,156,050.40\n- Market cap NGN: 238,228,622,700.00 | Shares outstanding: 3,970,477,045.00\n- Sector: CONSUMER GOODS | 52wk range: 44.00 - 109.45\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-27: PZ Cussons\u2019 profit slumps 52% to N10.37bn despite revenue growth\n- Google News \u00b7 2026-12-27: PZ Cussons\u2019 related-party debt hits \u20a654.2bn as local loans rise\n- Google News \u00b7 2026-12-25: PZ Cussons Nigeria Plc Appoints Mallam Ballama Manu and Mrs Oluwatosin Odutayo as Non-Executive Directors\n- Google News \u00b7 2026-12-23: PZ Cussons 2026 HY Profit Declines 52% Amid 13% Rise in Earnings |\n- Google News \u00b7 2026-12-23: From Exit to Reclaim: What the PZ Cussons and Presco Deals Reveal About the Economic Trajectory of Nigeria\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## PZ research memo\n\n**Research label: Watch.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 60.00\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 30,156,050.40\n\n### Fundamental evidence\n- Price: NGN 60.00 (sources kobo: 60.0; ngn_market: 60.0, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 509,154.00 | Value traded NGN: 30,156,050.40\n- Market cap NGN: 238,228,622,700.00 | Shares outstanding: 3,970,477,045.00\n- Sector: CONSUMER GOODS | 52wk range: 44.00 - 109.45\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-01: H1: PZ Cussons Declares 52% Drop in Profit over Hike in OPEX\n- Google News \u00b7 2026-12-31: Smugglers Are Killing Our Business, Edible Oil Stakeholders Lament\n- Google News \u00b7 2026-12-27: Aluminium Extrusion Industries sheds 54.27% as losses, weak sales batter stock\n- Google News \u00b7 2026-12-27: PZ Cussons\u2019 profit slumps 52% to N10.37bn despite revenue growth\n- Google News \u00b7 2026-12-27: PZ Cussons\u2019 related-party debt hits \u20a654.2bn as local loans rise\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,6 +147,36 @@
   "sentiment": {
     "headlines": [
       {
+        "title": "H1: PZ Cussons Declares 52% Drop in Profit over Hike in OPEX",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnZadW9DSDV3dGFzQ01Kc0hSajhpS1NydS1aaTFwU0ktUmlOYnRQakh3WGI4dkVwb1BPNXFZSFNmcEk4OXpLTEsxa3h5YmllN3ZCZHktZHd2RHdpc3pwb0hpS1BvTGp1U1dBcWZ2eW1jcy1neU1QM1NwaW9KVV9QNHdPRWFJVTNkUkFRb1MzNFpyMUxUMjIzdzM4ZTh1dU0?oc=5",
+        "published_at": "2027-01-01T08:58:40Z",
+        "date": "2027-01-01",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Smugglers Are Killing Our Business, Edible Oil Stakeholders Lament",
+        "source": "Google News",
+        "publisher": "Independent Newspaper Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFhwaUZRRlRyeEs1VDN1REdwSy1SNVNXbjR6aWlFZXp6S1JGdlFIMVRTNVZwRWNNNGJrR3N0TUgzakc2VUpLSzh4V2NFMkhKd0hiYWF6WHI5T2Q1OFBORFdMS25kMGZCdU5zcWZQakluLWR6WGtIZktSWEgxRkRBaVJyZllNRzJ0SmNMaE5LbGNSVUtGVXc?oc=5",
+        "published_at": "2026-12-31T04:35:02Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Aluminium Extrusion Industries sheds 54.27% as losses, weak sales batter stock",
+        "source": "Google News",
+        "publisher": "Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUJCT3NENWhOcTNmdXZURElOVlpaYUh1VUNJWVhiREtNa1lDX0prLVVreXhBQVBXSVp4S3M4MnNyNjVXSWdpaHNJS2JoTE5tTmkzNnh6Uk1ySERHQlV3dTZxWGtaS1lPMUtxdUdZVnoxYlZ5cVE5RWEtWDBhVVNwTUZRY3UxanNBOFVIeDh0aVFDeEhPczlkVU1ob2tGN1VrV3hFSC1sb3Q?oc=5",
+        "published_at": "2026-12-27T23:12:00Z",
+        "date": "2026-12-27",
+        "age_days": 5,
+        "stale": false
+      },
+      {
         "title": "PZ Cussons\u2019 profit slumps 52% to N10.37bn despite revenue growth",
         "source": "Google News",
         "publisher": "Tribune Online",
@@ -167,51 +197,51 @@
         "stale": false
       },
       {
-        "title": "PZ Cussons Nigeria Plc Appoints Mallam Ballama Manu and Mrs Oluwatosin Odutayo as Non-Executive Directors",
+        "title": "PZ Cussons: 52% Profit Dips Exposes Earnings Quality Concerns",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYjNSMjN0LU5jcjExSW43ZVhWZmRydnI0LVJyUnVld2ZwbWItbW5FWE1yOFFqQURrZ3BTRW9EbzdhclNYa1FqWkFIbkR5QkJsM3NQbzlDSmJETmZjQkM2Z1B2QlZqU2FiVzJIdWMxQ2xBVVU2ZWRGZmc1LW1JOUxCYV9hdWkxMjdubC1DMUk2dEw4YmRmV0l4UWtHQUUzRktQTF8weU45dHFFajFOeHlPSmg4ZWVwVFJMbjBCX1VfLXBlV1lqNWVNV05kdFlJYkNSMzZnUg?oc=5",
-        "published_at": "2026-12-25T06:45:04Z",
-        "date": "2026-12-25",
-        "age_days": 8,
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjA5TENxS3h5RHNxd3VDNU5mSnVodGk0MW1WNjZOVkh1eS03cnVQWUNWTWNxeXdrWWU1ejFVeXN5ZUlrU0FxQ0RIRURVY3dGaUhnX0JBX2RjRUhSSVVXcEtxcXpkOGpZZnVLVmpPa2xyN3l2YWRxU3VhckVrZWEtb3ZSOEU4VmFMN01heXhOWQ?oc=5",
+        "published_at": "2026-12-24T08:20:07Z",
+        "date": "2026-12-24",
+        "age_days": 9,
         "stale": false
       },
       {
-        "title": "PZ Cussons 2026 HY Profit Declines 52% Amid 13% Rise in Earnings |",
+        "title": "PZ Cussons records \u20a6145.08bn revenue in Q2 FY2026, \u20a645.70bn gross profit",
         "source": "Google News",
-        "publisher": "Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVERiTkhTQUlueDNLd3JhSml4bGtNS1RLV0Z1WTcxR3YtNWdoMHdLRXk5QVkzYTliM09XT2k4czRVMjRqNTc1Ml82aU00R3B6T0psZU55c1hTbFVWOTFZaTZYdlJUNjhUcWJmSmMzQkstenBDSnA1ZmZsRXJ2OTZpNVlLbWZTdHR1aENBR2tCQ0xtdXhNaXV6Q3dUVQ?oc=5",
-        "published_at": "2026-12-23T17:15:45Z",
+        "publisher": "Premium Times Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNS1YLUE3cnFCdFYxYWRrQy1qOG5ZQmZtY01EMEhpdm15bDNicjVTSloyUEF4ZW1fTXFEcDVMTUY5ZmJ5WENOWm9sZ0JxZmM2b1RIN19jN1pxbVpIR2s1U3NoYnAzSWVPaDVpSThZX2lfV0paV2xRSF9JQVVobGtpamVfTmpUbWpkREF1djdhNVNJZk91MGVBZUMtanNwTFNaX3VfYndhRmYzRVNnTF93ZGgyeDkyRDJJYUUzSllONmwyNGVpTkpHbFE3R3kySWVmdnQ3T0p3?oc=5",
+        "published_at": "2026-12-23T14:43:37Z",
         "date": "2026-12-23",
         "age_days": 9,
         "stale": false
       },
       {
-        "title": "From Exit to Reclaim: What the PZ Cussons and Presco Deals Reveal About the Economic Trajectory of Nigeria",
+        "title": "PZ Cussons\u2019 half-year profit falls 52% as forex gains, asset sales dry up",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHVURGdzYzd2VU9XckZwU2ZQQTVMZ3BVRE16aURkUGRmTHpjekJycF9uZjVVU2hoMmhza1NNVG9icWN4bjQxSmVrVm5MNTQxenJWa1FyUWJOUVZBaXdaWFEwc2p6b3o5dVp5cHE3ZkZtNlM3M2tuU0JET1JyXzcyOUExTVozTGtDLWw3bEt2OU1xQk5SbDFvTmhqVUhnd2g4OG1PaFVqM1h4RUNlTWV5NXBoMkhQQ0lVcUc1eGEwa2JuRXpnVVZnNUVsaWxObVZoWUVzMw?oc=5",
-        "published_at": "2026-12-23T09:32:21Z",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEJzN01Bd0N2MS1tX2JWLUR6STg5OWFBREo4Q2d2V1NvSkhMajdtek1kbERVQnJTajB3c0xlN25TUkwwX1c2WVdmUXlocUpBTEdtWVhVMVl2SktaQlRnLXI5U3Q2NTgxUXJFaEZVc2lweUNuemxVaFVGbV9VLWJxbFdnMFBJYzJKY3NwU19iMDRSTUV1b1kwUlMwT2JvVzhPb3dYN2RmMFJMVl9TRUZoYzJ3?oc=5",
+        "published_at": "2026-12-23T14:12:36Z",
         "date": "2026-12-23",
         "age_days": 9,
         "stale": false
       },
       {
-        "title": "Q2 FY2027: PZ Cussons records N145.08bn revenue, N45.70bn gross profit",
+        "title": "PZ Cussons Records \u20a6145.08bn Revenue in H1 FY2027, Gross Profit Rises 33%",
         "source": "Google News",
-        "publisher": "TheCable",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjdZWnBwUktILWVHOThPZnhzdlVoUTVGWnhWcnZmUEVqVW10aENDUlRTbV8tSnZFWUhJMHV1NzdCQnVrVU1SdjltLU1ZbUl6VHdRODVWZHYycURjZW5UZU1XSGFaUklJV0Jid3BBekY5Yi15YzB0aEIxQm5qd2hYMnJfeDBpN2haS2xoYVU0VkVIbnVZQWMzTUYwb1hEQWhDZHpQSnFia0w?oc=5",
-        "published_at": "2026-12-23T08:00:00Z",
+        "publisher": "Proshare",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVks4LUtUNUJSM002eUhFRnBRSGlxQ2pubnBlOVlGS1JJSzBPVjhWREZBSVF1Rnpsb2tJbEpfSnpCZnFDX0dCMDdfb096TDFuRjRabDNxYW4zWElJZzBEWlotZTNpRDRURzNkMjJFQmtKTnU3a1YzMTdNTmNOOE85UmFCNFdSR0VpRFZHc2Vza3Nxek9FT2xBRmZoWWx1QzFFTXpEazI2QQ?oc=5",
+        "published_at": "2026-12-23T00:45:06Z",
         "date": "2026-12-23",
         "age_days": 10,
         "stale": false
       },
       {
-        "title": "PZ Cussons grows revenue 13% to \u20a6145bn as core profit jumps 29%",
+        "title": "PZ Cussons profit plunges 52% amid rising costs",
         "source": "Google News",
-        "publisher": "Businessamlive",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSU1rVF9UNFhhRC1nck5xRkRNbExhTEw5aTk5U0wxTEtjUms4S1NLeGdkTEFGVnZvUlQ5TFFYdkI4NnVxTGJvWmgxUWJSOVFPUVBISllYSkwzM01seXo4UDVyT3lSdHAzLUNDYTJ2NFJVbnFPbmFPMVlGNXYteHJQVVRhM2x6dFVEQUxWR05hdFFzOVhOcHMtd0dGd291Zw?oc=5",
-        "published_at": "2026-12-22T18:06:39Z",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnQ3A4a0NzdFh6V0JJaXZpbHVOTTBCOVNWQ3R6R1V1UWlTZm9KR3RJSGZFTTJZTG5DR3g2OEVibDNCXzdRVzJXVzJuUklnZjBHMDMyRHhsUGd0REVoaDJONTJSRC0wSExFeXdqMS1yQmEtMHkzd3c?oc=5",
+        "published_at": "2026-12-22T23:50:31Z",
         "date": "2026-12-22",
         "age_days": 10,
         "stale": false
@@ -227,65 +257,36 @@
         "stale": false
       },
       {
-        "title": "PZ Cussons Nigeria Reports Q2 Rev of 80.24 Bln Naira, PBT 10.74 Bln Naira",
+        "title": "PZ Cussons grows revenue 13% to \u20a6145bn as core profit jumps 29%",
         "source": "Google News",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSU0wdDBZd2dhS0VLM0FOV3pjUXVTTFZqYVp1dDI1bHRrZTByRXlXNnZ5VmdKU2xrQnppVGtMVm94TnhWR3dEYVVCOHk3ckVRamlfNnl2RE45c2U2NnR2OTlPWkhWeng0RTVfRF9tYzR4c3FUMGJjZVZYWFkyZWRQVXdwaEFScW1sYnlZdmhINVM4N0dnM0YwTGVfTnc1VlBacHpBOWNaRVZzWDR2OXdPaTBESzhLR2I1dFhkSjY2VmFLd1g1Q2VGUnZwY1NoeG5BOEF6UVRQZENkdw?oc=5",
+        "publisher": "Businessamlive",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSU1rVF9UNFhhRC1nck5xRkRNbExhTEw5aTk5U0wxTEtjUms4S1NLeGdkTEFGVnZvUlQ5TFFYdkI4NnVxTGJvWmgxUWJSOVFPUVBISllYSkwzM01seXo4UDVyT3lSdHAzLUNDYTJ2NFJVbnFPbmFPMVlGNXYteHJQVVRhM2x6dFVEQUxWR05hdFFzOVhOcHMtd0dGd291Zw?oc=5",
         "published_at": "2026-12-22T08:00:00Z",
         "date": "2026-12-22",
         "age_days": 11,
         "stale": false
-      },
-      {
-        "title": "PZ Cussons: Launches Venus Pro A premium Skincare Range Made To Enhance African Skin",
-        "source": "Google News",
-        "publisher": "BellaNaija",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lZUZXOHMtTExJVUllYkJfY291UF9VX0l1em83N0lnb1JEZTJ5N3U1SjZvQ0dzNDhfbXNPcTNzQUtncUtjNkRHRkFnc2p3SW80aGxydHdHX2JiZldheUlybGliQ3pUVkE?oc=5",
-        "published_at": "2026-12-16T08:00:00Z",
-        "date": "2026-12-16",
-        "age_days": 17,
-        "stale": false
-      },
-      {
-        "title": "Tax Appeal Tribunal Upholds VAT Liability On Cross-border IT Services In PZ Cussons Nigeria PLC v. FIRS",
-        "source": "Google News",
-        "publisher": "Legal 500",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdTJhbkNpdUNFT0NxZnJkRnd2RklFZkpyYWVyTTJoRXdRTE95d1pRUTFwNi1vWVJaNldYUmhySl9STFIydjVlTThSZURsemhaS1Q4UnJ0SXdidUVkUzFNTVVaR0FlOFhCdEFsQ0xmZXJyb1JJNDVOM0RuaFlfMmJGRGdmdU05cTJPMkR5bEdPZEJnb1dfUkNIZXhrOVd4MDVjTTE1S3hITkxRWEZJRVRnWXUzSzNLajFkcktlZF9oMzBSMXV2aDFNeUQ2cG11cnhLa0w2Rm1vdHJZYnowZmVNSWxzQ0N1LUE?oc=5",
-        "published_at": "2026-11-26T08:00:00Z",
-        "date": "2026-11-26",
-        "age_days": 37,
-        "stale": true
-      },
-      {
-        "title": "Ballama Manu resigns from PZ Cussons Nigeria Board after four years",
-        "source": "Google News",
-        "publisher": "Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWM0d2VhOGVjV05BRlRTTFVxVXRfUmo5dk41VjI2Q3QtQXhKZ054UXlCNzdCUGxwSnFNTnI5MTBvTWJSc1FPTkdpY2MxZEtmS19XVFpiQUVtdEs2WW1nNFMwTFYya0EwdGM0QlBZd1VPWVd2eGtNc01oZTFYd005UXhRWXdzU2dBQzBURmlsUkxlYnFmNkVXSE1ocm5TWjMtUzdLcER0cw?oc=5",
-        "published_at": "2026-11-25T08:00:00Z",
-        "date": "2026-11-25",
-        "age_days": 38,
-        "stale": true
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 10,
-    "latest_headline_date": "2026-12-27",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-01",
     "stale": false,
-    "stale_headline_count": 2,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 5,
+    "tone_score": 9,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "BellaNaija",
-      "Business Post Nigeria",
+      "Business News Nigeria",
       "Businessamlive",
-      "Legal 500",
-      "Nairametrics",
+      "Independent Newspaper Nigeria",
+      "MarketForces Africa",
+      "Premium Times Nigeria",
       "Proshare",
-      "TheCable",
+      "Punch Newspapers",
+      "THISDAYLIVE",
       "TradingView",
       "Tribune Online"
     ],
@@ -309,7 +310,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:13.492015Z",
+    "generated_at": "2027-01-02T10:03:20.272712Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "**Executive Summary**  \n**Research label:** **Research deeper**  \nGTCO is trading at NGN\u202f115, well below its 20\u2011day SMA (NGN\u202f129.7) and at a 30\u2011day low, while the RSI (31) signals oversold conditions. Volume has surged in recent weeks and the brand enjoys strong media coverage around its Food & Drink Festival and digital initiatives. However, critical fundamentals (earnings, P/E, dividend yield, book value) are absent from the data set, preventing a robust valuation or credit assessment. The combination of technical weakness, high volatility (\u224862\u202f% annualized) and incomplete fundamentals warrants deeper due\u2011diligence before any positioning.\n\n---\n\n**Technical Setup**  \n- **Price vs. SMAs:** Below 20\u2011day SMA, equal to 50\u2011 and 200\u2011day SMAs \u2013 mixed trend signal.  \n- **RSI (14):** 31\u202f\u2192\u202foversold, potential short\u2011term bounce but also reflects bearish pressure.  \n- **MACD:** Both line and signal at 0, histogram flat \u2013 no clear momentum direction.  \n- **Volatility:** 62\u202f% annualized \u2013 high price swings.  \n- **30\u2011day range:** Low\u202f=\u202f115 (current), High\u202f=\u202f136 \u2013 price at recent trough.  \n\n*Entry/Target/Stop:* **N/A** \u2013 deterministic metrics do not provide a clear entry zone or risk\u2011reward framework at this time.\n\n---\n\n**Fundamental Health vs. Sector**  \n- **Market cap:** NGN\u202f4.2\u202ftrillion (large\u2011cap within Nigerian Financial Services).  \n- **Liquidity:** Average daily volume \u2248\u202f16\u202fmillion shares; recent spikes to >\u202f80\u202fmillion shares indicate strong market interest.  \n- **Missing data:** No disclosed earnings, P/E, dividend cover, or book value in the feed; valuation cannot be quantified.  \n- **Sector context:** Financial services on NGX have been volatile but benefit from macro\u2011driven credit growth; GTCO\u2019s brand extensions (digital payments, festivals) may diversify revenue streams.\n\n*Verdict:* **Neutral to cautiously optimistic** \u2013 strong market presence but insufficient financial metrics to confirm strength or fair valuation.\n\n---\n\n**Sentiment & Market Narrative**  \n- **Brand activation:** Multiple headlines spotlight GTCO\u2019s Food & Drink Festival, free\u2011stall offerings, and digital payment integrations (Google Pay, GTBank app).  \n- **Trading activity:** Reports of volume jumps (\u2248\u202f69\u202f% increase) and high transaction values (NGN\u202f9.7\u202fbn) suggest heightened investor attention.  \n- **Media tone:** Predominantly positive, emphasizing community impact, SME support, and innovative branding.  \n\nOverall sentiment is **bullish on brand perception**, though it does not directly translate to earnings visibility.\n\n---\n\n**Risk Warnings & Guidelines**  \n- **High volatility** (62\u202f% annualized) can produce rapid price swings; position sizing should be limited to \u2264\u202f2\u202f% of portfolio capital.  \n- **Fundamental opacity** \u2013 lack of earnings/book data increases model risk; verify NGX filings before any trade.  \n- **Liquidity risk** \u2013 while average volume is solid, price is at a 30\u2011day low; large orders may move the market.  \n- **Macro risk** \u2013 Nigerian financial sector is sensitive to interest\u2011rate policy, FX volatility, and regulatory changes.  \n\n*Execution guidance:* Use limit orders, monitor volume spikes, and consider a small exploratory position only after obtaining full financial statements.\n\n---",
+  "report_md": "## GTCO research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 115.00\n- RSI-14: 31.24; annualised volatility: 62.32%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 1,830,121,080.60\n\n### Fundamental evidence\n- Price: NGN 115.00 (sources kobo: 115.0; ngn_market: 115.0, spread 0.00%, confidence Medium)\n- Change: 0.97% | 7d: -0.43% | YTD: not available\n- Volume (conservative): 16,063,082.00 | Value traded NGN: 1,830,121,080.60\n- Market cap NGN: 4,203,276,394,110.00 | Shares outstanding: 36,550,229,514.00\n- Sector: FINANCIAL SERVICES | 52wk range: 90.00 - 156.95\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Gastronomy Tourism shines at GTCO Food & Drink Holiday Edition II\n- Google News \u00b7 2027-01-01: Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn\n- Google News \u00b7 2026-12-31: Equities Portfolio Value Rises N131trn In 2026, NGX Delivers 52% Return\n- Google News \u00b7 2026-12-31: First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026\n- Google News \u00b7 2026-12-31: Sterling Financial closes year among gainers as NGX delivers 52.33% annual return\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -413,148 +413,148 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "GTCO Offers 205 Free Stalls as Food and Drink Holiday Edition Returns to Lagos",
-        "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1FPYmtPZW9jSktJQjhydExNUWtxOG11ZjFPQlRvblVTdjR5WkpCZnZDRjRRcWR3SU1VQ2RXNUE0bFk2eHJlY0JCeHM3bGw3aW50cTRpMzFuTWxEU1lBeklhM3FqSTQtbHNRc1RrYUR3Nl9OaXpHbEZpbjQ3U0RlZjlWaGtyNGZSQVVSZFVjMkJ2b25LR0FhWEZod21nV2JVRlZKS2I1NEZ0YkVRa056OGNhQU94elRFb1E?oc=5",
-        "published_at": "2026-12-19T08:00:00Z",
-        "date": "2026-12-19",
-        "age_days": 14,
-        "stale": false
-      },
-      {
-        "title": "Beyond the Feast: How GTCO Food & Drink Festival Is Redefining Nigeria\u2019s Soft Power and SME Economy",
-        "source": "Google News",
-        "publisher": "Starconnect Media",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2RvNjdGMkhJcF9WR3JFM2pBMW1pS2hRWV9iNkZqNGtCVkNBdlhpS0dkMW9HNC04MGJMRXRuRXhuYWtLMXBKVnh2al9CQ1Fva3lLVTM4ZUY5QU9HemFXQ0ZKeUZXX0czWGxWajBlX0t5NkhXeWhETHZLMFVIYmxES0NVR2VGN08xU19Pb1FqeEZDLXJGNWhGcV9OQURJcklEbjgzaGtZc21CNjdDNmhmdnhsMUdtSkp6Z1F4MXluMGc5WU3SAcgBQVVfeXFMTUpnZUlWd3RfS2g4ZDlhcUhvUXFvSFJoaEVVSEVqVTJEMnlhaUpwc0lVYW44RjZEQ2k5cmRUWGliTk1VVWtPeEQtUVpuMUlRY0c1dDgzc3BMVTByOEE3eVRmdmhyR1lkaDhNSFRWSWt0UzBDcGJZTFhNUG1kd2M0VnVjZ21JMk5wYmRtZnBvX1p1dFZmWTZLZ3pmZnhST1Y4dERTcDVhalZYemZQbmg3SWFfWEFybmhFejJmemdGbUswWHJ0eGRuY1E?oc=5",
-        "published_at": "2026-12-17T08:00:00Z",
-        "date": "2026-12-17",
-        "age_days": 16,
-        "stale": false
-      },
-      {
-        "title": "GTCO, First HoldCo Attract N9.47bn as Banking Stocks Drive NGX Trading",
-        "source": "Google News",
-        "publisher": "Investors King",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHYyY2ZRMFdPNXFOZ010S2xpaEsyTWd6WGJGdWF3aHNHS1AxNnNlU1RCeXF4N0I3OE1TN3ZyZ1RCZzZfMUZLUmRGem02UGU1YWl5THlra0sybDBibjl5amF4UTc2Z3NnV0luS3pHRUxuaER4S1A3VzRyb3h4M3U3aUJuNDZEaE9GWWhIYlZnblM2RWg5amNjbW9tRGVEYzVDdEZCcnFlcDNBUlHSAbABQVVfeXFMUDFLNXFyX0dMWlRfNGdNT1JjZ0ZBZWpSaUotWW5oY2M3SVNNUjhyWU44cFUyc1ZmaWI0d3lJQnRxR1hjMFhudnNySF9mU2h1eXoyVElWakpLMDkwU1FEcU9uZ2RwUmttUHVZLXcwa0FCLUJnajhpSFFtN2FCMnBGVWdQd0xmb1EwREpXNUJXV3ltOUU0Vnd1WUhGVGtTWDNNUDBuaFZLU3JVMzNVLVRZd0Q?oc=5",
-        "published_at": "2026-12-17T06:40:20Z",
-        "date": "2026-12-17",
-        "age_days": 16,
-        "stale": false
-      },
-      {
-        "title": "GTCO Food and Drink holiday edition: How zero-cost market access is powering Nigeria\u2019s culinary SMEs",
-        "source": "Google News",
-        "publisher": "Tribune Online",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFNxX3Q2d2wyZHp0cHdyTFlfZXNiTHdWSWt2aDZGYW85R3MxUHk4aWhaYUM1bkREeldaaHJFQXBWUWtWRWFNeHhfV3JvME90WktEZGlCMlI5cXBKMzdGQjBCdW04akVhSV9aVGVxT21pcmpnUUJuV2N3c29SUC01UHlzVEtQNUNRZU52UWpOTUxZV3ZoeTF0WWxZY3ZRdTFkR29TXzhvMVRwQUx5UTEtZDIyLUt3c1k3cUdQNVQ5S1I1MG9YbUE?oc=5",
-        "published_at": "2026-12-16T08:00:00Z",
-        "date": "2026-12-16",
-        "age_days": 17,
-        "stale": false
-      },
-      {
-        "title": "GTCO Food And Drink Holiday Edition 11: Will showcase richness of Nigeria\u2019s culinary traditions, creativity, hospitality \u2013 Agbaje",
+        "title": "Gastronomy Tourism shines at GTCO Food & Drink Holiday Edition II",
         "source": "Google News",
         "publisher": "The Guardian Nigeria News",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNLWJnMGpULUl1VTY0Ty16LVRyTW9heG11TjFTaHBSWTdNd3E5WXA1Nk54V3VhQzVhTnctZDczT3Q2VXFuYThDeVExblpRVzJwX3l1Z1dGTzZFdDFFZkNtQ3ZxWlBFOEJHTTU0aHNJeWNOZ2JCV0pIYS1SMjZHXzZKVVlRZmFOOU0tT3JaemV1TW8wMVB2N3FNQzFDaHgycHVocFRSekdLQUdLUTVuMkVONzA5ekNScUVFeE92dDl1LWtLM3k5UU1nazhXcjZOcHdMcDM1X014enhXSHlWZGlBdmw1UTRJUWpkT3RrUkNiMzZGZ05YS1o3ZnNXcmZEcXFldzNGTkNTUk4tUjA?oc=5",
-        "published_at": "2026-12-12T08:00:00Z",
-        "date": "2026-12-12",
-        "age_days": 21,
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkpxc1JHMjRVTk5xQUpyX0FGUGdKbl9hZkZQbDI1RVBDNXg2NEdXb3R0ajJXNnJnZW50Q212bjhEX3BwV0I1Y3RYSzhrWGlQbktYYlpfSEg1UUd6a3FMSDBkOHlSc1hRbmNscHJGcmh0eU1WMnpVV2lmVWktUEdhMnd5QXFjQnVaM3VUaHlMQmlFZ0xDb2xKZldEZlVZVzRfTWk2V1hPRFNNc2c4aXVZQU9lRlZTS2MzdC13?oc=5",
+        "published_at": "2027-01-02T03:00:25Z",
+        "date": "2027-01-02",
+        "age_days": 0,
         "stale": false
       },
       {
-        "title": "Yuletide Flavours, Free Enterprise: GTCO sets stage for second Food and Drink Holiday Edition in Lagos",
+        "title": "Nigerian billionaire Femi Otedola's First HoldCo is Nigeria's most valuable bank at $3.5bn",
         "source": "Google News",
-        "publisher": "Business News Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM3NoTzBiS0lCbDMtN2R3YjZ5VzdRTHpoRjljQm02MVBvdW5wTHdtWkllNG9VT2RnQXBBTzZEb3ZfTWs4aXU4ZXJFaXA4TXJrS3Z4Q09SWXFKcnY2V3ZxUXR2czBqalhCTXlMQ2R6TWZXTjA2NGFxVHBVcnBzbVlUei02QkIwREJuN3RNaEtZc3pKRXZ1YmN0dC1jQV96NFhVQlJmQzBHWUJPbHVVTldkOERPTG1ZYjYzZ2Z2R3NWUlYwQUpfMnZOVGo5djdIUUtLdVY0QlQzaXEtU1NPc0E?oc=5",
-        "published_at": "2026-12-12T08:00:00Z",
-        "date": "2026-12-12",
-        "age_days": 21,
+        "publisher": "Billionaires.Africa",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2NBWkpfM3lFRHpDOGFYZVU3MUpPT3VrVS1PRG1nQWFVOGZsUTZuU00xM3paZVNvOE0yRE43SEJRNlI1eGVnbHBOM0kxZTlsc2Z6V3QyQWt1U2pKbnRGNldXQS1DS2NINk9SS3RzZXhkSmxxTk5Tc0xHODJYMXlwa3JBcngwTGJ1RU04ajRTYzlXNGhIZWxxNEp6YUo0cXFSNENaVE5yZW1ZRVFzaTRMbkthY2pHbEpHZFk4QzdwcURnb1MyVHNnMGdqTQ?oc=5",
+        "published_at": "2027-01-01T20:38:19Z",
+        "date": "2027-01-01",
+        "age_days": 0,
         "stale": false
       },
       {
-        "title": "GTCO Food and Drink Festival Set for December 19",
+        "title": "Equities Portfolio Value Rises N131trn In 2026, NGX Delivers 52% Return",
         "source": "Google News",
-        "publisher": "Voice of Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sallzQ0tPVnUtUDlJOVE2aWN3ZFRJbmxDN2hrdHAwVllvWWVET1phVDVvaTByN2g4RnNjdXo2SkU1akZWVkxUcGlxM1V3a3MzT1pEUTZDOHlFWE1IMDI1OFVzcnE4djlrZkRpZkx3LXFuOGl1M0k0?oc=5",
-        "published_at": "2026-12-10T08:00:00Z",
-        "date": "2026-12-10",
-        "age_days": 23,
-        "stale": true
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2oyZFM4NVpMamEyYjhGaENzS2gwNm0tVGpNMmVVekNXZDQ4a2RZd01fLWVWeGlvNnZ2RENuVUdnNG92M3hlSmEweGpIaHZoQkoyT211LXZTOGJOVW96M2lDV1NaaThHX0pST1BSTTVsTnNGak9YbnFuZEstVFdQenZPUmNidFRNUnFCb0UxRExmTmVNSFpZS1BIcnY?oc=5",
+        "published_at": "2026-12-31T20:57:59Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
       },
       {
-        "title": "GTCO Trading Volume Jumps 68.89% to 87.17 Million Shares as Transactions Hit N9.70bn",
+        "title": "First HoldCo Leads Nigeria\u2019s 10 Most Capitalised Banks in 2026",
         "source": "Google News",
-        "publisher": "Investors King",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnlqM3BIeWFHRFZQdmpLdTJiTk1LdXBlRmhiejRpWmY2cTc0dW03MnR5Z1YyQUZuUEhERHJoR0YyZFVvT2QxSGczai1jSEE2dTJ6NktKUDdiTGhfVFowMmxfd1dCb1BXYV84aGhDNUNnbHBtY3Jsa2g0Ri1YNVpTRERSMUx2dDNrdllfTUVZcTczb2xKT3gyZEFxWG9rYl9wR2ZiSTJoWkhDQ2Q3OHZaNzJjNU9ZZV9FZ3hwaldn0gHDAUFVX3lxTFAxbUN2N0ZTdHoxLXZreVYtZDBPZWl6N1RjbldISmY2XzJteFFKUlI0eDN1T2R0elV5aGNrSHU0UUlGc1MyVDN3aGhiM2FBYzRrTUJuWkduUzBZbW5SdTk5U19odEo5Rm4tUnJ1QlFNeXE4SEpGZmd0WU5nNGlUWjc0a19qbEo2OHVqS08yeF9Wc3ZiTXlXdE1DdmZQSVB2cGNlMWp5WjRfMkF0TzlvWXNiZzcwek04Q0hGV19ZTjdiaDI2WQ?oc=5",
-        "published_at": "2026-12-09T08:00:00Z",
-        "date": "2026-12-09",
-        "age_days": 24,
-        "stale": true
+        "publisher": "Encomium Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3VQc3RWMmZWeElSX0h4SjRZX0RDNWJqcEhKTElsX1BQRVh5azJyU2I4RjFHM0NRZzJiTmdTTVBGcmEyQnp4YlpJV3l6c3U2am9LdXdVVFhJdjhjV3J5cE5LZ1J5UWZEbEoyY1VmNHNkN201bENHMmFuallZaVhRTHAzSDk4YlprZnc?oc=5",
+        "published_at": "2026-12-31T19:45:50Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
       },
       {
-        "title": "GTCO Records N5.76bn Trading Value as Investors Exchange 51.61 Million Shares",
+        "title": "Sterling Financial closes year among gainers as NGX delivers 52.33% annual return",
         "source": "Google News",
-        "publisher": "Investors King",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDJuWEJtalhBVlVpWTlXOThia2MxdmNBb0F2NnRzUm9Bdklpc2lWVWZOSlBXUTNnQWVYUXdIcHVvaTBCaDV0T24tbFIzSVhvTWM1cVRiLVkyZWs1eUdYMElRdGxlbzN0dE5YTWpIMTR1cUg5TlMtSEstSjFwT2w2Q0xFQTJvSjRBbEhpcWF2NGU0VXBnR2gwQ1JsWkpJNU40aFh3SWVna0VXNkFZaGhXT2lBdXNtUdIBuwFBVV95cUxNTC1NTFNBbUJYbHRIdUVjOGFGNmx3ZjhhdVNnXzBxdEhrN19OLXlPb3dwSm1uS0Vjb3lDcWR5MVdLaHAyX1lRdzRiYVNLeHJ6cEZxaWFjZ2I1dnZ5QjNabUlrQVZFUlh1Ylg0MVY5cUV0T2dTcWFhQkJsRHE3Z1FPX2pkaGJNemdXY0dmUVdPQWpfaDd5cU15c05fUHp5RzRueHpkWDdmQlk1U05TNUdmVDkydkRYNTNOSEdj?oc=5",
-        "published_at": "2026-12-08T08:00:00Z",
-        "date": "2026-12-08",
-        "age_days": 25,
-        "stale": true
+        "publisher": "PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzVUaWxjVE9mOWhFRkp3UW5JN2ppejBDTU1OdUQ1S2RvZk5LYUhUMUJGVXJ1aF80bmttNnBJLWxSUUdHRmxCV2Q2TXBLNlExTjRHLVAwVWQ0MmhjTVNIa3V5VFBmbl9tckFIczZkbHpRb0UtTkptZ241dFV1VFZORWR0UGdLN3BOWlNCZjVOdUFuVG84cVVjb0V2NGkxTHRFRF9feWtZT291RWV0Z3ZMNkpTR2x6RkhPVUE?oc=5",
+        "published_at": "2026-12-31T18:13:39Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
       },
       {
-        "title": "GTCO, BUA Cement, Fidson top stock pick this week",
+        "title": "Guaranty Trust (NGSE:GTCO) Shares Rose Even As Profit Fell",
+        "source": "Google News",
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdTllUl9mSFIzcUZtRXpwNG9QNUFob05wbUYtOU5LVERWdlRlck1SOVpPcFJSYXY1WF9sZy1kMW5UTjFzbTNWWTNmbHVraW1Ud2RJWkhsaURLdWZsclQyZzBlWjROeVZBT3g1VHRWdXM3al85WGZESE1xRl9vV2V5Y1ktaldLZXRpSHhtZjVSajZHWVpiXzZja2Iyb3BaeGJBUXgxYmlqZmpzSDZKcHBZd3JXSlBVb3dsWEQ4dF91cHI5WXJiOUIwWkhRdjNMUWxTcUtubtIB2gFBVV95cUxQNmNyNkxrS3plU1Vkd051WDFqTDlaTVJLOFJ1NVV5ZFNuRzNsbllNWDJ3NmVmYnJBRVpHR0VxZk5iNkMxT3FpTXp5UUdTVXdBUkE4Qy1mTHMxaDBvY2FDUGswMjRTUnV1ZVRpdWpKRUxmTnFsbXF0NGZIVnpHZkFMVTlUM3FmN1AxNG5lSXcxZ1daUThwdFdaV1ROdWFPUmdFR2JuZ0htR3ZIODU4VkNyRFBGdUlwSnM3R3RuLVZLX20wTklBa0V3YXJRd0s4R1p3R2tUQjNQYkZ1Zw?oc=5",
+        "published_at": "2026-12-31T16:09:09Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "First HoldCo leads Nigeria\u2019s top 10 most capitalized banks in 2026",
+        "source": "Google News",
+        "publisher": "Nairametrics",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkhMUTI5c01hNzQwSFppRXZ3V0cwWVFBc2U4TEVpb0RIckdmTlY0ZjlvcnRfOWNqbDlIVzBhRkJYcVZvVENKejloR1RCRW9WeDdBeHpLX0oyTGU0RHNNQjRBelVlYmVVZW1nNnJtM29Qcjh6aGxPYU45eVh4Mk1yZFdTMEl0ZEhXRkU2eFlMWndMblhDblc0NnNIRjhFa3o3RGExWA?oc=5",
+        "published_at": "2026-12-31T15:45:47Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "CBN Projects 5.13% Growth, 12.64% Inflation, N22.55trn Deficit For 2027",
+        "source": "Google News",
+        "publisher": "Arise News",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0YzajNmQlJZcXBrZWlaZTQxbHVLZkJRMjZiX3JRTHB2X3hmWHFvM0dLd1pWeWQ2VnI4WEhibmVQckNwWTNoT0xMVDFmZkM2d0l1UHU4RXhQNzJoTE5Td2JhRmo5UlR4WGh5YUJLQVJRT2Z3MVREWW83RnQxSmVvUU5qN2Z2eHI0dnUyVjFzVzk0WjA?oc=5",
+        "published_at": "2026-12-31T12:48:50Z",
+        "date": "2026-12-31",
+        "age_days": 1,
+        "stale": false
+      },
+      {
+        "title": "Naira Extends Gains As Robust FX Supply Cools Dollar Pressure",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWG9QcjRkS0JsX24xbXBHeHp5cXZuY0VsMm5PTkFzbVBNQ1lhdWRvY05aeDR1NzluYUk4TVlwS1RYb2k3bi1aRXBLQlFYRnNxdFo3eEhMWE9wRjF3cENaeGNLb1hUaUM0YkdNUnBCdDhOTldFMnhtYy1OTFNsM1lqZkgzd3lZYzEwREhpUU9UQ1BkZw?oc=5",
+        "published_at": "2026-12-30T19:51:34Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Equities Investors Lose N362bn As Dangote Refinery, NGX Group Dip",
+        "source": "Google News",
+        "publisher": "MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHJJWmhVLXotRHdvRTVPRDNQU1J1RUVhaDktaVhUcXpMbHJtZkdsV2U4cTU5QXZ0M0ItV3BRc25xdUVhMFBjaHlHRGpWakF2ektxbzVtVjJJWGotM0QtZXktZ1VWVVlvRVp3TWUyMTJCYW9ENTVUY1ZPMDlVLVRDNnFMMl9OZ1hrTnlQM0txWGJwd0c5Y0E?oc=5",
+        "published_at": "2026-12-30T17:42:14Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "11 Banks Pay N1.63trn Tax On N4.8trn Profits",
+        "source": "Google News",
+        "publisher": "LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkUFlMendSeGxpMnNXQktXX1p2ZzVoam50T25HeVZ2bUVhNFBxOGQ3TjlNWUgtak5qenJKdTdwVDhyeTd4QVNnMmMyVDVydG1iZl9sSVRYUXlSc2dXc2xBaXJ3emE1RFh3b2tZR1BobDBhU0hoaGc?oc=5",
+        "published_at": "2026-12-30T13:57:40Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Eterna Oil, May & Baker, GTCO top stock pick this week",
         "source": "Google News",
         "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFpR2J3UXY3NGR3YndRSzl4cFhEUmM5ZER2TWVQTXI1OEJIa1Z6NE14TC1BcnhweWQyV0YwOWhNOWE4X1ctYXRyMVB2MlZZODg4QXFWUFFsR0NpQWJUSW4xSWx2V2RjQVFNbGw3N3NUVkxXX0JpMVZkci1zeUp2bVdDV0tVSERvdnR1ODB2QmZMYTd0V2lGb1h0RjZsWHBBQWpfYklNX2wtZHpVR3daanhHcw?oc=5",
-        "published_at": "2026-12-07T08:00:00Z",
-        "date": "2026-12-07",
-        "age_days": 26,
-        "stale": true
-      },
-      {
-        "title": "GTCO wants to revive its iconic 737 brand with new app",
-        "source": "Google News",
-        "publisher": "TechCabal",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVW51LUVxYUI3XzJGYnpZek4td1JtMkJ4OHdkRm9nVFFQZ1Q5akpaZHZDWGZLcUhheWVqQkZiSzcwOV9QbGZtdG9PcEcwTVk5WmNSbzZjWWkxaHVkQlhkYjJGR2QxSUN2amNZb2xWeTFsekF6OHFN?oc=5",
-        "published_at": "2026-11-20T08:00:00Z",
-        "date": "2026-11-20",
-        "age_days": 43,
-        "stale": true
-      },
-      {
-        "title": "GTCO Integrates Google Pay Into GTBank And Squad Payment Services",
-        "source": "Google News",
-        "publisher": "The News",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXE4dlJWRVB3eWJwTHhFanFNT1BadVVrMm5VcDFmYWliSlZFSzJCSjdHM2hKTzBQOG01T0JXaUxIWS1veHo5U2JMODVPVlVSYlVkQkRNT3YtNXNFMzhWMUI2RTF1cHZEUi1EV2wtd290a0daNm8tSVVDbEJGaFRuQV9faWJpeHAzM0V5U0hGVl9Vb05uT3UxQ0NwbzJ0Ty1kdnp6RWFMUHVEWUE?oc=5",
-        "published_at": "2026-11-15T08:00:00Z",
-        "date": "2026-11-15",
-        "age_days": 48,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWljRjVyUVlubUc2RVFyNnVhMkhBb0Z5dTllYzB3ZEVnTVp2VkM1SUlmMWZHcmRjcm1kSDBzNlFPWnRJeUNtYjlhRFhkdGdQUnZTcUxrd2xHNUNMLTh4QjJvU2pzLUxiUzZUTkhSdElRcVIwSTl6LVNIV2VTWldJQWJfNTBPMUpUT3ZONUN4SHdCUzFQMHBSTUdZTDJEYnd0ZG01S3JDRGh4RFlSZkhfZjlVbFA2UGc?oc=5",
+        "published_at": "2026-12-29T07:39:56Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 6,
-    "latest_headline_date": "2026-12-19",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-02",
     "stale": false,
-    "stale_headline_count": 6,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 1,
+    "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Business News Nigeria",
-      "Investors King",
+      "Arise News",
+      "Billionaires.Africa",
+      "Encomium Magazine",
+      "LEADERSHIP Newspapers",
+      "MarketForces Africa",
+      "Nairametrics",
+      "PM News Nigeria",
       "Premium Times Nigeria",
-      "Starconnect Media",
-      "THISDAYLIVE",
-      "TechCabal",
-      "The Guardian Nigeria News",
-      "The News",
-      "Tribune Online",
-      "Voice of Nigeria"
+      "Simply Wall St",
+      "The Guardian Nigeria News"
     ],
     "source_mix": {
       "Google News": 12
@@ -597,7 +597,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:09:28.780196Z",
+    "generated_at": "2027-01-02T10:02:56.518207Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

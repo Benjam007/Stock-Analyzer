@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## AIRTELAFRI research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 6,258.20\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 209,724,068.60\n\n### Fundamental evidence\n- Price: NGN 6,258.20 (sources kobo: 6258.2; ngn_market: 6258.2, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 35,792.00 | Value traded NGN: 209,724,068.60\n- Market cap NGN: 23,519,263,742,332.80 | Shares outstanding: 3,758,151,504.00\n- Sector: ICT | 52wk range: 2,497.00 - 6,300.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-29: Report: Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%\n- Google News \u00b7 2026-12-28: Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%\n- Google News \u00b7 2026-10-04: Airtel Africa, Dangote Cement, MTN, Eight Others Account for N122.56tn NGX Market Capitalisation\n- Google News \u00b7 2026-09-03: Airtel Africa Plc (AIRTELAFRI) \u2014 NGX\n- Google News \u00b7 2026-05-23: Airtel Africa Plc announces change of London registered office address\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## AIRTELAFRI research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 6,258.20\n- RSI-14: 50.00; annualised volatility: 0.00%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 209,724,068.60\n\n### Fundamental evidence\n- Price: NGN 6,258.20 (sources kobo: 6258.2; ngn_market: 6258.2, spread 0.00%, confidence Medium)\n- Change: 0.00% | 7d: 0.00% | YTD: not available\n- Volume (conservative): 35,792.00 | Value traded NGN: 209,724,068.60\n- Market cap NGN: 23,519,263,742,332.80 | Shares outstanding: 3,758,151,504.00\n- Sector: ICT | 52wk range: 2,497.00 - 6,300.00\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2027-01-02: Nigeria beyond 2027 elections: Citizens chart path to realising the country of their dreams\n- Google News \u00b7 2027-01-02: Nigeria: Unless we become active citizens (2)\n- Google News \u00b7 2027-01-02: Shift in leading women across Nigeria\u2019s professional landscape\n- Google News \u00b7 2026-12-31: Old pipes, new owners: How ageing oil infrastructure is poisoning N\u2019Delta\n- Google News \u00b7 2026-12-31: Rising costs, weak infrastructure widen Nigeria\u2019s healthcare gap\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-12-31T00:00:00",
@@ -147,144 +147,140 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "Report: Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%",
+        "title": "Nigeria beyond 2027 elections: Citizens chart path to realising the country of their dreams",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMV9FNjd2ZUE5X1VQSDBMUWhhZzl6VlgwN2ZTTnFEeG8xRjhsM2k4bjBfUF9LaXRNV3IwRFZFQnZZU2JIeWgxNXFPWThjNXB2aEpHU2tVRjRHTU9QWDVqRkdvZ3JHUEtjSi1yNWxYdFhrNkZfZTdtMEU5MnY3QnN2LXIxM1ZROHlYWjljM285dl9fajlHeTNub1ROWWl3aFNEQWdCQ3NneDJqSmtHOTN1LW1WeTJpTlUzUmptXw?oc=5",
+        "published_at": "2027-01-02T04:00:21Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Nigeria: Unless we become active citizens (2)",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwdDBhZDJ5TWZJNG9aMHpseDlKTlU3V1Bya3diXzBQSFlTNEIzTFNfNFpzT1VRMEJNQUo3czBISGRKTWZNakg1TkxvYWRDdGMyaVh4OWIzc05OeHNqZFlUOGF4c2djbDV3UFBmVTZLbi1xSTF0R2NjT2JwWQ?oc=5",
+        "published_at": "2027-01-02T03:00:54Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Shift in leading women across Nigeria\u2019s professional landscape",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTFLMkZrTWNDdHF2amlpY3VmNlNkMTBWa1hLMWQzOTNVY282X1Rqa3Uzc0xlbnY5cG04aXlTaVhudVc3R1VUVy1JZGRKYU1idnZaSXFtMVdMYnVoeGgyY002ODk0ZDlpd0dZWWpLa3B6elhCbFhjN3JFSzRHV2FKVERZUjh1dFZkT0FSV3VrYXQtSEs0OWRrUXNiMWxrcVh6Unc?oc=5",
+        "published_at": "2027-01-02T03:00:45Z",
+        "date": "2027-01-02",
+        "age_days": 0,
+        "stale": false
+      },
+      {
+        "title": "Old pipes, new owners: How ageing oil infrastructure is poisoning N\u2019Delta",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTNoMExPeHN4cDNsUm9tc05PWDg1UVFsbTBOQTZjLVprUkpGeERQclZSYlE5ajhvV0FsT3ZNRjEyRGdxa0lkaTR3ZWhpZDR1M2xuZXRhQzFsd1VJUEk0cWxXUk5rRWd6ZmJjX3JENzFLamkyVC04RW5jdmhNNHpJd2w5dC1sb1hXUGZkT0EwdTRTZ2RWODNuTnFZNlVJZnFZN3c?oc=5",
+        "published_at": "2026-12-31T04:05:41Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Rising costs, weak infrastructure widen Nigeria\u2019s healthcare gap",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUQ1UWRtMURVdzRUVktURGtlY2t5ZHVhVEVTRXNZd2NlVVVuejE3YXJ2QXZqTVV3NjVXRTBES2Jqa0NZNlRwNXNaeTdadFRobnQ1cFkzTlhMMUFEUXRWVUJfSWV4Tm01aGV3SHlPMzBhS1JnWFFFSktob0dtM0FvN0pEVmF4N3FkQWV3bWxvTF93UlRBV0NRNG5MZ19MdlZs?oc=5",
+        "published_at": "2026-12-31T03:40:09Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Do state budgets plan for results in health and education?",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXZYelVxeHpNc0xOSW9ENnNFSzV2QTlqa25sQVgzMW1WNC1VRTBsaGpvd2hQQ1p6d180a3NKaTZLUW9xU3lrXzBCUTJFREJXQ3A5WkVlNEw4bVBDbHpHZEFXTXBxT3VhVlFMRWtneVdLRkNkdDh4NnljQkluMmJFTXZ1dV80Rkt2aHg3b3hjVjktQ2FvSHdmT1hMS2NjUQ?oc=5",
+        "published_at": "2026-12-31T03:30:23Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "NGXASI Snaps Five-Day Winning Streak, Down 0.16% Despite Positive Breadth; Naira Steady at \u20a61,490/US$ at BDC",
         "source": "Google News",
         "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWU9DUXV4MlZnWWlDWUhDSHFCMllGazlWNW9lQVVybE40dTVTRzdpQzdmUHIwSTZsR3Frb2hMbHVOMERtQ2RNMEgzZGZPUEoyMngyZzRHVzZ1bktRUUt4RUJoaTNTRjNyWkhDOEJSNVBlOVJTMFVVTlZZVVRRbUwwb0JmelQ5Wkt3THQtRVRmSGZqY21Wd25XYjlXTWkyTDdGZ2dEeDE1d2gycWNVbEw0R21mb1pZMkpKemhkNFFmRQ?oc=5",
-        "published_at": "2026-12-29T16:02:00Z",
-        "date": "2026-12-29",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2xvdi1XcWd1azItVmpzYmFsdDN2OFd4dlIxRG56dE9nekRGa1BuRmZnNjBWN1FsWUFOUXMyaUJmcks0ZGE3SHpZUW1sNmhpZTEwNHV2S1FlTDgtVGRmdjRZVC1pbndiUGMzOW9KRFBDY1NMRU5NMUtiVmp0aDNKdWhYXzJXcmFFTFBUNFFiNlppVVR5R2JvQm0tX1RUczV0RGoyOC1KV2I3X3ZtMW1WdFFYNUlBUHFMVE1YaUVUMU5za1RDbk1jc0VNejNXeU80b3c?oc=5",
+        "published_at": "2026-12-30T18:22:37Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "\u2018We\u2019ll establish ward-level security network, pay gratuities in Bauchi\u2019 \u2013 Adamu",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDZ6UjliSzZwR3BkVzBjZkR5Z3p3Wmp6ZmF1X19SX2UteHVnRWhxdm1vbXZKYVpiZXVha2VwdFVvdG1ZYTNOWFNHcDNBdWdyclNHSUpoN09CdVdVdU0ydUJMTjR4My1oVFh1aWplTi05ZlRfVHlsblkyb0U4cm5qVF8wOHhsX2hxMHFxMTc4U0ZZY3Z2dXJaWnhTVFE4a1pxTnVMNnJB?oc=5",
+        "published_at": "2026-12-30T17:44:57Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Nigeria\u2019s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaXowWGE4QVZhaTczZjNUT2FpMXpQVktuRnNTX0ExMmpBLWRPMU90NUVVSkZTM2RwTXBzN2NuMkpYb2pvSm1aaFZUaklQdmhsMV9qMHZCdlB3MTlLbHFYUFlSSDhubHpGQU9vanpIUUtrUS1jcGZQSmtleG8tWWg2TUp1RkRTUl84SlFnTEdUU0M3M2pURGZJemhLbVlGV3BWWWtrT19PTDdEY1lMZThnYjMxclg3ZXBjdnVVd0lTU0FfbFp3VkM0dkZtbUh2bXNCZjFxYV9ocDBTb1RlVWc?oc=5",
+        "published_at": "2026-12-30T10:56:07Z",
+        "date": "2026-12-30",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "How Africa\u2019s energy investment fails to deliver growth",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnpnMGdBMDhWYXNTdGVwZy1GeGhMcm1mNTB0S0hrNTN2dlRlLVhlMnBlQlJLd0RKYlZ1NTB3aFl3RWNGY2FQVjdqaFloMmdBTUxaTEdxdEZNWWhNa3NUN1pRMFZyZVVyV2JGUU0zMURFMW9PRHhHSjVGbEgyLVBzQXRpUFF2dUFS?oc=5",
+        "published_at": "2026-12-30T03:00:24Z",
+        "date": "2026-12-30",
         "age_days": 3,
         "stale": false
       },
       {
-        "title": "Airtel Africa PLC H1 FY2027 Revenue Rises 28.2% as the EBITDA Margin Widens to 50.3%",
+        "title": "A nation that consumes what it cannot produce",
         "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdHBZYlltNVpDT01TVldVWVJpSGU1THJvRlI5MTB1bm05TzBUak5hdHRWbDU2TG5BQlFNUDZqcmdiLXlFMUlZSmNoU2hnSVlTeGpqUXlfUjJ0MU1qRC1TSlVGRWtuSkktNWdjNll2ZVgxRzExc0V2am5Na2JhRXJKSVFOZW5YMUlpNUd0b0F3Rkg3eUI5WGJCdkVuMTVLVUZUMk52ZWJMWWQ2SUFUTlZobXdNVlBaUQ?oc=5",
-        "published_at": "2026-12-28T19:11:12Z",
-        "date": "2026-12-28",
-        "age_days": 4,
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaEo1Q1YyQnNsaUxDOU53cm9tU2JIZ0d3dXdROEYtdVhjZzFISi1CWldzblVpWFRRYzZsX2R0Y2tZVmpGRlYtbElqWktQbVFPUXdvUk1PZ18yRF9Kc3JKZUN2bnhxbDctUldSS2tmVjZTdE1aRHJZaS1PYTR1OEU?oc=5",
+        "published_at": "2026-12-30T03:00:17Z",
+        "date": "2026-12-30",
+        "age_days": 3,
         "stale": false
       },
       {
-        "title": "Airtel Africa, Dangote Cement, MTN, Eight Others Account for N122.56tn NGX Market Capitalisation",
+        "title": "2026: Year of prosecution and grief for Nigerian media",
         "source": "Google News",
-        "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQTRrRWNHMFVSeUVPdFM1U09TUXg4U0pOakYwMy1fejctbE1rSmJ0REppMlJvMUNPZVU4UXVQMUZGMkZnbjIwMjEtLUthMW53MG9hQ1VIZnF6U0dnR0FVRDBSVkVIRlFMcjk3UGJBMHBpc2NMSUpxVGZuX01faUMwamFBaVN0TDdMb0RiaDFJb2hENWVPTGtXTU5pNjVFQzducHlpNEU2QmdXam1DTV9ZZ1k5YWlVUWZVSHEtbHFkUVhVTVhHVC1iNTFaR0hiZw?oc=5",
-        "published_at": "2026-10-04T07:00:00Z",
-        "date": "2026-10-04",
-        "age_days": 90,
-        "stale": true
-      },
-      {
-        "title": "Airtel Africa Plc (AIRTELAFRI) \u2014 NGX",
-        "source": "Google News",
-        "publisher": "Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YVjkxa2d3d0loRmZpRTFXNHF6TlB1eFc0bTlOeTItYXRvSWZ3ZFpvQTRUbC1TXzFSZ0w3NkN1OFZ4QTNJc2V5UFZnZl9IM0hfaVlKNEhIcGlWSjdybURRRmkzbVBNT0U?oc=5",
-        "published_at": "2026-09-03T01:06:16Z",
-        "date": "2026-09-03",
-        "age_days": 121,
-        "stale": true
-      },
-      {
-        "title": "Airtel Africa Plc announces change of London registered office address",
-        "source": "Google News",
-        "publisher": "Premium Times Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTF9VcXpES0Z3WWxqZkdJWEFwQ1lqcHJDSTJwa05JNVgxYzVybU1BWVNfaGdyT0dzOHFKSWV4cTF0QjlHVkFLdG9TcUpGX3RmMnl0MHE3b3F2ejN4V2JOeEhuWVhFaG5oTVFRTURYMy03ZEhyVjJPM0FyalNPWnNJSW8zS0tTQWhDbGJaOWVHMHpyU1UzQUFITWcycmU2MmFjRG5vWkdiWngxdzQ2UUlCV0hLYXF1akpCQ0x2aS1MSVpTaGZCbUNRb2R3bXQzMDVMcHc?oc=5",
-        "published_at": "2026-05-23T07:00:00Z",
-        "date": "2026-05-23",
-        "age_days": 224,
-        "stale": true
-      },
-      {
-        "title": "Airtel Africa Plc Q4 2025 Audited Financial Statements for the Period Ended March 31st, 20",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXB0RTRaM2RnUXJSOHViYW5rS005V25TQkgwWXJteFdSa09rRUpFdWFuN0JfQ2tBN0g5QVNwNUFDTWxwUUZxRk5JcEM3Y2c1amN0c05wT0hMQ1lTU0xpN1NtTGRSUlRqVXlfdEFpeUNWNW03cFctSGJ1YWZoTXloakFJYTFDc3VsYzNyMTRnVTI3TzZHNTFQbUZrZFgzZGZVQW9za0ZVbVdiQm8wN292VmhRY2lLMWtEUFlSeU9JWQ?oc=5",
-        "published_at": "2025-07-25T07:00:00Z",
-        "date": "2025-07-25",
-        "age_days": 526,
-        "stale": true
-      },
-      {
-        "title": "Airtel Africa Plc: Recovery in Nigeria to Support Earnings Outlook",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtVQUVNQmVYQ1V2aUtSSVdBZU95WjBmWnJSSkVlY1ZKNFZKS19YM25OSEY5Ty02ajlDamxZSkdCSWlsX2Vud1hJTUdVOVlXRUd5NVVFMlo4NklGaFJXVGpBWWxpQzdYSDhFV1JhckJUVjNOMWFSU2U2bjQzYkt1SmJXRnN2bllkc0tuYnRyVklGbXQtX0gwR1pfczJKVjQ?oc=5",
-        "published_at": "2025-06-21T07:00:00Z",
-        "date": "2025-06-21",
-        "age_days": 560,
-        "stale": true
-      },
-      {
-        "title": "Airtel Africa Plc: Repayment of Remaining US$550m Bond Achieving a Zero-Debt Position at HoldCo",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmtFak5laUZYWW0xZ25OQ3l0MTJLRTVCbHVDSVB1QldqTUxkWWliQ0RBV3ZaNUx1azhYYnUwTmFZVVVZc1VqR0VzQmRJV0h3bWREV1pMOThlRlFnYUFnNXpSNnhFUlB5dHN3YlhsZExHaVQxdExpaTNtNFh3MzU4bTNaWThfM0NjUjB4bFN0U0ktNkhqb1VHSl9kYXAtYlVyLW9WQ0pManQxSFFpdmJZdXZjczdNZjBubGZJOTlpSGRUeFhS?oc=5",
-        "published_at": "2024-05-21T07:00:00Z",
-        "date": "2024-05-21",
-        "age_days": 956,
-        "stale": true
-      },
-      {
-        "title": "Airtel Africa Plc Notifies of Transaction in Own Shares",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalcxdlE2MG1FS08yREVyamRGSWgtOFNtNDNnamVSTWplRVNuazB3S3dSZl9EQWtBV3VaUnYtaTcwdENHek96Q0tTMGUwWkc3LWJqRFBaa281M3oxRXlpM05MTDZpYzdaRHhQXzhkTlVORmtKMEtMZWh3bjN6OEhITlBrYWkxa25RenFQQlZYQXV5UQ?oc=5",
-        "published_at": "2024-03-04T08:00:00Z",
-        "date": "2024-03-04",
-        "age_days": 1034,
-        "stale": true
-      },
-      {
-        "title": "MBenefit, AirtelAfri, Omatek top list of stocks to watch this week",
-        "source": "Google News",
-        "publisher": "Ripples Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0JKWUk0Mk5lSzk4U0l6UzdRSTF6QXdvOFBrSnhzcUdLczl1WF9KclV6OFEwUVIwMVNScmhCODJ0Qm11Sk4wN196OTBILWVLUmVjRkMxWG9IUFlzaFJXRUFaWE9uTWQ1T1dES2VMMzFoQVZpbXM3bXVJc002RGctcjNxX3dvMk1LNGx0MGVsQVhGdFRtTTl6X25mWTI?oc=5",
-        "published_at": "2023-11-06T08:00:00Z",
-        "date": "2023-11-06",
-        "age_days": 1153,
-        "stale": true
-      },
-      {
-        "title": "Airtel Africa Plc Renews Its Nigeria 2100 MHz Spectrum Licence",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQQnFLVmNqZmdfcHFLcTlFV0czRFBIVldlR043WlR0a01acDB1dm53ZGJxaHNQZkltV29NVF9EaV9QNGFmd09xODlfRUNQbkVqNmptY2ZYV1UwTHBaalVvVGlqNjdPZ3QtR2tMbVQyS2ZJMFZTQ0RjRkpmQ2JTTE56dnFpMjhOZF9hdUpsRUU5MVRESEJlSngwZE9uMUNoUllIam1FTmRPT2dLQ2E1Zmp6RmVxdnE5NFZHREhMbjVZMDFyaW9JTXRrRVV5N0huWEFOdjRRTi16UlhSbVE5X3ctRk1DUHhZbGhuY3EyeUxIeDdkMElwMkdja3VNVVdRR2tZRTVySW13MXNodmVVaV9QVW5JZGMyWHlwck5ueVg1OF9QbVlGOGI3eXcwSnNtSnA3WFJ0NFpzOFQ5Xzhrd2VPbXgwZ2JweXBxYTNQdUJELUxZV3R6b2c?oc=5",
-        "published_at": "2023-05-09T07:00:00Z",
-        "date": "2023-05-09",
-        "age_days": 1334,
-        "stale": true
-      },
-      {
-        "title": "Nigeria\u2019s Stock Market Gains N1.08trn in January Amid Election Concerns",
-        "source": "Google News",
-        "publisher": "Arise News",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0lWdWZla1RaamdXM3UxWXc2bk5BRGg3Tm9IYk02VHZYZnpIeUhRVFhfaG9fZU9UODVOY2llNHF2SU9OdVBTTnhoNWhVNWtCLTg5MnZwaXhSd0Q1SUJxRDh6cHo1bHBaQVhVWUQyb1l0WGlWcDNDWEFxdEhhbTR2ZWNtMVBnSG1QRk5rZ29FSHRNRVMyMVdr?oc=5",
-        "published_at": "2023-02-01T08:00:00Z",
-        "date": "2023-02-01",
-        "age_days": 1431,
-        "stale": true
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0FTLU84VXNGWndQQUh0aXQ4TFRjaGNlWFdQcDJmLXRvbmhtNmtVLWhjYV80b3A2WFVOcTNsakRRSWk4bjFkZVdoOG5Hc1hVVUl4ZzlEakt2d1E5V0pLWG4zMUdLNHA1eGRaZG5OTHNOWFJ1S19sN3B2Y2J3cDJLMGU1ZW5aU2JQLVkzRUNjalAyc3M?oc=5",
+        "published_at": "2026-12-29T03:00:22Z",
+        "date": "2026-12-29",
+        "age_days": 4,
+        "stale": false
       }
     ],
     "headline_count": 12,
-    "fresh_headline_count": 2,
-    "latest_headline_date": "2026-12-29",
+    "fresh_headline_count": 12,
+    "latest_headline_date": "2027-01-02",
     "stale": false,
-    "stale_headline_count": 10,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 0,
+    "tone_score": 2,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "Arise News",
-      "Dabafinance",
-      "Premium Times Nigeria",
       "Proshare",
-      "Ripples Nigeria",
-      "THISDAYLIVE"
+      "The Guardian Nigeria News"
     ],
     "source_mix": {
       "Google News": 12
@@ -306,7 +302,7 @@
       "rows": [],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:13:00.500201Z",
+    "generated_at": "2027-01-02T10:03:09.725749Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }

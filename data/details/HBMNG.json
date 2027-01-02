@@ -24,7 +24,7 @@
   "target_1": "N/A",
   "target_2": "N/A",
   "stop_loss": "N/A",
-  "report_md": "## HBMNG research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 363.70\n- RSI-14: 69.09; annualised volatility: 83.05%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 528,603,694.60\n\n### Fundamental evidence\n- Price: NGN 363.70 (sources kobo: 363.7; ngn_market: 363.7, spread 0.00%, confidence Medium)\n- Change: 5.42% | 7d: 12.74% | YTD: not available\n- Volume (conservative): 1,492,603.00 | Value traded NGN: 528,603,694.60\n- Market cap NGN: 5,858,405,221,895.20 | Shares outstanding: 16,107,795,496.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.00 - 389.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-25: HBM Nigeria PLC Market Cap \u2013 NSENG:HBMNG\n- Google News \u00b7 2026-12-21: HBM Nigeria trains 120 persons with disabilities in vocational skills, presents toolkits\n- Google News \u00b7 2026-11-24: HBM Nigeria maintains momentum with 9 months 2026 performance, revenue up 19%, with PAT closing at N272bn representing a 31% growth\n- Google News \u00b7 2026-11-02: CardinalStone: HBM Nigeria PLC: Softer Q3 Performance Tempers Earnings Momentum\n- Google News \u00b7 2026-10-29: HBM Nigeria Plc Declares \u20a6272bn PAT in Q3 2026 Unaudited Results; (SP: N350)\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
+  "report_md": "## HBMNG research memo\n\n**Research label: Research deeper.** Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.\n\nResearch and education only, not financial advice.\n\n### Technical picture\n- Latest price in data file: 363.70\n- RSI-14: 69.09; annualised volatility: 83.05%\n- Vendor consensus: Medium from kobo, ngn_market; value traded: 528,603,694.60\n\n### Fundamental evidence\n- Price: NGN 363.70 (sources kobo: 363.7; ngn_market: 363.7, spread 0.00%, confidence Medium)\n- Change: 5.42% | 7d: 12.74% | YTD: not available\n- Volume (conservative): 1,492,603.00 | Value traded NGN: 528,603,694.60\n- Market cap NGN: 5,858,405,221,895.20 | Shares outstanding: 16,107,795,496.00\n- Sector: INDUSTRIAL GOODS | 52wk range: 134.00 - 389.90\n- Trade date: 2026-12-31\n\n### Sentiment and headlines\n- Google News \u00b7 2026-12-31: HBM empowers PWDs with entrepreneurial skills\n- Google News \u00b7 2026-12-30: Market Cap Gains N379bn on Demand for HBM, 28 Others\n- Google News \u00b7 2026-12-28: HBM Nigeria trains 120 persons with disabilities in vocational, entrepreneurial skills\n- Google News \u00b7 2026-12-28: Firm empowers 120 PWDs in vocational skills, others in Lagos\n- Google News \u00b7 2026-12-22: HBM Nigeria Empowers 80 Lagos Women With Construction, Entrepreneurship Skills\n\n### Next verification\n- Latest NGX filing and results, dividend cover, insider dealings, liquidity and closing-price consensus before any decision.\n- Treat missing fields as unknown, never as zero.\n",
   "price_history": [
     {
       "Date": "2026-06-01T00:00:00",
@@ -401,13 +401,63 @@
   "sentiment": {
     "headlines": [
       {
-        "title": "HBM Nigeria PLC Market Cap \u2013 NSENG:HBMNG",
+        "title": "HBM empowers PWDs with entrepreneurial skills",
         "source": "Google News",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VldNS0xrbzVOYXNpNk5tV1ZGMllVUnp6T2VsUGtFbzBGYkkxYVNMNUNzZjFMdXlRVl8yTnkzRXhNMGN3S3FxNmwzSXk0WFBXek9BbFB4MWVsUWVNVzVRY1JoZ1VSTmNqQ2pGNV85UEZWaWhjZ09sbHJB?oc=5",
-        "published_at": "2026-12-25T16:26:01Z",
-        "date": "2026-12-25",
-        "age_days": 7,
+        "publisher": "The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92VkFNYy04NXNzUFNQSWtaX245VkpaejNKZXJFbXNnT3FTY3MtcjNRLTFicjZFUWh4SVNyM3NBYUZkZVREbUhFMjFjVURUaXNZUTRReHIxWm1tWUVxVkNyVmdicGRGVXNkcU04c1JpT1FHZw?oc=5",
+        "published_at": "2026-12-31T00:32:09Z",
+        "date": "2026-12-31",
+        "age_days": 2,
+        "stale": false
+      },
+      {
+        "title": "Market Cap Gains N379bn on Demand for HBM, 28 Others",
+        "source": "Google News",
+        "publisher": "THISDAYLIVE",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeGh2S0tJOVBrQ01TM29wUm9qa0k2Y0hMa1I2bEM3aGlnZFJmLU5mZHlxeFNtQ0FlRG5mYjA4QVlEX2VVSVpmd2lzZFpjMG9ZREctT3d3MkNfM2xVdmdkME05T2ZwdXBGelBRZGpUR2w1dkpTZFZtX1dHbld4Z3N4RTI5enlfZVU2UnlYN2FNX3Y0QTU0MEE?oc=5",
+        "published_at": "2026-12-30T08:07:14Z",
+        "date": "2026-12-30",
+        "age_days": 3,
+        "stale": false
+      },
+      {
+        "title": "HBM Nigeria trains 120 persons with disabilities in vocational, entrepreneurial skills",
+        "source": "Google News",
+        "publisher": "Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVzMxd3hXendzaHFBYUZ5UmtFQUwwVkVNVlU5d3BiakZIdGVvZGlFT3ZwSmNVaThPbnBZRzNUWkZSX2llTnBZdXQ4VnVaX1NhSXBtOHl2bTAtcEEwQ19GQzgxeFRfU3puVWdDRFlsV3FXMmwwdnpheFVSUi15cmx4SnRYVmpXbGF0NFZYWXMxaUEtOGVBdTdhWkU5UG96eGlYR0RqYnpqSDczVEN5c2MtdFhPSUhXSkJ1NEQxRGpTUnlaTU9yVFE?oc=5",
+        "published_at": "2026-12-28T07:13:46Z",
+        "date": "2026-12-28",
+        "age_days": 5,
+        "stale": false
+      },
+      {
+        "title": "Firm empowers 120 PWDs in vocational skills, others in Lagos",
+        "source": "Google News",
+        "publisher": "The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlZGV1pya2E4SUFrZjh4TUlzVkZDNks4aFdocWpJN2VtWm9yeW5ZVGgtd0hOclJNZVJiU0UxdHc4eml2c3d3NmJDdWZNMGxxWmxjTWxzVlNOUUo0VTRNTDRVSFE1U2E5NDR1RmNRQjZXVEc5ZVhpX1JpWmdiR2tSQUdYZGMzalBNZHFoOERR?oc=5",
+        "published_at": "2026-12-28T03:08:14Z",
+        "date": "2026-12-28",
+        "age_days": 5,
+        "stale": false
+      },
+      {
+        "title": "HBM Nigeria Empowers 80 Lagos Women With Construction, Entrepreneurship Skills",
+        "source": "Google News",
+        "publisher": "Brand Icon Image",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRTBrRm5jWXMtd0tjYnk4MHo0NEgzMXdXZTZKMzVtbDZSUmNOX1gwaVpheXRSMXhrdW9IOElxMGkySEFzS0NBRndyS3dOaXFyZlM3QXo4Mmt1RDFJSFZIeEdtYXBTLVQ2aElfbzdWaGk3QkZvbXZEMWMxZnplZFlENS12SlF5UQ?oc=5",
+        "published_at": "2026-12-22T17:06:00Z",
+        "date": "2026-12-22",
+        "age_days": 10,
+        "stale": false
+      },
+      {
+        "title": "HBM expands women\u2019s participation in construction industry",
+        "source": "Google News",
+        "publisher": "Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzZDby1GZVdLc08xOWMxUmZmZ2dXR2VnRFRBYkl0TkRxLW13TnM3LTdybWV5S2ZObnR4cmprcjZwT2c4QzQtSjcyTGlYZ2tZS1dzRXM5OWY0VkZvSDBhYnhxR0c0TDJ3bXJoNjByaXZiV3lGYi1PTVhxa0xjX1BTd0dsajY?oc=5",
+        "published_at": "2026-12-22T08:00:00Z",
+        "date": "2026-12-22",
+        "age_days": 11,
         "stale": false
       },
       {
@@ -421,130 +471,48 @@
         "stale": false
       },
       {
-        "title": "HBM Nigeria maintains momentum with 9 months 2026 performance, revenue up 19%, with PAT closing at N272bn representing a 31% growth",
+        "title": "HBM Nigeria graduates 80 women from BuildHer Programme, boosts female participation in construction",
         "source": "Google News",
-        "publisher": "TheCable",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUEyNHZoM1BvSUtQaHhTU3RIazBZeUd3U1RGaTFrODJlMTBCRmZyYUZnWkZ5cFQtcWtLa3dNUS1nZEJIcFZ3MkZ6RW1BM0pTQlAyTkV1Z1diY1M0aDNIZFJpRTdZN0dmcnZURVJMZE1HRE5nM1lqTVhHbzdydldsMk5WN2VUcWhnSm1iT2hXRUZuSzlzSVpkbWxtYVNRWEthRW4tdlFWWDZpZUZuR2k5V0xlZW5KS1NqTjkySFM2allONVdNeWZqc3JoWnNXMEdZZmFyQkdUY2R5WVBWYzJxSmZkbGFLaDg?oc=5",
-        "published_at": "2026-11-24T08:00:00Z",
-        "date": "2026-11-24",
-        "age_days": 39,
-        "stale": true
+        "publisher": "TheStar",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRTNoakVLUFNOanp0ZHNORFNuR2k4dzdCeEZ4S3c5QU5pYTVKMmpiVnVnUV9POXVUNUJraEdsNmlKeHljU1RvZWVFZTJpdHNsZ2d1V0Q2amt4aFJ3R3NSd2tCSFo1UnhXNnFFS0dFRXlMSEY0dHdvXzFGajFya09rdmhXQ0JpRmVLRzluWlRnLTRManIwQXM0NThxRWU1WEJFTkMzUDFqLU02dzdvakxaTVlrZXQyT0lHTEtfaWliZ9IBxAFBVV95cUxNOE5OcDV0WUJVcktLZ3B0NDNQNTlPOFJDYW9tcXdkbkNBNFVZaTNvWmY0S3ZuRC01NnJTRVl4djhtZ3ZlYnhpNUQ5NlFpNlJhNWtYeEcwVDFaMmlJWm13VWdueEZrdXN1a1lfV2ZIeVZQMnpfc3MybjdWdGgzVGNZeFJ1NWNIVVRVZkxSVS1uLXpOeG90R09BMTVUa0xKbmxBRWxnanc3ZG5JZFoxc0tfaWxiaUZQWDZnZ09LV2QwNWxZR2Q4?oc=5",
+        "published_at": "2026-12-21T08:00:00Z",
+        "date": "2026-12-21",
+        "age_days": 12,
+        "stale": false
       },
       {
-        "title": "CardinalStone: HBM Nigeria PLC: Softer Q3 Performance Tempers Earnings Momentum",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPemdyVkN1X1hGSDRVSmF6ZW56OEV2ZU1EdzVyQjlDYjZlc3VXNHRoYU94WW5nLW1UeGtyX1hTeDAySFFkZjdUODRWWjVxdzBPTEZ5c2luMTBoTEcyRjVtLVBXbUhHLUFFLW1Cc2tNcUhsTjkyclE3b3dLcHRBMW1NZDRER2stODhZU0U5R1l3Zk92emp3ZGVsMjh6N3lBT01Ycy01TjRsejRzS1RKMTZXYmhadjBBSVlvTFJQSmFLVk1DckV5QmRWQ2NCTWNfMmhTRmZqVUE5SEZsOFMtSmdXdmNWVkowckVhRkF6dXlJMkRET1NFcDljZQ?oc=5",
-        "published_at": "2026-11-02T08:00:00Z",
-        "date": "2026-11-02",
-        "age_days": 61,
-        "stale": true
-      },
-      {
-        "title": "HBM Nigeria Plc Declares \u20a6272bn PAT in Q3 2026 Unaudited Results; (SP: N350)",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG1haWNNeG0zNFFJOE1zeDhUZXlkbHlUZXg0dEtEbzAybFVpbWJZd2tLRTJweko0WUVQOFFLOFYzbkdQZlZCTlNoeEdtSndPVUM2SFlQbV84bWdMSFJjcWVCNVEzM2o5RWxtNHpZU0pLcWx4WHJMWkhXQjVBbzJGOXcya1hQMmpBaE94UWJ2cENIME1BZjN5Z0dXdnhZLW1VS3NvT0RVTUg?oc=5",
-        "published_at": "2026-10-29T07:00:00Z",
-        "date": "2026-10-29",
-        "age_days": 65,
-        "stale": true
-      },
-      {
-        "title": "HBM Nigeria Plc (HBMNG.ng) Q32026 Interim Report",
-        "source": "Google News",
-        "publisher": "AfricanFinancials",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vejNOdS01ZnUwQl8wMEFSSks5OEplRE9kSlBOMFprcGxxX2RUSENjVkJlOFFkc1gtaFlYYTRUS1YyYjJFNTVXUkFsY3NWbUtnN2xvbzVNSTZJcEtYaU83a3lDM1E0T0xuTlVJ?oc=5",
-        "published_at": "2026-10-29T07:00:00Z",
-        "date": "2026-10-29",
-        "age_days": 65,
-        "stale": true
-      },
-      {
-        "title": "HBM Nigeria Posts \u20a6272bn Profit in Nine Months, Up 31% Despite Q3 Maintenance",
+        "title": "HBM Nigeria Presents Toolkits, Certificates to 80 Women Trained in Tiling & Block-Laying Across Lagos",
         "source": "Google News",
         "publisher": "THISDAYLIVE",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTTBrT0pjaWR3ZDhNRDFjdEdvNGRQM0d3WjJuZjFmLWlnaXNyR3BSbXhIMElyZW1HbUtpU2tUSmZuZkxucEVGUjhiWjh3UW9IanZWbGFOVXZpQjBNRHpHSE92aHY1NGxrTDVWLW02QjluNENsRkRvTmZra2FyZDBXUjZBZDVrMFkxeWlhbmJfMzUyUVdXS3ZsOTJlVDhpTUY4WFBFa1c5X05hX25fUE54T0dDSXZkRlJhdHVidV9jRUI?oc=5",
-        "published_at": "2026-10-29T07:00:00Z",
-        "date": "2026-10-29",
-        "age_days": 65,
-        "stale": true
-      },
-      {
-        "title": "HBM Nigeria Number of Employees 2026 | Employee Count & Headcount Data",
-        "source": "Google News",
-        "publisher": "Revelio Labs",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUbXR0akE0UFNkR0U2VEk0eVVkVF9ITFNOS015SC05TEVYT2tiSVdHRnQ0Q25GOVZRcUhYaGNZby1GNWt4TWhIUGl1TF93M0FpRHJicmxjSlBuU0RER3hiRGxyU1BaeHp4OEEw?oc=5",
-        "published_at": "2026-09-22T21:23:25Z",
-        "date": "2026-09-22",
-        "age_days": 101,
-        "stale": true
-      },
-      {
-        "title": "Hbm Nigeria Plc (HBMNG) \u2014 NGX",
-        "source": "Google News",
-        "publisher": "Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VaFZwemlYVnJHZ0RiY1VHYzRUVEg1bGg2cVE4WGZWcFkzWU9FOHdCaHNhV1p5QTNQVkpkTFh1SnpxTHEyMkxHRk03XzI0WThFc1BmUXZ6eE9WXzFYeVkzNQ?oc=5",
-        "published_at": "2026-09-03T21:20:54Z",
-        "date": "2026-09-03",
-        "age_days": 120,
-        "stale": true
-      },
-      {
-        "title": "HBM Nigeria Plc H1 2026 Unaudited Financial Statements for the Period Ended 30th June, 2026",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzlKM3NqZE1hWDZRb0UzWjF4OW9tVE5TRDBBS2oyQThiQ0tEb0trWUpMQXJrM0g0emhaRUxwSUlJVmdRakZ6Mkk4UGRkd0JRdDNRZXBfR05DM1FaNldQQVJGanN1SzZsbTNJTUg3WHdsUDY5cTl2ZVpDamM2VWFxUV9uUTZrck9nVmM2LXppOWU1VTRFRWx0d3F4STFRRkVZQ2VvNmZMM2l0V19aeGdTX3hlX1JlZE1oZk1zRnRDNDk?oc=5",
-        "published_at": "2026-07-30T07:00:00Z",
-        "date": "2026-07-30",
-        "age_days": 156,
-        "stale": true
-      },
-      {
-        "title": "HBM Nigeria Plc Q1 2026 Unaudited Financial Statements for the Period Ended 31st March, 2026",
-        "source": "Google News",
-        "publisher": "Proshare",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzFCU3NSOUVIZDJOcm9zOWppVllVX2VZOWZTRWlhQzYwd1RqcDBNMUlSaFA5b2Fsam16UmxPajFpckY5ODA3LWczb2FRNF9SS0FjQVl0SFFwRFh1QThMSVBYc0txVzlneC1ndjMybmVyQzFyeUlidWhfVzAyT2lqVEFWNjFSUnJfSURfN0FPUGV6eFNyY2Z4UVhnOWJWVjhCbnR1TzNKaUIyb0tfTDBXN09EYzBpalVkWXNhd3NlelI5UQ?oc=5",
-        "published_at": "2026-07-28T07:00:00Z",
-        "date": "2026-07-28",
-        "age_days": 158,
-        "stale": true
-      },
-      {
-        "title": "\u2018Our transition to HBM Nigeria Plc represents a new chapter of growth\u2019",
-        "source": "Google News",
-        "publisher": "The Nation Newspaper",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjRyelpna2NfZ3JHcXBVNVNFSGk1emVKNmZkdlEteVRfQ29rN2ljT28zVFAyUlU3MUtDZ2ppVUtBdnVGazRpeU1XT25IQWdJS085TlVxQXpwSEdNcTFtcC1vVDF4U2s4VktibVpZa2JfcGlhdWhZRW9HVVMxTlNJVEJIX2pLMzVJUDQ5REwyRUxrdURrc3c3QzlUQWVENXk20gGmAUFVX3lxTE0walVGZTk2NU1Dc3dDWGszNkh4dHFFdlpZMmU0bWxjdXlSVi1qYTRySm9UUjZ4OVVoZFo1bDU2Q0hWMGpkMUYzUzZEcFU2VGJFVHlwSmhLLVBZWDl0THE4cXowb2c4eGt4YzVZNU9RU25iTmlVZzdCNDRaWDZqMk9HQ0FzU05FcmlfTVB5em1oWFNZNUJ1UDNkOTItcGtxT2NkVWZyZ3c?oc=5",
-        "published_at": "2026-07-26T07:00:00Z",
-        "date": "2026-07-26",
-        "age_days": 160,
-        "stale": true
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2NqUFhKcHpoY1dTRHpwdS0yNFZQdnVYSUg2MUM3Y2RmUGJ4LWF0U3drYnIzR0FOb2xFLU9FSjFtdFk4djBkTWhMbWNJclllVHdqRUVvTGI1ZHJ3SjRYQUMzVlQ0SWYxNTZUeWdoZl9tamo2eUZTekJoaE1ra0w4NGpjTlpIUVl4NlJmdnExR1NnWWRYdGhaaGRldzg1TVlLaEtvelVmVkVsUTg0VGs1UFZxbWQzXzNhVlFsNzR1SlBNZEVBR3kxaXpaZVVvYXVjdjk0SA?oc=5",
+        "published_at": "2026-12-21T08:00:00Z",
+        "date": "2026-12-21",
+        "age_days": 12,
+        "stale": false
       }
     ],
-    "headline_count": 12,
-    "fresh_headline_count": 2,
-    "latest_headline_date": "2026-12-25",
+    "headline_count": 9,
+    "fresh_headline_count": 9,
+    "latest_headline_date": "2026-12-31",
     "stale": false,
-    "stale_headline_count": 10,
+    "stale_headline_count": 0,
     "undated_headline_count": 0,
-    "tone_score": 3,
+    "tone_score": 0,
     "tone_note": "Transparent keyword tone only; read the article and filing, tone is not evidence.",
     "sources": [
       "Google News"
     ],
     "publishers": [
-      "AfricanFinancials",
-      "Dabafinance",
-      "Proshare",
-      "Revelio Labs",
+      "Brand Icon Image",
+      "Business News Nigeria",
+      "Punch Newspapers",
       "THISDAYLIVE",
       "The Guardian Nigeria News",
-      "The Nation Newspaper",
-      "TheCable",
-      "TradingView"
+      "The Sun Nigeria",
+      "TheStar"
     ],
     "source_mix": {
-      "Google News": 12
+      "Google News": 9
     },
     "crowd_phase": "insufficient evidence",
     "crowd_evidence": "No YTD/consensus evidence in feed",
@@ -584,7 +552,7 @@
       ],
       "note": "Free preview only (locked); gross/net cover preview rows, not full history. Confirm identity, route (open market/block/rights) and stake in the NGX PDF before scoring accumulation."
     },
-    "generated_at": "2027-01-02T09:12:57.354330Z",
+    "generated_at": "2027-01-02T10:03:06.838493Z",
     "note": "BusinessDay first for NGX, Google News second; dates shown, duplicates removed, stale flagged. Headlines are unverified sentiment context, NGX filings are truth."
   }
 }
