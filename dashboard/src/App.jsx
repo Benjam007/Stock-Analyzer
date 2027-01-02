@@ -57,7 +57,7 @@ const LEARN_SECTIONS = [
     {title:'Watch',body:'Monitor. Evidence is incomplete, price is not compelling, or the crowd phase is unclear.'},
     {title:'Research deeper',body:'Evidence is interesting. Verify filings, valuation, liquidity, insider flow and risks before any decision.'},
     {title:'Entry zone',body:'Quality, valuation, liquidity and timing align for research. It is not an instruction to buy and does not remove personal risk checks.'},
-    {title:'Avoid / Insufficient data',body:'Risk or evidence fails the gate: weak liquidity, poor quality, conflicted data, dilution risk, or missing fundamentals.'},
+    {title:'Avoid / Insufficient data',body:'Avoid means risk fails the gate. Insufficient data means evidence is missing: thin price history, no filing fundamentals in feed, conflicted prices, or no fresh news. It is a wait-and-verify label, not a verdict on the company. Each stock detail now lists exactly what is missing and what would fill it.'},
   ]},
 ];
 const EVENTS = [
@@ -154,6 +154,30 @@ const TA_GLOSSARY=[
  ['History sessions','How many trading days of price data Equity Lens has for this stock. Fewer sessions means fewer indicators can be calculated honestly.'],
 ];
 function numOrNull(v){const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?n:null;}
+
+function dataGapsFor(stock,detail){
+  const gaps=[...(detail?.data_gaps||stock?.data_gaps||[])];
+  const sessions=detail?.technical?.history_days??stock?.history_days;
+  const thinPlaceholder=stock?.rsi===50&&(stock?.volatility===0||stock?.volatility==null);
+  if(!gaps.length){
+    if(sessions!=null&&sessions<20) gaps.push(`Thin price history: ${sessions} session(s) stored, so SMA20, RSI and MACD cannot be calculated honestly yet. Daily snapshots now accumulate, so this fills over time.`);
+    else if(thinPlaceholder) gaps.push('Thin price history: RSI 50 and volatility 0 in older data are placeholders, not real readings. Treat technicals as unavailable until 20+ sessions accumulate.');
+    if(stock?.market==='NGX') gaps.push('Fundamentals in the feed cover price, market cap and liquidity only. EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings.');
+    if(stock?.market==='US') gaps.push('US lane has no consensus or value-traded feed here yet; ratios are a snapshot, verify in filings.');
+    if(!stock?.headline_count) gaps.push('No fresh headlines in this run: sentiment is insufficient evidence until a dated item or filing is checked.');
+    if(stock?.crowd_phase==='insufficient evidence') gaps.push('Crowd phase is insufficient evidence: year-to-date move and insider flow are not complete enough to name a phase. That means wait and verify, not buy or avoid.');
+  }
+  return {gaps,sessions,thin:(sessions!=null&&sessions<20)||thinPlaceholder};
+}
+function DataCompleteness({stock,detail}){
+  const {gaps,sessions}=dataGapsFor(stock,detail);
+  if(!gaps.length) return null;
+  return <section className="data-gaps" aria-label="Data completeness"><strong>What data is missing, in plain English</strong>
+    <p>“Insufficient data” does not mean the company is bad. It means Equity Lens does not yet have enough evidence to judge timing or value honestly, so it shows a dash instead of inventing a number.{sessions!=null?` Price history stored: ${sessions} session(s). SMA20 needs 20, SMA50 needs 50, SMA200 needs 200.`:''}</p>
+    <ul>{gaps.map((g,i)=><li key={i}>{g}</li>)}</ul>
+    <p><b>What to do:</b> slow down, read Fundamental and Sentiment, check the NGX filing, use the paper diary, and revisit as history builds.</p></section>;
+}
+
 function TechnicalGuide({detail,stock}){
  const t=detail?.technical||{};
  const series=(t.series||detail?.price_history||[]).filter(x=>(x.close??x.Close)!=null&&Number.isFinite(Number(x.close??x.Close)));
@@ -511,7 +535,7 @@ export default function App(){
         <div className="stock-list">{filtered.map(s=>{const lab=normalizeLabel(s.recommendation);const up=(s.change_pct||0)>=0;return (
           <button key={s.symbol} type="button" aria-pressed={selected===s.symbol} className={selected===s.symbol?'stock selected':'stock'} onClick={()=>openStock(s.symbol)}>
             <span className="avatar">{s.symbol?.slice(0,1)}</span>
-            <span className="stock-main"><strong>{s.symbol}</strong><small>{s.name} · {s.sector||SECTORS[s.symbol]||s.market||'Market'}</small><em className={`label ${lab.replaceAll(' ','-').toLowerCase()}`}>{lab}</em></span>
+            <span className="stock-main"><strong>{s.symbol}</strong><small>{s.name} · {s.sector||SECTORS[s.symbol]||s.market||'Market'}</small><em className={`label ${lab.replaceAll(' ','-').toLowerCase()}`}>{lab}</em>{dataGapsFor(s).thin&&<em className="label thin-history">Thin history</em>}</span>
             <span className="price"><strong>{money(s)}</strong><small className={up?'up':'down'}>{up?<ArrowUpRight size={13}/>:<ArrowDownRight size={13}/>} {s.change_pct!=null?`${Number(s.change_pct).toFixed(2)}%`:'—'}</small></span>
           </button>)})}</div>
       </section>}
@@ -528,6 +552,7 @@ export default function App(){
       {detailOpen && selectedStock && <div className="detail-overlay" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)closeDetail();}}><section className="panel detail detail-drawer" role="dialog" aria-modal="true" aria-label={`${selectedStock.symbol} stock detail`}>
         <div className="detail-sticky-head"><button type="button" className="back-btn" onClick={closeDetail} autoFocus><ArrowLeft size={18}/> Back to watchlist</button><button type="button" className="icon-btn detail-close" onClick={closeDetail} aria-label="Close stock detail"><X size={18}/></button><div className="detail-title"><span className="eyebrow">Stock detail</span><h3>{selectedStock.symbol} · {selectedStock.name}</h3><em className={`label ${normalizeLabel(selectedStock.recommendation).replaceAll(' ','-').toLowerCase()}`}>{normalizeLabel(selectedStock.recommendation)}</em></div></div>
         <MetricGrid items={[['Price in data file',money(selectedStock)],['Sector',selectedStock.sector||SECTORS[selectedStock.symbol]||'—'],['Consensus',detail?.technical?.consensus?.confidence||selectedStock.confidence||'—'],['Technical score',selectedStock.technical_score??'—'],['Fundamental score',selectedStock.fundamental_score??'—'],['Sentiment score',selectedStock.sentiment_score??'—']]}/>
+        <DataCompleteness stock={selectedStock} detail={detail}/>
         <div className="chips detail-tabs" role="tablist" aria-label="Stock detail tabs">
           {[['technical','Technical'],['fundamental','Fundamental'],['sentiment','Sentiment & insider'],['memo','Memo']].map(([id,text])=>
           <button key={id} type="button" role="tab" aria-selected={detailTab===id} className={detailTab===id?'chip active':'chip'} onClick={()=>setDetailTab(id)}>{text}</button>)}

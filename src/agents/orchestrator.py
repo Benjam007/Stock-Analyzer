@@ -549,7 +549,7 @@ state that NGX filings must be checked.
           "sma_20":sma20,"sma_50":ind('sma_50',50),
           "sma_200":ind('sma_200',200),"rsi_14":ind('rsi',15),
           "macd":ind('macd',26),"macd_signal":ind('macd_signal',26),
-          "macd_hist":ind('macd_hist',26),"volatility_pct":num(tech.get('volatility')),
+          "macd_hist":ind('macd_hist',26),"volatility_pct":(num(tech.get('volatility')) if n>=15 else None),
           "support_90d":support,"resistance_90d":resistance,"low_30d":num(tech.get('min_30d')),"high_30d":num(tech.get('max_30d')),
           "trend":(("above SMA20" if cp>=sma20 else "below SMA20") if cp is not None and sma20 is not None else "insufficient history"),
           "consensus":{"confidence":snap.get('confidence'),"sources":snap.get('sources',[]),"source_prices":snap.get('source_prices'),"spread_pct":snap.get('price_spread_pct'),"trade_date":snap.get('trade_date')},
@@ -625,7 +625,7 @@ state that NGX filings must be checked.
 20-day Simple Moving Average: {tech_metrics['sma_20']:.2f}
 50-day Simple Moving Average: {tech_metrics['sma_50']:.2f}
 200-day Simple Moving Average: {tech_metrics['sma_200']:.2f}
-Relative Strength Index (RSI-14): {tech_metrics['rsi']:.2f}
+Relative Strength Index (RSI-14): {tech_metrics['rsi']:.2f} (placeholder 50 if fewer than 15 sessions; treat as unavailable)
 MACD Line: {tech_metrics['macd']:.4f}
 MACD Signal Line: {tech_metrics['macd_signal']:.4f}
 MACD Histogram: {tech_metrics['macd_hist']:.4f}
@@ -683,8 +683,17 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                 "Deterministic memo: LLM synthesis skipped, rate-limited, empty, leaked reasoning/prompt text, or contradicted the deterministic label.")
         if rec != "Entry zone":
             json_meta = {**json_meta, "entry_range":"N/A","target_1":"N/A","target_2":"N/A","stop_loss":"N/A"}
+        # Plain-English data completeness: what is missing and why.
+        _gaps=[]
+        if len(df)<20: _gaps.append(f"Thin price history: {len(df)} session(s) stored, so SMA20/RSI/MACD are unavailable or unreliable. Daily snapshots now accumulate, so this fills over time.")
+        elif len(df)<50: _gaps.append(f"Price history is {len(df)} sessions: SMA20/RSI usable, SMA50/MACD still thin.")
+        if is_ngx: _gaps.append("Fundamentals in feed are price/market-cap/liquidity only: EPS/P/E, book value, dividends, cash flow and debt must be verified in NGX filings.")
+        if not (snapshot or {}).get("confidence") and is_ngx: _gaps.append("No vendor consensus confidence this run: price is single-source or conflicted, recheck at close.")
+        if not is_ngx: _gaps.append("US lane has no NGX-style consensus/value-traded feed here; ratios are a yfinance snapshot, verify in filings.")
+        if not news_items: _gaps.append("No fresh headlines this run: sentiment is insufficient evidence until a dated item or filing is checked.")
         # Create standard detail response
         return {
+            "data_gaps": _gaps,
             "symbol": symbol,
             "name": name,
             "market": "NGX" if is_ngx else "US", "sector": sector,
@@ -692,8 +701,9 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             "change_pct": float((snapshot or {}).get("change_pct") if (snapshot or {}).get("change_pct") is not None else (df['Change_Pct'].iloc[-1] if 'Change_Pct' in df.columns and len(df) > 0 else 0.0)),
             "confidence": (snapshot or {}).get("confidence"), "sources": (snapshot or {}).get("sources", []),
             "value_traded": (snapshot or {}).get("value_traded"), "market_cap": (snapshot or {}).get("market_cap"),
-            "rsi": tech_metrics["rsi"],
-            "volatility": tech_metrics["volatility"],
+            "rsi": tech_metrics["rsi"] if len(df)>=15 else None,
+            "volatility": tech_metrics["volatility"] if len(df)>=15 else None,
+            "history_days": len(df),
             "recommendation": rec,
             "overall_rating": overall,
             "technical_score": scores["technical_score"],
@@ -753,12 +763,22 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     if alias and os.path.exists(os.path.join(data_folder,f"{alias}.csv")):
                         csv_path=os.path.join(data_folder,f"{alias}.csv")
                         print(f"  [HISTORY] {symbol}: using legacy {alias}.csv")
-            prev_headlines=[]
+            prev_headlines=[]; prev_history=[]
             try:
                 with open(os.path.join(output_folder,"details",f"{symbol}.json"),encoding="utf-8") as _f:
-                    prev_headlines=(json.load(_f).get("sentiment") or {}).get("headlines") or []
+                    _prev=json.load(_f)
+                    prev_headlines=(_prev.get("sentiment") or {}).get("headlines") or []
+                    prev_history=_prev.get("price_history") or ((_prev.get("technical") or {}).get("series") or [])
             except Exception:
-                prev_headlines=[]
+                prev_headlines=[]; prev_history=[]
+            # Accumulated daily snapshots (restored from gh-pages each run):
+            # this is how thin-history names build real history over time.
+            snap_days={}
+            try:
+                with open(os.path.join(output_folder,"snapshots.json"),encoding="utf-8") as _f:
+                    snap_days=(json.load(_f) or {}).get("days",{}) or {}
+            except Exception:
+                snap_days={}
             if not os.path.exists(csv_path) and not snapshot:
                 print(f"[WARNING] No CSV or NGX consensus for {symbol}. Skipping.")
                 continue
@@ -779,6 +799,21 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                            'Close': snapshot['price'], 'Volume': snapshot.get('volume') or 0}
                     df = pd.concat([df, pd.DataFrame([row])], ignore_index=True)
                     df = df.drop_duplicates(subset=['Date'], keep='last').sort_values('Date')
+                # Merge accumulated history: snapshots + last-good detail
+                # series, so expanded names are not stuck at 1 session.
+                _extra=[]
+                for _day,_row in snap_days.items():
+                    _v=(_row or {}).get(symbol) if isinstance(_row,dict) else None
+                    if isinstance(_v,dict) and _v.get('close'):
+                        _extra.append({'Date':_day,'Open':_v['close'],'High':_v.get('high') or _v['close'],'Low':_v.get('low') or _v['close'],'Close':_v['close'],'Volume':_v.get('volume') or 0})
+                for _h in prev_history:
+                    _c=_h.get('close',_h.get('Close')); _d=_h.get('date',_h.get('Date'))
+                    if _c and _d:
+                        _extra.append({'Date':str(_d)[:10],'Open':_c,'High':_c,'Low':_c,'Close':_c,'Volume':_h.get('volume',_h.get('Volume')) or 0})
+                if _extra:
+                    df=pd.concat([df,pd.DataFrame(_extra)],ignore_index=True)
+                    df['Date']=pd.to_datetime(df['Date'],format='mixed',dayfirst=True)
+                    df=df.drop_duplicates(subset=['Date'],keep='last').sort_values('Date')
                 for col in ('Open','High','Low','Close','Volume'):
                     if col not in df.columns: df[col] = df.get('Close', 0)
                     df[col] = pd.to_numeric(df[col], errors='coerce').ffill().fillna(0)
@@ -842,7 +877,9 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
                     "headline_count": (stock_result.get("sentiment") or {}).get("headline_count",0),
                     "fresh_headline_count": (stock_result.get("sentiment") or {}).get("fresh_headline_count",0),
                     "latest_headline_date": (stock_result.get("sentiment") or {}).get("latest_headline_date"),
-                    "crowd_phase": (stock_result.get("sentiment") or {}).get("crowd_phase")
+                    "crowd_phase": (stock_result.get("sentiment") or {}).get("crowd_phase"),
+                    "history_days": stock_result.get("history_days"),
+                    "data_gaps": stock_result.get("data_gaps", [])
                 })
                 
             except ProviderRateLimitError as e:
@@ -907,6 +944,24 @@ Write the memo from this evidence only. Output only the memo, no reasoning or pr
             json.dump(cleaned_summary, f, indent=2)
         os.replace(tmp_filepath, summary_filepath)
         print(f"\n[SUMMARY SAVED] {summary_filepath}")
+        # Persist today's closes into snapshots.json so history builds
+        # autonomously (restored from gh-pages at next run start).
+        try:
+            _spath=os.path.join(output_folder,"snapshots.json"); _snap={"days":{}}
+            try:
+                with open(_spath,encoding="utf-8") as _f: _snap=json.load(_f) or {"days":{}}
+            except Exception: pass
+            _today=datetime.now(timezone.utc).date().isoformat()
+            _day=_snap.setdefault("days",{}).setdefault(_today,{})
+            for _i in summary_items:
+                if _i.get("price"):
+                    _day[_i["symbol"]]={"close":_i["price"],"volume":None}
+            # keep last 400 days
+            _snap["days"]={k:_snap["days"][k] for k in sorted(_snap["days"])[-400:]}
+            with open(_spath,"w",encoding="utf-8") as _f: json.dump(_snap,_f,indent=2)
+            print(f"[SNAPSHOT] saved {_today} closes; {len(_snap['days'])} day(s) accumulated")
+        except Exception as _e:
+            print(f"[WARNING] snapshots.json not written: {_e}")
         # Publish auto events (newest first, deduped, capped).
         try:
             seen=set(); ev=[]
